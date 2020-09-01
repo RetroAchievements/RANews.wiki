@@ -1,4 +1,4 @@
-# **THIS IS FROM JULY/2020! POSTED HERE JUST AS A TEMPLATE!**
+# **THIS IS FROM JULY/2020, POSTED HERE JUST AS A TEMPLATE! Please, edit it with data for the next issue.**
 
 **Let's check which missing sets the community wants more as in July/2020.**
 
