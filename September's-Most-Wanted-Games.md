@@ -6,11 +6,11 @@ You can check current directly on the site accessing the [Request Hub](https://r
 
 ## For Consoles
 
-[![](./img/most-wanted-for-consoles.png)](./img/most-wanted-for-consoles.png)
+[![](https://github.com/RetroAchievements/RANews/raw/master/_issues/2020-08/img/most-wanted-for-consoles.png)](https://github.com/RetroAchievements/RANews/raw/master/_issues/2020-08/img/most-wanted-for-consoles.png)
 
 ## For Handhelds
 
-[![](./img/most-wanted-for-handhelds.png)](./img/most-wanted-for-handhelds.png)
+[![](https://github.com/RetroAchievements/RANews/raw/master/_issues/2020-08/img/most-wanted-for-handhelds.png)](https://github.com/RetroAchievements/RANews/raw/master/_issues/2020-08/img/most-wanted-for-handhelds.png)
 
 ## Some Stats
 
