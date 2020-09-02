@@ -64,6 +64,8 @@ Idea of the event is to stimulate mastering the games you started, play some oth
 
 ## Simple Monthly Master
 
+Do you like to master games and is looking for a competition? Join the Simple Monthly Master! It's incredibly simple: just post your mastered list for the month and show you can be the Master!
+
 - Forum topic: <https://retroachievements.org/viewtopic.php?t=10753>
 - Period: May 2020 - Current
 - Host: {% rauserpic Hotscrock %}
@@ -73,4 +75,3 @@ Idea of the event is to stimulate mastering the games you started, play some oth
   - May: {% rauserpic Xymjak %}
 
 <a href="#top">:top:</a>
-
