@@ -12,34 +12,37 @@ You can check current directly on the site accessing the [Request Hub](https://r
 
 ## Some Stats
 
-- Atari 2600: [14 Requests, Most Requested: River Raid]
-- Atari 7800: [3 Requests, Most Requested: Alien Brigade]
-- Coleco: [1 Request, Most Requested: Carnival]
-- NES: [194 Requests, Most Requested: Fire Emblem: Shadow Dragon and the Blade of Light]
-- SNES: [238 Requests, Most Requested: Fire Emblem: Genealogy of the Holy War]
-- Virtual Boy: [3 Requests, Most Requested: Galactic Pinball]
-- N64: [92 Requests, Most Requested: WWF No Mercy]
-- SG1000: [1 Set Request, Most Requested: Lode Runner]
-- Master System: [30 Requests, Most Requested:Lucky Dime Caper]
-- Genesis: [150 Requests, Most Requested: Urban Strike]
-- Sega CD: [19 Requests, Most Requested: Shining Force CD]
-- Sega 32X: [10 Requests, Most Requested: Spiderman Web of Fire]
-- Sega Saturn: [38 Requests, Most Requested: Dracula X]
-- TG16: [41 Requests, Most Requested:Bomberman 93]
-- PS1: [254 Requests, Most Requested: Xenogears]
-- Arcade: [155 Requests, Most Requested: Golden Axe]
-- Apple II: [12 Requests, Most Requested:Oregon Trail]
-- PC8000: [3 Requests, Most Requested:Emmy 2]
-- Atari Lynx: [3 Requests, Most Requested: Gauntlet The Third Encounter]
-- Wonderswan: [3 Requests, Most Requested: Makai Toushi SaGa]
-- Gameboy: [74 Requests, Most Requested: James Bond 007]
-- GBC: [42 Requests, Most Requested: Dragon Warrior Monsters]
-- GBA: [126 Requests, Most Requested: Final Fantasy 6 Advance]
-- NDS: [146 Requests, Most Requested: Pokemon Heart Gold Soul Silver]
-- Game Gear: [15 Requests, Most Requested: Ristar]
-- Neo Geo Pocket: [7 Requests, Most Requested: SNK Vs Capcom Match of the Millenium]
-- MSX: [5 Requests, Most Requested: Vampire Killer]
-- 3DO: [3 Requests, Most Rewquested: Putt Putt Joins the Parade]
+| System | Requests | Most Requested |
+| - |:-:|:-:|
+| Atari 2600 | 14 | River Raid |
+| Atari 7800 | 3 | Alien Brigade |
+| Coleco | 1 | Carnival |
+| NES | 194 | Fire Emblem: Shadow Dragon and the Blade of Light |
+| SNES | 238 | Fire Emblem: Genealogy of the Holy War |
+| Virtual Boy | 3 | Galactic Pinball |
+| N64 | 92 | WWF No Mercy |
+| SG1000 | 1 | Lode Runner |
+| Master System | 30 | Lucky Dime Caper |
+| Genesis | 150 | Urban Strike |
+| Sega CD | 19 | Shining Force CD |
+| Sega 32X | 10 | Spiderman Web of Fire |
+| Sega Saturn | 38 | Dracula X |
+| TG16 | 41 | Bomberman 93 |
+| PS1 | 254 | Xenogears |
+| Arcade | 155 | Golden Axe |
+| Apple II | 12 | Oregon Trail |
+| PC8000 | 3 | Emmy 2 |
+| Atari Lynx | 3 | Gauntlet The Third Encounter |
+| Wonderswan | 3 | Makai Toushi SaGa |
+| Gameboy | 74 | James Bond 007 |
+| GBC | 42 | Dragon Warrior Monsters |
+| GBA | 126 | Final Fantasy 6 Advance |
+| NDS | 146 | Pokemon Heart Gold Soul Silver |
+| Game Gear | 15 | Ristar |
+| Neo Geo Pocket | 7 | SNK Vs Capcom Match of the Millenium |
+| MSX | 5 | Vampire Killer |
+| 3DO | 3 | Putt Putt Joins the Parade |
+
 
 ## Most Wanted Hack/Homebrew
 
