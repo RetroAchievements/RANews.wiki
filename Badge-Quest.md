@@ -227,7 +227,11 @@ I'm glad that The Unwanted event is bringing more attention to this game, becaus
 |------|--------|-------|
 | <a class="gameicon-link" href="https://retroachievements.org/game/460" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/023447.png" alt="Bust-A-Move"> <span>Bust-A-Move</span></a> | [Delmaru](https://retroachievements.org/user/Delmaru) | Puzzle (Matching) |
 
-Bust-A-Move is a classic! It takes a simple concept for a puzzle game and executes it to perfection. I've played many "bubble shooter" style knockoff games, but never really played the original for more than a few minutes before today. The gameplay is super addictive, to the extent that I ended up mastering the entire set in a single extremely long session. I was surprised at how challenging the game became in its later stages. Maybe I'm just bad at the game, maybe it's RNG, but there were several stages that required multiple attempts for me to overcome. It's one of those games that boots you back to the main menu upon failure and requires you to enter the password to continue, which is a bit of a pain. At least the passwords are short, though. The game is sort of a pseudo-sequel to Bubble Bobble, featuring many of the same characters once again. Hearing the Bubble Bobble theme play as the credits rolled brought a huge smile to my face, and was the perfect way to wrap up this adventure. Check this one out if you haven't already; it's a ton of fun.
+Bust-A-Move is a classic! It takes a simple concept for a puzzle game and executes it to perfection. I've played many "bubble shooter" style knockoff games, but never really played the original for more than a few minutes before today. The gameplay is super addictive, to the extent that I ended up mastering the entire set in a single extremely long session.
+
+I was surprised at how challenging the game became in its later stages. Maybe I'm just bad at the game, maybe it's RNG, but there were several stages that required multiple attempts for me to overcome. It's one of those games that boots you back to the main menu upon failure and requires you to enter the password to continue, which is a bit of a pain. At least the passwords are short, though.
+
+The game is sort of a pseudo-sequel to Bubble Bobble, featuring many of the same characters once again. Hearing the Bubble Bobble theme play as the credits rolled brought a huge smile to my face, and was the perfect way to wrap up this adventure. Check this one out if you haven't already; it's a ton of fun.
 
 ## August 19th
 
@@ -235,7 +239,11 @@ Bust-A-Move is a classic! It takes a simple concept for a puzzle game and execut
 |------|--------|-------|
 | <a class="gameicon-link" href="https://retroachievements.org/game/1906" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/029864.png" alt="Remote Control"> <span>Remote Control</span></a> | [Jamiras](https://retroachievements.org/user/Jamiras) | Game Show |
 
-Remote Control is one of those games that perfectly encapsulates an era. Based on an old MTV game show, Remote Control tasks players with answering trivia questions about the television shows, movies, and music of the 70s-80s. The game is cheesy as heck, and honestly pretty endearing. The host and questions try way too hard to be funny, in a "so bad it's good" sort of way. The contestants' faces attempt to be realistic despite the shortcomings of the NES, and end up being hilariously creepy as a result. Though I'm too young to really appreciate a lot of the references here, I enjoyed Remote Control as a glimpse into a different time.
+Remote Control is one of those games that perfectly encapsulates an era. Based on an old MTV game show, Remote Control tasks players with answering trivia questions about the television shows, movies, and music of the 70s-80s.
+
+The game is cheesy as heck, and honestly pretty endearing. The host and questions try way too hard to be funny, in a "so bad it's good" sort of way. The contestants' faces attempt to be realistic despite the shortcomings of the NES, and end up being hilariously creepy as a result.
+
+Though I'm too young to really appreciate a lot of the references here, I enjoyed Remote Control as a glimpse into a different time.
 
 ## August 20th
 
@@ -243,7 +251,13 @@ Remote Control is one of those games that perfectly encapsulates an era. Based o
 |------|--------|-------|
 | <a class="gameicon-link" href="https://retroachievements.org/game/11718" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/025715.png" alt="Taz"> <span>Taz</span></a> | [RetroDave82](https://retroachievements.org/user/RetroDave82) | Arcade |
 
-My time on RetroAchievements has given me a newfound appreciation for the Atari 2600. Like many games on the console, Taz is all about surviving as long as you can and chasing after a high score. The gameplay is pretty addictive and the achievements provide a satisfying level of challenge. For such a simple game, I was impressed by the creativity behind some of the achievements that require you to play in highly specific ways. The game's difficulty increases gradually at first, and then drastically upon reaching the "Crazed Wave". The only complaint I have is that the controls sometimes felt unresponsive. Sometimes I would briefly tap the D-pad and Taz would not move, whereas other times I'd hold down the direction for a bit longer to compensate and Taz would move farther than I intended. I managed to master this one fairly quickly, though your results may vary; it all comes down to reaction time and mastery of the game's controls.
+My time on RetroAchievements has given me a newfound appreciation for the Atari 2600. Like many games on the console, Taz is all about surviving as long as you can and chasing after a high score.
+
+The gameplay is pretty addictive and the achievements provide a satisfying level of challenge. For such a simple game, I was impressed by the creativity behind some of the achievements that require you to play in highly specific ways. The game's difficulty increases gradually at first, and then drastically upon reaching the "Crazed Wave".
+
+The only complaint I have is that the controls sometimes felt unresponsive. Sometimes I would briefly tap the D-pad and Taz would not move, whereas other times I'd hold down the direction for a bit longer to compensate and Taz would move farther than I intended.
+
+I managed to master this one fairly quickly, though your results may vary; it all comes down to reaction time and mastery of the game's controls.
 
 ## August 21st
 
@@ -251,7 +265,13 @@ My time on RetroAchievements has given me a newfound appreciation for the Atari 
 |------|--------|-------|
 | <a class="gameicon-link" href="https://retroachievements.org/game/11833" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/019718.png" alt="\~Homebrew~ Super Bat Puncher"> <span>\~Homebrew~ Super Bat Puncher</span></a> | [MagusPC](https://retroachievements.org/user/MagusPC) | Action, Platform |
 
-Super Bat Puncher is a demo by Morphcat Games, best known these days for their work on Micro Mages. These guys know their stuff when it comes to NES homebrew. The game doesn't seem to have any of the common NES limitations, such as sprite flicker or slowdown. The movement of the main character is tight and responsive; no wonky NES physics here. I'd go so far as to say these are some of the best feeling controls I've experienced on the console. I know it seems like I'm dwelling on minor points here, but I was seriously impressed with this game from a technical standpoint. The power-ups that you acquire throughout your journey add some really fun and inventive movement options. The game has some pretty cool secrets tucked away throughout its world as well, including a super challenging postgame area that really pushed me to my limits. I loved this game, and am disappointed to discover that the project has seemingly been abandoned.
+Super Bat Puncher is a demo by Morphcat Games, best known these days for their work on Micro Mages. These guys know their stuff when it comes to NES homebrew.
+
+The game doesn't seem to have any of the common NES limitations, such as sprite flicker or slowdown. The movement of the main character is tight and responsive; no wonky NES physics here. I'd go so far as to say these are some of the best feeling controls I've experienced on the console. I know it seems like I'm dwelling on minor points here, but I was seriously impressed with this game from a technical standpoint.
+
+The power-ups that you acquire throughout your journey add some really fun and inventive movement options. The game has some pretty cool secrets tucked away throughout its world as well, including a super challenging postgame area that really pushed me to my limits.
+
+I loved this game, and am disappointed to discover that the project has seemingly been abandoned.
 
 ## August 22nd
 
@@ -259,7 +279,11 @@ Super Bat Puncher is a demo by Morphcat Games, best known these days for their w
 |------|--------|-------|
 | <a class="gameicon-link" href="https://retroachievements.org/game/14674" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/027637.png" alt="\~Homebrew~ Sudoku"> <span>\~Homebrew~ Sudoku</span></a> | [rabbids4eva](https://retroachievements.org/user/rabbids4eva) | Puzzle, Sudoku |
 
-This is a surprisingly good take on sudoku! Rather than having a predetermined list of puzzles, the game actually procedurally generates puzzles as you go. The game allows you to select from easy, medium, or hard difficulties, as well as including toggles for showing invalid or wrong values, allowing you to customize the experience to your preferred style of playing sudoku. Being on the Apple II allows this game to take full advantage of the keyboard, which definitely streamlines the controls when compared to some other sudoku games on more traditional consoles. Really, what more can you ask for in a sudoku game?
+This is a surprisingly good take on sudoku! Rather than having a predetermined list of puzzles, the game actually procedurally generates puzzles as you go.
+
+The game allows you to select from easy, medium, or hard difficulties, as well as including toggles for showing invalid or wrong values, allowing you to customize the experience to your preferred style of playing sudoku. Being on the Apple II allows this game to take full advantage of the keyboard, which definitely streamlines the controls when compared to some other sudoku games on more traditional consoles.
+
+Really, what more can you ask for in a sudoku game?
 
 ## August 23rd
 
@@ -267,7 +291,14 @@ This is a surprisingly good take on sudoku! Rather than having a predetermined l
 |------|--------|-------|
 | <a class="gameicon-link" href="https://retroachievements.org/game/14649" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/027463.png" alt="\~Demo~ Official UK PlayStation Magazine 03 \| Euro Demo 03"> <span>\~Demo~ Official UK PlayStation Magazine 03 \| Euro Demo 03</span></a> | [rabbids4eva](https://retroachievements.org/user/rabbids4eva) | Demo Disc |
 
-Oh boy, another demo disc! This one features two playable games and two video demonstrations. The video for Ridge Racer shows a race from the game, but with dynamic camera angles to make it seem much more exciting than it actually is. Evolva X isn't a game at all, but rather a sequence of trippy CGI imagery, supposedly to show the kinds of graphics that the PlayStation is capable of? Whatever its purpose, it's 90s as heck and I love it. Hi-Octane seems like a pretty cool racing/vehicular combat game. You race from a first-person perspective, shooting bullets and missiles at your opponents to destroy their vehicles. Finally, we have the headliner of the collection, Mortal Kombat 3. I'm awful at fighting games, so it took a bit of trial and error for me to discover ways to cheese my way to victory. As someone who has never performed a fatality in my life, I have to say it was pretty satisfying getting the input just right and seeing the achievement pop up! Also, friendships and babalities are ridiculous and downright hilarious. I really enjoyed the achievements in this set; they did a good job at making me play through the demos over and over, but with different objectives in mind each time. Overall, I feel that the games here were much more fun than Euro Demo 10.
+Oh boy, another demo disc! This one features two playable games and two video demonstrations.
+
+- The video for Ridge Racer shows a race from the game, but with dynamic camera angles to make it seem much more exciting than it actually is.
+- Evolva X isn't a game at all, but rather a sequence of trippy CGI imagery, supposedly to show the kinds of graphics that the PlayStation is capable of? Whatever its purpose, it's 90s as heck and I love it.
+- Hi-Octane seems like a pretty cool racing/vehicular combat game. You race from a first-person perspective, shooting bullets and missiles at your opponents to destroy their vehicles.
+- Finally, we have the headliner of the collection, Mortal Kombat 3. I'm awful at fighting games, so it took a bit of trial and error for me to discover ways to cheese my way to victory. As someone who has never performed a fatality in my life, I have to say it was pretty satisfying getting the input just right and seeing the achievement pop up! Also, friendships and babalities are ridiculous and downright hilarious.
+
+I really enjoyed the achievements in this set; they did a good job at making me play through the demos over and over, but with different objectives in mind each time. Overall, I feel that the games here were much more fun than Euro Demo 10.
 
 ## August 24th
 
@@ -275,7 +306,13 @@ Oh boy, another demo disc! This one features two playable games and two video de
 |------|--------|-------|
 | <a class="gameicon-link" href="https://retroachievements.org/game/239" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/033384.png" alt="\~Hack~ Pana Der Hejhog"> <span>\~Hack~ Pana Der Hejhog</span></a> | [Alurith](https://retroachievements.org/user/Alurith) | Action-Platformer |
 
-This is a difficult one for me to talk about. I'm really not a fan of Sonic games, so it's difficult for me to speak objectively about what this hack does well. The hack consists of only a single level, but seems pretty polished overall. There's an interesting mechanic where the weather changes halfway through the level, and suddenly you're playing an ice stage. There's also a ball you can roll on, which was apparently an unused mechanic from Sonic 1. I can see why it was cut; it's honestly pretty janky and awkward. The achievement set is fantastic, really pushing the limits of what you can do in this small hack. You really need to explore every nook and cranny of the game's multiple routes in order to get all of the achievements. There's a speedrun achievement as well, although the timing on it is very generous. If you like Sonic games, or just want an easy badge, you might as well check this one out.
+This is a difficult one for me to talk about. I'm really not a fan of Sonic games, so it's difficult for me to speak objectively about what this hack does well. The hack consists of only a single level, but seems pretty polished overall.
+
+There's an interesting mechanic where the weather changes halfway through the level, and suddenly you're playing an ice stage. There's also a ball you can roll on, which was apparently an unused mechanic from Sonic 1. I can see why it was cut; it's honestly pretty janky and awkward.
+
+The achievement set is fantastic, really pushing the limits of what you can do in this small hack. You really need to explore every nook and cranny of the game's multiple routes in order to get all of the achievements. There's a speedrun achievement as well, although the timing on it is very generous.
+
+If you like Sonic games, or just want an easy badge, you might as well check this one out.
 
 ## August 25th
 
@@ -283,7 +320,13 @@ This is a difficult one for me to talk about. I'm really not a fan of Sonic game
 |------|--------|-------|
 | <a class="gameicon-link" href="https://retroachievements.org/game/16395" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/035589.png" alt="Picture Puzzle (Karoshi Corporation)"> <span>Picture Puzzle (Karoshi Corporation)</span></a> | [monkeytoung](https://retroachievements.org/user/monkeytoung) | Puzzle, Picross |
 
-This is definitely one of the easier picross games on RA. The game has a mere 45 puzzles, most of which are 5x5 or 10x10. Only the last 5 puzzles are 15x15. The controls work perfectly, which was a breath of fresh air after playing Piecrust earlier this month. There are a couple puzzles that require you to guess, but this happened infrequently enough to not significantly detract from my enjoyment of the game. Also, you know how most picross games have differently colored lines every 5 spaces to help you count tiles more easily? Picture Puzzle doesn't have that. These really are nitpicks, however; I had a fun time mastering this one.
+This is definitely one of the easier picross games on RA.
+
+The game has a mere 45 puzzles, most of which are 5x5 or 10x10. Only the last 5 puzzles are 15x15. The controls work perfectly, which was a breath of fresh air after playing Piecrust earlier this month.
+
+There are a couple puzzles that require you to guess, but this happened infrequently enough to not significantly detract from my enjoyment of the game. Also, you know how most picross games have differently colored lines every 5 spaces to help you count tiles more easily? Picture Puzzle doesn't have that.
+
+These really are nitpicks, however; I had a fun time mastering this one.
 
 ## August 26th
 
@@ -291,7 +334,15 @@ This is definitely one of the easier picross games on RA. The game has a mere 45
 |------|--------|-------|
 | <a class="gameicon-link" href="https://retroachievements.org/game/13222" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/019918.png" alt="MegaMania"> <span>MegaMania</span></a> | [SporyTike](https://retroachievements.org/user/SporyTike) | Fixed Shooter |
 
-MegaMania is pretty simple little space shooter. Your spacecraft hangs out at the bottom of the screen, where you move horizontally to dodge incoming projectiles and line up your shots at waves of enemies. Whenever you defeat all onscreen enemies, you earn points based on remaining time and move onto the next wave. There's a weird quirk where your bullets always remain vertically aligned with your ship, effectively allowing you to move your shots after you fire them. I appreciate how fast-paced this game is and how varied the enemy formations are, especially compared to something like Space Invaders. Every 10,000 points you earn nets you an extra life, which encourages aggressive gameplay to complete waves as quickly as possible. I tend to struggle with shmups, but I had a lot of fun trying this one over and over until I finally made it far enough to earn all the achievements.
+MegaMania is pretty simple little space shooter.
+
+Your spacecraft hangs out at the bottom of the screen, where you move horizontally to dodge incoming projectiles and line up your shots at waves of enemies. Whenever you defeat all onscreen enemies, you earn points based on remaining time and move onto the next wave.
+
+There's a weird quirk where your bullets always remain vertically aligned with your ship, effectively allowing you to move your shots after you fire them.
+
+I appreciate how fast-paced this game is and how varied the enemy formations are, especially compared to something like Space Invaders. Every 10,000 points you earn nets you an extra life, which encourages aggressive gameplay to complete waves as quickly as possible.
+
+I tend to struggle with shmups, but I had a lot of fun trying this one over and over until I finally made it far enough to earn all the achievements.
 
 ## August 27th
 
@@ -299,7 +350,13 @@ MegaMania is pretty simple little space shooter. Your spacecraft hangs out at th
 |------|--------|-------|
 | <a class="gameicon-link" href="https://retroachievements.org/game/16290" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/034706.png" alt="Sky Skipper"> <span>Sky Skipper</span></a> | [RetroDave82](https://retroachievements.org/user/RetroDave82) | Arcade |
 
-It's a bird! It's a plane! It's...Oh wait, it's actually a plane. Sky Skipper tests your piloting skills as you drop bombs on gorillas and rescue caged animals. The most challenging part of the game for me was managing the plane's high speed. A slower game mode is also available, but you need to play on the higher difficulty setting in order to earn all of the achievements. I frequently found myself in situations where I had to fly dangerously close to deadly walls in order to save the animals, where the slightest misstep could result in my demise. Fuel management is another vital gameplay mechanic; take too long to complete a level, and you lose a life. The game's biggest shortcoming is the lack of variety in the stages as you proceed. There really isn't much more to say; it's a simple set for a simple game, and I had a fun time mastering it.
+It's a bird! It's a plane! It's...Oh wait, it's actually a plane. Sky Skipper tests your piloting skills as you drop bombs on gorillas and rescue caged animals.
+
+The most challenging part of the game for me was managing the plane's high speed. A slower game mode is also available, but you need to play on the higher difficulty setting in order to earn all of the achievements. I frequently found myself in situations where I had to fly dangerously close to deadly walls in order to save the animals, where the slightest misstep could result in my demise. Fuel management is another vital gameplay mechanic; take too long to complete a level, and you lose a life.
+
+The game's biggest shortcoming is the lack of variety in the stages as you proceed.
+
+There really isn't much more to say; it's a simple set for a simple game, and I had a fun time mastering it.
 
 ## August 28th
 
@@ -307,7 +364,15 @@ It's a bird! It's a plane! It's...Oh wait, it's actually a plane. Sky Skipper te
 |------|--------|-------|
 | <a class="gameicon-link" href="https://retroachievements.org/game/16271" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/034405.png" alt="Gangster Alley"> <span>Gangster Alley</span></a> | [RetroDave82](https://retroachievements.org/user/RetroDave82) | Crosshair Shooter |
 
-Oh boy, more Atari! Gangster Alley is a game about gangsters in an alley. Okay, I suppose that much was obvious. The objective of the game is to shoot at the gangsters as they appear before they get the chance to shoot at you. There are also women and children hanging out in the alley, so you have to be careful not to shoot them. The game takes on a first-person perspective, where you move around a reticle to aim at your targets. Accuracy is important, because you have a limited amount of ammunition in each stage. I quite like the character designs in this. Some of the gangsters look undead, even though I'm pretty sure that isn't what the designers were going for. Once you get the hang of the movement of the crosshair, this becomes one of those Atari games that you can effectively play forever. Perhaps it was harder with the original joystick, but I felt that the difficulty level never really gave me much to worry about. Even if you do make a mistake, the game is pretty generous with giving you extra lives as your score increases. In spite of these flaws, there's something really charming about this game.
+Oh boy, more Atari! Gangster Alley is a game about gangsters in an alley. Okay, I suppose that much was obvious.
+
+The objective of the game is to shoot at the gangsters as they appear before they get the chance to shoot at you. There are also women and children hanging out in the alley, so you have to be careful not to shoot them. The game takes on a first-person perspective, where you move around a reticle to aim at your targets. Accuracy is important, because you have a limited amount of ammunition in each stage.
+
+I quite like the character designs in this. Some of the gangsters look undead, even though I'm pretty sure that isn't what the designers were going for.
+
+Once you get the hang of the movement of the crosshair, this becomes one of those Atari games that you can effectively play forever. Perhaps it was harder with the original joystick, but I felt that the difficulty level never really gave me much to worry about. Even if you do make a mistake, the game is pretty generous with giving you extra lives as your score increases.
+
+In spite of these flaws, there's something really charming about this game.
 
 ## August 29th
 
@@ -315,7 +380,11 @@ Oh boy, more Atari! Gangster Alley is a game about gangsters in an alley. Okay, 
 |------|--------|-------|
 | <a class="gameicon-link" href="https://retroachievements.org/game/13001" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/036188.png" alt="Kangaroo"> <span>Kangaroo</span></a> | [RetroDave82](https://retroachievements.org/user/RetroDave82) | Platformer (Single screen) |
 
-Kangaroo is about what you would expect from a platformer on the Atari 2600. The game consists of three single screen levels, after which the game loops and becomes slightly more challenging. I figured I'd be able to knock this one out in less than an hour easily, yet I was sorely mistaken. I ended up struggling big time, taking nearly three hours to master the set. It's hard for me to pinpoint the reason why I had such a tough time with this game. The game itself doesn't seem like it should be particularly challenging, with pretty straightforward level design and mechanics, and the achievement set doesn't even ask that much of the player. Nonetheless, I found myself failing over, and over, and over again. The achievement stats appear similar to the last few Atari sets that I've completed with ease, so maybe I'm alone on this one? Maybe I'm just having an off day? Whatever the case, I breathed a sigh of relief upon finally mastering this one. It was fun for a little while, but I have no desire to ever return to those three endlessly looping stages ever again. I fully expect to hear the sound effects from this game repeating endlessly in my head as I attempt to fall asleep tonight.
+Kangaroo is about what you would expect from a platformer on the Atari 2600. The game consists of three single screen levels, after which the game loops and becomes slightly more challenging.
+
+I figured I'd be able to knock this one out in less than an hour easily, yet I was sorely mistaken. I ended up struggling big time, taking nearly three hours to master the set. It's hard for me to pinpoint the reason why I had such a tough time with this game. The game itself doesn't seem like it should be particularly challenging, with pretty straightforward level design and mechanics, and the achievement set doesn't even ask that much of the player. Nonetheless, I found myself failing over, and over, and over again. The achievement stats appear similar to the last few Atari sets that I've completed with ease, so maybe I'm alone on this one? Maybe I'm just having an off day?
+
+Whatever the case, I breathed a sigh of relief upon finally mastering this one. It was fun for a little while, but I have no desire to ever return to those three endlessly looping stages ever again. I fully expect to hear the sound effects from this game repeating endlessly in my head as I attempt to fall asleep tonight.
 
 ## August 30th
 
@@ -323,7 +392,9 @@ Kangaroo is about what you would expect from a platformer on the Atari 2600. The
 |------|--------|-------|
 | <a class="gameicon-link" href="https://retroachievements.org/game/16506" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/036533.png" alt="Sudoku"> <span>Sudoku</span></a> | [Kisumebuckets](https://retroachievements.org/user/Kisumebuckets) | Puzzle, Sudoku |
 
-Sudoku on MSX is another sudoku game that procedurally generates puzzles, as opposed to having a set list of unchanging puzzles. The game accepts both keyboard and controller inputs, which I found rather convenient. The game features four difficulty levels, but offers little else in the way of customization. The real star of the show here is the achievement list. The achievements for this game are surprisingly creative in comparison to other similar games on RA. Seriously, take a look at the list if you don't believe me; there are some pretty unique ideas on display here. I ended up having particularly bad RNG on one of the achievements, as the game repeatedly refused to generate a puzzle featuring a seven in the top left corner, causing the mastery to take much longer than it should have. Even taking this into account, however, mastering this set was a pretty chill experience.
+Sudoku on MSX is another sudoku game that procedurally generates puzzles, as opposed to having a set list of unchanging puzzles. The game accepts both keyboard and controller inputs, which I found rather convenient. The game features four difficulty levels, but offers little else in the way of customization.
+
+The real star of the show here is the achievement list. The achievements for this game are surprisingly creative in comparison to other similar games on RA. Seriously, take a look at the list if you don't believe me; there are some pretty unique ideas on display here. I ended up having particularly bad RNG on one of the achievements, as the game repeatedly refused to generate a puzzle featuring a seven in the top left corner, causing the mastery to take much longer than it should have. Even taking this into account, however, mastering this set was a pretty chill experience.
 
 ## August 31st
 
@@ -331,4 +402,12 @@ Sudoku on MSX is another sudoku game that procedurally generates puzzles, as opp
 |------|---------|-------|
 | <a class="gameicon-link" href="https://retroachievements.org/game/16397" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/035468.png" alt="Plumbers Don't Wear Ties"> <span>Plumbers Don't Wear Ties</span></a> | [monkeytoung](https://retroachievements.org/user/monkeytoung), [Blazekickn](https://retroachievements.org/user/Blazekickn) | Visual Novel |
 
-Plumbers Don't Wear Ties is a bizarre game that left me asking "why does this exist?". The game's presentation defies all logic. Most of the "game" plays out like watching a movie, except that movies are generally known for having, you know, MOVING PICTURES. They essentially took a movie that they filmed, presumably had difficulty including the entire movie on a 3DO disc, and then decided to instead present the visuals of the movie with a series of images of the scenes from the movie...? So while you watch the movie, you only get to see a single frame that lingers for many seconds as the audio plays, before getting to see the next frame. It's absolutely baffling, and an awful way to watch a film. Occasionally you're provided with two or three options on how the scene should progress, in the style of a visual novel. This isn't an epic "choices matter" narrative, however; most of the time, all but one choice will lead to a premature bad ending. The movie itself is a romantic comedy with a paper thin plot and a truly bizarre sense of humor. It can honestly be kind of funny if you go into it with the right mindset, not so much because of the game's attempts at humor, but moreso because of the overall absurdity of the entire package. The game is fully aware of how ridiculous its premise is, and really goes over the top with a "lol so random" style of comedy. The jokes are simultaneously juvenile and inappropriate for children. I just...I don't even know how to review this game. It isn't a game.
+Plumbers Don't Wear Ties is a bizarre game that left me asking "why does this exist?".
+
+The game's presentation defies all logic. Most of the "game" plays out like watching a movie, except that movies are generally known for having, you know, MOVING PICTURES. They essentially took a movie that they filmed, presumably had difficulty including the entire movie on a 3DO disc, and then decided to instead present the visuals of the movie with a series of images of the scenes from the movie...? So while you watch the movie, you only get to see a single frame that lingers for many seconds as the audio plays, before getting to see the next frame. It's absolutely baffling, and an awful way to watch a film.
+
+Occasionally you're provided with two or three options on how the scene should progress, in the style of a visual novel. This isn't an epic "choices matter" narrative, however; most of the time, all but one choice will lead to a premature bad ending.
+
+The movie itself is a romantic comedy with a paper thin plot and a truly bizarre sense of humor. It can honestly be kind of funny if you go into it with the right mindset, not so much because of the game's attempts at humor, but moreso because of the overall absurdity of the entire package. The game is fully aware of how ridiculous its premise is, and really goes over the top with a "lol so random" style of comedy. The jokes are simultaneously juvenile and inappropriate for children.
+
+I just...I don't even know how to review this game. It isn't a game.
