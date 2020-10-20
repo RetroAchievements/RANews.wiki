@@ -11,3 +11,11 @@ I want to focus on hacks for a game [Super Mario World](https://retroachievement
 | <a class="gameicon-link" href="https://retroachievements.org/game/17046" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/039346.png" alt="\~Hack~ Mario is Missing! Done Right"> <span>\~Hack~ Mario is Missing! Done Right</span></a> | [stfN1337](https://retroachievements.org/user/stfN1337) | Platformer [Normal / 90 Exits] |
 
 Out of dozens of midiocre hacks by Gamma V this one is simply the best one and it's actually good. The levels are simple, yet they have custom looks attached to them, you're going to travel from swamps with sinking mud to treetops wtih with moving wooden platforms and saws. The difficulty has kinda nice curve, becoming kinda hard at the end. The best part of this hack, is that it has nothing to do with Mario is missing, so it's better
+
+## Number 9
+
+| Game | Author | Genre |
+|------|--------|-------|
+| <a class="gameicon-link" href="http://retroachievements.org/game/4734" target="_blank" rel="noopener"> <img class="gameicon" src="http://retroachievements.org/Images/008793.png" alt="\~Hack~ Super Kitiku Mario | Brutal Mario"> <span>\~Hack~ Super Kitiku Mario | Brutal Mario</span></a> | [BenGhazi](https://retroachievements.org/user/BenGhazi) | Platformer [Hard / 90 Exits] |
+
+This one is hard to rate for me, the main game has nice difficulty curve, and every level is cool with interesting gimmicks and bosses, heck, this game has [a reference of dozens of franchises](https://brutalmario.fandom.com/wiki/References). If I had to listen every interesting part of it, there would be no space on the news page. The only issues making it not in top 3 is that it only works on inaccurate emulator (or ones with old hack compatibility options) and the second issue is the last worlds roms, one with super mega koopas, and the second one with half an hour level with half an hour bossfight with no checkpoint. That's a must play for everyone interesting in most important SMW hacks if you're able do deal with those shortcomings,
