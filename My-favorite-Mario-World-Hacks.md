@@ -25,4 +25,4 @@ This one is hard to rate for me, the main game has nice difficulty curve, and ev
 
 | Game | Author | Genre |
 |------|--------|-------|
-| <a class="gameicon-link" href="http://retroachievements.org/game/9784" target="_blank" rel="noopener"> <img class="gameicon" src="http://retroachievements.org/Images/022110.png" alt="\~Hack~ New Super Mario World 1: The Twelve Magic Orbs"> <span>\~Hack~ New Super Mario World 1: The Twelve Magic Orbs</span></a> | [siouxerskate](https://retroachievements.org/user/siouxerskate) and stfN1337 (https://retroachievements.org/user/stfN1337)  | Platformer [Hard / 112 Exits] |
+| <a class="gameicon-link" href="http://retroachievements.org/game/9784" target="_blank" rel="noopener"> <img class="gameicon" src="http://retroachievements.org/Images/022110.png" alt="\~Hack~ New Super Mario World 1: The Twelve Magic Orbs"> <span>\~Hack~ New Super Mario World 1: The Twelve Magic Orbs</span></a> | [siouxerskate](https://retroachievements.org/user/siouxerskate) and [stfN1337](https://retroachievements.org/user/stfN1337)  | Platformer [Hard / 112 Exits] |
