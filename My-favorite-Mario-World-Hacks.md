@@ -19,3 +19,10 @@ Out of dozens of midiocre hacks by Gamma V this one is simply the best one and i
 | <a class="gameicon-link" href="http://retroachievements.org/game/4734" target="_blank" rel="noopener"> <img class="gameicon" src="http://retroachievements.org/Images/008793.png" alt="\~Hack~ Super Kitiku Mario / Brutal Mario"> <span>\~Hack~ Super Kitiku Mario / Brutal Mario</span></a> | [BenGhazi](https://retroachievements.org/user/BenGhazi) | Platformer [Hard / 90 Exits] |
 
 This one is hard to rate for me, the main game has nice difficulty curve, and every level is cool with interesting gimmicks and bosses, heck, this game has [a reference of dozens of franchises](https://brutalmario.fandom.com/wiki/References). If I had to listen every interesting part of it, there would be no space on the news page. The only issues making it not in top 3 is that it only works on inaccurate emulator (or ones with old hack compatibility options) and the second issue is the last worlds roms, one with super mega koopas, and the second one with half an hour level with half an hour bossfight with no checkpoint. That's a must play for everyone interesting in most important SMW hacks if you're able do deal with those shortcomings,
+
+## Number 8
+
+
+| Game | Author | Genre |
+|------|--------|-------|
+| <a class="gameicon-link" href="http://retroachievements.org/game/9784" target="_blank" rel="noopener"> <img class="gameicon" src="http://retroachievements.org/Images/022110.png" alt="\~Hack~ New Super Mario World 1: The Twelve Magic Orbs"> <span>\~Hack~ New Super Mario World 1: The Twelve Magic Orbs</span></a> | [siouxerskate](https://retroachievements.org/user/siouxerskate) and siouxerskate(https://retroachievements.org/user/siouxerskate)  | Platformer [Hard / 112 Exits] |
