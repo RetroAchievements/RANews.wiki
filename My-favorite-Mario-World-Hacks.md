@@ -34,9 +34,17 @@ This one is a mustplay for someone looking for something more from SWM, you pref
 
 | Game | Author | Genre |
 |------|--------|-------|
-| <a class="gameicon-link" href="https://retroachievements.org/game/9918" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/035615.png" alt="\~Hack~ Invictus"> <span>\~Hack~ Invictus</span></a> | [viniciuskombat ](https://retroachievements.org/user/viniciuskombat) | Platformer [Kaizo: Light / 22 Exits] |
+| <a class="gameicon-link" href="https://retroachievements.org/game/9918" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/035615.png" alt="\~Hack~ Invictus"> <span>\~Hack~ Invictus</span></a> | [viniciuskombat](https://retroachievements.org/user/viniciuskombat) | Platformer [Kaizo: Light / 22 Exits] |
 
 Invictus stand for "unconquered" in latin, for a good reason 
 
 Since kaizo hacks are a giant subgenre of hacks for SMW, I had to pick atleast one on the list. I've picked this one for a few reasons.
 The hack is medium difficulty, meaning it represents the average difficulty of kaizo hacks. The levels are short and generous with checkpoints. And the last one is that the levels in it are fair and have interesting gimmicks. The last part, this hack is a good teacher, sure you will die, but you will learn, and you will overcome
+
+## Number 6
+
+| Game | Author | Genre |
+|------|--------|-------|
+| <a class="gameicon-link" href="https://retroachievements.org/game/15655" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/030806.png" alt="\~Hack~ Hack"> <span>\~Hack~ Hack</span></a> | [Bl4h8L4hBl4h](https://retroachievements.org/user/Bl4h8L4hBl4h) | Platformer [Normal / 9 Exits] |
+
+This place is for [every hack called hack on RA](https://retroachievements.org/game/923). Because they have similar concept - What if we took game core mechanics and changed one for each level? This hack answers this question, from jumps for coins to respawning after death, this hack never bored me, and I was always excited to see set for next one. It's only six because it doesn't feel "like a complete game", but it succeeds where it aims at, which is random, entertaining levels.
