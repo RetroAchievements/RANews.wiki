@@ -24,9 +24,19 @@ The only issues making it not in top 3 is that it only works on inaccurate emula
 
 ## Number 8
 
-
 | Game | Author | Genre |
 |------|--------|-------|
 | <a class="gameicon-link" href="http://retroachievements.org/game/9784" target="_blank" rel="noopener"> <img class="gameicon" src="http://retroachievements.org/Images/022110.png" alt="\~Hack~ New Super Mario World 1: The Twelve Magic Orbs"> <span>\~Hack~ New Super Mario World 1: The Twelve Magic Orbs</span></a> | [siouxerskate](https://retroachievements.org/user/siouxerskate) and [stfN1337](https://retroachievements.org/user/stfN1337)  | Platformer [Hard / 112 Exits] |
 
 This one is a mustplay for someone looking for something more from SWM, you prefer leaf power up or tanuki suit over cape? Well you can have all of them. From trowing boomerangs and hammers to freezing enemies with ice flower and throwing the ice cubes. The areas here are super varied going from towns full of enemies and buildings to chill crystal caves. This one has nice difficulty curve, starting from vanilla game one, and ending harder than it,  The hack is made of 12 world and is over 100 exits, it will keep you entertained for dozens of hours
+
+## Number 7
+
+| Game | Author | Genre |
+|------|--------|-------|
+| <a class="gameicon-link" href="https://retroachievements.org/game/9918" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/035615.png" alt="\~Hack~ Invictus"> <span>\~Hack~ Invictus</span></a> | [viniciuskombat ](https://retroachievements.org/user/viniciuskombat) | Platformer [Kaizo: Light / 22 Exits] |
+
+Invictus stand for "unconquered" in latin, for a good reason 
+
+Since kaizo hacks are a giant subgenre of hacks for SMW, I had to pick atleast one on the list. I've picked this one for a few reasons.
+The hack is medium difficulty, meaning it represents the average difficulty of kaizo hacks. The levels are short and generous with checkpoints. And the last one is that the levels in it are fair and have interesting gimmicks. The last part, this hack is a good teacher, sure you will die, but you will learn, and you will overcome
