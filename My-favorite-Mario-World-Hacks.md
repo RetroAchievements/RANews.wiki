@@ -48,3 +48,12 @@ The hack is medium difficulty, meaning it represents the average difficulty of k
 | <a class="gameicon-link" href="https://retroachievements.org/game/15655" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/030806.png" alt="\~Hack~ Hack"> <span>\~Hack~ Hack</span></a> | [Bl4h8L4hBl4h](https://retroachievements.org/user/Bl4h8L4hBl4h) | Platformer [Normal / 9 Exits] |
 
 This place is for [every hack called hack on RA](https://retroachievements.org/game/923). Because they have similar concept - What if we took game core mechanics and changed one for each level? This hack answers this question, from jumps for coins to respawning after death, this hack never bored me, and I was always excited to see set for next one. It's only six because it doesn't feel "like a complete game", but it succeeds where it aims at, which is random, entertaining levels.
+
+## Number 5
+
+| Game | Author | Genre |
+|------|--------|-------|
+| <a class="gameicon-link" href="https://retroachievements.org/game/9349" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/033260.png" alt="\~Hack~ The Second Reality Project Reloaded"> <span>\~Hack~ The Second Reality Project Reloaded</span></a> | [msdmario](https://retroachievements.org/user/msdmario) | Platformer [Very Hard / 117 Exits] |
+
+This hack is one of the most famous and important hacks, it was made in 2002, and remade years later, the creator of it was an idol figure for SMW hacking community. The hack has music made by the game creator, and bunch of custom sprites to make the game overwordly, entire secret world is cool, the difficulty kinda spikes towards the end, the story is interesting, and the levels even though simple, require your attention
+
