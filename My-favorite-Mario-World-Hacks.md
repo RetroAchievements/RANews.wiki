@@ -64,3 +64,9 @@ This hack is one of the most famous and important hacks, it was made in 2002, an
 | <a class="gameicon-link" href="https://retroachievements.org/game/14026" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/036673.png" alt="\~Hack~ SMW2+3: The Essence Star"> <span>\~Hack~ SMW2+3: The Essence Star</span></a> | [Haruda](https://retroachievements.org/user/Haruda) | 	Platformer [Normal / 45 Exits] |
 
 This hack is more an adventure story game than a platformer. Searching for permanent upgrades, character cards, buch of quirky characters, and reading and taking part in a story. You also do little quests for a rewards. This game has a money system too, you can buy from permanent upgrades, to keys for additional exits and power-ups with 1-ups. And the story that the game tells is really interesting, my favorite NPC is probably Francine
+
+## Number 3
+
+| Game | Author | Genre |
+|------|--------|-------|
+| <a class="gameicon-link" href="https://retroachievements.org/game/13972" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/023798.png" alt="\~Hack~ Quest on Full Moon Island"> <span>\~Hack~ Quest on Full Moon Island</span></a> | [MagusPC](https://retroachievements.org/user/MagusPC) | Platformer [Normal / 32 Exits] |
