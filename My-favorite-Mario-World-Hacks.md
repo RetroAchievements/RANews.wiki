@@ -72,3 +72,9 @@ This hack is more an adventure story game than a platformer. Searching for perma
 | <a class="gameicon-link" href="https://retroachievements.org/game/13972" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/023798.png" alt="\~Hack~ Quest on Full Moon Island"> <span>\~Hack~ Quest on Full Moon Island</span></a> | [MagusPC](https://retroachievements.org/user/MagusPC) | Platformer [Normal / 32 Exits] |
 
 I would compare this hack to The second reality project reloaded in terms of artstyle and level design, but actually more welcoming and begginer friendly. This hack has really good atmosphere, fitting for october. The levels itself are fun, from either autoscroller full of noteblocks, or you fall into a hole into a rainy world, or a level that's styled after SMB1, because why not. I know it's unrelated to the hack, but I really like the badges for that one
+
+## Number 2
+
+| Game | Author | Genre |
+|------|--------|-------|
+| <a class="gameicon-link" href="https://retroachievements.org/game/7319" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/021548.png" alt="\~Hack~ Super Mario World: Return to Dinosaur Land"> <span>\~Hack~ Super Mario World: Return to Dinosaur Land</span></a> | [siouxerskate](https://retroachievements.org/user/siouxerskate) | Platformer [Normal / 59 Exits] |
