@@ -85,6 +85,6 @@ Want to play a hack that's basically SMW, but with new levels and concepts reuse
 
 | Game | Author | Genre |
 |------|--------|-------|
-| <a class="gameicon-link" href="https://retroachievements.org/game/7642" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/028294.png" alt="\~Hack~ JUMP | Janked Up Mario Party"> <span>\~Hack~ JUMP | Janked Up Mario Party</span></a> | [jared6502](https://retroachievements.org/user/jared6502) | Platformer [Very Hard / 125 Exits] |
+| <a class="gameicon-link" href="https://retroachievements.org/game/7642" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/028294.png" alt="\~Hack~ JUMP / Janked Up Mario Party"> <span>\~Hack~ JUMP / Janked Up Mario Party</span></a> | [jared6502](https://retroachievements.org/user/jared6502) | Platformer [Very Hard / 125 Exits] |
 
 Oh boy. This hack brings me tears into my eyes, remember beating this hack three time, the last one was the most fun one. Waiting months to replay it again was worth it. This hack was made by dozens of competent level designers, and turned out to be bigger than anticipated. Every level is unique in it's gimmick and it difficulty, being from vanilla to few levels being kaizo, most of those kaizo levels you can skip. Dragon coins are actually usefull, letting you unlock permanent power-ups on your journey. Even though every level is made by a different developer, they all still fit it's place.
