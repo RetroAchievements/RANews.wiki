@@ -6,9 +6,9 @@ I want to focus on hacks for a game [Super Mario World](https://retroachievement
 
 ## Number 10
 
-| Game | Author | Genre |
+| Game | Author | Difficulty / Lenght |
 |------|--------|-------|
-| <a class="gameicon-link" href="https://retroachievements.org/game/17046" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/039346.png" alt="\~Hack~ Mario is Missing! Done Right"> <span>\~Hack~ Mario is Missing! Done Right</span></a> | [stfN1337](https://retroachievements.org/user/stfN1337) | Platformer [Normal / 90 Exits] |
+| <a class="gameicon-link" href="https://retroachievements.org/game/17046" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/039346.png" alt="\~Hack~ Mario is Missing! Done Right"> <span>\~Hack~ Mario is Missing! Done Right</span></a> | [stfN1337](https://retroachievements.org/user/stfN1337) | [Normal / 90 Exits] |
 
 Out of dozens of mediocre hacks by Gamma V this one is simply the best and actually good one. The levels are simple, yet they have custom looks attached to them, you're going to travel from swamps with sinking mud to treetops wtih with moving wooden platforms and saws. The difficulty has kinda nice curve, becoming kinda hard at the end. The best part of this hack, is that it has nothing to do with Mario is missing, so it's better
 
