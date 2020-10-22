@@ -14,9 +14,9 @@ Out of dozens of mediocre hacks by Gamma V this one is simply the best and actua
 
 ## Number 9
 
-| Game | Author | Genre |
+| Game | Author | Difficulty / Lenght |
 |------|--------|-------|
-| <a class="gameicon-link" href="http://retroachievements.org/game/4734" target="_blank" rel="noopener"> <img class="gameicon" src="http://retroachievements.org/Images/008793.png" alt="\~Hack~ Super Kitiku Mario / Brutal Mario"> <span>\~Hack~ Super Kitiku Mario / Brutal Mario</span></a> | [BenGhazi](https://retroachievements.org/user/BenGhazi) | Platformer [Hard / 90 Exits] |
+| <a class="gameicon-link" href="http://retroachievements.org/game/4734" target="_blank" rel="noopener"> <img class="gameicon" src="http://retroachievements.org/Images/008793.png" alt="\~Hack~ Super Kitiku Mario / Brutal Mario"> <span>\~Hack~ Super Kitiku Mario / Brutal Mario</span></a> | [BenGhazi](https://retroachievements.org/user/BenGhazi) | [Hard / 90 Exits] |
 
 This one is hard to rate for me, the main game has nice difficulty curve, and every level is cool with interesting gimmicks and bosses, heck, this game has [a reference of dozens of franchises](https://brutalmario.fandom.com/wiki/References). If I had to listen every interesting part of it, there would be no space on the news page.
 
@@ -24,17 +24,17 @@ The only issues making it not in top 3 is that it only works on inaccurate emula
 
 ## Number 8
 
-| Game | Author | Genre |
+| Game | Author | Difficulty / Lenght |
 |------|--------|-------|
-| <a class="gameicon-link" href="http://retroachievements.org/game/9784" target="_blank" rel="noopener"> <img class="gameicon" src="http://retroachievements.org/Images/022110.png" alt="\~Hack~ New Super Mario World 1: The Twelve Magic Orbs"> <span>\~Hack~ New Super Mario World 1: The Twelve Magic Orbs</span></a> | [siouxerskate](https://retroachievements.org/user/siouxerskate) and [stfN1337](https://retroachievements.org/user/stfN1337)  | Platformer [Hard / 112 Exits] |
+| <a class="gameicon-link" href="http://retroachievements.org/game/9784" target="_blank" rel="noopener"> <img class="gameicon" src="http://retroachievements.org/Images/022110.png" alt="\~Hack~ New Super Mario World 1: The Twelve Magic Orbs"> <span>\~Hack~ New Super Mario World 1: The Twelve Magic Orbs</span></a> | [siouxerskate](https://retroachievements.org/user/siouxerskate) and [stfN1337](https://retroachievements.org/user/stfN1337)  | [Hard / 112 Exits] |
 
 This one is a mustplay for someone looking for something more from SWM, you prefer leaf power up or tanuki suit over cape? Well you can have all of them. From trowing boomerangs and hammers to freezing enemies with ice flower and throwing the ice cubes. The areas here are super varied going from towns full of enemies and buildings to chill crystal caves. This one has nice difficulty curve, starting from vanilla game one, and ending harder than it,  The hack is made of 12 world and is over 100 exits, it will keep you entertained for dozens of hours
 
 ## Number 7
 
-| Game | Author | Genre |
+| Game | Author | Difficulty / Lenght |
 |------|--------|-------|
-| <a class="gameicon-link" href="https://retroachievements.org/game/9918" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/035615.png" alt="\~Hack~ Invictus"> <span>\~Hack~ Invictus</span></a> | [viniciuskombat](https://retroachievements.org/user/viniciuskombat) | Platformer [Kaizo: Light / 22 Exits] |
+| <a class="gameicon-link" href="https://retroachievements.org/game/9918" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/035615.png" alt="\~Hack~ Invictus"> <span>\~Hack~ Invictus</span></a> | [viniciuskombat](https://retroachievements.org/user/viniciuskombat) | [Kaizo: Light / 22 Exits] |
 
 Invictus stand for "unconquered" in latin, for a good reason 
 
@@ -43,49 +43,49 @@ The hack is medium difficulty, meaning it represents the average difficulty of k
 
 ## Number 6
 
-| Game | Author | Genre |
+| Game | Author | Difficulty / Lenght |
 |------|--------|-------|
-| <a class="gameicon-link" href="https://retroachievements.org/game/15655" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/030806.png" alt="\~Hack~ Hack"> <span>\~Hack~ Hack</span></a> | [Bl4h8L4hBl4h](https://retroachievements.org/user/Bl4h8L4hBl4h) | Platformer [Normal / 9 Exits] |
+| <a class="gameicon-link" href="https://retroachievements.org/game/15655" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/030806.png" alt="\~Hack~ Hack"> <span>\~Hack~ Hack</span></a> | [Bl4h8L4hBl4h](https://retroachievements.org/user/Bl4h8L4hBl4h) | [Normal / 9 Exits] |
 
 This place is for [every hack called hack on RA](https://retroachievements.org/game/923). Because they have similar concept - What if we took game core mechanics and changed one for each level? This hack answers this question, from jumps for coins to respawning after death, this hack never bored me, and I was always excited to see set for next one. It's only six because it doesn't feel "like a complete game", but it succeeds where it aims at, which is random, entertaining levels.
 
 ## Number 5
 
-| Game | Author | Genre |
+| Game | Author | Difficulty / Lenght |
 |------|--------|-------|
-| <a class="gameicon-link" href="https://retroachievements.org/game/9349" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/033260.png" alt="\~Hack~ The Second Reality Project Reloaded"> <span>\~Hack~ The Second Reality Project Reloaded</span></a> | [msdmario](https://retroachievements.org/user/msdmario) | Platformer [Very Hard / 117 Exits] |
+| <a class="gameicon-link" href="https://retroachievements.org/game/9349" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/033260.png" alt="\~Hack~ The Second Reality Project Reloaded"> <span>\~Hack~ The Second Reality Project Reloaded</span></a> | [msdmario](https://retroachievements.org/user/msdmario) | [Very Hard / 117 Exits] |
 
 This hack is one of the most famous and important hacks, it was made in 2002, and remade years later, the creator of it was an idol figure for SMW hacking community. The hack has music made by the game creator, and bunch of custom sprites to make the game overwordly, entire secret world is cool, the difficulty kinda spikes towards the end, the story is interesting, and the levels even though simple, require your attention
 
 ## Number 4
 
-| Game | Author | Genre |
+| Game | Author | Difficulty / Lenght |
 |------|--------|-------|
-| <a class="gameicon-link" href="https://retroachievements.org/game/14026" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/036673.png" alt="\~Hack~ SMW2+3: The Essence Star"> <span>\~Hack~ SMW2+3: The Essence Star</span></a> | [Haruda](https://retroachievements.org/user/Haruda) | 	Platformer [Normal / 45 Exits] |
+| <a class="gameicon-link" href="https://retroachievements.org/game/14026" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/036673.png" alt="\~Hack~ SMW2+3: The Essence Star"> <span>\~Hack~ SMW2+3: The Essence Star</span></a> | [Haruda](https://retroachievements.org/user/Haruda) | [Normal / 45 Exits] |
 
 This hack is more an adventure story game than a platformer. Searching for permanent upgrades, character cards, buch of quirky characters, and reading and taking part in a story. You also do little quests for a rewards. This game has a money system too, you can buy from permanent upgrades, to keys for additional exits and power-ups with 1-ups. And the story that the game tells is really interesting, my favorite NPC is probably Francine
 
 ## Number 3
 
-| Game | Author | Genre |
+| Game | Author | Difficulty / Lenght |
 |------|--------|-------|
-| <a class="gameicon-link" href="https://retroachievements.org/game/13972" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/023798.png" alt="\~Hack~ Quest on Full Moon Island"> <span>\~Hack~ Quest on Full Moon Island</span></a> | [MagusPC](https://retroachievements.org/user/MagusPC) | Platformer [Normal / 32 Exits] |
+| <a class="gameicon-link" href="https://retroachievements.org/game/13972" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/023798.png" alt="\~Hack~ Quest on Full Moon Island"> <span>\~Hack~ Quest on Full Moon Island</span></a> | [MagusPC](https://retroachievements.org/user/MagusPC) | [Normal / 32 Exits] |
 
 I would compare this hack to The second reality project reloaded in terms of artstyle and level design, but actually more welcoming and begginer friendly. This hack has really good atmosphere, fitting for october. The levels itself are fun, from either autoscroller full of noteblocks, or you fall into a hole into a rainy world, or a level that's styled after SMB1, because why not. I know it's unrelated to the hack, but I really like the badges for that one
 
 ## Number 2
 
-| Game | Author | Genre |
+| Game | Author | Difficulty / Lenght |
 |------|--------|-------|
-| <a class="gameicon-link" href="https://retroachievements.org/game/7319" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/021548.png" alt="\~Hack~ Super Mario World: Return to Dinosaur Land"> <span>\~Hack~ Super Mario World: Return to Dinosaur Land</span></a> | [siouxerskate](https://retroachievements.org/user/siouxerskate) | Platformer [Normal / 59 Exits] |
+| <a class="gameicon-link" href="https://retroachievements.org/game/7319" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/021548.png" alt="\~Hack~ Super Mario World: Return to Dinosaur Land"> <span>\~Hack~ Super Mario World: Return to Dinosaur Land</span></a> | [siouxerskate](https://retroachievements.org/user/siouxerskate) | [Normal / 59 Exits] |
 
 Want to play a hack that's basically SMW, but with new levels and concepts reused in a creative way? Well this is for you, you will go around familiar looking, yet different levels. This hack is basically an unofficial Sequel to Super Mario World, and I reccoment playing this one after you play the original game, it's a really good place to start your adventure with Mario World hacks
 
 ## Number 1
 
-| Game | Author | Genre |
+| Game | Author | Difficulty / Lenght |
 |------|--------|-------|
-| <a class="gameicon-link" href="https://retroachievements.org/game/7642" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/028294.png" alt="\~Hack~ JUMP / Janked Up Mario Party"> <span>\~Hack~ JUMP / Janked Up Mario Party</span></a> | [jared6502](https://retroachievements.org/user/jared6502) | Platformer [Very Hard / 125 Exits] |
+| <a class="gameicon-link" href="https://retroachievements.org/game/7642" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/028294.png" alt="\~Hack~ JUMP / Janked Up Mario Party"> <span>\~Hack~ JUMP / Janked Up Mario Party</span></a> | [jared6502](https://retroachievements.org/user/jared6502) | [Very Hard / 125 Exits] |
 
 Oh boy. This one brings me tears of joy into my eyes, remember beating this hack three time, the last one was the most fun one for me. Waiting months to replay it again was worth it. This hack was made by dozens of competent level designers, and turned out to be bigger than anticipated.
 
