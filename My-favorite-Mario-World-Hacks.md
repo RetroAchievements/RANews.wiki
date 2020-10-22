@@ -80,3 +80,11 @@ I would compare this hack to The second reality project reloaded in terms of art
 | <a class="gameicon-link" href="https://retroachievements.org/game/7319" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/021548.png" alt="\~Hack~ Super Mario World: Return to Dinosaur Land"> <span>\~Hack~ Super Mario World: Return to Dinosaur Land</span></a> | [siouxerskate](https://retroachievements.org/user/siouxerskate) | Platformer [Normal / 59 Exits] |
 
 Want to play a hack that's basically SMW, but with new levels and concepts reused in a creative way? Well this is for you, you will go around familiar looking, yet different levels. This hack is basically an unofficial Sequel to Super Mario World, and I reccoment playing this one after you play the original game, it's a really good place to start your adventure with Mario World hacks
+
+## Number 1
+
+| Game | Author | Genre |
+|------|--------|-------|
+| <a class="gameicon-link" href="https://retroachievements.org/game/7642" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/028294.png" alt="\~Hack~ JUMP | Janked Up Mario Party"> <span>\~Hack~ JUMP | Janked Up Mario Party</span></a> | [jared6502](https://retroachievements.org/user/jared6502) | Platformer [Very Hard / 125 Exits] |
+
+Oh boy. This hack brings me tears into my eyes, remember beating this hack three time, the last one was the most fun one. Waiting months to replay it again was worth it. This hack was made by dozens of competent level designers, and turned out to be bigger than anticipated. Every level is unique in it's gimmick and it difficulty, being from vanilla to few levels being kaizo, most of those kaizo levels you can skip. Dragon coins are actually usefull, letting you unlock permanent power-ups on your journey. Even though every level is made by a different developer, they all still fit it's place.
