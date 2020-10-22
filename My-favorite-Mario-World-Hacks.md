@@ -78,3 +78,5 @@ I would compare this hack to The second reality project reloaded in terms of art
 | Game | Author | Genre |
 |------|--------|-------|
 | <a class="gameicon-link" href="https://retroachievements.org/game/7319" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/021548.png" alt="\~Hack~ Super Mario World: Return to Dinosaur Land"> <span>\~Hack~ Super Mario World: Return to Dinosaur Land</span></a> | [siouxerskate](https://retroachievements.org/user/siouxerskate) | Platformer [Normal / 59 Exits] |
+
+Want to play a hack that's basically SMW, but with new levels and concepts reused in a creative way? Well this is for you, you will go around familiar looking, yet different levels. This hack is basically an unofficial Sequel to Super Mario World, and I reccoment playing this one after you play the original game, it's a really good place to start
