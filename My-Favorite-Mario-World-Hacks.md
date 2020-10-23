@@ -6,7 +6,7 @@ I want to focus on hacks for a game [Super Mario World](https://retroachievement
 
 ## Number 10
 
-| Game | Author | Difficulty / Lenght |
+| Game | Author | Difficulty / Length |
 |------|--------|-------|
 | <a class="gameicon-link" href="https://retroachievements.org/game/17046" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/039346.png" alt="\~Hack~ Mario is Missing! Done Right"> <span>\~Hack~ Mario is Missing! Done Right</span></a> | [stfN1337](https://retroachievements.org/user/stfN1337) | [Normal / 90 Exits] |
 
@@ -14,7 +14,7 @@ Out of dozens of mediocre hacks by Gamma V this one is simply the best and actua
 
 ## Number 9
 
-| Game | Author | Difficulty / Lenght |
+| Game | Author | Difficulty / Length |
 |------|--------|-------|
 | <a class="gameicon-link" href="http://retroachievements.org/game/4734" target="_blank" rel="noopener"> <img class="gameicon" src="http://retroachievements.org/Images/008793.png" alt="\~Hack~ Super Kitiku Mario / Brutal Mario"> <span>\~Hack~ Super Kitiku Mario / Brutal Mario</span></a> | [BenGhazi](https://retroachievements.org/user/BenGhazi) | [Hard / 90 Exits] |
 
@@ -24,7 +24,7 @@ The only issues making it not in top 3 is that it only works on inaccurate emula
 
 ## Number 8
 
-| Game | Author | Difficulty / Lenght |
+| Game | Author | Difficulty / Length |
 |------|--------|-------|
 | <a class="gameicon-link" href="http://retroachievements.org/game/9784" target="_blank" rel="noopener"> <img class="gameicon" src="http://retroachievements.org/Images/022110.png" alt="\~Hack~ New Super Mario World 1: The Twelve Magic Orbs"> <span>\~Hack~ New Super Mario World 1: The Twelve Magic Orbs</span></a> | [siouxerskate](https://retroachievements.org/user/siouxerskate) and [stfN1337](https://retroachievements.org/user/stfN1337)  | [Hard / 112 Exits] |
 
@@ -32,7 +32,7 @@ This one is a mustplay for someone looking for something more from SWM, you pref
 
 ## Number 7
 
-| Game | Author | Difficulty / Lenght |
+| Game | Author | Difficulty / Length |
 |------|--------|-------|
 | <a class="gameicon-link" href="https://retroachievements.org/game/9918" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/035615.png" alt="\~Hack~ Invictus"> <span>\~Hack~ Invictus</span></a> | [viniciuskombat](https://retroachievements.org/user/viniciuskombat) | [Kaizo: Light / 22 Exits] |
 
@@ -43,7 +43,7 @@ The hack is medium difficulty, meaning it represents the average difficulty of k
 
 ## Number 6
 
-| Game | Author | Difficulty / Lenght |
+| Game | Author | Difficulty / Length |
 |------|--------|-------|
 | <a class="gameicon-link" href="https://retroachievements.org/game/15655" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/030806.png" alt="\~Hack~ Hack"> <span>\~Hack~ Hack</span></a> | [Bl4h8L4hBl4h](https://retroachievements.org/user/Bl4h8L4hBl4h) | [Normal / 9 Exits] |
 
@@ -51,7 +51,7 @@ This place is for [every hack called hack on RA](https://retroachievements.org/g
 
 ## Number 5
 
-| Game | Author | Difficulty / Lenght |
+| Game | Author | Difficulty / Length |
 |------|--------|-------|
 | <a class="gameicon-link" href="https://retroachievements.org/game/9349" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/033260.png" alt="\~Hack~ The Second Reality Project Reloaded"> <span>\~Hack~ The Second Reality Project Reloaded</span></a> | [msdmario](https://retroachievements.org/user/msdmario) | [Very Hard / 117 Exits] |
 
@@ -59,7 +59,7 @@ This hack is one of the most famous and important hacks, it was made in 2002, an
 
 ## Number 4
 
-| Game | Author | Difficulty / Lenght |
+| Game | Author | Difficulty / Length |
 |------|--------|-------|
 | <a class="gameicon-link" href="https://retroachievements.org/game/14026" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/036673.png" alt="\~Hack~ SMW2+3: The Essence Star"> <span>\~Hack~ SMW2+3: The Essence Star</span></a> | [Haruda](https://retroachievements.org/user/Haruda) | [Normal / 45 Exits] |
 
@@ -67,7 +67,7 @@ This hack is more an adventure story game than a platformer. Searching for perma
 
 ## Number 3
 
-| Game | Author | Difficulty / Lenght |
+| Game | Author | Difficulty / Length |
 |------|--------|-------|
 | <a class="gameicon-link" href="https://retroachievements.org/game/13972" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/023798.png" alt="\~Hack~ Quest on Full Moon Island"> <span>\~Hack~ Quest on Full Moon Island</span></a> | [MagusPC](https://retroachievements.org/user/MagusPC) | [Normal / 32 Exits] |
 
@@ -75,7 +75,7 @@ I would compare this hack to The second reality project reloaded in terms of art
 
 ## Number 2
 
-| Game | Author | Difficulty / Lenght |
+| Game | Author | Difficulty / Length |
 |------|--------|-------|
 | <a class="gameicon-link" href="https://retroachievements.org/game/7319" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/021548.png" alt="\~Hack~ Super Mario World: Return to Dinosaur Land"> <span>\~Hack~ Super Mario World: Return to Dinosaur Land</span></a> | [siouxerskate](https://retroachievements.org/user/siouxerskate) | [Normal / 59 Exits] |
 
@@ -83,7 +83,7 @@ Want to play a hack that's basically SMW, but with new levels and concepts reuse
 
 ## Number 1
 
-| Game | Author | Difficulty / Lenght |
+| Game | Author | Difficulty / Length |
 |------|--------|-------|
 | <a class="gameicon-link" href="https://retroachievements.org/game/7642" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/028294.png" alt="\~Hack~ JUMP / Janked Up Mario Party"> <span>\~Hack~ JUMP / Janked Up Mario Party</span></a> | [jared6502](https://retroachievements.org/user/jared6502) | [Very Hard / 125 Exits] |
 
