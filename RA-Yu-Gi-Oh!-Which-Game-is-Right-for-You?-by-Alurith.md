@@ -43,7 +43,7 @@ I decided to tackle these in the *order of release*, and came to *two* conclusio
 
 ### Stairway to the Destined Duel:
 
->This is, just the above game, but **sort** of with a campaign. In duel, it is the exact same. Has a *few* more cards. Outside of battle, you have a world map, where you can *talk* to faceless, nameless, NPC's, or pick an opponent. 
+>This is, just the above game, but **sort** of with a campaign. In duel, it is the exact same. Has a *few* more cards. Outside of battle, you have a world map, where you can *talk* to faceless, nameless, NPC's, or pick an opponent.  It is based off the the Battle City arc, and as such, you need to duel your opponents into submission, and swipe *locator cards* from your opponents to progress.
 >
 >The *main* difference with this game is you don't know who your opponent will be *until* you pick them off of the map.
 >
