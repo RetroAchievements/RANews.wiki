@@ -21,9 +21,9 @@ I couldnt get a clear answer, so I took it upon myself to try all of the games o
 
 >If you want a weird, complicated, neatly no strategy, and different version of **Yu-Gi-Oh!**, go play **Forbidden Memories** on **PS1**. It can be good, in its own strange way.
 
->The **GBC** game, **Dark Duel Stories** was fairly good for its time, and can be a decent game to play, but it's limitations make it heavily over shadowed the *two* *Pokemong TCG* games on **GBC**. **(Both have wonderful sets, on RetroAchievments.)** I would recommend playing those, instead.
+>The **GBC** game, **Dark Duel Stories** was fairly good for its time, and can be a decent game to play, but it's limitations make it heavily over shadowed the *two* *Pokemong TCG* games on **GBC**. **(Both have wonderful sets, on RetroAchievments.)** I would recommend playing those, instead. It *attempts* to follow the real card game, but made a *lot* of changes, due to the limitations of the **GBC**. It has a neat *card creator* feature, though. You are are better off calling this **Forbidden Memories Gaiden*. Can still be fun, though.
 
->I'm not really talking about the **NDS** games because there's only *one* with a set so far, and my computer doesn't play nice with the **DS** Emulators that support **RetroAchievments**. **Nightmare Troubador**, which has a set, is a decent time for the first **NDS Yu-Gi-Oh!** Game. If we get sets for the **5D's** **NDS** games, go play those, *if you can*, they rock. Newer the better.
+>I'm not really talking about the **NDS** games because there's only *one* with a set so far, and my computer doesn't play nice with the **DS** Emulators that support **RetroAchievments**. **Nightmare Troubadour**, which has a set, is a decent time for the first **NDS Yu-Gi-Oh!** Game. If we get sets for the **5D's** **NDS** games, go play those, *if you can*, they rock. Newer the better.
 
 Then we get to **GBA**, the games I was *really* looking to play. **RetroAchievments** has a lot of **GBA Yu-Gi-Oh!** sets, and they all play like the real **Yu-Gi-Oh!** card game, minus *two* that currently don't have sets. (**Dungeon Dice Monsters** can be fun, and **Destiny Board Traveler** is *God awful*.)
 
@@ -41,17 +41,19 @@ I decided to tackle these in the *order of release*, and came to *two* conclusio
 >
 >I would say it is a hard pass, *unless* you want the least amount of cards of any **GBA** game, and would like to stick to playing with the earliest types of strategies.
 
-### World Championship 2004:
-
->This is just **Eternal Duelist Souls**, with a *few* more cards, and the menus outside the duels are a *little* different. Inside a duel, it's the *exact* same. This one is stuck in a gross middle ground that makes its hard to recommend over any other game In this category.
-
 ### Stairway to the Destined Duel:
 
->This is, *yet again*, just the above game, but **sort** of with a campaign. In duel, it is again, the exact same. Has a *few* more cards, again. Outside of battle, you have a world map, where you can *talk* to faceless, nameless, NPC's, or pick an opponent. 
+>This is, just the above game, but **sort** of with a campaign. In duel, it is the exact same. Has a *few* more cards. Outside of battle, you have a world map, where you can *talk* to faceless, nameless, NPC's, or pick an opponent. 
 >
 >The *main* difference with this game is you don't know who your opponent will be *until* you pick them off of the map.
 >
->This is the *last* **Menu Based** game to feature the cast of the original series. If you like the *somewhat* quicker paced gameplay of the **Menu Based* games, and want the original cast, this the the **best** one.
+>If you like the *somewhat* quicker paced gameplay of the **Menu Based* games, and want the original cast, this the the **best** one.
+
+### World Championship 2004:
+
+>This is just **Eternal Duelist Souls**, with a *few* more cards, and the menus outside the duels are a *little* different. Inside a duel, it's the *exact* same, again. This one is stuck in a gross middle ground that makes its hard to recommend over any other game In this category. The fact this game out *after* **Stairway to the Destined Duel**, is *disheartening*, since it was heading is a *good* direction.
+>
+>This is the *last* **Menu Based** game to feature the cast of the *original series*. Sad
 
 ### Ultimate Masters:
 
@@ -89,7 +91,7 @@ I decided to tackle these in the *order of release*, and came to *two* conclusio
 
 >This game is a *direct sequel* the **The Sacred Cards**, and is *probably* the **most infamous Yu-gi-oh!** game, that isn't **Destiny Board Traveler**. 
 >
->Why? Because this game is *brutally* hard. It is plain unfair, and there's *no* amount of grinding that will help you. You *quite often* run into opponents that* cheat*, and have *way* better cards than you have access to, by the time you get to them.
+>Why? Because this game is *brutally* hard. It is plain unfair, and there's *no* amount of grinding that will help you. You *quite often* run into opponents that* cheat*, and have *way* better cards than you have access to, by the time you get to them, and they can spam an **unlimited* number of broken cards, like *Regeki*, *whenever* they want.
 >
 >*Otherwise*, this game plays *exactly* like **The Sacred Cards**, including having *card pictures* on the field, with the added benefit of being able to **earn money**, and **buy** single cards *(not packs of cards)* from the shop.
 >
