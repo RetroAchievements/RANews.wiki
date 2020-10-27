@@ -1,0 +1,5 @@
+# Why You Should Play **Legend of the River King GBC**
+
+I noticed there were not many fishing games on **RA**. I noticed *none* were **River King** games, that was *unforgivable*, so I decided to make *this* set. This game is quite *unique*, as it is a full blown fishing *RPG* adventure. You get to roam around, earn money, buy tools, get a boat, and explore **5** decently sized maps, and catch **46 different fish**. With **RA**, I made this fun game **even better**, gain achievements as you play, and participate in the **leaderboards** for **every single fish**. Did I mention there is **RPG Combat**? You, as a **small child* can **kill** a bear, with your **FISTS**! Is it the best fishing game out there? Nope, that would be **Fishing Resort** on the **Wii**. Is the the **best one currently on RA**? You bet it is. If you like fishing games, you *will* enjoy your time with this game.
+
+-Alurith
