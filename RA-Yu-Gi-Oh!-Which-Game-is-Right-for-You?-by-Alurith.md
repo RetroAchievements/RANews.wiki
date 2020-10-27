@@ -27,7 +27,7 @@ I couldnt get a clear answer, so I took it upon myself to try all of the games o
 
 Then we get to **GBA**, the games I was *really* looking to play. **RetroAchievments** has a lot of **GBA Yu-Gi-Oh!** sets, and they all play like the real **Yu-Gi-Oh!** card game, minus *two* that currently don't have sets. (**Dungeon Dice Monsters** can be fun, and **Destiny Board Traveler** is *God awful*.)
 
-I decided to tackle these in the *order of release*, and came to *two* conclusions. Games that Fit into **Menu Based** games, where you just pick an opponent from a menu, and play, and **Adventure** games, where you get to roam around the world, and challenge opponents, including generic NPC's.
+I decided to tackle these in the *order of release*, and came to *two* conclusions. Games that fit into **Menu Based** games, where you just pick an opponent from a menu, and play, and **Adventure** games, where you get to roam around the world, and challenge opponents, including generic NPC's.
 
 ---
 
@@ -47,7 +47,7 @@ I decided to tackle these in the *order of release*, and came to *two* conclusio
 >
 >The *main* difference with this game is you don't know who your opponent will be *until* you pick them off of the map.
 >
->If you like the *somewhat* quicker paced gameplay of the **Menu Based* games, and want the original cast, this the the **best** one.
+>If you like the *somewhat* quicker paced gameplay of the **Menu Based** games, and want the original cast, this the the **best** one.
 
 ### World Championship 2004:
 
