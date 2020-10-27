@@ -7,11 +7,14 @@ The last time I really played **Yu-Gi-Oh!**, I played **Tag Force 5** on the **P
 
 I also played **Over the Nexus**, on **NDS**. This was my go to **Yu-Gi-Oh!** game, if I want to play a story based version of the card game. It's great.
 
-But with my itch to play again, I figured, why not play one of the sets on **RetroAchievments**?
+But with my *itch* to play again, I figured, why not play one of the sets on **RetroAchievments**?
 
 I hadn't played too many of the older **Yu-Gi-Oh!** games, and the few I did, I didn't remember much about. So I headed over to the **RA Discord**, and asked. *"Looking for recommendations of the best yu-gi-oh game with a set. I'm looking for the real card game, play style, not ps1 yu-gi-oh."*
 
 I couldnt get a clear answer, so I took it upon myself to try all of the games on **GBA**.
+
+
+**PLEASE TAKE NOTE** *This is not a review of the RA Sets. It is simply my thoughts and opinions about the games themselves.*
 
 ---
 
