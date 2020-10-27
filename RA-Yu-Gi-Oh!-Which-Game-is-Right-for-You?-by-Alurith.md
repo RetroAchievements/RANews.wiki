@@ -37,7 +37,7 @@ I decided to tackle these in the *order of release*, and came to *two* conclusio
 
 ### The Eternal Duelist Soul:
 
->The first **Yu-Gi-Oh!** On **GBA**. You pick an opponent from the original cast, and duel. You earn *one* card per duel for winning. *No* other way to gain cards. It's basically the **GBC** game, minus the unique card making feature the **GBC** game had. 
+>The first **Yu-Gi-Oh!** On **GBA**. It was the first **Yu-Gi-Oh!** game to attempt to follow the official rules of the card game, *properly*. Though some of the cards were not accurate to the real cards, it was a proper attempt, over **Dark Duel Stories**. You pick an opponent from the original cast, and duel. You earn *one* card per duel for winning. *No* other way to gain cards. It's basically the **GBC** game, with a ton of upgrades, minus the unique card making feature the **GBC** game had. 
 >
 >I would say it is a hard pass, *unless* you want the least amount of cards of any **GBA** game, and would like to stick to playing with the earliest types of strategies.
 
