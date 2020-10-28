@@ -60,9 +60,10 @@ Instructions:
 
 13. Cook the chicken while rocking the pan to coat it evenly, until fully cooked
 
-14. Cut the chicken into bite-size pieces, and serve with grilled shishito peppers seasoned with soy sauce, and/or over rice ![](![](https://cdn.discordapp.com/attachments/230204564979056640/770841016298766356/image.png))
+14. Cut the chicken into bite-size pieces, and serve with grilled shishito peppers seasoned with soy sauce, and/or over rice 
 
+![](https://cdn.discordapp.com/attachments/230204564979056640/770841016298766356/image.png)
 _Chicken basking in marinade before cooking_
 
-![](![](![](https://cdn.discordapp.com/attachments/230204564979056640/770841016638504970/image_1.png)))
+![](https://cdn.discordapp.com/attachments/230204564979056640/770841016638504970/image_1.png)
 _Ready to eat teriyaki chicken served with rice_
