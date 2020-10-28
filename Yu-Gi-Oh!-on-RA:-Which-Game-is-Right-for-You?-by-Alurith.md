@@ -1,4 +1,4 @@
-# RA Yu-Gi-Oh!
+# Yu-Gi-Oh! on RA
 ## Which game is right for you?
 
 So recently, I had been getting in the mood to start playing **Yu-Gi-Oh!** again. I used to play all the time, even won a local tournament, when I was in middle school.
@@ -11,7 +11,7 @@ But with my *itch* to play again, I figured, why not play one of the sets on **R
 
 I hadn't played too many of the older **Yu-Gi-Oh!** games, and the few I did, I didn't remember much about. So I headed over to the **RA Discord**, and asked. *"Looking for recommendations of the best yu-gi-oh game with a set. I'm looking for the real card game, play style, not ps1 yu-gi-oh."*
 
-I couldnt get a clear answer, so I took it upon myself to try all of the games on **GBA**.
+I couldn't get a *clear* answer, so I took it upon myself to try *all* of the games on **GBA**.
 
 
 **PLEASE TAKE NOTE** *This is not a review of the RA Sets. It is simply my thoughts and opinions about the games themselves.*
@@ -22,11 +22,11 @@ I couldnt get a clear answer, so I took it upon myself to try all of the games o
 
 ---
 
->If you want a weird, complicated, neatly no strategy, and different version of **Yu-Gi-Oh!**, go play **Forbidden Memories** on **PS1**. It can be good, in its own strange way.
+>If you want a weird, complicated, nearly no strategy, and different version of **Yu-Gi-Oh!**, go play **Forbidden Memories** on **PS1**. It can be good, in its own strange way.
 
 >The **GBC** game, **Dark Duel Stories** was fairly good for its time, and can be a decent game to play, but it's limitations make it heavily over shadowed the *two* *Pokemong TCG* games on **GBC**. **(Both have wonderful sets, on RetroAchievments.)** I would recommend playing those, instead. It *attempts* to follow the real card game, but made a *lot* of changes, due to the limitations of the **GBC**. It has a neat *card creator* feature, though. You are are better off calling this **Forbidden Memories Gaiden*. Can still be fun, though.
 
->I'm not really talking about the **NDS** games because there's only *one* with a set so far, and my computer doesn't play nice with the **DS** Emulators that support **RetroAchievments**. **Nightmare Troubadour**, which has a set, is a decent time for the first **NDS Yu-Gi-Oh!** Game. If we get sets for the **5D's** **NDS** games, go play those, *if you can*, they rock. Newer the better.
+>I'm not really talking about the **NDS** games because there's only *one* with a set so far, and my computer doesn't play nice with the **DS** Emulators that support **RetroAchievments**. **Nightmare Troubadour**, which has a set, is a decent time for the first **NDS Yu-Gi-Oh!** Game. Pick this if you want the *newest cards*, and *"best graphics"*, currently available on RA. If we get sets for the **5D's** **NDS** games, go play those, *if you can*, they rock. Newer the better.
 
 Then we get to **GBA**, the games I was *really* looking to play. **RetroAchievments** has a lot of **GBA Yu-Gi-Oh!** sets, and they all play like the real **Yu-Gi-Oh!** card game, minus *two* that currently don't have sets. (**Dungeon Dice Monsters** can be fun, and **Destiny Board Traveler** is *God awful*.)
 
