@@ -19,14 +19,13 @@ Examples of useful stuff that can be found in a manual:
 
 ### GameFAQs
 
-Look for:
+Some things that can converted to achievements:
 
 - secret spots
 - easter eggs
-- strategies to make something easier/faster (they can be converted in an achievement)
-- ingame cheats
-    - achievements must be protected to prevent them being easily unlocked via cheats
-    - stage-select cheats are like an encouragement to create more challenging cheevos and allow players to quickly go to the place where the challenge starts.
+- strategies to make something easier/faster
+
+Also, be mindful about ingame cheats. Not only to add the required protection, but also because some of them can be used to create interesting challenges. Example: stage-select cheats are like an encouragement to create more challenging cheevos and allow players to quickly go to the place where the challenge starts.
 
 
 ### Longplay / Speedruns
