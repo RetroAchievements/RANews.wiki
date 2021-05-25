@@ -1,5 +1,3 @@
-# Researching a Game to Create an Interesting Achievement Set
-
 This is a suggestion of how to research a game to create a cool achievement set.
 
 This is useful not only for achievement creators, but also for regular users that really love a game and want to propose an interesting achievement set in the game's forum topic.
