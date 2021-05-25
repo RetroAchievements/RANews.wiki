@@ -45,6 +45,5 @@ Checking existing achievement sets for similar games can also be a good source o
 
 - If the game has a stage-select cheat, consider creating a more challenging cheevo that can be easily accessible through the cheat so players can retry.
 
-- When creating damageless cheevos (or any other really tough one), take into consideration the "retry factor". If the player needs to spend several minutes until reaching the point where the challenge starts, probably the cheevo needs to be nerfed. Keep in mind that we want to award "good gamers", not "gamers with a lot of free time".
-
+- When creating damageless cheevos (or any other really tough one), take into consideration the "retry factor". If the player needs to spend several minutes until reaching the point where the challenge starts, probably the cheevo needs to be nerfed. I prefer to award "good gamers", not exactly "gamers with a lot of free time".
 
