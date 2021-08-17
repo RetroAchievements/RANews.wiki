@@ -1,7 +1,7 @@
 ## Clueless: Fashion (Nintendo DS)
 
 - https://retroachievements.org/game/17819
-- Set by: ??
+- Set by: pinguupinguu + SporyTike
 - Writeup by: Soulsderfuchs
 
 The story of how Clueless: Fashion came to be is an interesting one, made as a tie in to the movie Clueless (1995) it was announced in 2008 alongside two other Nintendo DS Games that similarly never saw the light of day oficcialy that being Mean Girls and Pretty in Pink, all of these three games were based on the teen comedy flicks by Paramount Digital Entertainment ranging from 80s to the early 2000s, the game was scheduled to be released on January 2009 on North America but due to unknown reasons the game was never actually released and even some sites like the ESRB and Glyphic Entertainment's official website still claim the game was released at that time.
