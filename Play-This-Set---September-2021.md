@@ -28,7 +28,7 @@ And, of course, the biggest tip of all: have multiple saves (both save states an
 
 Have fun, guys!
 
-## Prototype Clueless: Fashion! (Nintendo DS)
+## ~ Prototype ~ Clueless: Fashion! (Nintendo DS)
 
 - gameid: $17819
 - Set by: $pinguupinguu , $SporyTike
@@ -51,3 +51,13 @@ The DS Lego games are the front-runners in the mindless style of children’s ga
 The cutscenes portray events in the movie while maintaining the humor that would be seen later in the Lego movies.  While never having a line of dialogue, I was able to understand the story of the games without having watched the movies.  The game stays incredibly laidback throughout the entirety of it.  Deaths result in minimal setback, respawning you where you died only leaving behind a couple of studs, the game's currency.  Puzzles never require too much thought as they usually just require switching to a different character to use their specific ability.  This is even made easier by having the character you need’s portrait flashing on the bottom screen.  Speaking of the bottom screen, the game never feels intrusive with touch controls.  Most actions that are done on the touch screen can also just be done by pressing the Y button, removing the requirement of ever pulling out the stylus.  The only other time the bottom screen is used is as an expansion of the top down driving segments, adding more verticality to them.  These sections aren’t overly frequent and are generally at the very least bearable, but still the least fun part of the game.
   
 Sticking with the laid back feel of the game, the set by pinguupinguu isn’t ridden with precise or difficult challenges, rather just asking the player to more or less fully experience everything in the game.  I highly recommend this set to anyone who wants to take a break from all the challenge of life and just have some mindless fun.
+
+## Sonic R (Saturn)
+- gameid: $14549
+- Set by: $SporyTike , $MGNS8M
+- Writeup by: $Wimpyfox
+Sonic R is one of those sonic games with a relatively awful reputation, which isn’t totally unjustified. The biggest issue with the game I’ve heard from critics is the strange/bad controls which I feel somewhat stems from a misunderstanding of the way you are intended to play the game, the characters seem at first to play like any other platformer, which makes their weak turning and overall stiff movement incredibly jarring. But you must remember, this is a racing game, not a platformer, therefore you must control the characters as such, and once you recognize this and become familiar with the tracks, this game suddenly becomes a lot more fun, at least in my opinion. 
+
+And that leads me to the Achievement set for this game, as with most Sonic games, Sonic R is a game that becomes a lot better as you the player get better at it, and this set practically forces you to master every element of the game to complete it. The game has insanely unbalanced characters, and this set will force you to play as the worst of the worst, playing this way is a real challenge, and is something you would most likely never really choose to do else wise, but once you become competent with these terrible characters and switch back to any of the good ones, it’s the equivalent of training with weighted clothing on and finally being able to take it off. Making the at first painstakingly annoying controls, seem like a breeze and a whole lot more fun once you’ve learnt how to use them correctly and are familiar with all the track layouts and shortcuts. If this set didn’t exist, I feel as if I would never have appreciated this game for the fun you can potentially have with it, as without the achievements this game is insanely short, giving the player little time to adapt to anything before 100%ing it.
+
+If you’re like me, and you just played this game for ten minutes and immediately dropped it due to the off-putting controls, I recommend giving the game a second try with this set.
