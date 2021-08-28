@@ -86,6 +86,7 @@ If you’re like me, and you just played this game for ten minutes and immediate
 ## Guardian Heroes (Saturn)
 - gameid: 14513
 - Set + Writeup by: $BigWeedSmokerMan
+
 When people think of beat ‘em ups, they’re likely reminded of games such as Battletoads, Streets of Rage, TMNT, or Final Fight. However for a lucky few their minds may wander back to the Sega Saturn classic hybrid Beat ‘em Up/RPG: Guardian Heroes. This combination of genres was both a welcome and uncommon experience for the time.  
 
 Gameplay is as fast paced and combo-heavy as any great Beat ‘em Up should be. Players will find themselves thinking about spacing, punishing and combo-stringing similar to a fighting game, while at the same time managing stats by placing skill points at the end of each stage. Of the five playable Story Mode characters each have their own special abilities that scale with their class-specific stats. In addition to stats and character-specific abilities, the game also features a karma system, if it wasn’t RPG enough for you yet. 
