@@ -77,7 +77,7 @@ And that leads me to the Achievement set for this game, as with most Sonic games
 If you’re like me, and you just played this game for ten minutes and immediately dropped it due to the off-putting controls, I recommend giving the game a second try with this set.
 
 ## ~ Hack ~ Pokémon Regulation Red | Pokémon Regulation Blue (Game Boy)
-- gameid:2491
+- gameid: $2491
 - Set by: $Rubicate
 - Writeup by: $adamjohnny5
 
