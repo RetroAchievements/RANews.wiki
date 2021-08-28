@@ -52,6 +52,19 @@ The cutscenes portray events in the movie while maintaining the humor that would
   
 Sticking with the laid back feel of the game, the set by pinguupinguu isn’t ridden with precise or difficult challenges, rather just asking the player to more or less fully experience everything in the game.  I highly recommend this set to anyone who wants to take a break from all the challenge of life and just have some mindless fun.
 
+## ~ Hack ~ Pokemon FireRed: Rocket Edition (Game Boy Advance)
+- gameid: 14408
+- Set by: $voiceofautumn
+- Writeup by: $Chauckles
+
+In Pokemon FireRed: Rocket Edition, you play the role of a new member of the criminal gang Team Rocket, committing petty crimes and following orders from higher ups rather then taking on a grand adventure to be the very best. Along the way you'll make new "friends", gain a reputation as a dangerous criminal, and even uncover a few mysteries surrounding a pair of young up-and-coming Trainers and Rocket Boss Giovanni's past.
+
+The game's main draw is that, as a criminal, you'll be largely shunned by the population and denied services. Gate guards will block your path, Pokémon Gym assistants will shoo you as soon as you enter their gyms, and other citizens who are normally generous will refuse to hand out gifts (Though, amusingly enough, Pokémon Centers will still accept you with open arms. Even the dregs of society deserve basic care!). The biggest obstacle, however, is that stores will not allow you to purchase goods. This means no reliable access to healing items, exploration tools, and most importantly Poke Balls. A Pokémon Trainer who can't catch any Pokémon won't get very far.
+
+This is where Rocket Edition's new mechanic comes in: Beating trainers in battle allows you to steal one of their Pokémon (With some caveats). This changes how the game is played pretty significantly. Instead of capturing creatures on your own and showing them love and care to make them stronger, Pokémon are now disposable, and only useful until you manage to snag something stronger to replace it with. The steep level curve means that battles are not only difficult, but highly rewarding as you'll be able to turn around and take a Pokémon that gave you problems and turn it into someone else's problem.
+
+Admittedly, the game's last act is poorly executed, causing the carefully-crafted theft system to fall apart, and much of the game's writing is trite, with many jokes sitting at varying degrees of poor taste, but I believe any Pokémon fan looking for a breath of fresh air should strongly consider joining Team Rocket's ranks, even if just for a bit.
+
 ## Sonic R (Saturn)
 - gameid: $14549
 - Set by: $SporyTike , $MGNS8M
