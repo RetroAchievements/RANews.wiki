@@ -96,3 +96,30 @@ The story begins with your rag tag party of five awakening the legendary Undead 
 The amount of sprites on screen possible for the Saturn feels almost like a modern beat ‘em up with a retro look. The art is unique, rarely repeating assets throughout its massive thirty stages, the character design mirrors this attention to detail with unique and interesting visuals and back stories for each. The OST is nothing to sneeze at, either, whether you’re in the mood to shred, or to bounce around to an eclectic jazz saxophone, it’s got you covered.  
   
 When I decided to make a set for Guardian Heroes, I admittedly had never heard of the series, but I quickly learned why it was the top requested game for the Saturn. It took me on a journey of beat ‘em up badassery and RPG thought provoking fun, and really showed me what I was missing by ignoring the Saturn’s library for so many years. If you like punching, kicking, and skeletons that you can tell to yell really loud, check out Guardian Heroes.
+
+
+## Star Ocean: The Second Story
+- gameid: 11253
+- Set by: Altomar
+- Writeup by: Ryudo
+
+
+Here's my submission for Play This Set - Star Ocean: The Second Story
+
+Welcome to the vast Ocean of the Stars, better known as Star Ocean: The Second Story!
+
+This is a wonderful gem of a game and one of my favorite RPGs released on the PSX.
+
+The story takes place 20 years after the first game, and you can choose to play as either Claude C. Kenni, or Rena Lanford. Claude gets sent to the planet Expel near the village of Arlia by accident and runs into Rena who is being attacked by a monster. Heroic as Claude wants to be, he decides to save her by using his Phase Gun. Because of this, Rena mistakes him to be the 'Hero of Light', who has come to save the planet from the disasters taking place on it caused by the Sorcery Globe. The Sorcery Globe was believed to have been a mysterious meteor that crashed into Expel a few months ago, corrupting the land and the animals around it, turning them into evil demons. Claude eventually convinces Rena and the mayor of Arlia that he is not the Hero of Light, but he would still like to investigate this Sorcery Globe, which is located on the continent of El. They set out on their journey and meet various people along the way who join them in their quest. After a long journey they finally arrive at the continent of El and find Eluria Tower where the town of Eluria used to be. Here they learn the truth behind the events of the Sorcery Globe, and the people behind it...
+
+The game has a lot of character interactions, and you can develop better relations between your party members by completing so called 'Private Actions (PA)'. This is a very important factor during the game, as it affects the endings and whether or not you can get a 'paired' ending between party members. Did I mention there are 86(!) endings? You won't be able to see all of them in one playthrough, but the game has plenty of replayability since you can't recruit every party member in one playthrough either. Besides manipulating the endings, affection levels between your characters can also be used as a requirement to see certain PAs in the game. Additionally, it's even a factor in combat. Rena for example, will heal and support a party member she likes more than other characters!
+
+Also returning in this game is Item Creation. There is a wide availability of items that can be created, and characters can learn Talents to help them successfully create the items. A character can learn Specialties as well once they distribute enough points in certain Skills. This will again help them further during Item Creation and additionally also boosts a character's stats (HP, MP, STR, DEF, etc.) In order to level these Skills, you need Skill Points. These are obtained once a character levels up. The higher the level they become, the more SP they get per level-up.
+
+If you thought you were done after beating the game - Think again... A few more challenges await you. The legendary Cave of Trials (Maze of Tribulations) unlocks once you save at the final save point of the game. This is a bonus dungeon that holds some of the most powerful enemies in the game, including one of the optional super bosses. On top of all that, if you were completing Private Actions, you may have found a way to make the final boss immensely stronger. Do you have what it takes to complete these challenges?
+
+There is also a feature called 'Voice Collection'. In Star Ocean 2 your characters have various lines during combat. Whether they get hurt, attack an enemy, or support your allies, all these lines get stored in the Voice Collection. Unlock enough of the Voice Collection and you will eventually unlock Galaxy and Universe modes. These modes make the enemies more difficult. In particular in Universe mode, the enemies gain a massive boost to their stats, making it a lot more difficult and a very nice challenge.
+
+The set covers the vast majority of the game and makes you go along on various side quests and challenges as well. There are interesting boss challenges and there's even an arena to complete. As previously mentioned, you will eventually unlock Universe mode. Of course there are achievements tied to doing things in this mode, so do whatever it takes to master Universe mode!
+
+Aim for the various endings, complete the challenges, or even just watch all the character interactions during the PAs, and become part of this vast ocean! Play this set!
