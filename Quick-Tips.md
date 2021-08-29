@@ -13,3 +13,11 @@ The game is fair and fun to play! Very generous with the lives you can get with 
 - Tip by: $affftedio
 
 Like most no damage achievements you can just play safe and take your time. However, things get tricky once Death starts shooting green skulls. They are way harder to dodge than the previous attacks, but there's one easy trick here! Since Death is a boss with attacks tied to what phase it's in, you can predict what it does next with some practice. Once you know you're entering the troublesome phase, just jump on it and spam dive kicks as fast as you can. If you did that right, you end the phase before it even starts. Then, just go back, play it safe and read Death's actions.
+
+## Puzzle Bobble 3 (Arcade)
+
+- gameid: 12249
+- ach id: 164087
+- Tip by: $Shioxus
+
+One Coin 2.5 Traveler can be a tricky achievement even [i]with[/i] a solid route planned out. Without a route, it can be downright daunting. I'll share the route I used to get the achievement in hopes of giving any One Coin hopefuls a launching off point. In my experience, the safest route is B>D>H>M>R>? (the final stage is called "?"). If you find yourself having trouble with stage B, starting with stage A works too.
