@@ -123,3 +123,24 @@ There is also a feature called 'Voice Collection'. In Star Ocean 2 your characte
 The set covers the vast majority of the game and makes you go along on various side quests and challenges as well. There are interesting boss challenges and there's even an arena to complete. As previously mentioned, you will eventually unlock Universe mode. Of course there are achievements tied to doing things in this mode, so do whatever it takes to master Universe mode!
 
 Aim for the various endings, complete the challenges, or even just watch all the character interactions during the PAs, and become part of this vast ocean! Play this set!
+
+
+
+
+
+
+
+
+## ~Hack~ Ghostbusters Remastered (NES)
+
+- gameid: 14692
+- Set by wilhitewarrior
+- Writeup by Etron
+
+Are you troubled by strange noises in the middle of the night? Do you experience feelings of dread in your basement or attic? Have you or your family ever seen a spook, spectre or ghost? If the answer is "yes", then don't wait another minute! Grab your backup rom copy of Ghostbusters for the NES, apply the Ghostbusters Remastered patch, and **Play This Set!**
+
+The original [Ghostbusters (NES)](https://retroachievements.org/game/1709) game is based on the 1984 blockbuster movie of the same name and was designed by the legendary David Crane (the designer of [Pitfall!](https://retroachievements.org/game/11191) and [A Boy and His Blob](https://retroachievements.org/game/1590)). Propelled by the success of the movie, the game was widely ported to many systems where it garnered solid reviews and sold quite well initially. Being a **huge** Ghostbusters fan, and the fact Ghostbusters was one of the first NES games in my limited collection, I played the game often despite its flaws. I’ll admit that the biggest issue for me was that I wanted ghost busting action and the game was more of a business simulation with action mini games. I could get over the sub-par graphics of washed-out greys, greens, and blues with very little animation. I was just learning to read and write so didn’t notice that the game was full of poor grammar, spelling, and punctuation errors including the infamous misspelling of *“conglaturation”* when you win the game. That misspelling is something I never would have seen as a child since I always died climbing the stairs before the final confrontation with Gozer on the roof tops. Unlike other ports of the game, the NES version didn’t allow you to shoot the ghosts to stun them so you had to avoid the ghosts' horrible hit detection while climbing the stairs. Before the advent of walkthroughs to help me through this mess, I instead ended up moving on to better games.
+
+When I saw that [~hack~ Ghostbusters Remastered (NES)](https://retroachievements.org/game/14692) was part of the *Unwanted* games selection I had to try it out to see if they improved the game. I was pleasantly surprised to find that NESRocks addressed many of the above criticisms while keeping the core gameplay the same. The most noticeable improvement is almost all of the graphics have been updated with many of the new assets coming from the superior Famicom version of Ghostbusters 2. Under the hood, a lot of the grindy elements have been streamlined and the shop prices are more reasonable with some of the items being fully refundable! The controls and hit detection have been greatly improved as well which makes the stairs section possible without needing to buy the most expensive shop items or rely on a programming glitch. After so many years, I was finally able to save the world and millions of registered voters. Overall, the remastered experience greatly improves the game and shows that the original game design wasn’t bad, just poorly implemented and ported.
+
+The achievements for Ghostbusters Remastered incorporate memorable quotes from the movie and encourage many different playstyles that I would not have attempted normally. They add challenges like a speed run to enter Zuul’s building as quickly as possible to earn [Are You the Keymaster?](https://retroachievements.org/achievement/129051) Alternately, you could try to make as much money as possible before the world ends to become [Rich Beyond Our Wildest Dreams!](https://retroachievements.org/achievement/129042) You’re also rewarded for changing up the build order and buying the more expensive shop items first while [Cleanin' Up the Town!](https://retroachievements.org/achievement/129047) If you’re up for a real challenge, try attempting the damageless boss fight with Gozer and be one of the few who have unlocked [This Chick is TOAST!] https://retroachievements.org/achievement/129060) The combination of this stellar set and great remaster has redeemed a game that I gave up on so long ago.
