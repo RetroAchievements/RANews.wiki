@@ -21,3 +21,18 @@ Like most no damage achievements you can just play safe and take your time. Howe
 - Tip by: $Shioxus
 
 One Coin 2.5 Traveler can be a tricky achievement even [i]with[/i] a solid route planned out. Without a route, it can be downright daunting. I'll share the route I used to get the achievement in hopes of giving any One Coin hopefuls a launching off point. In my experience, the safest route is B>D>H>M>R>? (the final stage is called "?"). If you find yourself having trouble with stage B, starting with stage A works too.
+
+## Rugrats: Search for Reptar (PlayStation)
+
+- gameid: 826
+- Game tip by: $StingX2
+
+There will be many situations you are on the clock and on the second floor of the Pickles home. As you may know babies aren't great at climbing up and downstairs. But never fear as this game lacks fall damage. So if you aren't currently in motion you can jump off the top of the stairs and fly towards the bottom. If you are running even slightly though the jump trick will fail.
+
+## Pokemon Snap (Nintendo 64)
+
+- game id: 10155
+- ach id: 70581
+- Tip by: $Fridge
+
+Slow your speed in Pokemon Snap for the perfect shot! I had a hard time with this achievement and Articuno. Until, I found online that you spam C-buttons left and right so you can stall yourself! This works on every level and can help with the sizing and timing of Snaps.
