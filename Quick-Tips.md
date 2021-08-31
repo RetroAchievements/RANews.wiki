@@ -36,3 +36,21 @@ There will be many situations when you are on the clock and on the second floor 
 - Tip by: Fridge
 
 Slow your speed in Pokemon Snap for the perfect shot! I had a hard time with this achievement and Articuno. Until, I found online that you spam C-buttons left and right so you can stall yourself! This works on every level and can help with the sizing and timing of Snaps.
+
+
+## Final Fight 3 (SNES)
+
+
+This is a tip about how to defeat Black without losing a life and unlock [The Leader of the Skull Cross Gang](https://retroachievements.org/achievement/119483)
+
+The best characters to do it are Guy and Lucia, due to the distance of their dodge. I'm gonna show 2 fighting modes: an easier one, taking advantage of a small "bug" in the game, and another one going to a more intense combat, with a small risk of losing a life.
+
+- "Easy Mode" - we need to lock Black in the bottom right corner, putting him away from the screen. The best way to do it is when he uses the spin, because he stays in the right spot. Do a dodge movement and go to his back and take him down. He's going to move forward but will never attack, until the lifebar becomes yellow, which is when the screen moves forward automatically. At this point you just need to be careful and easily defeat him. Obs.: what happens here is that Black only attacks when he's at a certain distance, and as we're never allowing him to reach such distance, we can beat him.
+
+- "Normal Mode" - this fight is based only in dodging and attacking only when he throws his daggers. Avoid going to him under any ohter circumstances in order to avoid unnecessary damage.
+
+Here's a video showing both ways:
+
+- Easy Mode: <https://youtu.be/l3Wz7gNS8Fg>
+- Normal Mode: <https://youtu.be/l3Wz7gNS8Fg?t=162>
+
