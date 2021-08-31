@@ -40,6 +40,7 @@ Slow your speed in Pokemon Snap for the perfect shot! I had a hard time with thi
 
 ## Final Fight 3 (SNES)
 
+Tip by Valenstein
 
 This is a tip about how to defeat Black without losing a life and unlock [The Leader of the Skull Cross Gang](https://retroachievements.org/achievement/119483)
 
@@ -54,3 +55,17 @@ Here's a video showing both ways:
 - Easy Mode: <https://youtu.be/l3Wz7gNS8Fg>
 - Normal Mode: <https://youtu.be/l3Wz7gNS8Fg?t=162>
 
+
+## Metroid Fusion (GBA)
+
+Tip by Valenstein
+
+This is a trick about how to defeat SA-X in a much simpler way, which can bring good results when trying to unlock [Wrecked SA-X](https://retroachievements.org/achievement/5542) and [Bare-bones](https://retroachievements.org/achievement/5654), hopefully making those challenges a little less frustrating.
+
+In the first SA-X fighting form (the hardest part of the challenge) she'll always be running from a side to the other in the bottom-left corner, reaching a point where she can't move. This will depend a little on RNG so she can do the right move, allowing us to lock her. Another important point: after locking her you'll need to take good care controling the right timing to charge your weapon. A minimum flaw can ruin this strategy.
+
+In the second fighting form, there's no secret, you only need to stay in the highest place of the map, charging and shooting her.
+
+In the third and last part you just need to be careful to stay away, use the missile and jump when the nucleus open up.
+
+Here's a video showing this strategy: <https://youtu.be/GLBDj3--SI8>
