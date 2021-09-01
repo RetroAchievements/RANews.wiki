@@ -3,14 +3,14 @@
 This brief column highlights yearly user anniversaries, as well as yearly developer promotion anniversaries. Thanks to all of you who continue to contribute and play on RetroAchievements!
 
 ## Developer Anniversaries
-| # | Developer     | Promotion Date | Year Anniversary |
+| # | Developer     | Promotion Date | Anniversary Year |
 |---|---------------|----------------|------------------|
 | 1 | Hotscrock     | 9/17/2018      | 3                |
 | 2 | LootusMaximus | 9/5/2020       | 1                |
 | 3 | Suffa28       | 9/8/2020       | 1                |
 
 ## Player Anniversaries
-| #   | User                 | Creation Date   | Year anniversary |
+| #   | User                 | Creation Date   | Anniversary Year |
 |-----|----------------------|-----------------|------------------|
 | 1   | stoneskipper42       | 9/29/2013       | 8                |
 | 2   | ZEMO                 | 9/2/2014 12:10  | 7                |
