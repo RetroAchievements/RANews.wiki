@@ -1,16 +1,33 @@
 ## ~ Hack ~ Smash Remix (Nintendo 64)
-- gameid: $15964
-- Set by: $SporyTike
-- Writeup by: $BeekBeek85
+- gameid: 15964
+- Set by: SporyTike
+- Writeup by: BeekBeek85
 
 Super Smash Bros. 64 was the game to kick off a phenomenal fighting game franchise involving Nintendo's biggest names fighting against each other, and soon after, other companies' big stars as well. But, with how big the Smash Bros series has gotten, the original game feels rather... small in comparison. 12 Fighters, roughly 11 or 12 Stages, and a straight forward Classic Mode. But, what if there was more? This is where this hack in question comes in. Smash Remix rebrands Smash 64 into a brand new experience you can do with friends or by yourself. In addition to the original 12 characters and all the stages, there's much more content with many little details crammed in.
  
 Each new character offers a new playstyle that may either originate from a later series installment (ex. Bowser) or even play much differently than ever before (ex. Wario). Additionally, certain characters can be altered and allow for new game styles, including Metal Mario and Giant DK from the mainline 1P Mode. Speaking of, the Single Player Campaign comes with Remix 1P, offering a challenge in the form of new fighters and new stages. However, aside from a couple of challenges such as the Kirby Hat Team, no playthrough is the same. Even if you fight a character you fought before, their stage can also be different as well. But take extra caution: Remix 1P will require only the upmost skill when playing on Very Hard. Take the time to practice characters old and new before diving in. And may you be successful in earning 25 Points per Very Hard Remix 1P. Thank you, SporyTike for making the set. Keep up the great work. And Special Thanks to RustyJimjob45 for originally attempting the set, your efforts shall be remembered.
 
+## Quake II (N64)
+- gameid: 10128
+- Set by: guindev
+- Writeup by: Aekko
+
+Quake II, originally released in 1997 for PC by id Software, blew everyone away with a combination of graphics, sound, gameplay and performance. Anyone with only a home console at this time had to sit by the sideline and wait with baited breath; "will we get our own version of this?", all while hoping beyond hope that the latest monster of a PC FPS could be miraculously crammed onto console systems without the game turning into a pile of unplayable crap in the process. Given the usual treatment of previous id Software titles -- Wolfenstein 3D & Doom had both seen some excellent (and admittedly some crap) releases on all sorts of systems over the years, and Quake itself was already being shown off as well-into development for N64 -- a half-decent port of Quake II for consoles did seem apparent.
+
+And then it happened; Quake II found its way onto N64! Was it worth the wait?
+
+Sort of. Quake II on N64 is certainly a mixed bag when it comes to quality, and once you get past the usual jazz of screenshots and into playing the game proper, it really only resembles its namesake on the surface. In short? It's an impressive yet disappointing affair due to a lot of cut content (although it does feature an almost-exclusive map set), and an example of a project just being that bit too ambitious for the targeted hardware. Nonetheless, it remains playable enough to fight through until the end.
+
+Immediately, the general performance of the game becomes the first victim. Things will hover around 30fps provided that nothing is going on and you're looking at little more than a nearby wall, but happily sink like a brick into the low 20's the moment the action starts, even dipping alarmingly close to single-digit performance during some of the more intense firefights. While said firefights involve about five enemies at most, this can still be a real dog to tolerate at the best of times, and the constantly sluggish performance when trying to shoot a few monsters soon becomes an issue during those moments which combine platform-jumping with combat; all too easily it can result in restarting the entire level through no real fault of your own. Keeping in mind that this is with all the benefits of the Expansion Pak! I dread to think how the game performs in those situations without the extra power this small addition provides.
+
+The visual quality itself isn't exactly great either. The HUD weapons are sprite-based, which would be fine if not for the incredibly jerky and often-distracting animations they involve, and the general texture quality on level geometry is compressed beyond recognition in some cases, though the moody coloured lighting goes some way in keeping the world somewhat interesting. Enemy models retain most of their visual clarity, so you can thankfully recognize the various horrors of Stroggos by more than just their sound cues. Speaking of which, the sound here is possibly the game's strongest point, with most of the sounds for weapons, enemies and environment being carried over intact. While the new OST is lacking the raw fast-paced guitar-driven energy of Sonic Mayhem's original offering, Aubrey Hodges goes ahead and does a more than adequate job with his trademark ambient approach, along the lines of his own prior work on the system with Doom 64 and Quake.
+
+So is it worth playing? I'd say so, even if just to experience the exclusive map set. Sure, it's not the greatest example of how to make a PC FPS work on a console, but it's far from insufferable. The achievement set itself for Quake II on N64 is absolutely fine too; there's nothing within that demands you learn any ridiculous speedrunning strategies or engine exploits to succeed. Sure it's a frustrating game at times just to get one or two enemy encounters to play out as you need them to (the Gladiator in particular is a real POS because of this), but it can be cleared with a bit of patience and determination (with some of trial-and-error). You don't need to be a master of the N64 to achieve 200% here -- I'd never even *played* this port until the set was published and blazed through it within two days. Just for the love of god, use/enable the Expansion Pak!
+
 ## Legend of Mana (PlayStation)
-- gameid: $11288
-- Set by: $Alena
-- Writeup by: $Shianderu
+- gameid: 11288
+- Set by: Alena
+- Writeup by: Shianderu
 
 Legend of Mana (Seiken Densetsu in Japan) is an Action-RPG (meaning the fights are not turn-based) released by Square Soft (now called Square Enix) for the late PlayStation 1 in 99 in the Orient and in 2000 in West and was a milestone for both the console and the Mana franchise (the last game, Trials of Mana, had been released for the Super Nintendo). If you like role-playing games, with countless possibilities of weapons, armor and other things with a touch of action to shake things up, you should Play This Set!
 
@@ -42,9 +59,9 @@ Well when the set got released as a collab between SporyTike and Pinguu I saw po
 This achievement will most likely take you 30 minutes of precise control of the tools and the DS tactile controls, so you better be ready! Now, the end game of the game isn't about finishing the main story and becoming a star.  If you noticed throughout your journey, you can buy all kinds of items, ranging from base patterns, different colored fabrics, to even contracts from models. Now,  you must earn enough money to basically buy all the stock of all the Beverly Hill's stores. This is not, and I must say again, a free points game. You will end up grinding for hours on end the same task to earn enough money. After completing the main story and collectibles, you must  get a Perfect rating on every single task. I must say this is not a set for the faint of heart, but If you feel like facing a good challenge, or think you are a hardcore gamer that can face anything a game can throw at you, then this is the set for you. I enjoyed my time with it. Even if you don't want to go for the mastery, I recommend giving the game a try, as you'll end up having a lot of fun. If this game was actually released and polished during its time, it would have been an actual classic. 
 
 ## LEGO Indiana Jones: The Original Adventures (Nintendo DS)
-- gameid: $15352
-- Set by: $pinguupinguu
-- Writeup by: $BlotchJBMR
+- gameid: 15352
+- Set by: pinguupinguu
+- Writeup by: BlotchJBMR
 
 The DS Lego games are the front-runners in the mindless style of children’s games.  Each game has an ease and accessibility that even the likes of the Mario series can not reach, yet it never feels dull or uninspired.  LEGO Indiana Jones: The Original Adventures is the first of three in the series I had owned as a kid.  Everything about them, the soundtrack, cutscenes and overall vibe just remind me of long car rides.  The soundtrack has such a unique sound to it, being instantly recognizable.  It somehow feels like it was made with the knowledge that you would spend hours listening to it as a kid replaying the levels, trying to find new secrets or ways to break the game, or just falling asleep with your DS open at your side.
   
@@ -54,8 +71,8 @@ Sticking with the laid back feel of the game, the set by pinguupinguu isn’t ri
 
 ## ~ Hack ~ Pokemon FireRed: Rocket Edition (Game Boy Advance)
 - gameid: 14408
-- Set by: $voiceofautumn
-- Writeup by: $Chauckles
+- Set by: voiceofautumn
+- Writeup by: Chauckles
 
 In Pokemon FireRed: Rocket Edition, you play the role of a new member of the criminal gang Team Rocket, committing petty crimes and following orders from higher ups rather then taking on a grand adventure to be the very best. Along the way you'll make new "friends", gain a reputation as a dangerous criminal, and even uncover a few mysteries surrounding a pair of young up-and-coming Trainers and Rocket Boss Giovanni's past.
 
@@ -66,9 +83,9 @@ This is where Rocket Edition's new mechanic comes in: Beating trainers in battle
 Admittedly, the game's last act is poorly executed, causing the carefully-crafted theft system to fall apart, and much of the game's writing is trite, with many jokes sitting at varying degrees of poor taste, but I believe any Pokémon fan looking for a breath of fresh air should strongly consider joining Team Rocket's ranks, even if just for a bit.
 
 ## Sonic R (Saturn)
-- gameid: $14549
-- Set by: $SporyTike , $MGNS8M
-- Writeup by: $Wimpyfox
+- gameid: 14549
+- Set by: SporyTike , MGNS8M
+- Writeup by: Wimpyfox
 
 Sonic R is one of those sonic games with a relatively awful reputation, which isn’t totally unjustified. The biggest issue with the game I’ve heard from critics is the strange/bad controls which I feel somewhat stems from a misunderstanding of the way you are intended to play the game, the characters seem at first to play like any other platformer, which makes their weak turning and overall stiff movement incredibly jarring. But you must remember, this is a racing game, not a platformer, therefore you must control the characters as such, and once you recognize this and become familiar with the tracks, this game suddenly becomes a lot more fun, at least in my opinion. 
 
@@ -77,15 +94,15 @@ And that leads me to the Achievement set for this game, as with most Sonic games
 If you’re like me, and you just played this game for ten minutes and immediately dropped it due to the off-putting controls, I recommend giving the game a second try with this set.
 
 ## ~ Hack ~ Pokémon Regulation Red | Pokémon Regulation Blue (Game Boy)
-- gameid: $2491
-- Set by: $Rubicate
-- Writeup by: $adamjohnny5
+- gameid: 2491
+- Set by: Rubicate
+- Writeup by: adamjohnny5
 
  Although RetroAchievements has no shortage of Pokémon sets, and hacks of Pokémon games, Rubicate went the extra mile with this particular one. He actually dug into Pokémon Red and created a whole new hack based on challenges. Using a code-based system, any player can create any number of unique challenges in this hack, not counting the ones in the RA set mentioned here. And boy, does this set have some challenges. A good half of the set is your typical monotype challenges, like with the Pokémon Midori set. However, with “Reg Red”, it is a little more forgiving with what you can and cannot do before being locked out of the achievements. After these come the creative ones, from Team Rocket (you play by stealing other trainers Pokémon), Discount Ditto (you only have a Ditto with 4 mimic moves), No Exp, Roguelike (permadeath), and many others. The de facto “just-how-good-at-Gen-1-are-you?” challenge here is known as Rip and Tear, and it cranks up all the trainer’s Pokémon by 300%, including the elite 4. This set is most certainly not meant for the beginner if one intends to master it. A wealth of knowledge and experience is required before entering this set of challenges. Come for the monotypes. Stay for the four unique Brock challenges, and enjoy your time with this set!
 
 ## Guardian Heroes (Saturn)
 - gameid: 14513
-- Set + Writeup by: $BigWeedSmokerMan
+- Set + Writeup by: BigWeedSmokerMan
 
 When people think of beat ‘em ups, they’re likely reminded of games such as Battletoads, Streets of Rage, TMNT, or Final Fight. However for a lucky few their minds may wander back to the Sega Saturn classic hybrid Beat ‘em Up/RPG: Guardian Heroes. This combination of genres was both a welcome and uncommon experience for the time.  
 
