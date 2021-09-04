@@ -7,7 +7,7 @@ Super Smash Bros. 64 was the game to kick off a phenomenal fighting game franchi
  
 Each new character offers a new playstyle that may either originate from a later series installment (ex. Bowser) or even play much differently than ever before (ex. Wario). Additionally, certain characters can be altered and allow for new game styles, including Metal Mario and Giant DK from the mainline 1P Mode. Speaking of, the Single Player Campaign comes with Remix 1P, offering a challenge in the form of new fighters and new stages. However, aside from a couple of challenges such as the Kirby Hat Team, no playthrough is the same. Even if you fight a character you fought before, their stage can also be different as well. But take extra caution: Remix 1P will require only the upmost skill when playing on Very Hard. Take the time to practice characters old and new before diving in. And may you be successful in earning 25 Points per Very Hard Remix 1P. Thank you, SporyTike for making the set. Keep up the great work. And Special Thanks to RustyJimjob45 for originally attempting the set, your efforts shall be remembered.
 
-## Quake II (N64)
+## Quake II (Nintendo 64)
 - gameid: 10128
 - Set by: guindev
 - Writeup by: Aekko
