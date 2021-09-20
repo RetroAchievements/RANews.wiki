@@ -52,3 +52,14 @@ The OST has such a perfect 80’s sci-fi vibe to it, you could listen to it sepa
 
 "It's a gaaaaaaaaaaaaaaaaame, it's worth a playthrooooooough!" - Davidvinc.
 I don't know if my set for this game is good, but even without a set, this game would still be worth a playthrough. This game is a real-time strategy RPG with 15 main playable characters, all with different skillsets. Skills are linked to "Shadows", and each character starts with their own unique shadow. With prisms, you can give up to two extra Shadows to each character, allowing them to have 3 different skillsets at a time. In addition to the wide cast of characters, you can assemble Mecha Robos to add to your party. There are over 100 different types of Mecha Robos, and each can be customized with Mecha parts. If you played the original Blue Dragon, you would remember what happened at the end of the game. Shu and his friends are exploring the Atomic Cube, with over 20 locations to explore. On top of that, you will have the opportunity to complete 30 side quests, ranging from synthesizing items, stopping monsters, and even fighting extremely powerful dragon super bosses. If you enjoy strategy RPGs, or even if you haven't played one before, I think you'd like this game.
+
+## ~Hack~ Pokémon WaterBlue Version (Game Boy Advance)
+gameid: 16195
+set by: stfN1337
+writeup by: adamjohnny5
+
+With the current and seemingly frequent addition of Pokémon Hacks and Subsets lately, I felt it necessary to inform potential players of a hack that doesn't seem to get a lot of attention. I'm talking about Pokémon Waterblue, a FireRed Hack for the Game Boy Advance. 
+
+This hack plays out a lot like FireRed and LeafGreen before it, however with an interesting twist. This time, and seemingly for the first time (at least for Retroachievements) you play as Ash's Rival Gary. With a brand new story that turns your expectations on its head, and does a good job filling in the gaps in the Red and Blue story (like, how did he get those Pokémon?), WaterBlue is the perfect hack for Pokémon fans. It's also a top quality hack with very few issues.
+
+The set is the standard fare for Pokémon games, with I personally like with hacks that I'm not sure about the quality of ahead of time. Beat all the trainers, access all the story mode points and, of course, catch them all are the achievements you will be going after. And it'll look great on your profile next to FireRed and LeafGreen too!
