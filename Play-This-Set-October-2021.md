@@ -1,7 +1,7 @@
 ## Yu-Gi-Oh! Duel Monsters (Game Boy)
-- gameid: 595
-- set by: Pebete
-- writeup by: Pebete
+* gameid: 595
+* set by: Pebete
+* writeup by: Pebete
 One of the firsts Yu-Gi-Oh! of all times, no trap cards no effect monsters no sacrifice just a bunch of magic cards and a lot of monsters, numbers pure and hard from the weak Skull Servant to the fearsome Blue Eyes White Dragon. The game relates the histories of the Duelist Kingdom where the magnate Maximillian Pegasus appeal the best duelists in the world included Seto Kaiba the number 1.
 About the game it's very simple, there are no phases just a Main Phase where you can summon a monster or play a magic card and the classic Battle Phase where you can attack the opponent monsters or directly hit. The set includes achievements about wins against the various duelist that appear in the game and obtaining his cards, unique fusions like the Black Skull Dragon, summon Exodia, miscellaneous and complete the different chapters of the game.
 
