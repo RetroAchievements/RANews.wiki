@@ -25,9 +25,9 @@ Growing up I was excited when they started releasing Power Ranger video games! I
 Choose your favorite power ranger and set off to defend the city from putties and a slew of Rita Repulsa's evil monsters. After the puttie invasion and a one-on-one battle with Rita's monster (surprise, surprise) she's up to her old tricks! Magic wand make my monster grow! Once the monster grows there’s no choice but to call in the Zords and have the street fighter style battle ensue! One on one fighting with Zord power moves executed from our favorite button smashing combinations is sure to excite anyone who chooses to play. Nothing compares to fighting the forces of evil and saving the day!
 
 ## Turok - Rage Wars (Game Boy Color)
-gameid: 4108
-set by: N/A
-writeup by: mopain85
+* gameid: 4108
+* set by: N/A
+* writeup by: mopain85
 
 When you start talking about dinosaurs, mutants, and humans in a 4 player deathmatch...SIGN ME UP!
 The Turok series is a beloved series that started on the Nintendo 64 and has evolved over the years. We love the gameplay, the far-fetched story line, and saving the world. Well, my friends in Turok Rage Wars, throw all resemblance of a story line out the window and hand me the controller. We're here for one thing and one thing only. Pure mayhem!
