@@ -53,7 +53,7 @@ The OST has such a perfect 80’s sci-fi vibe to it, you could listen to it sepa
 "It's a gaaaaaaaaaaaaaaaaame, it's worth a playthrooooooough!" - Davidvinc.
 I don't know if my set for this game is good, but even without a set, this game would still be worth a playthrough. This game is a real-time strategy RPG with 15 main playable characters, all with different skillsets. Skills are linked to "Shadows", and each character starts with their own unique shadow. With prisms, you can give up to two extra Shadows to each character, allowing them to have 3 different skillsets at a time. In addition to the wide cast of characters, you can assemble Mecha Robos to add to your party. There are over 100 different types of Mecha Robos, and each can be customized with Mecha parts. If you played the original Blue Dragon, you would remember what happened at the end of the game. Shu and his friends are exploring the Atomic Cube, with over 20 locations to explore. On top of that, you will have the opportunity to complete 30 side quests, ranging from synthesizing items, stopping monsters, and even fighting extremely powerful dragon super bosses. If you enjoy strategy RPGs, or even if you haven't played one before, I think you'd like this game.
 
-## ~Hack~ Pokémon WaterBlue Version (Game Boy Advance)
+## Pokémon WaterBlue Version (Game Boy Advance)
 * gameid: 16195
 * set by: stfN1337
 * writeup by: adamjohnny5
