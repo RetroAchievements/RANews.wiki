@@ -1,3 +1,10 @@
+## Super Mario 64 (Nintendo 64)
+- game id: 10003
+- ach id: 126519
+- Tip by: Soulsderfuchs
+
+107 outside and 26 inside. Try to push all the bullies perpendicular to the edge and not in an angle so the coin lands near you and not the lava. For the last two bullies in the volcano, push the bottom one to a lower platform so you can get the coin easier and the top one near the bottom half of the ledge and dive directly after him to catch the coin in time.
+
 ## Misadventures of Tron Bonne, The (PlayStation)
 - game id: 11304
 - ach id: 162274
