@@ -2,14 +2,15 @@
 
 This brief column highlights yearly user anniversaries, as well as yearly developer promotion anniversaries. Thanks to all of you who continue to contribute and play on RetroAchievements!
 
-##Developer Anniversaries
+## Developer Anniversaries
 | # | Developer | Promotion Date | Year Anniversary |
 |---|-----------|----------------|------------------|
 | 1 | JAM       | 10/23/2017     | 4                |
 | 2 | Snowpin   | 10/10/2020     | 1                |
 | 3 | Zpeligo   | 10/11/2020     | 1                |
 | 4 | spudw     | 10/17/2020     | 1                |
-##Player Anniversaries
+
+## Player Anniversaries
 | #   | User                 | Creation Date | Anniversary Year |
 |-----|----------------------|---------------|------------------|
 | 1   | l3m35                | 10/13/2013    | 8                |
