@@ -34,3 +34,10 @@ You can beat the computer with the homing missiles by standing in a spot down an
 - Tip by: MrOwnership
 
 Nothing worse than playing through Morph Ball training only to lose a run because of an accidental morph ball boost activation. Constantly spamming morph ball bombs throughout the run will prevent the morph ball boost from activating, making these achievements a lot easier to get. 
+
+## Club Penguin: Elite Penguin Force (Nintendo DS)
+- game id: 9260
+- ach id: 135821
+- Tip by: pinguupinguu
+
+Shoot for smaller fish if you can for this. Keep an eye out for sharks that chomp, jellyfish that sting, and anything else that can kill your attempt! If you stick near the top of the level, you’ll reel in much quicker with less risk!
