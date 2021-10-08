@@ -27,3 +27,9 @@ Once the 2 million goal has been met, it's as simple as mashing through cutscene
 - Tip by: YahwehTzVaoth
 
 You can beat the computer with the homing missiles by standing in a spot down and to the right of center. It can’t hit you there. Otherwise this is sort of tricky.
+
+## Demo Metroid Prime Hunters: First Hunt (Nintendo DS)
+- game id: 17239
+- ach id: 136089, 136090, 136091
+
+Nothing worse than playing through Morph Ball training only to lose a run because of an accidental morph ball boost activation. Constantly spamming morph ball bombs throughout the run will prevent the morph ball boost from activating, making these achievements a lot easier to get. 
