@@ -74,3 +74,15 @@ The year is 2998. Earth has been polluted to extreme levels and is near uninhabi
 Run Saber may be short, but its densely-packed stages and radical 90's-as-hell aesthetic will rock you to your core the entire time. Fans of Strider will feel at home with the game's fast-paced do-or-die style, and anyone looking to scratch their arcade action itch will easily be satisfied with the cyborgs' powerful movesets.
 
 The mutants' ranks are growing. Are you a bad enough bot to stop them?
+
+## Diddy Kong Racing DS (Nintendo DS)
+* gameid: 9546
+* set by: AlexGatao
+* writeup by: CanadianLooni
+
+Originally released in 1997 for the Nintendo 64, Diddy Kong Racing (DKR) was developer Rareware's attempt to capture some of that Mario Kart magic. DKR received high praise upon release, and is one of the N64's best selling titles. Despite Microsoft's purchase of Rare in 2002, Rare continued to release ports onto Nintendo's handheld systems throughout the mid 2000s, with one of those ports being DKR DS. The DS version is not a straight port of the N64 original, as it features improved graphics, a larger character roaster, new and modified tracks, and some significant gameplay changes.
+
+Mastering AlexGatao's great set will take players through pretty much everything the game has to offer. For better or worse, Rare decided to take full advantage of the DS's touch screen to implement some new gameplay modes, and modify existing ones. The silver coin challenges from DKR N64 have been replaced by an on-rails challenge where the player has to pop gold balloons that have been scattered throughout the track, and there's a chunk of achievements related to finishing those; fortunately, you do not have to pop all of the balloons in each course for the achievements! These on-rail courses also have a varying amount of silver Rare Coins sprinkled throughout each track, and there's a chunk of achievements that require you to find and collect all of them in each track. While these modes would be best played with a touch screen, it still works fine with a mouse. If you are having trouble, try upping the mouse sensitivity in emulator options.
+Another set of achievements require the player to collect 10 balloons with each character within one game session. This can be done while playing through the two Adventure modes that the game has to offer, which is required anyway for a mastery. Collect 10 balloons with one character, then swap to another one. All of the characters have different stats compared to the original game, so this will be a new experience for everyone. There's also some achievements for trying out the new race tracks that Rare made for this release, as well as coming in first place in the challenging Trophy Races.
+
+While the changes that Rare made to this version of the game are generally considered to be, well, not great, any fan of the original should still give this game a go. Many thanks to AlexGatao for making this solid set.
