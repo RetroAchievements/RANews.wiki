@@ -1,4 +1,4 @@
-## Danganronpa: Kibou no Gakuen to Zetsubou no Koukousei
+## Danganronpa: Kibou no Gakuen to Zetsubou no Koukousei (PlayStation Portable)
 * gameid: 3729
 * set by: blendedsea
 * writeup by: blendedsea
