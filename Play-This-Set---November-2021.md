@@ -3,7 +3,7 @@
 * set by: blendedsea
 * writeup by: blendedsea
 
-What better way to celebrate Halloween than murdering your friends you met during a very serious lockdown at your High School?
+What better way to celebrate Halloween than murdering the friends you met during a very serious lockdown at your High School?
 
 Danganronpa is an Adventure Visual-Novel game. The PSP version of this game is Japanese only, but an English Fan-Translation has been supported. You control High School student Makoto Naegi who is well known for being... Ultimately Unlucky. Makoto attends the school, Hope's Peak Academy, with other Ultimate students. There in his class he meets Ultimates such as the Ultimate Pop Star, Ultimate Biker Gang Leader, Ultimate Fashionista and many more. After they arrived at the school, they fell unconscious and eventually woke up to being in a completely locked down building. After assessing the situation, they are all called to the Gymnasium to meet the Headmaster...
 
