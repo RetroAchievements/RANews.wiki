@@ -1,5 +1,7 @@
-Play This Set: Danganronpa: Kibou no Gakuen to Zetsubou no Koukousei
-Play This Set: Danganronpa: Kibou no Gakuen to Zetsubou no Koukousei (https://retroachievements.org/game/3729)
+## Danganronpa: Kibou no Gakuen to Zetsubou no Koukousei
+* gameid: 3729
+* set by: blendedsea
+* writeup by: blendedsea
 
 What better way to celebrate Halloween than murdering your friends you met during a very serious lockdown at your High School?
 
