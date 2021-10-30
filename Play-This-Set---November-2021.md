@@ -11,7 +11,7 @@ Danganronpa takes a spin on the murder-mystery visual novel style of game. If yo
 
 I had a lot of fun making this set and I'm thankful that we've been able to support PSP so we could have Danganronpa sets.
 
-## ~Hack~ A Plumber For All Seasons (SNES)
+## A Plumber For All Seasons (SNES)
 * gameid: 2865
 * set by: StingX2
 * writeup by: Bendyhuman
@@ -22,7 +22,7 @@ Following your initial playthrough you'll unlock Coin Allergy mode, in which you
 
 On top of everything I've mentioned thus far, the level of polish on display here is something I've rarely seen. If you enjoy Super Mario World, then A Plumber for All Seasons is undoubtedly worth your time.
 
-## ~Hack~ Nimpize Adventure (Nintendo 64)
+## Nimpize Adventure (Nintendo 64)
 * gameid: 10812
 * set by: Pelouch
 * writeup by: Chauckles
@@ -31,7 +31,7 @@ Nimpize Adventure is a hack of Ocarina of Time that takes the familiar world of 
 
 Of course, this game isn't a pure remix. Along the way you'll explore new areas & dungeons, unravel bits and pieces of a new story, and maybe, just maybe, find out exactly what "Nimpize" means.
 
-## ~Homebrew~ Deep Forest (Game Boy)
+## Deep Forest (Game Boy)
 * gameid: 17053
 * set by: Alfex
 * writeup by: FerrousFeline
@@ -40,7 +40,7 @@ With increasing frequency these days, I catch glimpse or hear about Game Boy gam
 
 Enter the world of one of the most charming virtual forests I have had the pleasure of exploring in recent memory, a short itch.io GBStudio game called Deep Forest. A simple premise, the game has you exploring a world full of trees, cute dogs and yummy fruit, and together with some simple, yet emotional story-telling and adorable exploration-based puzzle-solving, this game is bound to leave you with a smile on your face.
 
-## ~Hack~ Pokemon Brown Version (Game Boy)
+## Pokemon Brown Version (Game Boy)
 * gameid: 7317
 * set by:  stfN1337, SporyTike
 * writeup by: Mekevin255
