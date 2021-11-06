@@ -1,3 +1,12 @@
+# Megaman Powered Up (PlayStation Portable)
+
+* gameid: 3582
+* achid: 172636
+* Tip by: Olafur
+
+During his first phase, just keep hitting him with Fire Storm as normal, it's no problem. For the second phase, listen closely to the "BWEEPS" as he charges up his cannon. The sound will play 7 times before he fires. Count them to yourself, whether out loud, or in your mind and as soon as you say "six", and jump as high as you can. The timing can be tricky at first, but if you manage to get it down, you should be able to dodge every single time.
+
+
 # Monster Hunter Freedom Unite (PlayStation Portable)
 
 * gameid: 3732
