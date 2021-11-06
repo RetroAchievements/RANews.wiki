@@ -13,3 +13,15 @@ You can generally get by with soloing Hell with just the Spur. Its damage output
 * The hitbox for Ballos's last phase is rather wonky in this port, he only seems to be vulnerable near his eye level. This part will probably take the longest out of all the bosses.
 
 Good luck!
+
+# Hack Smash Remix (Nintendo 64)
+
+* gameid: 15964
+* achid: 173156 173186
+* Tip by: Chauckles
+
+Remix's 1P modes can be pretty brutal on Very Hard. Clearing them with a character that lacks half of their moveset or an effective way to return to the stage sounds even more brutal. Luckily, it's not nearly as scary as it sounds. For these challenges, I recommend Polygon Kirby. He has several midair jumps that make up for his lack of recovery options, and most of his normal attacks are pretty good.
+
+Generally, you'll want to use his forward smash (Good range, moves Kirby forward which confuses the AI), neutral/back air (Also good range & knockback), and down air (Hitting the AI offstage with this confuses them, often causing them to drop to their death). His up air can be used to instantly delete foes in multi-man battles, but be warned that you WILL get hit out of it. Also don't forget that Polygon fighters have additional color options in this hack, so make sure to pick a cool one.
+
+Most importantly though is up tilt. Up tilt is your lord and your master. This unassuming backwards kick is extremely fast, deals a ton of damage, and combos into itself the majority of the
