@@ -1,3 +1,11 @@
+# Monster Hunter Freedom Unite (PlayStation Portable)
+
+* gameid: 3732
+* achid: 171324 171335
+* Tip by: BahamutVoid
+
+It can be very frustrating not knowing if you have met the requirements for the Guild Card Awards or not. However, you might not know that you unlock Titles for doing minor tasks in the game, and some of these are parts of larger Awards. So if you're trying to unlock the 'Hunter's Miracle' Award you should check to see how many titles you have for beating the Old maps 20 times, if the only one you're missing is Old Swamp then that's where you need to go! This works for others like the 'Wyverian Artisan's Hammer' Award for knowing which weapon titles you're still missing; I personally was still missing 'Light Bowgun' because the game didn't consider some of mine rare enough to count, so I ended up making 4 more than I apparently needed. I hope this alleviates some frustration from not knowing!
+
 # Homebrew Cave Story MD (Mega Drive)
 
 * gameid: 13943
