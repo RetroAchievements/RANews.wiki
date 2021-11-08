@@ -49,4 +49,6 @@ Remix's 1P modes can be pretty brutal on Very Hard. Clearing them with a charact
 
 Generally, you'll want to use his forward smash (Good range, moves Kirby forward which confuses the AI), neutral/back air (Also good range & knockback), and down air (Hitting the AI offstage with this confuses them, often causing them to drop to their death). His up air can be used to instantly delete foes in multi-man battles, but be warned that you WILL get hit out of it. Also don't forget that Polygon fighters have additional color options in this hack, so make sure to pick a cool one.
 
-Most importantly though is up tilt. Up tilt is your lord and your master. This unassuming backwards kick is extremely fast, deals a ton of damage, and combos into itself the majority of the
+Most importantly though is up tilt. Up tilt is your lord and your master. This unassuming backwards kick is extremely fast, deals a ton of damage, and combos into itself the majority of the time (Important for 1P remix, where opponents are very heavy). It's great for catching the AI when they're rollspamming, and if they try to block it you can get a near-guaranteed shield break. If you're not getting the Cheap Moves "bonus" on every stage, you're just making things harder for yourself.
+
+It's also worth noting that 1P Remix for Polygon Fighter has no stock limit, so feel free to grab a couple extra lives.
