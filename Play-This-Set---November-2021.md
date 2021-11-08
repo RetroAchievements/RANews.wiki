@@ -69,3 +69,12 @@ But with all of that said, I would recommend this set for those who want an expe
 Come on a great adventure with the best ninja through many different places like a volcano and an ice cave, all conveniently situated in the same island, defeat many powered up enemies just like a random episode of some colorful clothed heroes, all while pursuing the main villain in his multipurpose vehycle like some overweight mad scientist that keeps escaping you even though you're clearly faster, blast through the stages getting a new power with every boss defeated as if you where... i guess you get my point by now.
 
 This game was a really pleasant surprise to me, never played it before the cheevos and it was very fun and had some good challenges even though you can easily finish it under an hour with some practice. So if you like your platformers but feels like old platformers are too hard, then search no more for you have found the right game for you. From the casual player to the hardcore no damage player i'm sure all can enjoy this game.
+
+## Uninvited (NES)
+* gameid: 2056
+* set by: DrackosFlare
+* writeup by: adamjohnny5
+
+Even though by now Halloween season is over, I can’t help to recommend a spooky set that I feel gets all-to-often forgot about. Uninvited is a point-and-click horror game from the 80s ported to the NES as the last in line of 3 games of its kind (the other two being Déjà Vu and Shadowgate). However, I can honestly say its probably the most fun out of the three.
+
+By today’s standards it’s story may seem cliché, as you must go through a haunted mansion to save your sister. However, it is just so much fun to do. From its clever ways to die, to the various rooms and buildings you traverse, to the way it all wraps up, it is a spooky, often hilarious romp down memory lane than I feel anyone can have a good time playing. Also, it’s not particularly long, and the set is fairly easy. A player can expect to master the set in a few hours. If you find yourself with some time to kill, or just want to take is easy with something fun and not very complicated, give Uninvited a try. Just take my advice, beware the skeleton.
