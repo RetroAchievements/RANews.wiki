@@ -37,7 +37,9 @@ Touch-screen-based gameplay can be a challenge with emulation, and Trauma Center
 
 ## 3. Lux-Pain (Nintendo DS)
 
-NO RA PAGE YET - NOTE TO SELF TO EDIT THIS LATER
+| Game                                                                                                                                                                                                                                      | Console        | Genre                      |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------- | -------------------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/18214" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/000001.png" alt="Lux-Pain"> <span>Lux-Pain</span></a> | Nintendo DS | Visual Novel |
 
 <figure style="text-align:center;float:right;width:50%;height:50%">
 <img src="https://u.cubeupload.com/Bendyhuman/LuxPain.png">
