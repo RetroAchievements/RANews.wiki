@@ -8,3 +8,14 @@
 * [Play This Set](Play-This-Set-October-2021)
 * [RAdvantage](Quick-Tips-October-2021)
 * [RAnniversary](RAnniversary-October-2021)
+
+## November 2021
+* [Play This Set](Play-This-Set-November-2021)
+* [RAdvantage](Quick-Tips-November-2021)
+* [RAnniversary](RAnniversary-November-2021)
+
+## December 2021
+* [Editorial](Editorial-December-2021)
+* [Play This Set](Play-This-Set-December-2021)
+* [RAdvantage](RAdvantage-December-2021)
+* [Wish This Set](Wish-this-Set-TheRecognitionScene-December-2021)
