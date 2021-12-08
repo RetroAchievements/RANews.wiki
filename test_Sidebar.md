@@ -18,4 +18,4 @@
 * [Editorial](Editorial-December-2021)
 * [Play This Set](Play-This-Set-December-2021)
 * [RAdvantage](RAdvantage-December-2021)
-* [Wish This Set](Wish-this-Set-TheRecognitionScene-December-2021)
+* [Wish This Set](Wish-this-Set-TheRecognitionScene---December-2021)
