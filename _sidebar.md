@@ -1,5 +1,7 @@
 # [Home](Home)
 
+## January 2022
+
 ## December 2021
 * [Editorial](Editorial-December-2021)
 * [Play This Set](Play-This-Set-December-2021)
