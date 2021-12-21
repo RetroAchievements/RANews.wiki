@@ -1,6 +1,11 @@
 # [Home](Home)
 
 ## January 2022
+* [Editorial](Editorial-January-2022)
+* [Play This Set](Play-This-Set-January-2022)
+* [RAdvantage](RAdvantage-January-2022)
+* [RAnniversary](RAnniversary-January-2022)
+* [Wish This Set](Wish-this-Set-January-2022)
 
 ## December 2021
 * [Editorial](Editorial-December-2021)
