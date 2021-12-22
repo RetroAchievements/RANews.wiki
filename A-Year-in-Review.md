@@ -11,11 +11,21 @@ Various data from throughout the year. Some of which will have monthly and/or ye
 * Most awarded mastery badges
 * ...and more
 
-# Sets Released
-May list these out sorted by month, maybe a two column table. Depends on how much space it takes up.
-
-# Revisions Released
-same as Sets Released section.
+# Set Information
+| Month     | Active Developers | New Sets     | Revisions    | Rescores     | New Achievements   | Link      |
+| :-------- | :---------------- | :----------- | :----------- | :----------- | :----------------- | :-------- |
+| January   | 45 Developers     | 90 New Sets  | 9 Revisions  | 21 Rescores  | 3,496 Achievements | Link here |
+| February  | 52 Developers     | 67 New Sets  | 13 Revisions | 55 Rescores  | 3,454 Achievements | Link here |
+| March     | 57 Developers     | 69 New Sets  | 12 Revisions | 175 Rescores | 4,244 Achievements | Link here |
+| April     | 51 Developers     | 105 New Sets | 20 Revisions | 17 Rescores  | 3,691 Achievements | Link here |
+| May       | 63 Developers     | 124 New Sets | 24 Revisions | 5 Rescores   | 4,881 Achievements | Link here |
+| June      | 61 Developers     | 108 New Sets | 22 Revisions | 4 Rescores   | 4,181 Achievements | Link here |
+| July      | 63 Developers     | 73 New Sets  | 10 Revisions | 6 Rescores   | 3,368 Achievements | Link here |
+| August    | 58 Developers     | 76 New Sets  | 4 Revisions  | 8 Rescores   | 4,657 Achievements | Link here |
+| September | 60 Developers     | 56 New Sets  | 13 Revisions | 0 Rescores   | 6,807 Achievements | Link here |
+| October   | 71 Developers     | 137 New Sets | 14 Revisions | 2 Rescores   | 5,896 Achievements | Link here |
+| November  | 48 Developers     | 73 New Sets  | 18 Revisions | 2 Rescores   | 4,455 Achievements | Link here |
+| December  | X Developers      | X New Sets   | X Revisions  | X Rescores   | X Achievements     | Link here |
 
 # Art Updates
 May just list sets and link back to that months RANews page if users want to see the before and after images.
