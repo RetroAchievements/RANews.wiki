@@ -31,7 +31,22 @@ Various data from throughout the year. Some of which will have monthly and/or ye
 May just list sets and link back to that months RANews page if users want to see the before and after images.
 
 # Junior Developer Stats
-General stats. Number of new devs. Number of reviews complete. New Core Reviewers.
+| Month     | Jr. Devs Added | Jr. Devs Promoted | Reviews Completed |
+| :-------- | :------------- | :---------------- | :---------------- |
+| January   | 14             | 4                 | 12                |
+| February  | 14             | 2                 | 17                |
+| March     | 14             | 3                 | 21                |
+| April     | 13             | 7                 | 12                |
+| May       | 15             | 2                 | 16                |
+| June      | 19             | 3                 | 14                |
+| July      | 6              | 6                 | 17                |
+| August    | 9              | 1                 | 16                |
+| September | 17             | 4                 | 20                |
+| October   | 20             | 0                 | 25                |
+| November  | 6              | 2                 | 12                |
+| December  | X              | X                 | X                 |
+
+Code Reviewers added: SnowPin, *Infernox, *VoiceOfAutumn, SlashTangent, *Punguupinguu, tralph3,  KingSizzle, Searo, Pebete, blendedsea, *Delmaru, Ryudo
 
 # QA
 Some general info, DevQuest stats, and links to this years weekly wraps.
