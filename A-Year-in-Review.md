@@ -58,25 +58,26 @@ blendedsea, DanialARP, KingS1zzle, MrOwnership, Pebete, pinguupinguu, Ryudo, Sea
 # Dev and User related changes
 Some general info, DevQuest stats, and links to this years weekly wraps.
 
+Should separate rules from general info.
+
 * Sudoku/Picross Scoring Update. "1 point for easy, 2-3 points for medium, 4-5 points for hard" - 2/5
 * User Code of Conduct updated to be more clear and simple. https://docs.retroachievements.org/Users-Code-of-Conduct/
-* Logic backups required by developers when updating achievements.
+* Rule - Logic backups required by developers when updating achievements.
 * Users with less than 500 points will not be ranked in the global leaderboards
-* QA-Team Created
-  * QATeam user created with inbox routed to discord channel
 * Junior Developer site role introduced
-* Set icons should be representative of the game and its common themes, and therefore should be instantly recognizable.
+* Rule - Set icons should be representative of the game and its common themes, and therefore should be instantly recognizable.
 * Efforts made to standardize game genres have begun.
-* `Bonus`, `Multi`, and `Subset` naming conventions updated to `[Bonus]` rather than `~Bonus~`.
+* Rule - `Bonus`, `Multi`, and `Subset` naming conventions updated to `[Bonus]` rather than `~Bonus~`.
 * Cheevo mascot created and discord emojis added for him. https://cdn.discordapp.com/attachments/357633571307126784/883215430708248596/emotegroup.png
 * RA Twitter account gets revived....then blocked :cry:...then unblocked :innocent:.
-* Sets are required to cover the content to at least game completion.
-* Bonus set claims need to be approved prior to claim.
-* QATeam created to increase and maintain general achievement set quality.
-* Policy changes I need to add in here. https://discord.com/channels/310192285306454017/386068797921951755/842243958787670019
+* Rule - Sets are required to cover the content to at least game completion.
+* Rule - Bonus set claims need to be approved prior to claim.
+* QATeam created to increase and maintain set quality.
+* Rule - Policy changes I need to add in here. https://discord.com/channels/310192285306454017/386068797921951755/842243958787670019
 * Devs can now requests completed sets to be held in unofficial until a certain date to be released
-* Changing the description to clarify or correct it to match the logic that is already present does NOT require a revision vote
-* |Altering the achievement's objective in any way DOES require a revision vote as always.
+* Rule - Changing the description to clarify or correct it to match the logic that is already present does NOT require a revision vote
+* Rule - Altering the achievement's objective in any way DOES require a revision vote as always.
+* DuckStation, NEStopia, Sameboy are officially unsupported
 
 
 # Playtesters
@@ -143,6 +144,8 @@ Need to add in a sub-bullet on what each role and channel is for.
 
 # Events
 
+Include some general info about the events.
+
 ## Ongoing Events
 
 * Achievement of the Week
@@ -175,6 +178,7 @@ Need to add in a sub-bullet on what each role and channel is for.
   * Where Is The Dragon Eggs: Snowpin & Draco655 & DanielARP [72]
   * Team Damageless: Spory, Shinx, Daniel, TheRecognitionScene [0]
   * Team Spoon: wilhitewarrior, RyanRJ, Pebete [0]
+* Retro Battle 1-7
 * The Big Achievement 2020
   * Badges created and awarded.
 * The Great Jacko
@@ -183,34 +187,32 @@ Need to add in a sub-bullet on what each role and channel is for.
 # Other Stuff
 
 * RAPodcast episodes 13-24
+* RATalks
 * Rescore Project has been complete. Lasting from June 2019 through April 2021.
 * Awesome video by @iShade on What are Retro Achievements? https://www.youtube.com/watch?v=g0hmYv6czs8
 
-
-# GitHub Updates
-
-## RANews
+# RANews
 * 1 Year Anniversary in August
 
-## RABot
+# RABot
 List major updates this year
 
-## RAGuide
+# RAGuide
 List new guides this year with links to them
 
-## RAIntegration
+# RAIntegration
 * 0.79 - https://github.com/RetroAchievements/RAIntegration/releases/tag/RAIntegration.0.79
 * 0.79.1 - https://github.com/RetroAchievements/RAIntegration/releases/tag/RAIntegration.0.79.1
 * 0.79.2 - https://github.com/RetroAchievements/RAIntegration/releases/tag/RAIntegration.0.79.2
 * 0.79.3 - https://github.com/RetroAchievements/RAIntegration/releases/tag/RAIntegration.0.79.3
 * 0.79.4 - https://github.com/RetroAchievements/RAIntegration/releases/tag/RAIntegration.0.79.4
 
-## RAWeb
+# RAWeb
 List major updates this year
 * Site rank Percentage now has 2 decimal point precision
 * "More Info" section look updated
 
-## RAPatches
+# RAPatches
 New this year. List some general stats like number of patch files, etc.
 
 # New Console/Core Support
@@ -219,7 +221,7 @@ New this year. List some general stats like number of patch files, etc.
 * Watara Supervision support added on 
 * PSP support added on 10/1
 
-## RATools
+# RATools
 * Version 1.8.0 released on 2/27
   * dynamic recompilation (only process the parts of the script affected by changes)
   * several other optimizations around script processing
@@ -256,7 +258,7 @@ New this year. List some general stats like number of patch files, etc.
   * fix underflow adjustment for `prev()` comparisons
   * fix impossible comparison [`byte > 400`] affecting neighboring conditions
 
-# Standalone Emulator Updates
+# Emulator Updates
 
 ## RALibretro
 * Version 1.3.5 released on 4/20
@@ -317,6 +319,5 @@ New this year. List some general stats like number of patch files, etc.
   * Disallow forced PAL in hardcore
   * Support for >2MB RAIntegration.dll
 
-
-# RetroArch Updates Specific to RetroAchievements
+## RetroArch Updates Specific to RetroAchievements
 Supervision supported added in 1.9.2
