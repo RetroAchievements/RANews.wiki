@@ -1,5 +1,5 @@
 # Lots of Data
-Various data from throughout the year. Some of which will have monthly and/or yearly data.
+Various data from throughout the year. Some of which will have monthly and/or yearly numbers.
 * Number of sets release
 * Achievements created
 * Achievements earned
@@ -46,24 +46,152 @@ May just list sets and link back to that months RANews page if users want to see
 | November  | 6              | 2                 | 12                |
 | December  | X              | X                 | X                 |
 
-Code Reviewers added: SnowPin, *Infernox, *VoiceOfAutumn, SlashTangent, *Punguupinguu, tralph3,  KingSizzle, Searo, Pebete, blendedsea, *Delmaru, Ryudo
+Code Reviewers added in 2021: *SnowPin, *Infernox, *voiceofautumn, *SlashTangent, pinguupinguu, tralph3,  KingS1zzle, **Searo, Pebete, blendedsea, *Delmaru, Ryudo
+\* No longer a CR
+\* Returning CR
 
-# QA
+If you are interested in becoming a Code Reviewer please reach out to any of the following users.
+
+blendedsea, DanialARP, KingS1zzle, MrOwnership, Pebete, pinguupinguu, Ryudo, Searo, Shmelyoff, SporyTike, tralph3
+
+
+# Dev and User related changes
 Some general info, DevQuest stats, and links to this years weekly wraps.
 
+* Sudoku/Picross Scoring Update. "1 point for easy, 2-3 points for medium, 4-5 points for hard" - 2/5
+* User Code of Conduct updated to be more clear and simple. https://docs.retroachievements.org/Users-Code-of-Conduct/
+* Logic backups required by developers when updating achievements.
+* Users with less than 500 points will not be ranked in the global leaderboards
+* QA-Team Created
+  * QATeam user created with inbox routed to discord channel
+* Junior Developer site role introduced
+* Set icons should be representative of the game and its common themes, and therefore should be instantly recognizable.
+* Efforts made to standardize game genres have begun.
+* `Bonus`, `Multi`, and `Subset` naming conventions updated to `[Bonus]` rather than `~Bonus~`.
+* Cheevo mascot created and discord emojis added for him. https://cdn.discordapp.com/attachments/357633571307126784/883215430708248596/emotegroup.png
+* RA Twitter account gets revived....then blocked :cry:...then unblocked :innocent:.
+* Sets are required to cover the content to at least game completion.
+* Bonus set claims need to be approved prior to claim.
+* QATeam created to increase and maintain general achievement set quality.
+* Policy changes I need to add in here. https://discord.com/channels/310192285306454017/386068797921951755/842243958787670019
+* Devs can now requests completed sets to be held in unofficial until a certain date to be released
+* Changing the description to clarify or correct it to match the logic that is already present does NOT require a revision vote
+* |Altering the achievement's objective in any way DOES require a revision vote as always.
+
+
 # Playtesters
-Officially introduced this year. Pull stats from the spreadsheets showing number of sets playtested, how many issues found/validated, etc.
+The Playtester program was officially put into motion this year. Along with a slick discord role and icon, users are able to earn a Playtester site badge for playtesting sets, finding issues and validating achievement unlocks before a set goes live.
+
+![Playtester Badge](https://retroachievements.org/Images/044834.png)
+
+Stats go here... X playtester over the past year, X currently active. X sets playtested, X issues found, X achievements validated.
+
+If you are interested in becoming a Playtester please reach out to Haruda.
 
 # Discord Updates
-Roles added, channels added and organized, etc.
+
+## Role additions
+
+| Role                | Purpose |
+| :------------------ | :------ |
+| @Art-Helper         |         |
+| @Artist             |         |
+| @Bomb-Squad         |         |
+| @Claims-Manager     |         |
+| @CleanupTeam        |         |
+| @DC Rollout         |         |
+| @Peaker             |         |
+| @Play-Tester        |         |
+| @QA-Team            |         |
+| @RADocsTeam         |         |
+| @RANews-Contributor |         |
+| @semi-weekly        |         |
+| @TechTeamWeb        |         |
+| @Unwanted           |         |
+| @Writer             |         |
+
+## Channel additions
+
+| Channel                  | Purpose |
+| :----------------------- | :------ |
+| #admin-site-cleanup      |         |
+| #aotw-voting             |         |
+| #art-requests            |         |
+| #bombsquad               |         |
+| #claims                  |         |
+| #daily-distractions      |         |
+| #devquest                |         |
+| #github-discussions      |         |
+| #netplay                 |         |
+| #play-testers            |         |
+| #qa-inbox                |         |
+| #qa-log                  |         |
+| #qa-team                 |         |
+| #radocs                  |         |
+| #ranews-cover-voting     |         |
+| #ranews-inbox            |         |
+| #ranews-team             |         |
+| #rapatches               |         |
+| #rollout                 |         |
+| #site-cleanup            |         |
+| #site-cleanup-discussion |         |
+| #twitter-team            |         |
+| #writing                 |         |
+| #writing-requests        |         |
+
+Need to add in a sub-bullet on what each role and channel is for.
 
 # Events
-Ongoing events, new events, results of limited time events, etc.
 
-# Rule Changes
-List any developer and User Code of Conduct rule changes.
+## Ongoing Events
+
+* Achievement of the Week
+* Challenge League
+  * Challenge #1 - Leapforg added 1/31
+  * Challenge #2 - Unwanted
+  * Challenge #3 - Peakstreak added 3/29
+  * Challenge #4 - BINGO!
+  * Challenge #5 - CL3 x VGM added 7/4
+  * Challenge #6 - Ticket to Ride
+  * Challenge #7 - Devember
+* Communiplay
+* Daily DistRActions
+* DevQuest
+* Leaderboard of the Month
+* Master of the Month
+* Peak Streak
+* Simple Monthly Master
+* The Unwanted
+
+## Completed Events
+* 2021 Retro Olympics - Spring Edition
+* Devember 2.0 - See other section of RANews
+* RA Family Feud
+  * Team I Hate SM64: Pampa, Blotch, VenHur, Tayadaoc [419] 
+  * Team Wahoo: Haruda & Pampa50 & Adamjohnny5 [350]
+  * Killer Yoshis That Love: Bendyhuman, Draco655 [348]
+  * Midcore Team: tinycyan, Venhur [318]
+  * America's Favorite Cat: adamjohnny5, Terrorvan [197]
+  * Where Is The Dragon Eggs: Snowpin & Draco655 & DanielARP [72]
+  * Team Damageless: Spory, Shinx, Daniel, TheRecognitionScene [0]
+  * Team Spoon: wilhitewarrior, RyanRJ, Pebete [0]
+* The Big Achievement 2020
+  * Badges created and awarded.
+* The Great Jacko
+* VGM 8
+
+# Other Stuff
+
+* RAPodcast episodes 13-24
+* Rescore Project has been complete. Lasting from June 2019 through April 2021.
+* Awesome video by @iShade on What are Retro Achievements? https://www.youtube.com/watch?v=g0hmYv6czs8
+
 
 # GitHub Updates
+
+## RANews
+* 1 Year Anniversary in August
+
 ## RABot
 List major updates this year
 
@@ -71,19 +199,124 @@ List major updates this year
 List new guides this year with links to them
 
 ## RAIntegration
-List major updates this year
+* 0.79 - https://github.com/RetroAchievements/RAIntegration/releases/tag/RAIntegration.0.79
+* 0.79.1 - https://github.com/RetroAchievements/RAIntegration/releases/tag/RAIntegration.0.79.1
+* 0.79.2 - https://github.com/RetroAchievements/RAIntegration/releases/tag/RAIntegration.0.79.2
+* 0.79.3 - https://github.com/RetroAchievements/RAIntegration/releases/tag/RAIntegration.0.79.3
+* 0.79.4 - https://github.com/RetroAchievements/RAIntegration/releases/tag/RAIntegration.0.79.4
 
 ## RAWeb
 List major updates this year
+* Site rank Percentage now has 2 decimal point precision
+* "More Info" section look updated
 
 ## RAPatches
 New this year. List some general stats like number of patch files, etc.
 
-# New console Support
-List new console support and some general info about it. 
+# New Console/Core Support
+* Achievement support added to the Yabause Sega Saturn Core. 4/11
+* Intellivision support added on 1/18
+* Watara Supervision support added on 
+* PSP support added on 10/1
+
+## RATools
+* Version 1.8.0 released on 2/27
+  * dynamic recompilation (only process the parts of the script affected by changes)
+  * several other optimizations around script processing
+  * several minor improvements to better report the actual cause of an error
+  * update analysis queries for website changes (NOTE: ticket list now requires setting a `Cookie` value in the ini file)
+  * fix multiplication not being distributed over complex term
+  * fix wrong condition being removed when two never() conditions overlap
+  * fix PauseIf being removed from alt if it also exists in core
+* Version 1.8.1 released on 5/9
+  * add `trigger_when()` function
+  * add `deduct()` helper for `tally()` function
+  * support scaling for modifier conditions (`AddSource`, `SubSource`, `AddAddress`)
+  * support for hex constants (`hXX`) when deconstructing rich presence and leaderboards from server data
+  * add copy to clipboard links for leaderboard title/description
+  * fix `bitcount()` not being allowed in `prev()` and `prior()` functions
+  * fix syntax highlighting in dictionary when not ordered by key
+  * fix stack overflow evaluating very long chain of ANDed conditions
+  * fix issue simplifying comparison with multiple constants
+* Version 1.8.2 released on 8/22
+  * add `disable_when()` function
+  * add `any_of()`, `all_of()`, `none_of()`, and `sum_of()` functions
+  * allow functions to have default parameters
+  * allow functions to be assigned to variables
+  * support for anonymous functions
+  * support for collapsing duplicated rich presence strings into keyed ranges
+  * improved badge handling for non-local achievements
+  * modify underflow adjustment logic to generate statements that don't require underflow adjustment
+  * for example [`a - b > n`] => [`b + n < a`] instead of [`a - b - n + max(b) > max(b)`]
+  * add links to view user achievement history from game stats dialog
+  * fix error indicator not updating when lines added/removed earlier in the script
+  * fix goto source not going to the correct line when lines added/removed earlier in the script
+  * fix scaled modifiers not supported in leaderboard values
+  * fix indirect addresses not supported in `bit()` function
+  * fix underflow adjustment for `prev()` comparisons
+  * fix impossible comparison [`byte > 400`] affecting neighboring conditions
 
 # Standalone Emulator Updates
-List any standalone emulator updates.
+
+## RALibretro
+* Version 1.3.5 released on 4/20
+  * support for new RetroArch save state container format
+  * add yabause as a supported core (Sega Saturn)
+  * add freeintv as a supported core (Intellivision)
+  * add potator as a supported core (Watara Supervision)
+  * add quicknes as a supported core (Nintendo Entertainment System)
+  * add swanstation as a supported core (Playstation)
+  * make video settings global
+  * block additional core settings in hardcore
+  * ignore header (if present) for Atari 7800 games
+  * fix integer scaling when window menu wraps
+  * fix log file not being written to correct directory when launched with full path
+  * fix 100% CPU usage while paused
+* Version 1.3.6 released on 5/15
+  * add settings for fast forward speed and allow sound while fast forwarding
+  * remove Gearsystem as supported core for Genesis
+  * add PicoDrive as a supported core for Sega CD
+  * add m3u to file filter for loading Sega CD games in Genesis Plus GX
+  * fix memory map for FreeIntv core when using 0.79 dll
+  * fix rendering issue in VecX hardware mode
+  * fix crash when using FBNeo core after selecting a custom controller for a previous game
+  * fix disc handling when m3u contains filenames longer than 128 characters
+* Version 1.3.7 - 7/23
+  * allow SRAM size mismatch (prevents loss of save data for Sonic Delta 40MB)
+  * generate z64 hash for n64 and v64 files
+  * fix wrong color for cores using XRGB8888 when loading save state while paused
+* Version 1.3.8
+  * Support for PlayStation Portable via the PPSSPP core
+  * Support for core option categories
+  * Support for core using preloaded ROM without duplicating it
+  * Allow non-game CDs to be loaded without unloading game
+  * Renamed SwanStation back to DuckStation
+  * Timestamps added to log.txt
+  * Fix throttling for cores with threaded audio
+  * Fix issue where save state extension would be lost if path contained a period
+
+## RANes
+* Version 1.0 Released on 2/6
+  * Upgrade to official 2.3.0 release of FCEUX (15 Dec 2020)
+  * x64 support
+  * Fix leaderboard/achievement not resetting with emulator reset
+  * Fix hashing of unif formatted ROMs
+* Version 1.1 released on 11/7
+  * Upgrade to official 2.5.0 release of FCEUX (21 Oct 2021)
+  * Support for toolkit DLL larger than 2MB
+
+## RAMeka
+* Version 1.0 released on 7/27
+  * Includes several compatibility improvements from upstream. Otherwise, as far as I can tell, there was one bugfix around custom skins, and one feature around stereo support for game gear audio.
+  * Memory map has been updated for SG-1000 expanders (Dahjee at $2000, Othello/Castle at $4000). This makes Dahjee games work the same between RAMeka and Genesis Plus GX. Knightmare has been updated to use the new mapping, and Rally-X already supported both via alts. Genesis Plus GX does not map Othello/Castle correctly, and the other cores that support SG-1000 don't map either Dahjee or Othello/Castle at all.
+  * RetroAchievements menu has been moved to the main window
+
+## RASnes9x
+* Version 1.1 released on 12/5
+  * Upgrade to current (2021 Dec 4) master of Snes9x
+  * Disallow forced PAL in hardcore
+  * Support for >2MB RAIntegration.dll
+
 
 # RetroArch Updates Specific to RetroAchievements
-...
+Supervision supported added in 1.9.2
