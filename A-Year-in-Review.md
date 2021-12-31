@@ -78,7 +78,8 @@ Should separate rules from general info.
 * Rule - Changing the description to clarify or correct it to match the logic that is already present does NOT require a revision vote
 * Rule - Altering the achievement's objective in any way DOES require a revision vote as always.
 * DuckStation, NEStopia, Sameboy are officially unsupported
-
+* Credit for set, badges, icons, etc. has started being put into the first post of a sets forum topic.
+* Sole/Majority devs can now request forum topic transfers so they are now the author of the first post and can edit it freely.
 
 # Playtesters
 The Playtester program was officially put into motion this year. Along with a slick discord role and icon, users are able to earn a Playtester site badge for playtesting sets, finding issues and validating achievement unlocks before a set goes live.
@@ -93,96 +94,154 @@ If you are interested in becoming a Playtester please reach out to Haruda.
 
 ## Role additions
 
-| Role                | Purpose |
-| :------------------ | :------ |
-| @Art-Helper         |         |
-| @Artist             |         |
-| @Bomb-Squad         |         |
-| @Claims-Manager     |         |
-| @CleanupTeam        |         |
-| @DC Rollout         |         |
-| @Peaker             |         |
-| @Play-Tester        |         |
-| @QA-Team            |         |
-| @RADocsTeam         |         |
-| @RANews-Contributor |         |
-| @semi-weekly        |         |
-| @TechTeamWeb        |         |
-| @Unwanted           |         |
-| @Writer             |         |
+In an effort to improve and organize the overall discord experience we have created several new roles and channels for the users. Here are the roles and channels that were added in the past year, as well a general purpose for them.
+
+| Role                | Purpose                                                                                     |
+| :------------------ | :------------------------------------------------------------------------------------------ |
+| @Art-Helper         | Users interested in helping complete art requests                                           |
+| @Art-Visitor        | Users given temp access to the art-discussion channel to discuss their art request results. |
+| @Bomb-Squad         | User assisting mods in preventing drama and maintaining discord peace.                      |
+| @Claims-Manager     | CobaltZeroni, tracking developer set claims.                                                |
+| @CleanupTeam        | Users helping out with site cleanup actions.                                                |
+| @DC Rollout         | Developers who are working on Dreamcast sets for the release of console support.            |
+| @Peaker             | Top 3 users or the Peaker event.                                                            |
+| @Play-Tester        | Users interested in playtesting developer sets before they release.                         |
+| @QA-Team            | Users monitoring achievement set quality and adherence to the developers Code of Conduct.   |
+| @RADocsTeam         | Users helping with revamping RADocs.                                                        |
+| @RANews-Contributor | Users who have contributed to RANews.                                                       |
+| @semi-weekly        | Users interested in semi weekly discussions.                                                |
+| @TechTeamWeb        | Users helping with RAWeb updates and maintenance.                                           |
+| @Unwanted           | Users who qualify for any tier of the current month of the Unwanted event.                  |
+| @Writer             | Users helping out with writing requests.                                                    |
 
 ## Channel additions
 
-| Channel                  | Purpose |
-| :----------------------- | :------ |
-| #admin-site-cleanup      |         |
-| #aotw-voting             |         |
-| #art-requests            |         |
-| #bombsquad               |         |
-| #claims                  |         |
-| #daily-distractions      |         |
-| #devquest                |         |
-| #github-discussions      |         |
-| #netplay                 |         |
-| #play-testers            |         |
-| #qa-inbox                |         |
-| #qa-log                  |         |
-| #qa-team                 |         |
-| #radocs                  |         |
-| #ranews-cover-voting     |         |
-| #ranews-inbox            |         |
-| #ranews-team             |         |
-| #rapatches               |         |
-| #rollout                 |         |
-| #site-cleanup            |         |
-| #site-cleanup-discussion |         |
-| #twitter-team            |         |
-| #writing                 |         |
-| #writing-requests        |         |
-
-Need to add in a sub-bullet on what each role and channel is for.
+| Channel                  | Purpose                                                                                                                  |
+| :----------------------- | :----------------------------------------------------------------------------------------------------------------------- |
+| #admin-site-cleanup      | Request site cleanup actions that require admin action. Such as post edits, user verification, and forum topic transfer. |
+| #aotw-voting             | Voting channel for current weeks Achievement of the Week winners                                                         |
+| #art-requests            | Post requests for achievement icons and badges.                                                                          |
+| #bombsquad               | Bombsquad user discussion.                                                                                               |
+| #claims                  | Developer related claim discussion.                                                                                      |
+| #daily-distractions      | Daily DistRActions event discussion.                                                                                     |
+| #devquest                | DevQuest discussion.                                                                                                     |
+| #github-discussions      | Webhook channel for GitHub discussions.                                                                                  |
+| #netplay                 | A place to coordinate netplay sessions with friends.                                                                     |
+| #play-testers            | Playtester discussion.                                                                                                   |
+| #qa-inbox                | Messages to QATeam user get forwarded here.                                                                              |
+| #qa-log                  | Log channel for notable QATeam events.                                                                                   |
+| #qa-team                 | QATeam discussion.                                                                                                       |
+| #radocs                  | RADocs revamp discussion.                                                                                                |
+| #ranews-cover-voting     | RANews cover voting for contributors.                                                                                    |
+| #ranews-inbox            | Messages to RANews user get forwarded here.                                                                              |
+| #ranews-team             | RANews discussion.                                                                                                       |
+| #rapatches               | RAPatches discussion and workplace.                                                                                      |
+| #rollout                 | Sega Dreamcast discussion and rollout.                                                                                   |
+| #site-cleanup            | Request site cleanup actions for developers to perform. Such as linking games to hubs.                                   |
+| #site-cleanup-discussion | Site Cleanup discussion.                                                                                                 |
+| #twitter-team            | RA twitter discussion.                                                                                                   |
+| #writing                 | Handling spelling/grammatical errors in achievement titles/descriptions and other related tasks.                         |
+| #writing-requests        | Writing requests to be handled by the Writing team.                                                                      |
 
 # Events
-
-Include some general info about the events.
 
 ## Ongoing Events
 
 * Achievement of the Week
+  * Hosted by: ikki5 & Flara
 * Challenge League
-  * Challenge #1 - Leapforg added 1/31
-  * Challenge #2 - Unwanted
-  * Challenge #3 - Peakstreak added 3/29
-  * Challenge #4 - BINGO!
-  * Challenge #5 - CL3 x VGM added 7/4
-  * Challenge #6 - Ticket to Ride
-  * Challenge #7 - Devember
+  * Hosted by: SnowPin
+  * Current challenges:
+    * #1 - Leapforg added 1/31
+    * #2 - Unwanted
+    * #3 - Peakstreak added 3/29
+    * #4 - BINGO!
+    * #5 - CL3 x VGM added 7/4
+    * #6 - Ticket to Ride
+    * #7 - Devember
 * Communiplay
+  * Hosted by: SporyTike & StingX2
 * Daily DistRActions
+  * Hosted by: Bendyhuman
 * DevQuest
+  * Hosted by: QATeam
+  * Current Quests:
+    * #001: Ticket Massacre
+    * #002: Summer Set Repair
+    * #003: One Single Condition
+    * #004: Veteran Developer
+    * #005: Trigger Happy
+    * #006: The Unwanted
+    * #007: Most Wanted
+    * #008: World Traveler
+    * #009: Launch Party!
+    * #010: It Takes Two
+    * #011: Happy Birthday RA!
 * Leaderboard of the Month
+  * Hosted by: Searo
 * Master of the Month
+  * Hosted by: Jam
 * Peak Streak
+  * Hosted by: Bendyhuman
 * Simple Monthly Master
+  * Hosted by: Hotscrock
 * The Unwanted
+  * Hosted by: SlashTangent & televandalist
 
 ## Completed Events
 * 2021 Retro Olympics - Spring Edition
+  * Hosted by: voiceofautumn & Searo
+  * Results: 
+    * Gold: Gamechamp
+    * Silver: TheoVellum
+    * Bronze: Bendyhuman
 * Devember 2.0 - See other section of RANews
+  * Hosted by: SlashTangent & wilhitewarrior
+  * Results:
+    * 824 tickets closed/resolved.
+    * 63 Inactive Developers Freed of Tickets
+    * 41 developers qualify for event badge
+    * More information here. <-- Link to more results here
 * RA Family Feud
-  * Team I Hate SM64: Pampa, Blotch, VenHur, Tayadaoc [419] 
-  * Team Wahoo: Haruda & Pampa50 & Adamjohnny5 [350]
-  * Killer Yoshis That Love: Bendyhuman, Draco655 [348]
-  * Midcore Team: tinycyan, Venhur [318]
-  * America's Favorite Cat: adamjohnny5, Terrorvan [197]
-  * Where Is The Dragon Eggs: Snowpin & Draco655 & DanielARP [72]
-  * Team Damageless: Spory, Shinx, Daniel, TheRecognitionScene [0]
-  * Team Spoon: wilhitewarrior, RyanRJ, Pebete [0]
-* Retro Battle 1-7
+  * Hosted by: StingX2
+  * Results:
+    * Team I Hate SM64: Pampa, Blotch, VenHur, Tayadaoc [419] 
+    * Team Wahoo: Haruda & Pampa50 & Adamjohnny5 [350]
+    * Killer Yoshis That Love: Bendyhuman, Draco655 [348]
+    * Midcore Team: tinycyan, Venhur [318]
+    * America's Favorite Cat: adamjohnny5, Terrorvan [197]
+    * Where Is The Dragon Eggs: Snowpin & Draco655 & DanielARP [72]
+    * Team Damageless: Spory, Shinx, Daniel, TheRecognitionScene [0]
+    * Team Spoon: wilhitewarrior, RyanRJ, Pebete [0]
+* Retro Battle
+  * Hosted by: Thoreau
+  * Results:
+    * RB1 winner:  HolyShinx
+    * RB2 winner:  Bendyhuman
+    * RB3 winner:  TheoVellum
+    * RB4 winner:  MatheusBrazuca85
+    * RB5 winner:  Draco655
+    * RB6 winner:  HolyShinx
+    * RB7 winner:  betinho006
 * The Big Achievement 2020
+  * Hosted by: televandalist
   * Badges created and awarded.
+  * Results:
+    * 3 Platinum winners.
+    * 1 Gold winner.
+    * 3 Silver winners.
+    * 9 Bronze winners.
 * The Great Jacko
+  * Hosted by: StingX2 & DanielARP
+  * Results:
+    * 8 developers qualify for event badge.
+    * 31 set revisions completed
 * VGM 8
+  * Hosted by: WateredWillow
+  * Results:
+    * 1st: Salsa
+    * 2nd: Pelouch
+    * 3rd: JAM
 
 # Other Stuff
 
