@@ -12,20 +12,22 @@ Various data from throughout the year. Some of which will have monthly and/or ye
 * ...and more
 
 # Set Information
-| Month     | Active Developers | New Sets | Revisions | Rescores | New Achievements | Link      |
-| :-------- | :---------------- | :------- | :-------- | :------- | :--------------- | :-------- |
-| January   | 45                | 90       | 9         | 21       | 3,496            | Link here |
-| February  | 52                | 67       | 13        | 55       | 3,454            | Link here |
-| March     | 57                | 69       | 12        | 175      | 4,244            | Link here |
-| April     | 51                | 105      | 20        | 17       | 3,691            | Link here |
-| May       | 63                | 124      | 24        | 5        | 4,881            | Link here |
-| June      | 61                | 108      | 22        | 4        | 4,181            | Link here |
-| July      | 63                | 73       | 10        | 6        | 3,368            | Link here |
-| August    | 58                | 76       | 4         | 8        | 4,657            | Link here |
-| September | 60                | 56       | 13        | 0        | 6,807            | Link here |
-| October   | 71                | 137      | 14        | 2        | 5,896            | Link here |
-| November  | 48                | 73       | 18        | 2        | 4,455            | Link here |
-| December  | X                 | X        | X         | X        | 4,335            | Link here |
+| Month     | Active Developers* | New Sets | Revisions | Rescores | New Achievements | Link      |
+| :-------- | :----------------- | :------- | :-------- | :------- | :--------------- | :-------- |
+| January   | 45                 | 90       | 9         | 21       | 3,496            | Link here |
+| February  | 52                 | 67       | 13        | 55       | 3,454            | Link here |
+| March     | 57                 | 69       | 12        | 175      | 4,244            | Link here |
+| April     | 51                 | 105      | 20        | 17       | 3,691            | Link here |
+| May       | 63                 | 124      | 24        | 5        | 4,881            | Link here |
+| June      | 61                 | 108      | 22        | 4        | 4,181            | Link here |
+| July      | 63                 | 73       | 10        | 6        | 3,368            | Link here |
+| August    | 58                 | 76       | 4         | 8        | 4,657            | Link here |
+| September | 60                 | 56       | 13        | 0        | 6,807            | Link here |
+| October   | 71                 | 137      | 14        | 2        | 5,896            | Link here |
+| November  | 48                 | 73       | 18        | 2        | 4,455            | Link here |
+| December  | X                  | X        | X         | X        | 4,335            | Link here |
+
+\* Number of developers who released a set or revision during the specific month.
 
 # Art Updates
 May just list sets and link back to that months RANews page if users want to see the before and after images.
@@ -77,22 +79,22 @@ Should separate rules from general info.
 * Devs can now requests completed sets to be held in unofficial until a certain date to be released
 * Rule - Changing the description to clarify or correct it to match the logic that is already present does NOT require a revision vote
 * Rule - Altering the achievement's objective in any way DOES require a revision vote as always.
-* DuckStation, NEStopia, Sameboy are officially unsupported
 * Credit for set, badges, icons, etc. has started being put into the first post of a sets forum topic.
 * Sole/Majority devs can now request forum topic transfers so they are now the author of the first post and can edit it freely.
 
 
-# New Console/Core Support
+# Console/Core Support
 * add yabause as a supported core (Sega Saturn)
 * add freeintv as a supported core (Intellivision)
 * add potator as a supported core (Watara Supervision)
 * add quicknes as a supported core (Nintendo Entertainment System)
 * add swanstation as a supported core (Playstation)
-* remove Gearsystem as supported core for Genesis
 * add PicoDrive as a supported core for Sega CD
-* Intellivision support added on 1/18
-* Watara Supervision support added on 
-* PSP support added on 10/1
+* remove Gearsystem as supported core for Genesis
+* DuckStation, NEStopia, Sameboy are officially unsupported
+* Intellivision support
+* Watara Supervision support
+* PSP support
 
 # Playtesters
 ![Playtester Badge](https://retroachievements.org/Images/044834.png) [Playtester Badge (Events)](https://retroachievements.org/game/15950)
