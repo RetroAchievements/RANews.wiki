@@ -286,6 +286,32 @@ List major updates this year
 # RAPatches
 New this year. List some general stats like number of patch files, etc.
 
+| System               | # of Patches | # of Entries |
+| :------------------- | :----------- | :----------- |
+| 32X                  | 1            | 1            |
+| Atari 2600           | 5            | 5            |
+| Game Boy             | 69           | 50           |
+| Game Boy Advance     | 227          | 158          |
+| Game Boy Color       | 43           | 33           |
+| Game Gear            | 19           | 18           |
+| Mega Drive/Genesis   | 275          | 213          |
+| MSX                  | 1            | 1            |
+| Nintendo 64          | 339          | 115          |
+| Nintendo DS          | 27           | 22           |
+| NES                  | 392          | 234          |
+| Neo Geo Pocket Color | 2            | 2            |
+| PC-8801              | 2            | 2            |
+| PC Engine            | 9            | 6            |
+| Pokemon Mini         | 5            | 5            |
+| PlayStation          | 21           | 10           |
+| PlayStation Portable | 4            | 3            |
+| Sega Master System   | 25           | 16           |
+| SNES                 | 919          | 531          |
+| Virtual Boy          | 3            | 3            |
+| WonderSwan           | 6            | 5            |
+| Watara Supervision   | 4            | 4            |
+| **Total**            | **2,398**    | **1,437**    |
+
 # Development Tool Updates
 ## RAIntegration
 * [Version 0.79](https://github.com/RetroAchievements/RAIntegration/releases/tag/RAIntegration.0.79) - Released on 5/22/2021
