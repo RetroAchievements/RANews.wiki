@@ -35,3 +35,17 @@ Pacifist: in A New Day before the slam-off at Molco there will be an NPC you can
 Cannibalism Denied: On Phase 1 you wont have many problems, just keep hitting the normal Noise and let the Taboo Noise alive. On Phase 2, wait for Tigris to attack and use pins like Frozen/Blizzard cool and Pyrokinesis pins to stagger Tigris and keep her vulnerability going. On Phase 3, ignore Neku and keep dashing, on Beat's side keep attacking only one side. If you follow Tigris Cantus the number of clones will pile up on both sides and you wont be able to attack her, on Phase 4 you can hit Tigris Cantus right at the start of the phase by constantly clicking the middle left side of the screen where she spawns. If she doesn't die there, then follow the sparkle yellow ball and hit there after a second or two. Welp, that was a long explanation.
 
 The Heart of the Pins: 500 Yen pins are GREAT for tin pin slammer, just keep using stinger (the spike ball) when something get's near you and send them off the table. Another great pin to use is Frozen/izzard cool, one of these is enough for most battles.
+
+# Yoshi's Island (Nintendo DS)
+
+* gameid: 14786
+* achid: Multiple
+* Tip by: AzuchiAkeshi
+
+From half of world 4 onwards, including the 5 extra stages and the 5 secret stages, the game becomes much more difficult for Kaizo level in terms of reaching 100 points on each individual level.
+
+Whenever you can, clean the scene by defeating or turning enemies into eggs, stocking the limit of 6 units with you, parts of the stage where there is a flat ceiling or platform without deformations, using Baby Mario, throw your eggs against the surface, alike turning them yellow and red after the ricochet, always using Yoshi's tongue attack, to return to your stock the new eggs, they reward you with 2 stars each after colliding with enemies or clouds of items.
+
+While advancing to each stage, always ignore the arrows first, both on boards, in the scenery and on pipes, they always point to the path that leads to the partial and final completion of the stage, the correct path we can say is often a one-way street, first of all scour all the places so that nothing is lost and left behind, final stages tend to take about 10 minutes or more and no one would want to have to repeat such a long stage because of a miserable lost item.
+
+There are stages in which enemies do not stop spawning, even defeating or turning into eggs several times, to avoid touching any of them and ending up losing 100 points near the end of the stage, avoid turning Yoshi sharply and running out of any way then wait for the screen to refresh and the enemies to move first.
