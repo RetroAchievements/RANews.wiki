@@ -52,7 +52,7 @@ Code Reviewers added in 2021: *SnowPin, *Infernox, *voiceofautumn, *SlashTangent
 \* No longer a CR
 \* Returning CR
 
-If you are interested in becoming a Code Reviewer please reach out to any of the following users.
+If you are interested in becoming a Code Reviewer please reach out to any of the following users:
 
 blendedsea, DanialARP, KingS1zzle, MrOwnership, Pebete, pinguupinguu, Ryudo, Searo, Shmelyoff, SporyTike, tralph3
 
@@ -117,7 +117,7 @@ In an effort to improve and organize the overall discord experience we have crea
 ## Role Additions
 | Role                | Purpose                                                                                     |
 | :------------------ | :------------------------------------------------------------------------------------------ |
-| @Art-Helper         | Users interested in helping complete art requests                                           |
+| @Art-Helper         | Users interested in helping complete art requests.                                           |
 | @Art-Visitor        | Users given temp access to the art-discussion channel to discuss their art request results. |
 | @Bomb-Squad         | User assisting mods in preventing drama and maintaining discord peace.                      |
 | @Claims-Manager     | CobaltZeroni, tracking developer set claims.                                                |
@@ -137,7 +137,7 @@ In an effort to improve and organize the overall discord experience we have crea
 | Channel                  | Purpose                                                                                                                  |
 | :----------------------- | :----------------------------------------------------------------------------------------------------------------------- |
 | #admin-site-cleanup      | Request site cleanup actions that require admin action. Such as post edits, user verification, and forum topic transfer. |
-| #aotw-voting             | Voting channel for current weeks Achievement of the Week winners                                                         |
+| #aotw-voting             | Voting channel for current weeks Achievement of the Week winners.                                                         |
 | #art-requests            | Post requests for achievement icons and badges.                                                                          |
 | #bombsquad               | Bombsquad user discussion.                                                                                               |
 | #claims                  | Developer related claim discussion.                                                                                      |
@@ -215,8 +215,8 @@ In an effort to improve and organize the overall discord experience we have crea
   * Hosted by: SlashTangent & wilhitewarrior
   * Results:
     * 824 tickets closed/resolved.
-    * 63 Inactive Developers Freed of Tickets
-    * 41 developers qualify for event badge
+    * 63 Inactive Developers freed of tickets.
+    * 41 developers qualified for event badge.
     * More information here. <-- Link to more results here
 * RA Family Feud
   * Hosted by: StingX2
@@ -262,7 +262,7 @@ In an effort to improve and organize the overall discord experience we have crea
 # Other Stuff
 * RAPodcast episodes 13-24
 * RATalks
-* Rescore Project has been complete. Lasting from June 2019 through April 2021.
+* Rescore Project has been completed. The project lasted from June 2019 through April 2021.
 * Awesome video by @iShade on What are Retro Achievements? https://www.youtube.com/watch?v=g0hmYv6czs8
 
 # RANews
@@ -280,8 +280,8 @@ List new guides this year with links to them
 
 # RAWeb
 List major updates this year
-* Site rank Percentage now has 2 decimal point precision
-* "More Info" section look updated
+* Site rank percentage now has 2 decimal point precision.
+* "More Info" section look updated.
 
 # RAPatches
 New this year. List some general stats like number of patch files, etc.
