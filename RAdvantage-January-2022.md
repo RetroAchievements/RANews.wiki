@@ -13,3 +13,11 @@ Make sure to save in the church of Somnia in case you are defeated by Garrett an
 * Tip by: Nezperdian
 
 Playing as a vigilante is harder than the coyotes (bad guys), since in the arcade mode besides destroying all enemies you need to also make sure they don't destroy what you're tasked with protecting. The trick is getting as far away as possible from those places, so that the enemies won't target them. Another thing to notice is that items don't de-spawn, so when there are fewer enemies left, the repair kit you probably need is in that area you were avoiding.
+
+# Castlevania: Portrait of Ruin (Nintendo DS)
+
+* gameid: 9407
+* achid: Multiple - Hard mode Lvl. 1 Cap
+* Tip by: donutweegee
+
+There are a couple of things you can do to make fighting the bosses on Hard Mode Level 1 cap much easier. It may be safe, but equipping an INT boost to do more skill damage is definitely worthwhile. The best skill that can be used against a variety of bosses an enemies also. Finally, for bosses that stay  on the ground, darting works best because you can spam skill + backdash cancel to cause a lot of damage. Just a slight warning that this can be a little risky! If you follow these ideas, you'll be certain to get these achievements.
