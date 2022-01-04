@@ -21,3 +21,17 @@ Make sure to save in the church of Somnia in case you are defeated by Garrett an
 * Tip by: Nezperdian
 
 Playing as a vigilante is harder than the coyotes (bad guys), since in the arcade mode besides destroying all enemies you need to also make sure they don't destroy what you're tasked with protecting. The trick is getting as far away as possible from those places, so that the enemies won't target them. Another thing to notice is that items don't de-spawn, so when there are fewer enemies left, the repair kit you probably need is in that area you were avoiding.
+
+# World Ends with You, The (Nintendo DS)
+
+* gameid: 4887
+* achid: 
+* Tip by: Themooncow
+
+Rejection of Heaven: Forget about Neku, just keep dashing with him so he wont get damaged and focus on attacking with Joshua. When Tigris Cantus goes to the same height as you either press up or down to go to the other height and keep attacking, you can finish this fight without getting hit or using pins if you react fast enough with Joshua and keep moving with Neku.
+
+Pacifist: in A New Day before the slam-off at Molco there will be an NPC you can fight with at 104. The AI on that fight is REALLY bad, so just hide and wait, making this an easy win.
+
+Cannibalism Denied: On Phase 1 you wont have many problems, just keep hitting the normal Noise and let the Taboo Noise alive. On Phase 2, wait for Tigris to attack and use pins like Frozen/Blizzard cool and Pyrokinesis pins to stagger Tigris and keep her vulnerability going. On Phase 3, ignore Neku and keep dashing, on Beat's side keep attacking only one side. If you follow Tigris Cantus the number of clones will pile up on both sides and you wont be able to attack her, on Phase 4 you can hit Tigris Cantus right at the start of the phase by constantly clicking the middle left side of the screen where she spawns. If she doesn't die there, then follow the sparkle yellow ball and hit there after a second or two. Welp, that was a long explanation.
+
+The Heart of the Pins: 500 Yen pins are GREAT for tin pin slammer, just keep using stinger (the spike ball) when something get's near you and send them off the table. Another great pin to use is Frozen/izzard cool, one of these is enough for most battles.
