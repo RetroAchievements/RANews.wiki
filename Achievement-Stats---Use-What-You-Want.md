@@ -2,33 +2,33 @@
 
 | Console | Achievements |
 |---|---|
+| PlayStation | 7023 |
 | PlayStation Portable | 6979 |
-| PlayStation | 6757 |
-| Nintendo DS | 6591 |
-| Game Boy Advance | 4204 |
-| SNES | 3898 |
-| Mega Drive | 2945 |
-| Nintendo 64 | 2774 |
+| Nintendo DS | 6690 |
+| Game Boy Advance | 4264 |
+| SNES | 4038 |
+| Mega Drive | 3299 |
+| Nintendo 64 | 2894 |
 | NES | 2618 |
-| Game Boy | 1831 |
+| Game Boy | 1864 |
 | Game Boy Color | 1575 |
-| Arcade | 1208 |
-| PC Engine | 1105 |
-| Saturn | 822 |
+| Arcade | 1218 |
+| PC Engine | 1163 |
+| Saturn | 874 |
 | Watara Supervision | 756 |
-| Game Gear | 534 |
+| Game Gear | 574 |
 | WonderSwan | 468 |
-| Sega CD | 408 |
-| Atari 2600 | 369 |
+| Sega CD | 410 |
+| Atari 2600 | 377 |
 | MSX | 315 |
 | Neo Geo Pocket | 212 |
 | PC-8000/8800 | 193 |
-| 32X | 140 |
+| 32X | 160 |
 | Master System | 155 |
 | Virtual Boy | 154 |
 | Intellivision | 143 |
 | Apple II | 142 |
-| Pokemon Mini | 133 |
+| Pokemon Mini | 138 |
 | SG-1000 | 133 |
 | 3DO Interactive Multiplayer | 101 |
 | Vectrex | 96 |
@@ -38,3 +38,4 @@
 | Atari Jaguar | 59 |
 | Magnavox Odyssey 2 | 33 |
 | Atari Lynx | 20 |
+| **TOTAL** | 49373 |
