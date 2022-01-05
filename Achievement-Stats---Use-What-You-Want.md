@@ -204,33 +204,42 @@
 | Thunderball! | 13 | televandalist |
 | Killer Bees | 6 | voiceofautumn |
 
-### Hacks, Homebrew, Subsets, etc.
-
-#### 32X
+#### Master System
 | Set | Achievement Count | Developer(s) |
 |---|---|---|
-| Sigil (Doom Hack) | 26 | guindev |
+| California Games | 45 | hardt |
+| 20 em 1 | 20 | BrunoKiko |
+| Bomber Raid | 19 | guindev |
 
-#### Game Boy
+#### Mega Drive
 | Set | Achievement Count | Developer(s) |
 |---|---|---|
-| Pokemon Regulation Blue and Red | 184 | Rubicate |
-| Pocket Monsters Midori (Monotype Subset) | 147 | voiceofautumn |
-| Pokemon Red (Professor Oak Challenge Subset) | 133 | SnowPin |
+| Aero the Acro-Bat | 89 | DarknessZedzi |
+| Pitfall: The Mayan Adventure | 85 | raniejogos |
+| Teenage Mutant Ninja Turtles: Tournament Fighters | 80 | voiceofautumn |
 
-#### Game Boy Advance
+
+#### MSX
 | Set | Achievement Count | Developer(s) |
 |---|---|---|
-| Pokemon Sapphire Version [Subset - Professor Oak Challenge] | 187 | |
-| Pokemon Dreams (Hack) | 104 | SpaceRaton |
-| Castlevania: Revenge of the Findesiecle | 102 | Lewis50248 |
+| SD Snatcher | 95 | guindev |
+| Penguin-kun Wars 2 | 56 | Soulsderfuchs |
+| Treasure of Usas, The | 52 | NgNvNn |
 
-#### Game Boy Color
+#### Neo Geo Pocket (Color)
 | Set | Achievement Count | Developer(s) |
 |---|---|---|
-| Pokemon Silver Version [Subset - Professor Oak Challenge] | 217 | SlashTangent |
-| Pokemon Crystal Version [Subset - Shiny Pokemon] | 213 | SporyTike |
-| Pokemon Crystal Kaizo | 35 | voiceofautumn |
+| Fatal Fury: First Contact | 72 | voiceofautumn |
+| SNK vs. Capcom: The Match of the Millennium | 69 | zxmega |
+| SNK Gals' Fighters | 42 | guindev |
+
+#### NES
+| Set | Achievement Count | Developer(s) |
+|---|---|---|
+| Fire Emblem: Shadow Dragon and the Blade of Light | 107 | Nydaxn |
+| Akumajou Densetsu | 80 | Shmelyoff |
+| Lunar Pool | 73 | g0dm0d3 |
+
 
 ### Most Achievements for Consoles by Developer
 | Console | Achievement Count | Developer(s) |
@@ -250,4 +259,9 @@
 | Game Gear | 119 | Tayadaoc |
 | Intellivision | 29 | Keltron3030 |
 | Magnavox Odyssey 2 | 14 | guindev |
+| Master System | 45 | hardt |
+| Mega Drive | 300 | raniejogos |
+| MSX | 95 | guindev |
+| Neo Geo Pocket Color | 72 | voiceofautumn |
+| NES | 432 | wilhitewarrior |
 
