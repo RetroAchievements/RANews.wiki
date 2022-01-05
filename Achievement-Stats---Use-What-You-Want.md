@@ -102,7 +102,7 @@
 |---|---|---|
 | Doom | 44 | MrRage2021 |
 | Tempo | 36 | Tybis |
-| Sigil (Hack) | 26 | guindev |
+| | | |
 
 #### 3DO Interactive Multiplayer 
 | Set | Achievement Count | Developer(s) |
@@ -148,7 +148,89 @@
 | Ultra Vortek | 18 | guindev |
 | Kasumi Ninja | 14 | voiceofautumn|
 
+#### Atari Lynx
+| Set | Achievement Count | Developer(s) |
+|---|---|---|
+| Kung Food | 11 | guindev |
+| Krazy Ace Miniature Golf | 9 | voiceofautumn |
 
+#### ColecoVision
+| Set | Achievement Count | Developer(s) |
+|---|---|---|
+| Pepper II | 22 | Jamiras |
+| Jumpman Junior | 17 | guindev |
+| Zaxxon | 14 | LogicalFallacy |
+
+#### Game Boy
+| Set | Achievement Count | Developer(s) |
+|---|---|---|
+| Heiankyo Alien | 55 | Etron |
+| A-Mazing Tater | 45 | Mekevin255 |
+| Spud's Adventure | 45 | Mekevin255 |
+| Yu-Gi-Oh! Duel Monsters | 45 | Pebete |
+
+#### Game Boy Advance
+| Set | Achievement Count | Developer(s) |
+|---|---|---|
+| Harvest Moon: Friends of Mineral Town | 151 | lordpsycho |
+| Final Fantasy Tactics Advance | 138 | SnowPin |
+| Dual Blades | 117 | voiceofautumn |
+
+#### Game Boy Color
+| Set | Achievement Count | Developer(s) |
+|---|---|---|
+| Mobile Golf | 80 | voiceofautumn |
+| Yu-Gi-Oh! Duel Monsters II: Dark Duel Stories | 68 | Pebete |
+| Lufia: The Legend Returns | 59 | SnowPin |
+
+#### Game Gear
+| Set | Achievement Count | Developer(s) |
+|---|---|---|
+| Ristar | 80 | Tayadaoc |
+| Streets of Rage 2 | 66 | Etron |
+| Sonic Drift 2 | 44 | Lewis50248 |
+
+#### Intellivision
+| Set | Achievement Count | Developer(s) |
+|---|---|---|
+| BurgerTime | 22 | SkySlicer |
+| Shark! Shark! | 21 | televandalist |
+| Diner | 19 | Jamiras |
+
+#### Magnavox Odyssey 2
+| Set | Achievement Count | Developer(s) |
+|---|---|---|
+| K.C.'s Krazy Chase! | 14 | guindev |
+| Thunderball! | 13 | televandalist |
+| Killer Bees | 6 | voiceofautumn |
+
+### Hacks, Homebrew, Subsets, etc.
+
+#### 32X
+| Set | Achievement Count | Developer(s) |
+|---|---|---|
+| Sigil (Doom Hack) | 26 | guindev |
+
+#### Game Boy
+| Set | Achievement Count | Developer(s) |
+|---|---|---|
+| Pokemon Regulation Blue and Red | 184 | Rubicate |
+| Pocket Monsters Midori (Monotype Subset) | 147 | voiceofautumn |
+| Pokemon Red (Professor Oak Challenge Subset) | 133 | SnowPin |
+
+#### Game Boy Advance
+| Set | Achievement Count | Developer(s) |
+|---|---|---|
+| Pokemon Sapphire Version [Subset - Professor Oak Challenge] | 187 | |
+| Pokemon Dreams (Hack) | 104 | SpaceRaton |
+| Castlevania: Revenge of the Findesiecle | 102 | Lewis50248 |
+
+#### Game Boy Color
+| Set | Achievement Count | Developer(s) |
+|---|---|---|
+| Pokemon Silver Version [Subset - Professor Oak Challenge] | 217 | SlashTangent |
+| Pokemon Crystal Version [Subset - Shiny Pokemon] | 213 | SporyTike |
+| Pokemon Crystal Kaizo | 35 | voiceofautumn |
 
 ### Most Achievements for Consoles by Developer
 | Console | Achievement Count | Developer(s) |
@@ -160,3 +242,12 @@
 | Atari 2600 | 32 | adamjohnny5 |
 | Atari 7800 | 20 | ZZKer |
 | Atari Jaguar | 27 | televandalist|
+| Atari Lynx | 11 | guindev |
+| ColecoVision | 22 | Jamiras |
+| Game Boy | 237 | voiceofautumn|
+| Game Boy Advance | 1011 | voiceofautumn |
+| Game Boy Color | 301 | voiceofautumn |
+| Game Gear | 119 | Tayadaoc |
+| Intellivision | 29 | Keltron3030 |
+| Magnavox Odyssey 2 | 14 | guindev |
+
