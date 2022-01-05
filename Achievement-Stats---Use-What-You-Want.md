@@ -97,6 +97,30 @@
 
 ### Sets with Most Achievements by Console
 
-| Console | Set | Achievement Count | Developer(s) |
-|---|---|---|---|
-| 32X | Doom | 44 | MrRage2021 |
+#### 32X 
+| Set | Achievement Count | Developer(s) |
+|---|---|---|
+| Doom | 44 | MrRage2021 |
+| Tempo | 36 | Tybis |
+| Sigil (Hack) | 26 | guindev |
+
+#### 3DO Interactive Multiplayer 
+| Set | Achievement Count | Developer(s) |
+|---|---|---|
+| Alone in the Dark | 52 | mopain85 |
+| Strahl | 21 | mopain85 |
+| Escape from Monster Manor | 15 | guindev |
+
+#### Apple II
+| Set | Achievement Count | Developer(s) |
+|---|---|---|
+| Maniac Mansion | 37 | wilhitewarrior |
+| King's Quest III: To Heir is Human | 26 | Jamiras |
+| Castle Wolfenstein | 22 | guindev |
+
+#### Arcade 
+| Set | Achievement Count | Developer(s) |
+|---|---|---|
+| Blue's Journey | 96 | hardt |
+| Street Fighter III: New Generation | 88 | voiceofautumn |
+| World Heroes Perfect | 74 | voiceofautumn |
