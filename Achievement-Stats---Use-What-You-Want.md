@@ -117,6 +117,7 @@
 | Maniac Mansion | 37 | wilhitewarrior |
 | King's Quest III: To Heir is Human | 26 | Jamiras |
 | Castle Wolfenstein | 22 | guindev |
+| Pacman | 22 | Kisumebuckets |
 
 #### Arcade 
 | Set | Achievement Count | Developer(s) |
@@ -124,3 +125,38 @@
 | Blue's Journey | 96 | hardt |
 | Street Fighter III: New Generation | 88 | voiceofautumn |
 | World Heroes Perfect | 74 | voiceofautumn |
+
+#### Atari 2600 
+| Set | Achievement Count | Developer(s) |
+|---|---|---|
+| Stampede | 30 | MGNS8M |
+| Centipede | 24 | BigWeedSmokerMan |
+| Communist Mutants from Space | 24 | guindev |
+| Crackpots | 24 | Etron |
+
+#### Atari 7800
+| Set | Achievement Count | Developer(s) |
+|---|---|---|
+| Midnight Mutants | 20 | ZZKer|
+| Basketbrawl | 14 | guindev and voiceofautumn|
+| Alien Brigade | 12 | guindev |
+
+#### Atari Jaguar
+| Set | Achievement Count | Developer(s) |
+|---|---|---|
+| Raiden | 27 | televandalist |
+| Ultra Vortek | 18 | guindev |
+| Kasumi Ninja | 14 | voiceofautumn|
+
+
+
+### Most Achievements for Consoles by Developer
+| Console | Set | Achievement Count | Developer(s) |
+|---|---|---|---|
+| 32X | 44 | MrRage2021 |
+| 3DO Interactive Multiplayer | 73 | mopain85 |
+| Apple II | 37 | wilhitewarrior |
+| Arcade | 284 | hardt |
+| Atari 2600 | 32 | adamjohnny5 |
+| Atari 7800 | 20 | ZZKer |
+| Atari Jaguar | 27 | televandalist|
