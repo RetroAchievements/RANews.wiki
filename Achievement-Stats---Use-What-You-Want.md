@@ -94,3 +94,9 @@
 | BahamutVoid | 259 |
 | shnick1980 | 255 |
 | Altomar | 232 |
+
+### Sets with Most Achievements by Console
+
+| Console | Set | Achievement Count | Developer(s) |
+|---|---|---|---|
+| 32X | Doom | 44 | MrRage2021 |
