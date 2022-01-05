@@ -23,7 +23,7 @@
 | MSX | 315 | |
 | Neo Geo Pocket | 212 | |
 | PC-8000/8800 | 193 | |
-| 32X | 160 | • Doom<br> *MrRage2021 - 44 Achievements*<br>• Tempo<br>*Tybis - 36 Achievements* |
+| 32X | 160 | • 44 Achievements - Doom<br> *MrRage2021*<br>• 36 Achievements - Tempo<br>*Tybis* |
 | Master System | 155 | |
 | Virtual Boy | 154 | |
 | Intellivision | 143 | |
