@@ -151,8 +151,8 @@
 
 
 ### Most Achievements for Consoles by Developer
-| Console | Set | Achievement Count | Developer(s) |
-|---|---|---|---|
+| Console | Achievement Count | Developer(s) |
+|---|---|---|
 | 32X | 44 | MrRage2021 |
 | 3DO Interactive Multiplayer | 73 | mopain85 |
 | Apple II | 37 | wilhitewarrior |
