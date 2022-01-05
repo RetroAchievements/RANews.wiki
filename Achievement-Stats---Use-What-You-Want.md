@@ -1,6 +1,6 @@
 ### Achievements Made Per Console
 
-| Console | Achievements | Top 3 Sets |
+| Console | Achievements | Developer with Most Achievements |
 |---|---|---|
 | PlayStation | 7023 | |
 | PlayStation Portable | 6979 | |
@@ -23,7 +23,7 @@
 | MSX | 315 | |
 | Neo Geo Pocket | 212 | |
 | PC-8000/8800 | 193 | |
-| 32X | 160 | • 44 Achievements - Doom<br> *MrRage2021*<br>• 36 Achievements - Tempo<br>*Tybis*<br>• 26 Achievements - Sigil (Hack)<br>*guindev* |
+| 32X | 160 |
 | Master System | 155 | |
 | Virtual Boy | 154 | |
 | Intellivision | 143 | |
