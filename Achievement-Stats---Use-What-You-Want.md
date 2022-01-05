@@ -39,3 +39,58 @@
 | Magnavox Odyssey 2 | 33 |
 | Atari Lynx | 20 |
 | **TOTAL** | 49373 |
+
+### Most Achievements Made by Developer (Top 50)
+
+| Developer | Number of Achievements |
+|---|---|
+| voiceofautumn | 3157 |
+| SnowPin | 2461 |
+| SporyTike | 2287 |
+| AlexGatao | 1736 |
+| guindev | 1578 |
+| blendedsea | 1461 |
+| wilhitewarrior | 1431 |
+| pinguupinguu | 1379 |
+| tatoonie | 1340 |
+| televandalist | 1174 |
+| MGNS8M | 1169 |
+| Delmaru | 1074 |
+| SlashTangent | 1033 |
+| TeddyWestside | 1031 |
+| lordpsycho | 992 |
+| hardt | 911 |
+| BrunoKiko | 758 |
+| NgNvNn | 705 |
+| stfN1337 | 653 |
+| zxmega | 637 |
+| KingS1zzle | 596 |
+| MarioJunior10 | 595 |
+| raniejogos | 589 |
+| mopain85 | 569 |
+| Pebete | 513 |
+| Alfex | 493 |
+| Bl4h8L4hBl4h | 447 |
+| siouxerskate | 444 |
+| Alena | 433 |
+| adamjohnny5 | 422 |
+| Lewis50248 | 422 |
+| ArcaneJames | 407 |
+| Shmelyoff | 406 |
+| BigWeedSmokerMan | 402 |
+| g0dm0d3 | 392 |
+| Mekevin255 | 387 |
+| valts | 371 |
+| AlmightyXor | 341 |
+| StingX2 | 319 |
+| GalacticSpear | 313 |
+| DoctorV | 288 |
+| Chawk | 283 |
+| Tybis | 272 |
+| Bearfax62 | 275 |
+| affftedio | 275 |
+| Etron | 269 |
+| deng | 266 |
+| BahamutVoid | 259 |
+| shnick1980 | 255 |
+| Altomar | 232 |
