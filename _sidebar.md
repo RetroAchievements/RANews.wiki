@@ -2,7 +2,6 @@
 
 ## January 2022
 * [A Year in Review](A-Year-in-Review)
-* [Editorial](Editorial-January-2022)
 * [Play This Set](Play-This-Set-January-2022)
 * [RAdvantage](RAdvantage-January-2022)
 * [RAnniversary](RAnniversary-January-2022)
