@@ -1,38 +1,70 @@
-# Lots of Data
-Various data from throughout the year. Some of which will have monthly and/or yearly numbers.
-* Number of sets release
-* Achievements created
-* Achievements earned
-* Mastery awards awarded
-* Code notes created
-* Set requests made
-* Leaderboards made
-* Most earned achievements
-* Most awarded mastery badges
-* ...and more
+# Community Updates
+* User [Code of Conduct](https://docs.retroachievements.org/Users-Code-of-Conduct/) updated to be more clear and simple.
+* Users with less than 500 points will not be ranked in the global leaderboards.
+* Junior Developer site role introduced.
+* Efforts made to standardize game genres have begun.
+* Artist role created to help others with icon and badge work.
+* Rescore Project has been completed. The project lasted from June 2019 through April 2021.
+* Cheevo mascot created and discord emojis added for him.
+* RA Twitter account gets revived....then blocked :cry:...then unblocked :innocent:.
+* QATeam created to increase and maintain set quality.
+* [RAPodcast](https://www.youtube.com/channel/UCIGdJGxrzmNYMaAGPsk2sIA/videos) episodes 13-24 released.
+* Devs can now requests completed sets to be held in unofficial until a certain date to be released.
+* Credit for set, badges, icons, etc. has started being put into the first post of a sets forum topic.
+* Sole/Majority devs can now request forum topic transfers so they are now the author of the first post and can edit it freely.
+* Awesome video by iShade on [What are Retro Achievements?](https://www.youtube.com/watch?v=g0hmYv6czs8).
+* Various updates to RABot, RAWeb, RAIntegration, RATools, and RA Emulators throughout the year.
 
-# Set Information
-| Month     | Active Developers* | New Sets | Revisions | Rescores | New Achievements | Link      |
-| :-------- | :----------------- | :------- | :-------- | :------- | :--------------- | :-------- |
-| January   | 45                 | 90       | 9         | 21       | 3,496            | Link here |
-| February  | 52                 | 67       | 13        | 55       | 3,454            | Link here |
-| March     | 57                 | 69       | 12        | 175      | 4,244            | Link here |
-| April     | 51                 | 105      | 20        | 17       | 3,691            | Link here |
-| May       | 63                 | 124      | 24        | 5        | 4,881            | Link here |
-| June      | 61                 | 108      | 22        | 4        | 4,181            | Link here |
-| July      | 63                 | 73       | 10        | 6        | 3,368            | Link here |
-| August    | 58                 | 76       | 4         | 8        | 4,657            | Link here |
-| September | 60                 | 56       | 13        | 0        | 6,807            | Link here |
-| October   | 71                 | 137      | 14        | 2        | 5,896            | Link here |
-| November  | 48                 | 73       | 18        | 2        | 4,455            | Link here |
-| December  | X                  | X        | X         | X        | 4,335            | Link here |
+## Console/Core Support
+* add yabause as a supported core (Sega Saturn)
+* add freeintv as a supported core (Intellivision)
+* add potator as a supported core (Watara Supervision)
+* add quicknes as a supported core (Nintendo Entertainment System)
+* add swanstation as a supported core (Playstation)
+* add PicoDrive as a supported core for Sega CD
+* remove Gearsystem as supported core for Genesis
+* DuckStation, NEStopia, Sameboy are officially unsupported
+* Intellivision support
+* Watara Supervision support
+* PSP support
 
-\* Number of developers who released a set or revision during the specific month.
 
-# Art Updates
+# Developer Rule & Policy Updates
+* Sudoku/Picross Scoring Update. "1 point for easy, 2-3 points for medium, 4-5 points for hard" - 2/5
+* Logic backups required by developers when updating achievements.
+* Set icons should be representative of the game and its common themes, and therefore should be instantly recognizable.
+* `Bonus`, `Multi`, and `Subset` naming conventions updated to `[Bonus]` rather than `~Bonus~`.
+* Sets are required to cover the content to at least game completion.
+* Bonus set claims need to be approved prior to claim.
+* Changing the description to clarify or correct it to match the logic that is already present does NOT require a revision vote
+* Altering the achievement's objective in any way does require a revision vote as always.
+* Policy Changes
+  * Updates
+    * _DevCoC - Reservation + Ticket Handling_
+      * `"Open tickets" was changed to "Unaddressed Tickets" + additional info`
+    * _Docs - Achievement Set Revisions - When Making a Revision_
+      * `Resolve any open tickets for achievements that will be kept in the set. Tickets for achievements that are being demoted can simply be closed with the demotion cited. In cases where the revision is simply the demotion of one or more achievements, the developer does not need to handle the tickets for other achievements in the set.`
+    * _Docs - Icon Gauntlet_
+      * `Updated Discord Template`
+  * Changes
+    * _DevCoC - Unwelcome Concepts_
+      * `12. Sets for compilations featuring games that share the same console as the compilation. An example of this is 6-Pak for Genesis/Mega Drive, which contains six Genesis/Mega Drive games.`
+    * _Docs - Respecting Revision Plans_
+      * `If you are one of or the original set developer(s) for a set that is currently undergoing a revision, you must communicate with the developer carrying out the revision before making changes to the set. This is to prevent potential extra work for the revision, overlapping or redundant changes, etc.`
+    * _Docs - Icon Gauntlet - No Need for Approval_
+      * `5. You are one of the existing set's original developers as part of a collaborative set, all parties agree to the change, and no other developer has changed the icon/badge(s).`
+  * Removals
+    * _DevCoC - Reservation Limit_
+      * `8 claim limit for Veteran Devs. It was voted on to be removed a while back, but was not changed in the docs until the Veteran Developer badge was ready.`
+
+# Artists
 May just list sets and link back to that months RANews page if users want to see the before and after images.
 
-# Junior Developer Stats
+# Code Reviewers & Junior Developers
+The Junior Developer program is responsible for aiding and assisting aspiring achievement sets developers as they try to earn the rank of a full developer. New this year is the much needed and requested [Junior Developer site role](https://retroachievements.org/viewtopic.php?t=13332). This new role allows Junior Developers access to several site features, that were previously Developer only.
+
+Here is a monthly breakdown of the some Junior Developer stats from throughout the year.
+
 | Month     | Jr. Devs Added | Jr. Devs Promoted | Reviews Completed |
 | :-------- | :------------- | :---------------- | :---------------- |
 | January   | 14             | 4                 | 12                |
@@ -47,54 +79,16 @@ May just list sets and link back to that months RANews page if users want to see
 | October   | 20             | 0                 | 25                |
 | November  | 6              | 2                 | 12                |
 | December  | 14             | 0                 | 20                |
+| **Total** | **161**        | **34**            | **202**           |
 
-Code Reviewers added in 2021: *SnowPin, *Infernox, *voiceofautumn, *SlashTangent, pinguupinguu, tralph3,  KingS1zzle, **Searo, Pebete, blendedsea, *Delmaru, Ryudo
-\* No longer a CR
-\* Returning CR
+Big thanks to all the Code Reviewers who offer their free time to help review sets, teach concepts, and provide guidance to the next generation of achievement developers. If you are interested in becoming a Code Reviewer please reach out to any of the following current Code Reviewers:
 
-If you are interested in becoming a Code Reviewer please reach out to any of the following users:
-
-blendedsea, DanialARP, KingS1zzle, MrOwnership, Pebete, pinguupinguu, Ryudo, Searo, Shmelyoff, SporyTike, tralph3
-
-
-# Dev and User related changes
-Some general info, DevQuest stats, and links to this years weekly wraps.
-
-Should separate rules from general info.
-
-* Sudoku/Picross Scoring Update. "1 point for easy, 2-3 points for medium, 4-5 points for hard" - 2/5
-* User Code of Conduct updated to be more clear and simple. https://docs.retroachievements.org/Users-Code-of-Conduct/
-* Rule - Logic backups required by developers when updating achievements.
-* Users with less than 500 points will not be ranked in the global leaderboards
-* Junior Developer site role introduced
-* Rule - Set icons should be representative of the game and its common themes, and therefore should be instantly recognizable.
-* Efforts made to standardize game genres have begun.
-* Rule - `Bonus`, `Multi`, and `Subset` naming conventions updated to `[Bonus]` rather than `~Bonus~`.
-* Cheevo mascot created and discord emojis added for him. https://cdn.discordapp.com/attachments/357633571307126784/883215430708248596/emotegroup.png
-* RA Twitter account gets revived....then blocked :cry:...then unblocked :innocent:.
-* Rule - Sets are required to cover the content to at least game completion.
-* Rule - Bonus set claims need to be approved prior to claim.
-* QATeam created to increase and maintain set quality.
-* Rule - Policy changes I need to add in here. https://discord.com/channels/310192285306454017/386068797921951755/842243958787670019
-* Devs can now requests completed sets to be held in unofficial until a certain date to be released
-* Rule - Changing the description to clarify or correct it to match the logic that is already present does NOT require a revision vote
-* Rule - Altering the achievement's objective in any way DOES require a revision vote as always.
-* Credit for set, badges, icons, etc. has started being put into the first post of a sets forum topic.
-* Sole/Majority devs can now request forum topic transfers so they are now the author of the first post and can edit it freely.
-
-
-# Console/Core Support
-* add yabause as a supported core (Sega Saturn)
-* add freeintv as a supported core (Intellivision)
-* add potator as a supported core (Watara Supervision)
-* add quicknes as a supported core (Nintendo Entertainment System)
-* add swanstation as a supported core (Playstation)
-* add PicoDrive as a supported core for Sega CD
-* remove Gearsystem as supported core for Genesis
-* DuckStation, NEStopia, Sameboy are officially unsupported
-* Intellivision support
-* Watara Supervision support
-* PSP support
+|             |           |              |
+| ----------- | --------- | ------------ |
+| blendedsea  | DanialARP | KingS1zzle   |
+| MrOwnership | Pebete    | pinguupinguu |
+| Ryudo       | Searo     | Shmelyoff    |
+| SporyTike   | tralph3   |              |
 
 # Playtesters
 ![Playtester Badge](https://retroachievements.org/Images/044834.png) [Playtester Badge (Events)](https://retroachievements.org/game/15950)
@@ -110,6 +104,25 @@ The Playtester program was officially put into motion this year. Along with a sl
 | User awarded there Playtester badge.       | 8    |
 
 If you are interested in becoming a Playtester please reach out to Haruda.
+
+# Quality Assurance Team
+QA Team was created this year to monitoring achievement set quality and adherence to the developers Code of Conduct. QA Team handles unwelcome concepts, claim questions, DevQuest ideas, QA sub-team involvement, and other Developer Code of Conduct related issues. You can check out the Weekly Wrap posts for more information on what QA has been working on recently.
+
+[QA Weekly Wrap: August 12th, 2021 - August 19th, 2021](https://retroachievements.org/viewtopic.php?t=13684)<br>
+[QA Weekly Wrap: August 19th, 2021 - August 26th, 2021](https://retroachievements.org/viewtopic.php?t=13725)<br>
+[QA Weekly Wrap: August 26th, 2021 - Sept 2nd, 2021](https://retroachievements.org/viewtopic.php?t=13751)<br>
+[QA Weekly Wrap: Sept 2nd, 2021 - Sept 9th, 2021](https://retroachievements.org/viewtopic.php?t=13847)<br>
+[QA Weekly Wrap: Sept 9th, 2021 - Sept 17th, 2021](https://retroachievements.org/viewtopic.php?t=13899)<br>
+[QA Weekly Wrap: Sept 18th, 2021 - Sept 22nd, 2021](https://retroachievements.org/viewtopic.php?t=13946)<br>
+[QA Weekly Wrap: Sept 25th, 2021 - Oct 7th, 2021](https://retroachievements.org/viewtopic.php?t=14086)<br>
+[QA Weekly Wrap: Oct 8th, 2021 - Oct 14th, 2021](https://retroachievements.org/viewtopic.php?t=14148)<br>
+[QA Weekly Wrap: Oct 14th, 2021 - Oct 21st, 2021](https://retroachievements.org/viewtopic.php?t=14213)<br>
+[QA Weekly Wrap: Oct 21st, 2021 - Nov 21st, 2021](https://retroachievements.org/viewtopic.php?t=14394)<br>
+[QA Weekly Wrap: Nov 22nd, 2021 - Dec 4th, 2021](https://retroachievements.org/viewtopic.php?t=14466)<br>
+[QA Weekly Wrap: Dec 5th, 2021 - Dec 11th, 2021](https://retroachievements.org/viewtopic.php?t=14511)<br>
+[QA Weekly Wrap: Dec 12th, 2021 - Dec 18th, 2021](https://retroachievements.org/viewtopic.php?t=14616)<br>
+[QA Weekly Wrap: Dec 19th, 2021 - Dec 25th, 2021](https://retroachievements.org/viewtopic.php?t=14675)<br>
+[QA Weekly Wrap: Dec 26th, 2021 - Jan 1st, 2022](https://retroachievements.org/viewtopic.php?t=14757)<br>
 
 # Discord Updates
 In an effort to improve and organize the overall discord experience we have created several new roles and channels for the users. Here are the roles and channels that were added in the past year, as well a general purpose for them.
@@ -179,6 +192,17 @@ In an effort to improve and organize the overall discord experience we have crea
   * Hosted by: SporyTike & StingX2
 * Daily DistRActions
   * Hosted by: Bendyhuman
+  * Currently 1st place (with 21 points):
+    * {% rauserpic Akai %}
+    * {% rauserpic AuburnRDM %}
+    * {% rauserpic freezestar %}
+    * {% rauserpic Ideasds %}
+    * {% rauserpic NEOMAR %}
+    * {% rauserpic Olafur %}
+    * {% rauserpic Retrokaiser %}
+    * {% rauserpic Searo %}
+    * {% rauserpic Shmelyoff %}
+    * {% rauserpic Xymjak %}
 * DevQuest
   * Hosted by: QATeam
   * Current Quests:
@@ -195,10 +219,16 @@ In an effort to improve and organize the overall discord experience we have crea
     * #011: Happy Birthday RA! - 7 developers awarded.
 * Leaderboard of the Month
   * Hosted by: Searo
+  * Current results:
+    * 1st: multonic - 85 points
+    * 2nd: Xymjak - 65 Points
+    * 3rd: Keltron3030 - 50 Points
 * Master of the Month
   * Hosted by: Jam
 * Peak Streak
   * Hosted by: Bendyhuman
+  * Currently 1st place, finished previous month with 223 points:
+    * {% rauserpic YahwehTzVaoth %}
 * Simple Monthly Master
   * Hosted by: Hotscrock
 * The Unwanted
@@ -259,32 +289,11 @@ In an effort to improve and organize the overall discord experience we have crea
     * 2nd: Pelouch
     * 3rd: JAM
 
-# Other Stuff
-* RAPodcast episodes 13-24
-* RATalks
-* Rescore Project has been completed. The project lasted from June 2019 through April 2021.
-* Awesome video by @iShade on What are Retro Achievements? https://www.youtube.com/watch?v=g0hmYv6czs8
-
 # RANews
 * 1 Year Anniversary in August
 
-# RABot
-  * Discord rules updated in the `rules` command.
-  * Junior Developer role added to the `user` command.
-  * `ResetNextIf`, `SubHits`, `Trigger`, & `BCD` added to the `mem` command.
-  * `contact` command created for RAdmin, QATeam, & RANews users.
-  * `bestdays` command fixed.
-
-# RAGuide
-List new guides this year with links to them
-
-# RAWeb
-List major updates this year
-* Site rank percentage now has 2 decimal point precision.
-* "More Info" section look updated.
-
 # RAPatches
-New this year. List some general stats like number of patch files, etc.
+The RAPatches repo was created this year to organize and centralize where users can download various ROM patch files. This repo includes ROM hacks, translations, bonus, multi, subset, and various other patches. Here is a breakdown of patches and unique entries by system. 
 
 | System               | # of Patches | # of Entries |
 | :------------------- | :----------- | :----------- |
@@ -312,7 +321,109 @@ New this year. List some general stats like number of patch files, etc.
 | Watara Supervision   | 4            | 4            |
 | **Total**            | **2,398**    | **1,437**    |
 
+# RAGuide
+List new guides this year with links to them
+
+# RABot
+  * Discord rules updated in the `rules` command. - meleu
+  * Junior Developer role added to the `user` command. - televandalist
+  * `ResetNextIf`, `SubHits`, `Trigger`, & `BCD` added to the `mem` command. - MrOwnership
+  * `contact` command created for RAdmin, QATeam, & RANews users. - meleu
+  * `bestdays` command fixed. - MrOwnership
+
+# RAWeb
+While we didn't a new major version of the site this year, there were still a lot of features and updates made to the current version. Big thanks to luchaos & meleu for maintaining the repo, addressing Pull Requests, deploying new updates, and providing overall maintenance on the site. Check out what updates have been made this year and who was responsible for them.
+
+* GetUserCompletedGames API added. - dbjeffyp
+* Include total ranks users in GetUserSummary and GetUserRankAndScore APIs. - fabricecaruso
+* Store and display user who linked a hash. - luchaos
+* Validate new consoles. - televandalist & luchaos
+* Allow admins to pull winners of an achievements during any time frame. - MrOwnership
+* Most Requested Sets link added back to toolbar with performance fix. - MrOwnership
+* Sever achievement comment colors muted - luchaos
+* Sever comment added when leaderboard actions are taken. - Searo
+* Show untracked as Site Rank on untracked user's tooltip. - Searo
+* Remove events and hubs from user average completion. - Searo
+* `ResetNextIf`, `SubHits`, `Trigger`, & `BCD` added to mem explained section. - MrOwnership
+* Core and Unofficial filter added to Ticket Manager. - MrOwnership
+* Exclude 0 points users form recalc cronjob. - Searo
+* Leaderboard ties share correct rank. - Searo
+* Similar games duplicate ID fix. - MrOwnership
+* Adjust ranking requirements to 500 points. - MrOwnership
+* Twitch embed fix. - luchaos
+* Leaderboard authorship added. -Searo
+* Cap leaderboard duplication to 25. - MrOwnership
+* Add pagination to leaderboard results. - Searo
+* Site rank percentage now has 2 decimal point precision. - meleu
+* "More Info" section redesigned. - Krylan
+* Add pagination to topic list on forum. - Krylan
+* Fix checksum dropdown from showing user who linked it. - meleu
+* Replace MD5 with the term hash. - meleu
+* Page responsiveness fix. - Krylan
+* Added `ticket` bbcode tag. - AlmightyXor
+* Added 'My Sets' and 'My Tickets' links to the 'My Pages' dropdown. - AlmightyXor
+* Render smaller charts on mobile. - Krylan
+* Assign placeholders and remove watermark.js. - Krylan
+* Repurpose the Super User role into a Junior Developer role. - MrOwnership
+* Sticky status message. - luchaos
+* Fix reset all progress when `--` is selected. - luchaos
+* Achievement reset confirmation added. - luchaos
+* Update lbinfo call and GetLeaderboardData to allow showing around user entry in overlay. - Searo
+* Fix the ellipses display on forum activity for the home page. - JeffJenkins
+* Include unofficial achievements in ticket counts, but not achievement counts. - JeffJenkins
+* Escape achievement description for attributes. - JeffJenkins
+* Add confirmation for achievement promotion/demotion. - JeffJenkins
+* Place active players in rank order. - JeffJenkins
+* Add achievement sort by last updated. - JeffJenkins
+* Exclude the unofficial achievements from the total count in the Reset Game Progress dropdown. - JeffJenkins
+* Increase input length for comments. - JeffJenkins
+* Fix for Leaderboards with no entries. - MrOwnership
+* Improve GitHub issue template config. - luchaos
+* Force user to choose mode for a ticket (hardcore/softcore), mode ticket filtering added. - Xymjak
+* Links to supplementary ticket info are now provided after certain fields. - AlmightyXor
+* Fix comments permissions. - luchaos
+* Refactor and add filtering to the "Active Players" widget. - AlmightyXor
+* News carousel arrows no longer overlap with the menu. - AlmightyXor
+* Escape apostrophes for embedded user content. - JeffJenkins
+* Add textarea character counter. - JeffJenkins
+* Immediately update rich presence when starting a new session. - Jamiras
+* Fix incorrect key for hardcore check in gamecompare page. - Jamiras
+* Add AchievementsRemaining to awardachievement API. - Jamiras
+* More descriptive email messages. - Jamiras
+* Site Award Image Hosting Update. - MrOwnership & luchaos
+* Include LowerIsBetter in leaderboard patchdata. - Jamiras
+* Load minified jQuery scripts. - coliff
+* Devs can now close a ticket as a mistaken report. - AlmightyXor
+* Make dorequest?r=login behave like login_app. - Jamiras
+* Don't hide forum topics if last post is from an unverified user. - Jamiras
+* Add copyright ROMs disclaimer to forum post plceholders. - telvandalist
+* Prevent blocked users from sending private messages. - Jamiras
+* Fix first place display when an Untracked user is tied. - Searo
+* Add confirmation prompt when creating official forum topic. - Jamiras
+* Add an empty cell under the Last Updated column. - LordAndrew
+* Show leaderboards with no entries on game page. - Jamiras
+* Allow official forum topic sidebar link when not logged in. - Jamiras
+* Show recent players on game page. - Jamiras
+* Add uploadleaderboard dorequest api. - Jamiras
+* Don't show leaderboards with DisplayOrder<0 on game pages. - Jamiras
+* Don't show banned users in recent players list. - Jamiras
+* Fix bbcode URL parsing for embeddable services. - luchaos
+* Fix escaping of apostrophes and newlines in inbox. - Jamiras
+* Use thunderer/shortcode for shortcode processing. - Jamiras
+* Remove aggressive sanitization from achievements; fix escaping for tooltips. - Jamiras
+* Remove Facebook integration. - Jamiras
+* Revert shortcodes within `code` blocks not being parsed. - luchaos
+* GetAchievementDistribution added. - WCopeland
+* Allow code notes to be accessed by registered users. - Jamiras
+* Add disclaimer to linked hashes page. - Jamiras
+* Rewrite trigger parser to support mixed case markers. - Jamiras
+* Fix history graph total points to only count core achievements. - Searo
+* Set data type to boolean for hidden leaderboard. - Jamiras
+* Fix user history query. - luchaos
+
 # Development Tool Updates
+Without the work of Jamiras we would still be stuck in the stone age of achievement development and toolkit features. There are no amount of words that express the appreciation and gratitude that we all have for all the time and effort he puts into this community. Check out the major updates to development tools and emulators that he has provided this year.
+
 ## RAIntegration
 * [Version 0.79](https://github.com/RetroAchievements/RAIntegration/releases/tag/RAIntegration.0.79) - Released on 5/22/2021
   * Lots in this version, check the link for more details.
