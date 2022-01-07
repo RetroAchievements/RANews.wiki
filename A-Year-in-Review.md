@@ -291,6 +291,9 @@ In an effort to improve and organize the overall discord experience we have crea
 
 # RANews
 * 1 Year Anniversary in August
+* New segments:
+    * RASpotlight - knowing more about some community members
+    * RAdvantage - community members sharing tricks to unlock challenging achievements
 
 # RAPatches
 The RAPatches repo was created this year to organize and centralize where users can download various ROM patch files. This repo includes ROM hacks, translations, bonus, multi, subset, and various other patches. Here is a breakdown of patches and unique entries by system. 
