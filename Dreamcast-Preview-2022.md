@@ -3,7 +3,7 @@
 - By: {% rauserpic Tybis %}
 - **Available At Dreamcast Launch!**
 
-> Have you ever dreamed of being a pro trucker? If so, Sega’s got you covered with this arcade port. Balance racing the clock with protecting your cargo as you drive through the United States.
+> Have you ever dreamed of being a pro trucker? If so, Sega’s got you covered. Balance racing the clock with protecting your cargo as you drive through the United States in this arcade port.
 
 **Cannon Spike**
 
