@@ -1,0 +1,344 @@
+**18 Wheeler: American Pro Trucker**
+
+- By:
+- **Available At Dreamcast Launch!**
+
+> Have you ever dreamed of being a pro trucker? If so, Sega’s got you covered with this arcade port. Balance racing the clock with protecting your cargo as you drive through the United States.
+
+**Cannon Spike**
+
+- By:
+- **Available At Dreamcast Launch!**
+
+> The roster of this multi-directional shooter is made up of a cast of familiar Capcom characters. This is a fast-paced, action-packed experience, with frequent boss fights featuring complex bullet patterns.
+
+**Donald Duck: Goin' Quackers**
+
+- By:
+- **Available At Dreamcast Launch!**
+
+> This 3D platformer starring everyone’s favorite cartoon duck features plenty of collectibles to gather as you run and jump your way through Crash Bandicoot-esque platforming gauntlets. It’s largely based on the Nintendo 64 version, but with audio and visual enhancements made possible by the more powerful hardware.
+
+**Ecco the Dolphin: Defender of the Future**
+
+- By:
+- **Available At Dreamcast Launch!**
+
+> What can be more fun than controlling a dolphin swimming through the ocean? Doing so in 3D, of course! This reboot of a Genesis classic features similar gameplay to the originals, but newly adapted into the third dimension. This is not a remake, however, featuring unique levels and a brand new story.
+
+**Grandia II**
+
+- By:
+- **Available At Dreamcast Launch!**
+
+> The follow-up to the legendary RPG Grandia is finally coming to RetroAchievements! The battle system that made the original so unique returns here, and the world is now fully rendered in stunning 3D. This entry features a standalone story, making it the perfect jumping on point for newcomers.
+
+**House of the Dead 2, The**
+
+- By:
+- **Available At Dreamcast Launch!**
+
+> This horror rail shooter is best known for its branching path system, which keeps replayability high as each playthrough is unique. Originating in arcades, high score chasers will find plenty to enjoy here. The game is designed around a light gun, though a more traditional control scheme is also available.
+
+**King of Fighters Neowave, The**
+
+- By:
+- **Available At Dreamcast Launch!**
+
+> A spin-off of the King of Fighters series, Neowave is best described as a remixed version of King of Fighters 2002. Fighting game enthusiasts will enjoy identifying the many small tweaks that make this entry unique, but the most notable change here is the inclusion of three distinct modes of play: SC Mode, GB Mode, and M2 Mode.
+
+**L.O.L.: Lack of Love**
+
+- By:
+- **Available At Dreamcast Launch!**
+
+> A Dreamcast exclusive released only in Japan, this may be one of the most unique experiences available on the console. You play as a creature from birth through its evolutionary stages, with a focus on survival and forming bonds with those you encounter. With such an original premise, it’s no surprise that this one has become a cult classic.
+
+**Looney Tunes: Space Race**
+
+- By:
+- **Available At Dreamcast Launch!**
+
+> Bugs, Daffy, and friends take to the Dreamcast in this kart racer. From the roster to the voice acting to the track designs, the Looney Tunes theming is incredibly well-implemented here. This is a strong contender for the best Mario Kart alternative on the system, and should not be dismissed based on the reputation of licensed games.
+
+**Magic: The Gathering**
+
+- By:
+- **Available At Dreamcast Launch!**
+
+> Magic: The Gathering needs no introduction, but even its most hardcore fans may have missed out on this Japan-only Dreamcast exclusive. On top of the classic cards and mechanics, it embraces its video game-ness by introducing ten unique cards with randomization elements that would not be practical in a real life setting.
+
+**Marvel vs. Capcom 2: New Age of Heroes**
+
+- By:
+- **Available At Dreamcast Launch!**
+
+> The crossover fighter is back, with tons of new features that make this a truly worthy sequel. You’ll immediately notice the new visual style, bringing together beautiful sprite-based characters with stunning 3D backgrounds. The gameplay has been heavily revamped as well, with teams of 3 being the new standard and a more beginner-friendly control scheme. With a whopping 56 characters to choose from, it’s easy to see why this game is so beloved.
+
+**Metal Slug 6**
+
+- By:
+- **Available At Dreamcast Launch!**
+
+> Metal Slug 6 continues what everyone loves about the series: jaw-dropping spritework and hard as nails arcadey run and gun action. Your character choice actually matters this time around, with each having their own strengths and weaknesses. If you’re a fan of the series, you’re sure to enjoy this one as well.
+
+**Metropolis Street Racer**
+
+- By:
+- **Available At Dreamcast Launch!**
+
+> Though you may not realize it from the title, this is the first entry in the Project Gotham Racing series. This is no ordinary racer, featuring an open world structure and a staggering 262 tracks. The challenges on offer keep your objectives varied as well. This is a massive game that will appeal to completionists who love the grind of always unlocking something new.
+
+**Pen Pen TriIcelon**
+
+- By:
+- **Available At Dreamcast Launch!**
+
+>
+
+**Phantasy Star Online**
+
+- By:
+- **Available At Dreamcast Launch!**
+
+>
+
+**Power Stone**
+
+- By:
+- **Available At Dreamcast Launch!**
+
+>
+
+**Resident Evil 3**
+
+- By:
+- **Available At Dreamcast Launch!**
+
+>
+
+**Samba De Amigo**
+
+- By:
+- **Available At Dreamcast Launch!**
+
+>
+
+**Shin Seiki Evangelion: Typing E Keikaku**
+
+- By:
+- **Available At Dreamcast Launch!**
+
+>
+
+**Sonic Adventure**
+
+- By:
+- **Available At Dreamcast Launch!**
+
+>
+
+**Space Channel 5**
+
+- By:
+- **Available At Dreamcast Launch!**
+
+>
+
+**Space Channel 5: Part 2**
+
+- By:
+- **Available At Dreamcast Launch!**
+
+>
+
+**Tokyo Xtreme Racer 2**
+
+- By:
+- **Available At Dreamcast Launch!**
+
+>
+
+**Toy Commander**
+
+- By:
+- **Available At Dreamcast Launch!**
+
+>
+
+**Triggerheart Exelica**
+
+- By:
+- **Available At Dreamcast Launch!**
+
+>
+
+**Typing of the Dead**
+
+- By:
+- **Available At Dreamcast Launch!**
+
+>
+
+**Under Defeat**
+
+- By:
+- **Available At Dreamcast Launch!**
+
+>
+
+**Armada**
+
+- By:
+
+>
+
+**Crazy Taxi**
+
+- By:
+
+>
+
+**Dragon Riders: Chronicles of Pern**
+
+- By:
+
+>
+
+**Dynamite Cop**
+
+- By:
+
+>
+
+**Fighting Vipers 2**
+
+- By:
+
+>
+
+**Ikaruga**
+
+- By:
+
+>
+
+**Illbleed**
+
+- By:
+
+>
+
+**Jet Set Radio**
+
+- By:
+
+>
+
+**Kiss: Psycho Circus: Nightmare Child**
+
+- By:
+
+>
+
+**Neon Genesis Evangelion Typing Project Advanced**
+
+- By:
+
+>
+
+**Puyo Pop Fever**
+
+- By:
+
+>
+
+**Record of Lodoss War**
+
+- By:
+
+>
+
+**Resident Evil 2**
+
+- By:
+
+>
+
+**Resident Evil: Code Veronica**
+
+- By:
+
+>
+
+**REZ**
+
+- By:
+
+>
+
+**Sega Bass Fishing**
+
+- By:
+
+>
+
+**Sega GT**
+
+- By:
+
+>
+
+**Shenmue**
+
+- By:
+
+>
+
+**Shenmue 2**
+
+- By:
+
+>
+
+**Skies of Arcadia**
+
+- By:
+
+>
+
+**Slave Zero**
+
+- By:
+
+>
+
+**Sonic Adventure 2**
+
+- By:
+
+>
+
+**Soulcalibur**
+
+- By:
+
+>
+
+**Tokyo Xtreme Racer**
+
+- By:
+
+>
+
+**Tony Hawk's Pro Skater 2**
+
+- By:
+
+>
+
+**Wacky Races**
+
+- By:
+
+>
