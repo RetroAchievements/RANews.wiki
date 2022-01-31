@@ -191,7 +191,7 @@
 
 - By: {% rauserpic  %}
 
->
+> Originally intended as an MMO, Armada is a space shooting action-RPG that presents itself as a shoot 'em up. While traversing space, you'll find yourself taking on a plenty of missions, from escorting ships, delivering materials, and destroying enemy ships. Your reward for these missions is collecting large bounties to enable you to upgrade your ship for future missions. With support for up to 4 players simultaneously, enlist three friends to help you take down the powerful Armada!
 
 **Crazy Taxi**
 
