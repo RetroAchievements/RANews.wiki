@@ -94,7 +94,7 @@
 - By: {% rauserpic voiceofautumn %}
 - **Available At Dreamcast Launch!**
 
-> The closest you'll ever come to a 3-D re-imagining of [Antarctic Adventure](https://retroachievements.org/game/4094), Pen Pen TriIcelon is a penguin-adjacent racing game. The game has three game modes. TriIcelon is your classic circuit racing mode that has 20 races spread over 4 different courses. Time Trial is where you can practice the courses and try and set personal records. Where the game really shines is in the VsIcelon mode, where you can play multi-player with up to 4 players. The game's appeal lies in it's simplicity. With very few controls to play the game, practically anyone can pick up and join in on the fun!
+> The closest you'll ever come to a 3-D re-imagining of [Antarctic Adventure](https://retroachievements.org/game/4094), Pen Pen TriIcelon is a penguin-adjacent racing game. The game has three game modes. TriIcelon is your classic circuit racing mode that has 20 races spread over 4 different courses. Time Trial is where you can practice the courses and try and set personal records. Where the game really shines is in the VsIcelon mode, where you can play multi-player with up to 4 players. The game's appeal lies in it's simplicity. With very few controls needed to play the game, practically anyone can pick up and join in on the fun!
 
 **Phantasy Star Online**
 
