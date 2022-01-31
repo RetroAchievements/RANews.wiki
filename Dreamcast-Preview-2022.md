@@ -108,7 +108,7 @@
 - By: {% rauserpic SlashTangent %}
 - **Available At Dreamcast Launch!**
 
->
+> Have you ever gotten so mad at your opponent during a fighting game that you wanted to pick something up and throw it at them? If so, have we got a game for you! Power Stone mixes all the best elements of 3-D fighters and Beat 'em Ups to create an experience that is like no other. Nearly everything in the arena can be picked up and used as a weapon, powerful weapons that range from lead pipes to rocket launchers drop during the fight, and all of this happens as each fighter tries to capture three Power Stones which allows the fighter to turn into a nearly unstoppable version of themselves.
 
 **Resident Evil 3**
 
