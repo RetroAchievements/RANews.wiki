@@ -204,7 +204,7 @@
 
 - By: {% rauserpic xnaivx %}
 
->
+> If there were ever a game that both served as a game as well as a snapshot of the cultural zeitgeist at the time, Crazy Taxi is certainly it! This arcade racer is a near perfect port to the Sega Dreamcast. Your objective is to pick up customers in your taxi and get them to their destination as quickly as possible. The faster you get them there, the more money (and time in Arcade Mode), you’ll receive. The game might best be remembered for its soundtrack, including the Offspring and Bad Religion, and it’s customers destinations which include, Pizza Hut, Tower Records, Kentucky Fried Chicken and many more. 
 
 **Dragon Riders: Chronicles of Pern**
 
