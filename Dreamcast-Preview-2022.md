@@ -19,7 +19,14 @@
 
 > This 3D platformer starring everyone’s favorite cartoon duck features plenty of collectibles to gather as you run and jump your way through Crash Bandicoot-esque platforming gauntlets. It’s largely based on the Nintendo 64 version, but with audio and visual enhancements made possible by the more powerful hardware.
 
-**Ecco the Dolphin: Defender of the Future**
+**Dynamite Cop**
+
+- By: {% rauserpic shnick1980 %}
+- **Available At Dreamcast Launch!**
+
+>
+
+**Ecco the Dolphin - Defender of the Future**
 
 - By: {% rauserpic MGNS8M %}
 - **Available At Dreamcast Launch!**
@@ -28,7 +35,7 @@
 
 **Grandia II**
 
-- By: {% rauserpic Ryudo %}
+- By: {% rauserpic Ryudo %} and {% rauserpic SnowPin %}
 - **Available At Dreamcast Launch!**
 
 > The follow-up to the legendary RPG Grandia is finally coming to RetroAchievements! The battle system that made the original so unique returns here, and the world is now fully rendered in stunning 3D. This entry features a standalone story, making it the perfect jumping on point for newcomers.
@@ -94,14 +101,14 @@
 - By: {% rauserpic voiceofautumn %}
 - **Available At Dreamcast Launch!**
 
-> The closest you'll ever come to a 3-D re-imagining of [Antarctic Adventure](https://retroachievements.org/game/4094), Pen Pen TriIcelon is a penguin-adjacent racing game. The game has three game modes. TriIcelon is your classic circuit racing mode that has 20 races spread over 4 different courses. Time Trial is where you can practice the courses and try and set personal records. Where the game really shines is in the VsIcelon mode, where you can play multi-player with up to 4 players. The game's appeal lies in it's simplicity. With very few controls needed to play the game, practically anyone can pick up and join in on the fun!
+> The closest you'll ever come to a 3-D re-imagining of [Antarctic Adventure](https://retroachievements.org/game/4094), Pen Pen TriIcelon is a penguin-adjacent racing game. The game has three game modes. TriIcelon is your classic circuit racing mode that has 20 races spread over 4 different courses. Time Trial is where you can practice the courses and try and set personal records. Where the game really shines is in the VsIcelon mode, where you can play multiplayer with up to 4 players. The game's appeal lies in its simplicity. With very few controls needed to play the game, practically anyone can pick up and join in on the fun!
 
-**Phantasy Star Online**
+**Phantasy Star Online Ver. 2**
 
-- By: {% rauserpic  %}
+- By: {% rauserpic SnowPin %} and {% rauserpic Zpeligo %}
 - **Available At Dreamcast Launch!**
 
->
+> The Dreamcast was ahead of its time with its online capabilities, and Sonic Team took full advantage of that technology with Phantasy Star Online, the first online console RPG. Although the achievement set is restricted to offline mode, this is still a massive game with tons to do. The “Ver. 2” in the title refers to a version update over the original that adds even more content. The gameplay loop here is all about fighting monsters and bosses with your customized build, gathering exp and loot, and returning to the hub to prepare for the next adventure.
 
 **Power Stone**
 
@@ -110,61 +117,61 @@
 
 > Have you ever gotten so mad at your opponent during a fighting game that you wanted to pick something up and throw it at them? If so, have we got a game for you! Power Stone mixes all the best elements of 3-D fighters and Beat 'em Ups to create an experience that is like no other. Nearly everything in the arena can be picked up and used as a weapon, powerful weapons that range from lead pipes to rocket launchers drop during the fight, and all of this happens as each fighter tries to capture three Power Stones which allows the fighter to turn into a nearly unstoppable version of themselves.
 
-**Resident Evil 3**
+**Resident Evil 3: Nemesis**
 
 - By: {% rauserpic AlexGatao %}
 - **Available At Dreamcast Launch!**
 
 >
 
-**Samba De Amigo**
+**Samba de Amigo**
 
 - By: {% rauserpic lordpsycho %}
 - **Available At Dreamcast Launch!**
 
->
+> An arcade port from Sonic Team, Samba de Amigo is a rhythm game best known for its maraca controllers. The song list consists of a nice mix of Latin tunes and 90s pop. Aside from the standard modes you’d expect from this sort of game, there’s a challenge mode full of special objectives to complete, and even a minigame mode! Samba de Amigo is a truly unique game that fans of the genre won’t want to miss.
 
 **Shin Seiki Evangelion: Typing E Keikaku**
 
-- By: {% rauserpic  %}
+- By: {% rauserpic Mekevin255 %}
 - **Available At Dreamcast Launch!**
 
 >
 
 **Sonic Adventure**
 
-- By: {% rauserpic GalacticSpear %}
+- By: {% rauserpic GalacticSpear %} and {% rauserpic SlashTangent %}
 - **Available At Dreamcast Launch!**
 
->
+> Sonic Adventure is the first true 3D Sonic game and the highest selling Dreamcast game. A radical departure from its predecessors, Sonic Adventure features six playable characters, each with their own story campaign, and many different styles of gameplay. Level designs range from linear to exploratory to…fishing-based? The fan favorite Chao Garden makes its debut here, a pet raising and racing game-within-a-game with surprising depth. Completionists will have plenty to keep them busy in this massive game, undoubtedly one of the greatest the Dreamcast has to offer.
 
 **Space Channel 5**
 
 - By: {% rauserpic DoctorV %}
 - **Available At Dreamcast Launch!**
 
->
+> Space Channel 5 is a call and response rhythm game in which you play as Ulala, a galactic reporter who fights aliens and encounters all sorts of wacky characters and situations that can only be overcome through the power of dance. It’s a delight on the senses, weaving together story, music, and gameplay seamlessly with consistently engaging visuals and a soundtrack that will surely remain stuck in your head. Space Channel 5 also features one of the greatest cameos in video game history that will leave you wondering “how did they get HIM?!”.
 
 **Space Channel 5: Part 2**
 
 - By: {% rauserpic DoctorV %}
 - **Available At Dreamcast Launch!**
 
->
+> Space Channel 5: Part 2 doubles down on everything that made the original so great. More levels, tighter controls, better graphics, and even stronger audio design are some of the highlights. The presentation is once again delightfully upbeat and downright weird, somehow to an even greater extent than its predecessor. This is a must play for fans of rhythm games and anyone who can appreciate an offbeat sense of humor.
 
 **Tokyo Xtreme Racer 2**
 
 - By: {% rauserpic Pebete %}
 - **Available At Dreamcast Launch!**
 
->
+> You may enjoy racing games, but only the truly extreme need apply here. Like its predecessor, Tokyo Xtreme Racer 2 is a mission-based racer taking place in the streets of Japan, now with improved graphics and plenty of new content. There are rivals to challenge, upgrades to purchase, and new cars to discover. Despite stiff competition, Tokyo Xtreme Racer 2 ranks among the greatest racing games on the Dreamcast.
 
 **Toy Commander**
 
 - By: {% rauserpic Brandovsky %}
 - **Available At Dreamcast Launch!**
 
->
+> Toy Commander is yet another example of the dazzling creativity found in so many Dreamcast games. You control several different toy vehicles, completing a variety of themed tasks in the different rooms of a house. You never know what the next objective may be, offering plenty of surprises that keeps things engaging throughout. The environments are similarly inventive, balancing nostalgic childhood aesthetics with innovative gameplay functionality. Check this one out if you’re interested in something unlike anything you’ve played before.
 
 **Triggerheart Exelica**
 
@@ -178,167 +185,144 @@
 - By: {% rauserpic televandalist %}
 - **Available At Dreamcast Launch!**
 
->
+> Typing of the Dead revisits the plot of The House of the Dead 2 with an unexpected twist. This time around, rather than shooting enemies outright, you damage them by typing the words that appear on your keyboard as quickly as possible. The changes made to the presentation transform what could once be described as horror into more of a comedy. Multiple paths and endings are available once again, adding some variety to subsequent playthroughs. The difficulty is adaptive as well, becoming easier or harder based on the player’s performance. Typing of the Dead is an utterly bizarre game that deserves to be experienced for the novelty factor alone.
 
 **Under Defeat**
 
 - By: {% rauserpic guindev %}
 - **Available At Dreamcast Launch!**
 
->
+> Originating in the arcade, Under Defeat is a shmup following an alternative historical take on World War II. The 3D visuals give it a unique look that even hardcore shmup fans will find refreshing. If you’re in the mood to shoot down old school artillery and slip past hordes of bullets, then Under Defeat may be the perfect Dreamcast game for you.
 
 **Armada**
 
-- By: {% rauserpic  %}
+- By: {% rauserpic siouxerskate %}
 
 > Originally intended as an MMO, Armada is a space shooting action-RPG that presents itself as a shoot 'em up. While traversing space, you'll find yourself taking on a plenty of missions, from escorting ships, delivering materials, and destroying enemy ships. Your reward for these missions is collecting large bounties to enable you to upgrade your ship for future missions. With support for up to 4 players simultaneously, enlist three friends to help you take down the powerful Armada!
 
 **Crazy Taxi**
 
-- By: {% rauserpic  %}
+- By: {% rauserpic xnaivx %}
 
 >
 
 **Dragon Riders: Chronicles of Pern**
 
-- By: {% rauserpic  %}
-
->
-
-**Dynamite Cop**
-
-- By: {% rauserpic  %}
+- By: {% rauserpic adamjohnny5 %}
 
 >
 
 **Fighting Vipers 2**
 
-- By: {% rauserpic  %}
+- By: {% rauserpic Bl4h8L4hBl4h %}
 
 >
 
 **Ikaruga**
 
-- By: {% rauserpic  %}
+- By: {% rauserpic BenGhazi %}
 
 >
 
 **Illbleed**
 
-- By: {% rauserpic  %}
+- By: {% rauserpic Soulsderfuchs %} and {% rauserpic Infernox %}
 
 >
 
 **Jet Set Radio**
 
-- By: {% rauserpic  %}
+- By: {% rauserpic TheJediSonic %}
 
 >
 
 **Kiss: Psycho Circus: Nightmare Child**
 
-- By: {% rauserpic  %}
+- By: {% rauserpic Cadaxar %}
 
 >
 
 **Neon Genesis Evangelion Typing Project Advanced**
 
-- By: {% rauserpic  %}
+- By: {% rauserpic Mekevin255 %}
 
 >
 
-**Puyo Pop Fever**
+**Puyo Puyo Fever | Puyo Pop Fever**
 
-- By: {% rauserpic  %}
-
->
-
-**Record of Lodoss War**
-
-- By: {% rauserpic  %}
+- By: {% rauserpic Bearfax62 %}
 
 >
 
 **Resident Evil 2**
 
-- By: {% rauserpic  %}
+- By: {% rauserpic AlexGatao %}
 
 >
 
-**Resident Evil: Code Veronica**
+**Resident Evil CODE: Veronica X | BIOHAZARD CODE: Veronica Kanzenban
+**
 
-- By: {% rauserpic  %}
+- By: {% rauserpic BahamutVoid %}
 
 >
 
-**REZ**
+**Rez**
 
-- By: {% rauserpic  %}
+- By: {% rauserpic Etron %}
 
 >
 
 **Sega Bass Fishing**
 
-- By: {% rauserpic  %}
+- By: {% rauserpic Fridge %}
 
 >
 
 **Sega GT**
 
-- By: {% rauserpic  %}
+- By: {% rauserpic MGNS8M %}
 
 >
 
 **Shenmue**
 
-- By: {% rauserpic  %}
-
->
-
-**Shenmue 2**
-
-- By: {% rauserpic  %}
+- By: {% rauserpic Bartis1989 %} and {% rauserpic SporyTike %}
 
 >
 
 **Skies of Arcadia**
 
-- By: {% rauserpic  %}
-
->
-
-**Slave Zero**
-
-- By: {% rauserpic  %}
+- By: {% rauserpic Tayadaoc %}
 
 >
 
 **Sonic Adventure 2**
 
-- By: {% rauserpic  %}
+- By: {% rauserpic Chawk %}, {% rauserpic SlashTangent %}, and {% rauserpic Zpeligo %}
 
 >
 
 **Soulcalibur**
 
-- By: {% rauserpic  %}
+- By: {% rauserpic SnowPin %} and {% rauserpic televandalist %}
 
 >
 
 **Tokyo Xtreme Racer**
 
-- By: {% rauserpic  %}
+- By: {% rauserpic Pebete %}
 
 >
 
 **Tony Hawk's Pro Skater 2**
 
-- By: {% rauserpic  %}
+- By: {% rauserpic ZZKer %}
 
 >
 
 **Wacky Races**
 
-- By: {% rauserpic  %}
+- By: {% rauserpic BrunoKiko %}
 
 >
