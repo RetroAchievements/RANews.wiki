@@ -260,7 +260,7 @@
 
 >
 
-**Resident Evil CODE: Veronica X \| BIOHAZARD CODE: Veronica Kanzenban
+**Resident Evil CODE: Veronica X /| BIOHAZARD CODE: Veronica Kanzenban
 **
 
 - By: {% rauserpic BahamutVoid %}
