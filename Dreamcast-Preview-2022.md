@@ -276,7 +276,7 @@
 
 - By: {% rauserpic Fridge %}
 
-> Never one to shy away from bringing esoteric experiences to the arcade, Sega Bass Fishing is the Dreamcast port of Sega’s hit fishing arcade title. The first game to utilize [Sega’s fishing rod controller]( https://segaretro.org/Fishing_Controller) (don’t worry, you can use the standard controller as well) offers several modes: Arcade Mode sees you trying to catch as many fish as possible in a very short time frame. Each fish you catch adds more time to your timer and the bigger the catch, the bigger the time bonus! Original Mode has you competing in fishing tournaments to see who can catch the most fish. Lastly, there is a Practice Mode you can utilize to help you learn how to get the biggest catches. So, what are you waiting for? Get out on the lake and start casting!
+> Never one to shy away from bringing esoteric experiences to the arcade, Sega Bass Fishing is the Dreamcast port of Sega’s hit fishing arcade title. The first game to utilize [Sega’s fishing rod controller]( https://segaretro.org/Fishing_Controller) (don’t worry, you can use the standard controller as well) offers several modes: Arcade Mode sees you trying to catch as many fish as possible, in total weight, in a very short time frame. Each fish you catch adds more time to your timer and the bigger the catch, the bigger the time bonus! Original Mode has you competing in fishing tournaments to see who can catch the most fish in total weight. Lastly, there is a Practice Mode you can utilize to help you learn how to get the biggest catches. So, what are you waiting for? Get out on the lake and start casting!
 
 **Sega GT**
 
