@@ -252,7 +252,7 @@
 
 - By: {% rauserpic Bearfax62 %}
 
->
+> The last Dreamcast game released by Sega themselves, Puyo Puyo Fever never made it out of Japan. If you’ve played any Puyo Puyo game in the past, you know what to expect: a tile-matching puzzle game where the tiles are little slime bubbles. Connect four or more of them and all of the connected ones will pop. New to Puyo Puyo Fever however is Fever mode which has filling your fever bar in order to be given a new, temporary board. The new board takes the form of a puzzle wherein creating massive chains will allow even bigger attacks on the opposing player. 
 
 **Resident Evil 2**
 
