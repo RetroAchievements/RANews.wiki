@@ -2,6 +2,24 @@
 
 This brief column highlights yearly user anniversaries, as well as yearly developer promotion anniversaries. Thanks to all of you who continue to contribute and play on RetroAchievements!
 
+## Developer Anniversaries
+| #  | Developer     | Promotion Date       | Anniversary Year |
+|----|---------------|----------------------|------------------|
+| 1  | StingX2       | 2/8/2014 (4/21/2021) | 4                |
+| 2  | Xanders08     | 2/25/2018            | 4                |
+| 3  | Enddox        | 2/9/2019             | 3                |
+| 4  | stfN1337      | 2/9/2019             | 3                |
+| 5  | MrGauss       | 2/11/2019            | 3                |
+| 6  | Selliato      | 2/12/2019            | 3                |
+| 7  | Searo         | 2/17/2019            | 3                |
+| 8  | Stax          | 2/18/2019            | 3                |
+| 9  | AlmightyXor   | 2/14/2020            | 2                |
+| 10 | retrogavsn    | 2/14/2020            | 2                |
+| 11 | BrunoKiko     | 2/19/2020            | 2                |
+| 12 | mario2188     | 2/19/2020            | 2                |
+| 13 | voiceofautumn | 2/29/2020            | 2                |
+| 14 | shnick1980    | 2/4/2021             | 1                |
+| 15 | guineu        | 2/26/2021            | 1                |
 ## User Anniversaries
 | #   | User                 | Creation Date | Anniversary Year |
 |-----|----------------------|---------------|------------------|
@@ -648,21 +666,3 @@ This brief column highlights yearly user anniversaries, as well as yearly develo
 | 641 | umimatsu             | 2/28/2021     | 1                |
 | 642 | bonder               | 2/28/2021     | 1                |
 | 643 | Xelu                 | 2/28/2021     | 1                |
-## Developer Anniversaries
-| #  | Developer     | Promotion Date       | Anniversary Year |
-|----|---------------|----------------------|------------------|
-| 1  | StingX2       | 2/8/2014 (4/21/2021) | 4                |
-| 2  | Xanders08     | 2/25/2018            | 4                |
-| 3  | Enddox        | 2/9/2019             | 3                |
-| 4  | stfN1337      | 2/9/2019             | 3                |
-| 5  | MrGauss       | 2/11/2019            | 3                |
-| 6  | Selliato      | 2/12/2019            | 3                |
-| 7  | Searo         | 2/17/2019            | 3                |
-| 8  | Stax          | 2/18/2019            | 3                |
-| 9  | AlmightyXor   | 2/14/2020            | 2                |
-| 10 | retrogavsn    | 2/14/2020            | 2                |
-| 11 | BrunoKiko     | 2/19/2020            | 2                |
-| 12 | mario2188     | 2/19/2020            | 2                |
-| 13 | voiceofautumn | 2/29/2020            | 2                |
-| 14 | shnick1980    | 2/4/2021             | 1                |
-| 15 | guineu        | 2/26/2021            | 1                |
