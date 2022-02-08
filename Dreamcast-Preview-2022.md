@@ -24,7 +24,7 @@
 - By: {% rauserpic shnick1980 %}
 - **Available At Dreamcast Launch!**
 
->
+> What if Sega made Die Hard the beat 'em up and made it over the top? That is what you get with Dynamite Cop. Board the cruise ship and set sail for a short but wacky knuckle buster brawler. Or just shoot your enemies dead, it's really your call!
 
 **Ecco the Dolphin - Defender of the Future**
 
@@ -122,7 +122,7 @@
 - By: {% rauserpic AlexGatao %}
 - **Available At Dreamcast Launch!**
 
->
+> Jill Valentine is back and on the run as an aptly named creature Nemesis has one mission, kill members of STARS. The original boogieman of video games, Nemesis will not stop until he has a Jill sandwich...unless you stop him and purge Raccoon City forever!
 
 **Samba de Amigo**
 
@@ -136,7 +136,7 @@
 - By: {% rauserpic Mekevin255 %}
 - **Available At Dreamcast Launch!**
 
->
+> RAUser, get in the mech and start typing! This strange title features you in the Evangelion universe, but instead of fighting in giant mechs in an action title you'll go on a typing adventure. Its anime Typing of the Dead!
 
 **Sonic Adventure**
 
@@ -178,7 +178,7 @@
 - By: {% rauserpic TeddyWestside %}
 - **Available At Dreamcast Launch!**
 
->
+> Ok, so you are playing a bullet hell shmup, standard fare in gaming. But instead of a ship, you control a flying robot girl with a spear she can impale enemies with. When she uses this she can then chuck those enemies into the other enemies. Sure, she can fire normal bullets too, but the heart of this game's fun is using your enemies as bowling balls!
 
 **Typing of the Dead**
 
