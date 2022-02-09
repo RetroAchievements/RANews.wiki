@@ -12,6 +12,12 @@
 
 > The roster of this multi-directional shooter is made up of a cast of familiar Capcom characters. This is a fast-paced, action-packed experience, with frequent boss fights featuring complex bullet patterns.
 
+**Crazy Taxi**
+
+- By: {% rauserpic xnaivx %}
+
+> If there were ever a game that both served as a game as well as a snapshot of the cultural zeitgeist at the time, Crazy Taxi is certainly it! This arcade racer is a near perfect port to the Sega Dreamcast. Your objective is to pick up customers in your taxi and get them to their destination as quickly as possible. The faster you get them there, the more money (and time in Arcade Mode), you’ll receive. The game might best be remembered for its soundtrack, including the Offspring and Bad Religion, and it’s customers destinations which include, Pizza Hut, Tower Records, Kentucky Fried Chicken and many more. 
+
 **Donald Duck: Goin' Quackers**
 
 - By: {% rauserpic blendedsea %}
@@ -96,6 +102,12 @@
 
 > Though you may not realize it from the title, this is the first entry in the Project Gotham Racing series. This is no ordinary racer, featuring an open world structure and a staggering 262 tracks. The challenges on offer keep your objectives varied as well. This is a massive game that will appeal to completionists who love the grind of always unlocking something new.
 
+**Neon Genesis Evangelion Typing Project Advanced**
+
+- By: {% rauserpic Mekevin255 %}
+
+>
+
 **Pen Pen TriIcelon**
 
 - By: {% rauserpic voiceofautumn %}
@@ -131,6 +143,12 @@
 
 > An arcade port from Sonic Team, Samba de Amigo is a rhythm game best known for its maraca controllers. The song list consists of a nice mix of Latin tunes and 90s pop. Aside from the standard modes you’d expect from this sort of game, there’s a challenge mode full of special objectives to complete, and even a minigame mode! Samba de Amigo is a truly unique game that fans of the genre won’t want to miss.
 
+**Sega Bass Fishing**
+
+- By: {% rauserpic Fridge %}
+
+> Never one to shy away from bringing esoteric experiences to the arcade, Sega Bass Fishing is the Dreamcast port of Sega’s hit fishing arcade title. The first game to utilize [Sega’s fishing rod controller]( https://segaretro.org/Fishing_Controller) (don’t worry, you can use the standard controller as well) offers several modes: Arcade Mode sees you trying to catch as many fish as possible, in total weight, in a very short time frame. Each fish you catch adds more time to your timer and the bigger the catch, the bigger the time bonus! Original Mode has you competing in fishing tournaments to see who can catch the most fish in total weight. Lastly, there is a Practice Mode you can utilize to help you learn how to get the biggest catches. So, what are you waiting for? Get out on the lake and start casting!
+
 **Shin Seiki Evangelion: Typing E Keikaku**
 
 - By: {% rauserpic Mekevin255 %}
@@ -145,6 +163,12 @@
 
 > Sonic Adventure is the first true 3D Sonic game and the highest selling Dreamcast game. A radical departure from its predecessors, Sonic Adventure features six playable characters, each with their own story campaign, and many different styles of gameplay. Level designs range from linear to exploratory to…fishing-based? The fan favorite Chao Garden makes its debut here, a pet raising and racing game-within-a-game with surprising depth. Completionists will have plenty to keep them busy in this massive game, undoubtedly one of the greatest the Dreamcast has to offer.
 
+**Soulcalibur**
+
+- By: {% rauserpic SnowPin %} and {% rauserpic televandalist %}
+
+>
+
 **Space Channel 5**
 
 - By: {% rauserpic DoctorV %}
@@ -158,6 +182,12 @@
 - **Available At Dreamcast Launch!**
 
 > Space Channel 5: Part 2 doubles down on everything that made the original so great. More levels, tighter controls, better graphics, and even stronger audio design are some of the highlights. The presentation is once again delightfully upbeat and downright weird, somehow to an even greater extent than its predecessor. This is a must play for fans of rhythm games and anyone who can appreciate an offbeat sense of humor.
+
+**Super Puzzle Fighter II X for Matching Service**
+
+- By: {% rauserpic televandalist %}
+
+>
 
 **Tokyo Xtreme Racer 2**
 
@@ -194,17 +224,17 @@
 
 > Originating in the arcade, Under Defeat is a shmup following an alternative historical take on World War II. The 3D visuals give it a unique look that even hardcore shmup fans will find refreshing. If you’re in the mood to shoot down old school artillery and slip past hordes of bullets, then Under Defeat may be the perfect Dreamcast game for you.
 
+**Wacky Races**
+
+- By: {% rauserpic BrunoKiko %}
+
+>
+
 **Armada**
 
 - By: {% rauserpic siouxerskate %}
 
 > Originally intended as an MMO, Armada is a space shooting action-RPG that presents itself as a shoot 'em up. While traversing space, you'll find yourself taking on a plenty of missions, from escorting ships, delivering materials, and destroying enemy ships. Your reward for these missions is collecting large bounties to enable you to upgrade your ship for future missions. With support for up to 4 players simultaneously, enlist three friends to help you take down the powerful Armada!
-
-**Crazy Taxi**
-
-- By: {% rauserpic xnaivx %}
-
-> If there were ever a game that both served as a game as well as a snapshot of the cultural zeitgeist at the time, Crazy Taxi is certainly it! This arcade racer is a near perfect port to the Sega Dreamcast. Your objective is to pick up customers in your taxi and get them to their destination as quickly as possible. The faster you get them there, the more money (and time in Arcade Mode), you’ll receive. The game might best be remembered for its soundtrack, including the Offspring and Bad Religion, and it’s customers destinations which include, Pizza Hut, Tower Records, Kentucky Fried Chicken and many more. 
 
 **Dragon Riders: Chronicles of Pern**
 
@@ -242,12 +272,6 @@
 
 >
 
-**Neon Genesis Evangelion Typing Project Advanced**
-
-- By: {% rauserpic Mekevin255 %}
-
->
-
 **Puyo Puyo Fever | Puyo Pop Fever**
 
 - By: {% rauserpic Bearfax62 %}
@@ -271,12 +295,6 @@
 - By: {% rauserpic Etron %}
 
 >
-
-**Sega Bass Fishing**
-
-- By: {% rauserpic Fridge %}
-
-> Never one to shy away from bringing esoteric experiences to the arcade, Sega Bass Fishing is the Dreamcast port of Sega’s hit fishing arcade title. The first game to utilize [Sega’s fishing rod controller]( https://segaretro.org/Fishing_Controller) (don’t worry, you can use the standard controller as well) offers several modes: Arcade Mode sees you trying to catch as many fish as possible, in total weight, in a very short time frame. Each fish you catch adds more time to your timer and the bigger the catch, the bigger the time bonus! Original Mode has you competing in fishing tournaments to see who can catch the most fish in total weight. Lastly, there is a Practice Mode you can utilize to help you learn how to get the biggest catches. So, what are you waiting for? Get out on the lake and start casting!
 
 **Sega GT**
 
@@ -302,12 +320,6 @@
 
 >
 
-**Soulcalibur**
-
-- By: {% rauserpic SnowPin %} and {% rauserpic televandalist %}
-
->
-
 **Tokyo Xtreme Racer**
 
 - By: {% rauserpic Pebete %}
@@ -317,11 +329,5 @@
 **Tony Hawk's Pro Skater 2**
 
 - By: {% rauserpic ZZKer %}
-
->
-
-**Wacky Races**
-
-- By: {% rauserpic BrunoKiko %}
 
 >
