@@ -15,6 +15,7 @@
 **Crazy Taxi**
 
 - By: {% rauserpic xnaivx %}
+- **Available At Dreamcast Launch!**
 
 > If there were ever a game that both served as a game as well as a snapshot of the cultural zeitgeist at the time, Crazy Taxi is certainly it! This arcade racer is a near perfect port to the Sega Dreamcast. Your objective is to pick up customers in your taxi and get them to their destination as quickly as possible. The faster you get them there, the more money (and time in Arcade Mode), you’ll receive. The game might best be remembered for its soundtrack, including the Offspring and Bad Religion, and it’s customers destinations which include, Pizza Hut, Tower Records, Kentucky Fried Chicken and many more. 
 
@@ -105,6 +106,7 @@
 **Neon Genesis Evangelion Typing Project Advanced**
 
 - By: {% rauserpic Mekevin255 %}
+- **Available At Dreamcast Launch!**
 
 >
 
@@ -146,6 +148,7 @@
 **Sega Bass Fishing**
 
 - By: {% rauserpic Fridge %}
+- **Available At Dreamcast Launch!**
 
 > Never one to shy away from bringing esoteric experiences to the arcade, Sega Bass Fishing is the Dreamcast port of Sega’s hit fishing arcade title. The first game to utilize [Sega’s fishing rod controller]( https://segaretro.org/Fishing_Controller) (don’t worry, you can use the standard controller as well) offers several modes: Arcade Mode sees you trying to catch as many fish as possible, in total weight, in a very short time frame. Each fish you catch adds more time to your timer and the bigger the catch, the bigger the time bonus! Original Mode has you competing in fishing tournaments to see who can catch the most fish in total weight. Lastly, there is a Practice Mode you can utilize to help you learn how to get the biggest catches. So, what are you waiting for? Get out on the lake and start casting!
 
@@ -166,6 +169,7 @@
 **Soulcalibur**
 
 - By: {% rauserpic SnowPin %} and {% rauserpic televandalist %}
+- **Available At Dreamcast Launch!**
 
 >
 
@@ -186,6 +190,7 @@
 **Super Puzzle Fighter II X for Matching Service**
 
 - By: {% rauserpic televandalist %}
+- **Available At Dreamcast Launch!**
 
 >
 
@@ -227,6 +232,7 @@
 **Wacky Races**
 
 - By: {% rauserpic BrunoKiko %}
+- **Available At Dreamcast Launch!**
 
 >
 
@@ -235,12 +241,6 @@
 - By: {% rauserpic siouxerskate %}
 
 > Originally intended as an MMO, Armada is a space shooting action-RPG that presents itself as a shoot 'em up. While traversing space, you'll find yourself taking on a plenty of missions, from escorting ships, delivering materials, and destroying enemy ships. Your reward for these missions is collecting large bounties to enable you to upgrade your ship for future missions. With support for up to 4 players simultaneously, enlist three friends to help you take down the powerful Armada!
-
-**Dragon Riders: Chronicles of Pern**
-
-- By: {% rauserpic adamjohnny5 %}
-
->
 
 **Fighting Vipers 2**
 
@@ -263,12 +263,6 @@
 **Jet Set Radio**
 
 - By: {% rauserpic TheJediSonic %}
-
->
-
-**Kiss: Psycho Circus: Nightmare Child**
-
-- By: {% rauserpic Cadaxar %}
 
 >
 
