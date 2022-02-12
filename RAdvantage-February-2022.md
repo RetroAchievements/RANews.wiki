@@ -39,3 +39,30 @@ When preparing to speedrun, go through the level at normal speed taking several 
 ![Mario short hop example]( https://i.imgur.com/a607JrN.png)
 
 When starting Wario’s Challenge you should begin with 99 enemies banked. When you kill the first mini boss before Wario you will be awarded with an invincibility star. This will make the following four mini bosses a breeze giving you extra time to fight Wario. When you’re finally up against Wario you can get repetitive hits on him by jumping on him again right after you landed the last hit. Use this [speedrun](https://youtu.be/U_1b27uP2rY) and others on the internet when trying figure out a difficult parts of this or any other level. Good luck and see you at the finish line!
+
+## Hack Pokemon FireRed: Rocket Edition (Game Boy Advance)
+* gameid: 14408
+* achid: 119584
+* Tip by: BeekBeek85
+
+Prepare for trouble and make it double, for a wallop amount of points! Pokémon FireRed Rocket Edition is a game where you start as a low-level grunt and make your way to the top. Now, for this big missable at the top, has been a massive roadblock for masteries for many, including myself.
+
+The answer lies in Story Progression.
+
+At the start, you can only steal from the following trainer classes:
+-Gamblers (Old men)
+-School girls (little girls)
+-Bug Catchers/Youngsters (little boys)
+-Campers/Picnickers (Boys & Girls in green clothing)
+
+Each time you steal a Pokémon, to which you can only select one, you get an increase of bounty. It isn't much as a Grunt, but after becoming an Admin and getting the Fake Trainer Card from Koga, you get an additional steal change for:
+
+-Female trainers (Beauties, [F] Ace Trainers, etc.)
+
+After seizing Silph Co. and becoming an Executive, you can steal Pokémon from (aside from Gym Leaders and the Elite Four) Every Trainer Class Ever! Bikers, Cops, Birdkeepers, Fishermen, you name it!
+
+And becoming the Boss of Team Rocket allows for stealing from Gym Leaders and the Elite Four.
+
+In addition to these notes, take on the side quests, for these leave you doing sinister deeds that will put your bounty higher and higher.
+
+With these notes in mind, the Big 100 Points can surrender now or prepare to fight!
