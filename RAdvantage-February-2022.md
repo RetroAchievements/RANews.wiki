@@ -26,3 +26,16 @@ This is a tall feat, even for those experienced with Picross puzzles. Still, the
 4. Consider this technique: start at the leftmost column and fill/X any squares using only that clue. Go through each column this way, then each row, then repeat. Focusing on one line at a time makes it easier to cover hints quickly.
 5. Mark off any numbers that you know are accounted for. In larger puzzles, this is important to avoid misreading.
 6. Avoid mistakes as often as possible. These will reduce your timer, and can cost you a Great Ball if they happen too often.
+
+## Super Mario Land 2: 6 Golden Coins (Game Boy)
+* gameid: 540
+* achid: 20121
+* Tip by: Etron
+
+Speedruns can be very challenging and, until very recently, I would avoid sets with a lot of speedrun achievements. Since challenging a few speedruns as part of the *Daily DistRAction*, I’ve found speedruns to be fun and very satisfying when you nail a difficult section of a level. I thought I’d share a few general and level specific tips to help others hit the ground running. You **CAN** speedrun!
+
+When preparing to speedrun, go through the level at normal speed taking several save states, especially before the difficult sections. Then try to speed through each section individually until you feel comfortable running through at top speed. Once you mastered each section then try putting it all together in a hardcore run. Many games have a jump that you can control the height by how long you hold the jump button. Being able to master the short hop will help with sections like the lava spike hallway in the below screenshot. At full speed short hops will land you exactly on the next platforms where a medium jump will overshoot the platform and a big jump will impale Mario’s head on the roof spikes. In general, short hops are a good practice because they are faster than big jumps since you spend less time in the air and more time running.
+
+![Mario short hop example]( https://i.imgur.com/a607JrN.png)
+
+When starting Wario’s Challenge you should begin with 99 enemies banked. When you kill the first mini boss before Wario you will be awarded with an invincibility star. This will make the following four mini bosses a breeze giving you extra time to fight Wario. When you’re finally up against Wario you can get repetitive hits on him by jumping on him again right after you landed the last hit. Use this [speedrun](https://youtu.be/U_1b27uP2rY) and others on the internet when trying figure out a difficult parts of this or any other level. Good luck and see you at the finish line!
