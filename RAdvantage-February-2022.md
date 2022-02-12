@@ -40,6 +40,13 @@ When preparing to speedrun, go through the level at normal speed taking several 
 
 When starting Wario’s Challenge you should begin with 99 enemies banked. When you kill the first mini boss before Wario you will be awarded with an invincibility star. This will make the following four mini bosses a breeze giving you extra time to fight Wario. When you’re finally up against Wario you can get repetitive hits on him by jumping on him again right after you landed the last hit. Use this [speedrun](https://youtu.be/U_1b27uP2rY) and others on the internet when trying figure out a difficult parts of this or any other level. Good luck and see you at the finish line!
 
+## Pokemon Mystery Dungeon: Explorers of Sky (Nintendo DS)
+* gameid: 14853
+* achid: 137067
+* Tip by: pinguupinguu
+
+The only word of advice I can bare here is: PREPARE. If you bring a Golden Mask, and train your IQ enough to have the Fast Friends skill, you have a 0.1% chance of recruiting Kecleon. Easiest way to get better chances is to find a floor with a Kecleon shop, steal an item, and walk off the mat. Dozens of Kecleon will start to come and try to kill you because you're a thief. Your only chance to recruit one is during this moment!
+
 ## Hack Pokemon FireRed: Rocket Edition (Game Boy Advance)
 * gameid: 14408
 * achid: 119584
