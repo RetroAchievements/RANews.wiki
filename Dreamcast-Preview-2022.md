@@ -1,8 +1,16 @@
+You asked, we delivered - the sixth generation of home consoles is finally coming to RetroAchievements with the debut of the Sega Dreamcast! Achievement sets will be released to the public very, very soon; it may even be out already by the time you read this!
+
+We at the RANews team would like to extend our deepest appreciation to the many developers who have contributed to one of the most anticipated new console releases in RetroAchievements history. We also owe a great debt of gratitude to everyone hard at work on the [Libretro Project](https://www.libretro.com/), without whom none of this would be possible.
+
+Although the Dreamcast could not compete with the sales juggernaut that was the PlayStation 2 and ultimately ended up being Sega’s final console, it certainly went out with a bang. As you read through this article, you may notice repetition of words and phrases such as “unique”, “one of a kind”, and “unlike anything else”. This is not hyperbole, but rather speaks to the true nature of the Dreamcast’s library. A staggering number of these games initially sold poorly as a result of their experimental design, before going on to become cult classics years later. If this is your first exposure to the Dreamcast, we encourage you to delve into these games with a sense of curiosity and open-mindedness.
+
+Without further ado, now presenting the RetroAchievements Dreamcast launch window lineup! Some of these sets are still in development, but many have already been completed; keep your eyes peeled for the “Available At Dreamcast Launch” tag. Enjoy!
+
 **Sega GT**
 
 - By: {% rauserpic MGNS8M %}
 
->
+> Unlike the other racing games found on this list, Sega GT takes more of a simulation approach. There are tons of cars available, as well as extensive customization options to tailor your experience just how you like it. If you enjoy games like Gran Turismo, then this will be right up your alley.
 
 **Super Puzzle Fighter II X for Matching Service**
 
@@ -50,7 +58,7 @@
 
 - By: {% rauserpic AlexGatao %}
 
->
+> Resident Evil is a series that needs no introduction, and you may have even played the Nintendo 64 or PlayStation versions of Resident Evil 2 on RA, but how does this Dreamcast port stack up? All the content you’d expect is here, with better character models and audio in comparison to previous console versions. Whether you’re revisiting the game or playing through it for the first time, you can’t go wrong with this masterclass in survival horror.
 
 **Triggerheart Exelica**
 
@@ -104,7 +112,7 @@
 
 - By: {% rauserpic Bartis1989 %} and {% rauserpic SporyTike %}
 
->
+> It’s impossible to concisely convey what makes Shenmue so special, but you’ve no doubt heard of it from its dedicated fanbase. It’s part murder mystery, part fighting game, part minigame compilation, part job simulator, and that’s only scratching the surface. It’s a slow-paced game with an intricately constructed world, thanks largely to how so much revolves around the in-game clock. Shenmue is a truly ambitious title, a one-of-a-kind experience that you have to play to truly understand the hype.
 
 **Samba de Amigo**
 
@@ -124,7 +132,7 @@
 
 - By: {% rauserpic Pebete %}
 
->
+> A Dreamcast launch title, Tokyo Xtreme Racer sets itself apart from the competition with its unique mission structure. Additionally, rather than having traditional courses, the entire streets of Tokyo serve as your racetrack, where anywhere can be a starting or finish line. The more street rivals you defeat, the more cash you earn, which in turn lets you upgrade your vehicle to take on more challenging opponents; rinse and repeat for an addictive gameplay loop that will have racing fans hooked.
 
 **Under Defeat**
 
@@ -157,7 +165,7 @@
 
 - By: {% rauserpic ZZKer %}
 
->
+> There’s no such thing as too many Tony Hawk games on RA! Though the Nintendo 64 and PlayStation versions already have achievement sets, this version has better graphics and less fog, giving it a slight edge. It’s the classic rail grinding, kickflipping gameplay you know and love, so what are you waiting for? It’s time to grab your board and jam out to the iconic soundtrack once again!
 
 **King of Fighters Neowave, The**
 
@@ -204,7 +212,7 @@
 
 - By: {% rauserpic Chawk %}, {% rauserpic SlashTangent %}, and {% rauserpic Zpeligo %}
 
->
+> Sonic Adventure 2 effectively builds upon the foundation established by the first game. Story campaigns are split into “good” and “evil” halves this time, featuring six playable characters and plenty of varied gameplay styles. Fan favorite characters Shadow the Hedgehog and Rouge the Bat make their debut here. The ranking system is introduced here as well, adding extra incentive for completionists to perfect each stage. The graphics are improved, the soundtrack is still incredible, and you can even raise Chao once again. Sonic Adventure 2 is without a doubt one of the most memorable Dreamcast games.
 
 **Space Channel 5**
 
@@ -256,7 +264,7 @@
 
 - By: {% rauserpic Etron %}
 
->
+> Rez is a one-of-a-kind rail shooter/rhythm game hybrid. You play by locking your crosshair onto enemies, who are then defeated in sync with the music. Whereas a typical rhythm game would have you performing inputs in time with the music, here the music reflects your actions. Trippy visuals and a rumble feature all combine to create a strangely Zen experience best enjoyed wearing headphones and free from distractions.
 
 **Metropolis Street Racer**
 
@@ -276,7 +284,7 @@
 
 - By: {% rauserpic BahamutVoid %}
 
->
+> Despite lacking a number in the title, Code: Veronica is very much a main series Resident Evil game, following the events of Resident Evil 2 and 3. The series takes a big leap forward with fully 3D environments this time around, as opposed to the pre-rendered backgrounds used previously. Code: Veronica X is an improved version of that game, featuring graphical improvements and further story expansion.
 
 **Sega Bass Fishing**
 
@@ -310,7 +318,7 @@
 
 - By: {% rauserpic Tayadaoc %}
 
->
+> Skies of Arcadia is an RPG that shows up on pretty much every “Best Dreamcast Games” list, and it’s easy to see why. Between dungeon crawling and exploring the massive world in your airship, there’s a constant sense of discovery, an ongoing fueling of curiosity that makes for an overwhelmingly charming experience. Combined with classic turn-based battles, an engaging story, and impressive graphics for the time, this is pure RPG bliss that embodies all that is great about the genre.
 
 **Space Channel 5: Part 2**
 
