@@ -116,11 +116,11 @@ Alright, so you've gone through the level collecting all the treasure and you've
 
 If you're an experienced Wario Land 3 player, the basic treasure chest playthroughs and the tricky musical coin playthroughs might already be ingrained into your playstyle, but if you're like me, then you probably didn't give too much attention to the Time Attack runs. This set gives you some times to hit and put the finishing touch on truly mastering these levels one final time. On my part, it felt very satisfying to go through these levels again and again for different reasons and I certainly think if you're also a Wario Land fan, you'll be satisfied too.
 
-## ~Hack~ Pokemon Regulation Red | Pokemon Regulation Blue (Game Boy)
+## \~Hack~ Pokemon Regulation Red | Pokemon Regulation Blue (Game Boy)
 
 | Game                                                                                                                                                                                                                                                 | Console                     | Genre     |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
-| <a class="gameicon-link" href="https://retroachievements.org/game/2491" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/045693.png" alt="~Hack~ Pokemon Regulation Red \| Pokemon Regulation Blue"> <span>~Hack~ Pokemon Regulation Red \| Pokemon Regulation Blue</span></a> | Game Boy | Role-Playing Game |
+| <a class="gameicon-link" href="https://retroachievements.org/game/2491" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/045693.png" alt="\~Hack~ Pokemon Regulation Red \| Pokemon Regulation Blue"> <span>\~Hack~ Pokemon Regulation Red \| Pokemon Regulation Blue</span></a> | Game Boy | Role-Playing Game |
 
 * Set by: {% rauserpic Rubicate %}
 * Writeup by: {% rauserpic Ideasds %}
