@@ -1,4 +1,4 @@
-## ~Hack~ Pokemon Fool's Gold (Game Boy Color)
+## \~Hack~ Pokemon Fool's Gold (Game Boy Color)
 * gameid: 16252
 * achid: 110669
 * Tip by: StingX2
@@ -19,11 +19,13 @@ I went with a moveset of Surf, Iron Tail, Hyper Beam, and Return, and only neede
 The goal of this achievement is to make a staircase, from left to right, out of empty space. This can either be very easy or extremely hard depending on your block luck. If you end up with really bad luck, starting over might just be the best option, though I wouldn't reset if you're at least halfway done.
 
 ![Tetris DX final board](https://i.imgur.com/fyryzZw.png)
+
 This is a snapshot of what my board looked like when I got the achievement.
 
 Focus just on the row you're working on and the row above. When you finish a row, look to the next one and try not to place a piece into the empty spot you just made. If you end up placing too many pieces, stop focusing on making the empty space and start working on bringing the level down to your last finished line. Remember, you can (and should) clear lines above where you're making the staircase.
 
 ![Tetris DX finished lines](https://i.imgur.com/4l9wiY8.png)
+
 The highlighted area contains my "finished lines." Any lines above need to be cleared before I can continue.
 
 This is a difficult achievement that mostly requires patience. Slowly build line by line and deal with garbage above as needed.
