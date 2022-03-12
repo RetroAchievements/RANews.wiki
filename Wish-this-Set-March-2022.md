@@ -172,7 +172,7 @@ Overall, this fighter is the real freakin' deal. One of Capcom's greatest works 
 <figcaption></figcaption>
 </figure>
 
-Let me preface this. The game I'm going to pitch is not good. It's odd, confusing, and a decent example of Nintendo hard. However, it was part of my childhood thanks to a lovely discount bin at a local video game shop ... and I want others to ~~suffer~~enjoy it as I did long ago.
+Let me preface this. The game I'm going to pitch is not good. It's odd, confusing, and a decent example of Nintendo hard. However, it was part of my childhood thanks to a lovely discount bin at a local video game shop ... and I want others to ~~suffer~~ enjoy it as I did long ago.
 
 That game is Deadly Towers.
 
