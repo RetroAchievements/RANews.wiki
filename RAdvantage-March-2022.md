@@ -65,9 +65,9 @@ Once you've identified the squad of 3 rick-doms, beeline it in your F90-A type a
 
 Once they're all red (or you're confident that the yellow ones are close enough), you'll need to line all 3 up in your cone. They'll mostly be at different ranges here, so it's important to chose your weapons wisely. Specifically...
 
-Right on top of you to the 1st pip: Beam Saber
-Between the 5th and 7th pip: Beam Rifle
-Between the 8th and 11th pip: Mega Beam Bazooka
+* Right on top of you to the 1st pip: Beam Saber
+* Between the 5th and 7th pip: Beam Rifle
+* Between the 8th and 11th pip: Mega Beam Bazooka
 
 If one of them is between beam saber and beam rifle range, it's best not to take the shot, as your available weapons have either a high chance to miss or weak damage output. Once you have all 3 in your optimal ranges, hit the A button and start praying. Having a turbo A button is useful here, since after the shooting animation, any targets you missed will still be in position and you can try another shot. I think you have about 3 to 4 chances to do this before you'll have to reset and try again. Note, if you do hit a target and do not kill it, it'll move to a random spot... most likely outside your firing cone... so try to avoid that.
 
