@@ -1,5 +1,13 @@
 # [Home](Home)
 
+## April 2022
+* [Editorial](Editorial-April-2022)
+* [Play This Set](Play-This-Set-April-2022)
+* [RAdvantage](RAdvantage-April-2022)
+* [RAnniversary](RAnniversary-April-2022)
+* [RASpotlight](RASpotlight-April-2022)
+* [Wish This Set](Wish-this-Set-April-2022)
+
 ## March 2022
 * [Editorial](Editorial-March-2022)
 * [Play This Set](Play-This-Set-March-2022)
