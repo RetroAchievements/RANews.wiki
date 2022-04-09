@@ -75,7 +75,7 @@ This is considered by many to be the best JoJo video game, on whatever platform 
 * Writeup by: {% rauserpic ThisIsDumb %}
 
 <figure style="text-align:center;float:left;width:50%;height:50%">
-<img src="https://retroachievements.org/Images/018140.png">
+<img src="http://retroachievements.org/Images/014314.png">
 <figcaption></figcaption>
 </figure>
 
