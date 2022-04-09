@@ -17,10 +17,7 @@ The controls feel great, gameplay is smooth, and the music is really good too if
 
 This game had a [promotional comic](https://mybargaincomics.com/promo-comics/loaded-do-not-watermark.jpg), which was designed by the comic book artist Garth Ennis, who helped create and design the game characters.
 
-Achievements might be possible, examples could be:
-Collect all health packs in a level
-Clear all enemies
-Timed Level Completion
+Some achievements examples could be: collecting all health packs in a level, clearing all enemies, and timed level completion.
 
 Not a lot of people talk about this game, and fans who enjoy this type of genre should definitely try it out. This game was also released on the Sega Saturn but the PlayStation version is superior.
 
