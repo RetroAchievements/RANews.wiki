@@ -2,7 +2,7 @@
 
 ## April 2022
 * [Editorial](Editorial-April-2022)
-* [Editorial](RAAwards-April-2022)
+* [RA Awards](RAAwards-April-2022)
 * [Play This Set](Play-This-Set-April-2022)
 * [RAdvantage](RAdvantage-April-2022)
 * [RAnniversary](RAnniversary-April-2022)
