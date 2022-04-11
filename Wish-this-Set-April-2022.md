@@ -147,7 +147,7 @@ Many of our players had this game in childhood and it's really anticipated here,
 
 | Game                                                                                                                                                                                                                                                 | Console                     | Genre     |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
-| <a class="gameicon-link" href="https://retroachievements.org/game/3917" target="_blank" rel="noopener"> <img class="https://retroachievements.org/Images/016919.png" alt="Torneko no Daibouken: Fushigi no Dungeon"> <span>Torneko no Daibouken: Fushigi no Dungeon</span></a> | SNES | Roguelike |
+| <a class="gameicon-link" href="https://retroachievements.org/game/3917" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/016919.png" alt="Torneko no Daibouken: Fushigi no Dungeon"> <span>Torneko no Daibouken: Fushigi no Dungeon</span></a> | SNES | Roguelike |
 
 * Writeup by: {% rauserpic Chauckles %}
 
