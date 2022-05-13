@@ -86,7 +86,7 @@ I hope to be able to develop achievements for the Switch version of Clubhouse Ga
 
 | Game                                                                                                                                                                                                                                                 | Console                     | Genre     |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
-| <a class="gameicon-link" href="https://retroachievements.org/game/3501" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/055842.png" alt="\~Hack~ Super Mario World: Remix"> <span>\\~Hack~ Super Mario World: Remix</span></a> | SNES | [Platforming](https://retroachievements.org/game/9680), [2D Platforming](https://retroachievements.org/game/9368) |
+| <a class="gameicon-link" href="https://retroachievements.org/game/3501" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/055842.png" alt="\~Hack~ Super Mario World: Remix"> <span>\~Hack~ Super Mario World: Remix</span></a> | SNES | [Platforming](https://retroachievements.org/game/9680), [2D Platforming](https://retroachievements.org/game/9368) |
 
 * Set and write-up by: {% rauserpic abwaerts %}
 
