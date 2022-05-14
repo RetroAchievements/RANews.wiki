@@ -1,8 +1,6 @@
 This month, the RANews team is spotlighting an extraordinary player, community member, and content creator, Gamechamp! You may recognize her hugely popular [YouTube channel](https://www.youtube.com/c/Gamechamp3000) best known for VG Myths, a series all about overcoming brutally difficult challenge runs. You can also catch her live on [Twitch](https://www.twitch.tv/gamechamp3k). She's made quite a name for herself here on RA, too, as a top 150 player and avid event participant, including winning the 2021 Retro Olypmipcs. Let's get to know a bit more about Gamechamp!
 
-<div class="bingo-winner">
-  {% rauserpic Gamechamp %}
-</div>
+{% rauserpic Gamechamp %}
 
 **How did you find RetroAchievements?**
 
