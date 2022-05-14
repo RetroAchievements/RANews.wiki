@@ -46,7 +46,7 @@ While you are (probably) waiting for _II Zwei_ to get its modern remake, picking
 
 ***
 
-Both Nintendo and SEGA had two of the most successful games of the year in just that month, but the Sony PlayStation would not be as lucky. The releases of this month include but are not limited to: _Battle Arena Toshinden 2_, _Alone in the Dark 2: One-Eyed Jack's Revenge_, and _Skeleton Warriors_. _Alone in the Dark 2_ also released on the Saturn, which according to critics is worse than the PlayStation version and definitely a contender for worst game of the month. None of these got outright bad reviews, but also did not leave the critics impressed in any way. Furthermore, none of these games have an achievement set either, although the former two do have a page ready in case you want to leave a set request.
+Both Nintendo and SEGA had two of the most successful games of the year in just May alone, but the Sony PlayStation would not be as lucky. To make matters worse, they even had two of the lowest scoring- and lowest selling games of this month in _Alone in the Dark: One-Eyed Jack's Revenge_ (310,000 sales) and especially _Skeleton Warriors_ (80,000 sales). Neither of them were absolutely canned mind you, but _Alone in the Dark_ was appreciated far more on PC 2 years before, while _Skeleton Warriors_... exists. It's not an understatement to say that game has been lost to time. Because both of them had multi-platform releases way earlier on other platforms, I won't be talking about them today and instead save them for another This Month In Retro. Which leaves us with the only notable release of this month for the Sony PlayStation, _Battle Arena Toshinden 2_.
 
 |Game|
 |---|
@@ -59,13 +59,23 @@ Both Nintendo and SEGA had two of the most successful games of the year in just 
 |**Sales**|570,000|
 |**Average score**|67%|
 
-While the original _Battle Arena Toshinden_ was quite critically acclaimed, _Battle Arena Toshinden 2_ released to a more... alright reception. It definitely did improve on several aspects the first game was lacking in, but the main criticism was that it did not improve enough to make it a worthwhile new experience. The core gameplay was mostly untouched after all, with only a simple combo system being a new addition. But unfortunately, the 90s was also a time where critics liked to compare one game to another very successful one, and _Battle Arena Toshinden 2_ simply couldn't hold a candle to the other big names in town: _Tekken 2_ and _Virtua Fighter 2_. This is the main defining reason why the average score for this game is as it is, because fans do hold it in a slightly higher regard. Fortunately, the series did go on for two more games on the PlayStation as well, after which it was never seen again.
+While the original _Battle Arena Toshinden_ was quite critically acclaimed, _Battle Arena Toshinden 2_ released to a more... alright reception. It definitely did improve on several aspects the first game was lacking in, but the main criticism was that it did not improve enough to make it a worthwhile new experience. The core gameplay was mostly untouched after all, with only a simple combo system being a new addition. But unfortunately, the 90s was also a time where critics always had to compare one game to another very successful one, and _Battle Arena Toshinden 2_ simply couldn't hold a candle to the other big names in town: _Tekken 2_ and _Virtua Fighter 2_. This is the main defining reason why the average score for this game is as it is, because fans do hold it in a slightly higher regard. Fortunately, the series did go on for two more games on the PlayStation as well, after which it was never seen again. _Battle Arena Toshinden 2_ ended up releasing on the Saturn a few months later as well in the form of _Battle Arena Toshinden URA_, but that version received an overwhelmingly negative review so if you're planning on playing this game, you're probably best off just sticking to the PlayStation version.
+
+***
+
+Ignoring the ports of _Alone in the Dark: One-Eyed Jack's Revenge_ and _Skeleton Warriors_ for now, _Battle Arena Toshinden 2_ is so far the least successful game of the month–which definitely speak to the overall quality we've got this month. And Nintendo also wasn't satisfied with just one game of their owned franchises, so they made it two with the release of _Kirby's Block Ball_ in the west!
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/000001.png) [Alone in the Dark: One-Eyed Jack's Revenge (PlayStation)]( https://retroachievements.org/game/3972)|
+|![](https://retroachievements.org/Images/000001.png) Skeleton Warriors|
 
-(Release details are too unknown. No sales are known, and neither is an average score. The average score is estimated to range between 45%-60% for both the PlayStation and Saturn versions. The game also had a very weird release schedule, but the first Western release for both systems )
+| | |
+|---|---|
+|**Release dates**|JP: December 29, 1995|
+| |WW: May 23, 1996|
+|**Sales**|80,000|
+|**Average score**|67%|
+|**Also released on**|
 
 text
 
