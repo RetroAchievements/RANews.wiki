@@ -180,7 +180,7 @@ A remake of the original _Supapoon_ released a year prior, _Supapoon DX_ is anot
 |---|---|
 |**Release date**|JP: May 31, 1996|
 
-You thought I was done with _Breakout_ clones? You're wrong. You're very, very wrong. I'm going to brainwash you soon and the only thing you'll be able to think of is more _Breakout_. Oh uh, what was I saying again? _Block Kuzushi: Deden no Gyakushuu_ is yet again another _Breakout_ clone, but for the PlayStation this time. This one admittedly isn't too special compared to the other _Breakout_ clones, as it doesn't really do anything new with the formula. It's just a cutesy anime-like _Breakout_ clone that I figured I would tell you about for the sake of an ongoing joke about me showing _Breakout_ clones down your throat. It does have a bit more story though, but if you only care for block-busting action, you'll be fine here.
+You thought I was done with _Breakout_ clones? You're wrong. You're very, very wrong. I'm going to brainwash you soon and the only thing you'll be able to think of is more _Breakout_. Oh uh, what was I saying again? _Block Kuzushi: Deden no Gyakushuu_ is yet again another _Breakout_ clone, but for the PlayStation this time. This one admittedly isn't too special compared to the other _Breakout_ clones, as it doesn't really do anything new with the formula. It's just a cutesy anime-like _Breakout_ clone that I figured I would tell you about for the sake of an ongoing joke about me shoving _Breakout_ clones down your throat. It does have a bit more story though, but if you only care for block-busting action, you'll be fine here.
 
 |Game|
 |---|
