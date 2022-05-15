@@ -200,7 +200,7 @@ Alright, enough _Breakout_ for this edition of This Month In Retro. What I wante
 |---|---|
 |**Release date**|JP: May 31, 1996|
 
-And for the final game of the no-fan-translation-needed group, what else could I talk about but _Kyuin_? This is yet again another beautiful example of a game you would really only find in Japan, as it is a bizarre vertical shooter with a boy riding on a vacuum cleaner, sucking up enemies and shooting them down with... something coming out of that vacuum clear. Yeah, I couldn't make this up either, just accept it. Regardless, it does look like a cute game with many fairy tail inspirations, and a pretty short adventure as well.
+And for the final game of the no-fan-translation-needed group, what else could I talk about but _Kyuin_? This is yet again another beautiful example of a game you would really only find in Japan, as it is a bizarre vertical shooter with a boy riding on a vacuum cleaner, sucking up enemies and shooting them down with... something coming out of that vacuum cleaner. Yeah, I couldn't make this up either, just accept it. Regardless, it does look like a cute game with many fairy tail inspirations, and a pretty short adventure as well.
 
 ***
 
