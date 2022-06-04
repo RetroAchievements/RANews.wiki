@@ -62,12 +62,36 @@ Well, let's just talk about the other highest-rated launch game then. Fortunatel
 | | |
 |---|---|
 |**Release dates**|JP: March 21, 2001|
-| |NA: June 11, 2001
+| |NA: June 11, 2001|
 | |EU: June 22, 2001|
 |**Sales**|1,000,000|
 |**Average score**|91% (Metacritic)|
 
-After the overwhelming success of _Castlevania: Symphony of the Night_, the term "Metroidvania" was born. This new sub-genre would be the main gameplay style we would see in the handheld Castlevania games from here on out, with the first game being _Castlevania: Circle of the Moon_... or just _Castlevania_ in PAL regions. Totally not confusing at all. Circle of the Moon is considered offensive over here, please don't use those words together in one sentence.
+After the overwhelming success of _Castlevania: Symphony of the Night_, the term "Metroidvania" was born. This new sub-genre would be the main gameplay style we would see in the handheld Castlevania games from here on out, with the first game being _Castlevania: Circle of the Moon_... or just _Castlevania_ in PAL regions. Totally not confusing at all. Circle of the Moon is considered offensive over here, please don't use those words together in one sentence. All joking aside though, this game did exactly what we wanted: take the game design of _Symphony of the Night_, and make another game like it. Although unlike its predecessor, this game feels more closely to a mix between Classicvania and Metroidvania, as main protagonist Nathan only has access to a whip instead of various weapons, and sub-weapons also make a return. Though as compensation, there is an extensive card system that brings a wide variety of effect by combining them, ranging from not useful at all to completely broken. You just need to be lucky to get these cards, which is a trend that continues with future games. And in true Metroidvania style, it is still a non-linear game through Dracula's castle, complete with backtracking and progress-based power-ups. But unfortunately, the score given to this game is also one very reflective of the time it released, as _Circle of the Moon_ is still seen as a good game, but often as the least favourite of all Metroidvania entries. It also doesn't help that Castlevania creator Koji Igarashi was not involved with this game, and eventually removed it from the series timeline as well. This game paved the way for the future of the franchise, but more games followed that ended up overshadowing it. Though for me personally, _Circle of the Moon_ is still a special game to me.
+
+The RetroAchievements set covers not only completion itself, but also getting every magic card and most of the important items that can be found. There are also multiple challenges, some involving the cards and others a particular play style. Do be warned though, because if you are planning to master this game completely, you will have to play through the game at least 5 times due to the unlockable modes after beating the game. 
+
+***
+
+Scores are a weird subject, as seen with the past two games receiving outstanding scores that is definitely not agreed on nowadays. Surprisingly, they are also the most extreme cases, as pretty much every other launch game scored between 70 and 90% where most people can agree on... when people know the games at least. Only 5 games scored under 70%, and only 1 of them under 50%. You know the worst part about it though? ...I actually have fond memories of that specific game.
+
+|Game|
+|---|
+|![](image link later) [Tweety & the Magic Gems (Game Boy Advance)]( https://retroachievements.org/game/9051)|
+
+| | |
+|---|---|
+|**Release dates**|JP: March 21, 2001|
+| |EU: June 22, 2001|
+| |NA: July 30, 2001|
+|**Sales**|Unknown|
+|**Average score**|45% (Metacritic)|
+
+Yeah, this game actually came with my Game Boy Advance at launch and I've played through it occasionally, having a good amount of fun with it. I was also much younger at the time though, so perhaps it is just nostalgia blinding me as the reviews do point out completely fair issues with the game. _Tweety and the Magic Gems_ is a party video game based on the _Looney Tunes_, where the players travel around the world to get each of the magical gems before the other player does. After all, why should someone else get the credits for saving a dear friend? Better just beat them at minigames instead of cooperating while your bird friend is turning into stone am I right? The issues most critics had with the game however, is that there is no real balance in game design; mini-games are really short, yet the board game itself is very long as you have to watch every CPU opponent's moves in real-time. And yeah, from what I remember, some minigames can indeed just take a few seconds at best. And hey, party games on handheld consoles always had a tougher time because multiplayer relied on every player having their own Game Boy Advance, as well as a copy of the game, and a link cable. Does this game deserve the low score it received? Probably, probably not; I can't say for sure. I would like to play it again to give it a fair critical view, but unfortunately, the game does not have a set yet on RetroAchievements. I don't foresee this happening in the near future either but hey, if I somehow still got you interested, maybe it can still happen!
+
+***
+
+
 
 # Conclusion
 
@@ -82,3 +106,7 @@ Text
 * Tony Hawk's Pro Skater 2
   * [Wikipedia](https://en.wikipedia.org/wiki/Tony_Hawk%27s_Pro_Skater_2)
   * [Sales (VGChartZ)](https://www.vgchartz.com/game/13567/tony-hawks-pro-skater-2/?region=All)
+* Castlevania: Circle of the Moon
+  * [Wikipedia](https://en.wikipedia.org/wiki/Castlevania:_Circle_of_the_Moon)
+* Tweety and the Magic Gems
+  * [Wikipedia](https://en.wikipedia.org/wiki/Tweety_and_the_Magic_Gems)
