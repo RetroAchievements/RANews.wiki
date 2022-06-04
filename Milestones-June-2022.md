@@ -589,20 +589,9 @@ Also this month we are celebrating our achievement developers by adding a new se
 * {% rauserpic MGNS8M %}
 
 100 Leaderboards Created
-* {% rauserpic Bartis1989 %}
-* {% rauserpic zxmega %}
-* {% rauserpic TheJediSonic %}
-* {% rauserpic deng %}
-* {% rauserpic Fridge %}
-* {% rauserpic timenoe %}
-* {% rauserpic TheMysticalOne %}
-* {% rauserpic soltyd %}
-* {% rauserpic Bedtime %}
-* {% rauserpic blendedsea %}
-* {% rauserpic guindev %}
-* {% rauserpic Keltron3030 %}
-* {% rauserpic Brandovsky %}
-* {% rauserpic Daroachie %}
-* {% rauserpic Alena %}
-* {% rauserpic kdecks %}
-* {% rauserpic Shmelyoff %}
+|{% rauserpic Bartis1989 %}|{% rauserpic zxmega %}|{% rauserpic TheJediSonic %}|
+|{% rauserpic deng %}|{% rauserpic Fridge %}|{% rauserpic timenoe %}|
+|{% rauserpic TheMysticalOne %}|{% rauserpic soltyd %}|{% rauserpic Bedtime %}|
+|{% rauserpic blendedsea %}|{% rauserpic guindev %}|{% rauserpic Keltron3030 %}|
+|{% rauserpic Brandovsky %}|{% rauserpic Daroachie %}|{% rauserpic Alena %}|
+|{% rauserpic kdecks %}|{% rauserpic Shmelyoff %}| |
