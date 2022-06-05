@@ -34,7 +34,24 @@ The Game Boy Advance is currently the 10th best-selling video game system, at a 
 
 # GBA Launch titles
 
-By combining both the releases from North America and PAL regions, there have been a total of 21 releases at launch. Two releases in particular still see themselves near the top of the average rankings for the system, which is an impressive feat in and of itself. Funnily enough though, the first game I'll be talking about is actually a port of a game that was on pretty much every console at the time.
+By combining both the releases from North America and PAL regions, there have been a total of 21 releases at launch. Now, out of those 21 releases, 5 can be considered mostly "ports". I'm not going to diminish their true quality and what new mechanics they brought to the table of course, but I'd rather cover original launch games than talk about what changes these games have over their console counterparts. All of them (aside from _Earthworm Jim_ and _Pitfall_) were on the higher end when it comes to the score ranking though, so I at least felt the need to mention them. And there is some interesting history behind some of them!
+
+* _ChuChu Rocket!_ is the first ever SEGA game to be released on a Nintendo console, and would mark the start of a new era for SEGA.
+* _Rayman Advance_ was intentionally made to be easier than previous versions. Thank the lord for that given how complete BS the original releases were.
+* _Super Mario Advance_ is actually... _Super Mario Bros. 2_ from the All-Stars collection! There were a total of four games released in this series, and they all follow a very stupid naming convention and weird chronological order. 
+
+|Game|Score|
+|---|---|
+|![](https://retroachievements.org/Images/007972.png) [ChuChu Rocket! (Game Boy Advance)]( https://retroachievements.org/game/4050)|84% (Metacritic), 82% (GameRankings)|
+|![](Image later) [Earthworm Jim (Game Boy Advance)]( https://retroachievements.org/game/761)|72% (Metacritic), 66% (GameRankings)|
+|![](https://retroachievements.org/Images/018290.png) [Namco Museum (Game Boy Advance)]( https://retroachievements.org/game/8606)|79% (Metacritic), 72% (GameRankings)|
+|![](Image later) [Pitfall - The Mayan Adventure (Game Boy Advance)]( https://retroachievements.org/game/7755)|58% (Metacritic)|
+|![](https://retroachievements.org/Images/049327.png) [Rayman Advance (Game Boy Advance)]( https://retroachievements.org/game/4106)|84% (Metacritic), 85% (GameRankings)|
+|![](https://retroachievements.org/Images/035249.png) [Super Mario Advance (Game Boy Advance)]( https://retroachievements.org/game/505)|84% (Metacritic), 82% (GameRankings)|
+
+***
+
+With the ports out of the way, let's talk about some of the most favoured games by critics. Two releases in particular still see themselves near the top of the average rankings for the system, which is an impressive feat in and of itself. Funnily enough though, the first game I'll be talking about is a game that has seen many releases on other platforms, but is technically not a direct port. I swear I'm not bending the rules here.
 
 |Game|
 |---|
@@ -45,7 +62,7 @@ By combining both the releases from North America and PAL regions, there have be
 |**Release dates**|NA: June 11, 2001|
 | |EU: June 22, 2001|
 |**Sales**|1,180,000|
-|**Average score**|95% (Metacritic)|
+|**Average score**|95% (Metacritic), 90% (GameRankings)|
 
 Hmm... well, this is an interesting game to talk about I suppose. I'm not really going to deny that I don't care for anything skateboarding-related, but it's undeniable how influential the second _Tony Hawk's Pro Skater_ game has been to the entire industry, still being amongst the highest-rated games of all time. And although handheld versions were often seen as inferior re-releases for a quick cash grab, that is absolutely not the case here. Developed by Vicarious Visions, the game takes an isometric overhead perspective with a slightly simplified control scheme due to the system having less buttons compared to the home console releases. The level editor and multiplayer were also taken out, and the licensed tracks were slightly altered to be instrumental due to system limitations. But aside from these understandable omissions, we have a package that can only be described as an impressive accomplishment. That said, it is tough to say whether this high score is because of it being a launch title, since there have been several Tony Hawk games on the Game Boy Advance since then that are often regarded as superior. After all, this was a launch title so it wasn't able to take advantage of every single aspect of the system. But that is me just assuming stuff since it is really tough to find actual opinions about this game as it shares its name with a million other ports of the game. I tried okay, I'm sorry.
 
@@ -65,11 +82,11 @@ Well, let's just talk about the other highest-rated launch game then. Fortunatel
 | |NA: June 11, 2001|
 | |EU: June 22, 2001|
 |**Sales**|1,000,000|
-|**Average score**|91% (Metacritic)|
+|**Average score**|91% (Metacritic), 88% (GameRankings)|
 
 After the overwhelming success of _Castlevania: Symphony of the Night_, the term "Metroidvania" was born. This new sub-genre would be the main gameplay style we would see in the handheld Castlevania games from here on out, with the first game being _Castlevania: Circle of the Moon_... or just _Castlevania_ in PAL regions. Totally not confusing at all. Circle of the Moon is considered offensive over here, please don't use those words together in one sentence. All joking aside though, this game did exactly what we wanted: take the game design of _Symphony of the Night_, and make another game like it. Although unlike its predecessor, this game feels more closely to a mix between Classicvania and Metroidvania, as main protagonist Nathan only has access to a whip instead of various weapons, and sub-weapons also make a return. Though as compensation, there is an extensive card system that brings a wide variety of effect by combining them, ranging from not useful at all to completely broken. You just need to be lucky to get these cards, which is a trend that continues with future games. And in true Metroidvania style, it is still a non-linear game through Dracula's castle, complete with backtracking and progress-based power-ups. But unfortunately, the score given to this game is also one very reflective of the time it released, as _Circle of the Moon_ is still seen as a good game, but often as the least favourite of all Metroidvania entries. It also doesn't help that Castlevania creator Koji Igarashi was not involved with this game, and eventually removed it from the series timeline as well. This game paved the way for the future of the franchise, but more games followed that ended up overshadowing it. Though for me personally, _Circle of the Moon_ is still a special game to me.
 
-The RetroAchievements set covers not only completion itself, but also getting every magic card and most of the important items that can be found. There are also multiple challenges, some involving the cards and others a particular play style. Do be warned though, because if you are planning to master this game completely, you will have to play through the game at least 5 times due to the unlockable modes after beating the game. 
+The RetroAchievements set covers not only completion itself, but also getting every magic card and most of the important items that can be found. There are also multiple challenges, some involving the cards and others a particular play style. Do be warned though, because if you are planning to master this game completely, you will have to play through the game at least 5 times due to the unlockable modes after beating the game. Fans are overall pretty positive about the set, given how much potential the game has for achievements and also how much we've been getting closer to reaching the full potential within the past few years.
 
 ***
 
@@ -91,7 +108,134 @@ Yeah, this game actually came with my Game Boy Advance at launch and I've played
 
 ***
 
+So that was the worst game of the launch line-up apparently huh. Makes me wonder what's next on the block... wait, what.
 
+|Game|
+|---|
+|![](https://retroachievements.org/Images/032753.png) [Iridion 3D (Game Boy Advance)]( https://retroachievements.org/game/4690)|
+
+| | |
+|---|---|
+|**Release dates**|NA: June 11, 2001|
+| |EU: September 21, 2001|
+|**Sales**|460,000|
+|**Average score**|53% (Metacritic), 57% (Gamerankings)|
+
+Yeah, I wasn't sitting here expecting to talk about a game that commercially did well and isn't a cheap sports game or licensed title as the second-lowest rated launch game. _Iridion 3D_, as the name implies, is a 3D game in the Rail Shooter genre where players go through seven levels, defending earth from the alien Iridion. Though instead of being a true 3D game, the developer used realtime encoding to manipulate 2D sprites into feeling like a 3D game. At that they definitely succeeded though, as _Iridion 3D_ was regarded as one of the best looking GBA games of its time. The gameplay is where most critics panned the game, calling it insults like "nothing more than a tech demo" or "a game only impressing with its graphics". Is there some truth to what they are saying? I haven't personally played the game, but fans themselves tend to not hold this game in too high regards either. Meanwhile the developer said it was the best game for the system that doesn't have licensed characters. Big ego much? Regardless, it was a good enough financial success to get a sequel, which has seen much more positive acclaim.
+
+Both this game and the sequel have sets on RetroAchievements, with the game of today testing your skill at the game. Simply beating every level won't be enough for a mastery, as you also have to do it on hard difficulty, and also on hard difficulty without dying. The game has a life system and it's game over upon losing them all, so practice, practice, and more practice!
+
+***
+
+So far all of the games I've talked about were properties not belonging to Nintendo. Aside from _Super Mario Advance_, they themselves weren't really part of the launch line-up. That is, with two major exceptions:
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/006799.png) [F-Zero: Maximum Velocity (Game Boy Advance)]( https://retroachievements.org/game/507)|
+
+| | |
+|---|---|
+|**Release dates**|JP: March 21, 2001|
+| |NA: June 11, 2001|
+| |EU: June 22, 2001|
+|**Sales**|1,050,000|
+|**Average score**|86% (Metacritic), 83% (Gamerankings)|
+
+Like how _F-Zero_ was a launch game for the SNES, _F-Zero: Maximum Velocity_ keeps that trend going on a handheld often compared to the SNES. As a result, we have a game that also looks similar to the SNES game, but that has some interesting techniques used to take advantage of the Game Boy Advance's limitations, like a pseudo-3D visual technique based on bitmap graphics to give an illusion of depth. The structure of the game is also similar: go through five laps on a race track without taking too much damage or being in last place. The high-speed futuristic racing action has made its way to the handheld well, and is still very much beloved by fans across the world. Out of all the games I've talked about so far, _F-Zero: Maximum Velocity_ is the game that stood the test of the time the best, resulting in two more sequels on the same platform of which one is currently still Japanese exclusive.
+
+The RetroAchievements set asks you to master every cup on every available difficulty, as well as every cup on the highest difficulty with every machine available in the game. Still, this high difficulty did not withhold many achievers from obtaining that mastery. There are also some cool achievements for skipping sections of a map that may end up being beneficial for when you're going for the Master achievements!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/024183.png) [Kuru Kuru Kururin (Game Boy Advance)]( https://retroachievements.org/game/5377)|
+
+| | |
+|---|---|
+|**Release dates**|JP: March 21, 2001|
+| |EU: June 22, 2001|
+|**Sales**|310,000|
+|**Average score**|74% (Metacritic)|
+
+I initially thought for this to be a hidden gem given that it's not talked about often, as well as not being released in North America. It's not necessarily a well-known game either for that reason, as later games have never made it out of Japan either. Nintendo didn't really give this game much of a chance in the west, and that is a real shame as I personally adore _Kuru Kuru Kururin_. It is a fun puzzle game where a constantly rotating stick has to make it through a maze without touching the sides, where stage-specific gimmicks can alter how this idea is approached. It gets much harder quite quickly, but it is also highly addictive. Critics overall agree with my opinion, stating it is a simple- yet effective game that you can pick up and play at any time. As mentioned before, it didn't do half bad despite being a new IP, and got two sequels as a result. As it is a first-party Nintendo franchise as well, a reference to the series has also been made in the _Super Smash Bros._ series.
+
+I haven't played the achievement set myself yet, but it is quite a popular one. Of course, I did not joke about the game getting quite difficult, as you'll have to go through all levels on various difficulties and without taking damage. Still, it is a puzzle game at its core so if you master the mechanics and persevere, this is very much a doable mastery. The hardest achievement of this set is the "Master" achievement, where you have to beat the times for levels. Gotta go fast.
+
+***
+
+Amongst the launch titles, there are also a lot of games that aren't really talked about often, some of them even being very unknown. Like, did you know that there is a kart racer game with Konami characters that predates _Mario Kart: Super Circuit_? I'm probably asking this question in the wrong community but I'm just going to assume it's a hidden gem.
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/014315.png) [Konami Krazy Racers (Game Boy Advance)]( https://retroachievements.org/game/2543)|
+
+| | |
+|---|---|
+|**Release dates**|JP: March 21, 2001|
+| |NA: June 11, 2001|
+| |EU: June 22, 2001|
+|**Sales**|160,000|
+|**Average score**|78% (Metacritic), 81% (Gamerankings)|
+
+Playing very similarly to other kart racing games, _Konami Krazy Racers_ is a crossover between multiple Konami franchises such as _Legend of the Mystical Ninja_, _Castlevania_, _Metal Gear_ and several other series. There are multiple items to grab to hinder opponents- or make yourself go fast, so everything that you expect from a kart racer is absolutely available here. But the best part about a crossover like this is that several of the items, music pieces, and tracks are based after Konami properties too, like the baseball stadium from the _Power Pro_ series. The game definitely won't blow your mind away as it doesn't bring much new to the table, but it's very much a competent kart racer that slightly went under the radar. After all, _Mario Kart: Super Circuit_ was close to releasing as well and the rest is history.
+
+Unfortunately, that also means _Konami Krazy Racers_ does not have a set on RetroAchievements yet, although the task has been picked up a few times in the past. Personally speaking, I would definitely love to see a set for this game!
+
+***
+
+I've been going on for a while, but not many games are left now. So I figured it's time for a fast round of games that I felt were worth talking about!
+
+|Game|
+|---|
+|![](Image soon) [Pinobee: Wings of Adventure (Game Boy Advance)]( https://retroachievements.org/game/1369)|
+
+| | |
+|---|---|
+|**Release dates**|JP: March 21, 2001|
+| |NA: June 11, 2001|
+| |EU: June 22, 2001|
+|**Sales**|80,000|
+|**Average score**|61% (Metacritic), 67% (Gamerankings)|
+
+The award for the most inoffensive- yet unremarkable game of the GBA launch probably goes to _Pinobee: Wings of Adventure_. This is a stylish 2D platformer, which is also where most of the praises from critics went to: the graphics. Most of the actual stages felt dry and boring according to them, which makes exploring them not as fun as the developer wanted it to be. But it does have several secrets and alternate endings, so if you're looking for something completely new, this might be worth giving a shot. It does not have a RetroAchievements set yet though!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/014315.png) [Super Dodge Ball Advance (Game Boy Advance)]( https://retroachievements.org/game/5710)|
+
+| | |
+|---|---|
+|**Release dates**|JP: March 21, 2001|
+| |NA: June 11, 2001|
+| |EU: November 16, 2001|
+|**Sales**|200,000|
+|**Average score**|79% (Metacritic), 75% (Gamerankings)|
+
+Now, I am not 100% sure, but when I looked up gameplay for this game, I feel like I've played it before myself. As the name implies, it is a dodge ball game that is a spin-off of the _Super Dodge Ball_ series, where the player controls a team through a tournament mode to throw balls into other kids their faces. You know, my favourite past-time hobby! The bigger critic outlets weren't too positive on the game, but it still scored a total of 79% on Metacritic which is definitely not bad at all. And for this game, a RetroAchievements set is available! A lot of the achievements are based on the special moves players can do, like throwing a ball so hard it creates a black hole. I wish I could do that, but I suppose I still have a few years of training ahead of me.
+
+|Game|
+|---|
+|![](Image soon) [GT Advance Championship Racing (Game Boy Advance)]( https://retroachievements.org/game/8209)|
+
+| | |
+|---|---|
+|**Release dates**|JP: March 21, 2001|
+| |NA: June 8, 2001 (...wat?)|
+| |EU: June 15, 2001 (...wat 2.0?)|
+|**Sales**|330,000|
+|**Average score**|82% (Metacritic), 78% (Gamerankings)|
+
+Remember in the last issue when I talked about the forming of company MTO, known for making gamez with the epic letter Z? This game is also made by them, but I am severely disappointed it's not called GT Advanze Championzhip Razing. All joking aside, this game features forty-five Japanese cars and thirty-two tracks from a 3D perspective, which is very impressive for a launch title. So much so that the game even ended up in a bidding war for publishers in the West, which THQ won. Then they realized they spent way too much and replaced the save feature with a password system, which uh, fans didn't really take lightly. Regardless, it is a very interesting title that got followed up by two more games, though none of these games have an achievement set yet unfortunately.
+
+***
+
+And that's it for the Game Boy Advance Launch line-up! There are a total of 5 games which I haven't talked about, with most of them still doing good but they simply aren't games I enjoy. And even if you pay me money, I'm not going to talk about a football game, forget it. I'm totally letting by bias shine through here but if there's one thing I hate more than Mondays, it's football. Anyway, I hope you enjoyed this Game Boy Advance retrospective!
+
+|Game|Score|
+|---|---|
+|![](https://retroachievements.org/Images/044292.png) [Army Men Advance (Game Boy Advance)]( https://retroachievements.org/game/8046)|57% (Metacritic)|
+|![](Image later) [Fire Pro Wrestling (Game Boy Advance)]( https://retroachievements.org/game/9329)|80% (Metacritic), 77% (GameRankings)|
+|![](Image later) [Ready 2 Rumble Boxing: Round 2 (Game Boy Advance)]( https://retroachievements.org/game/8067)|57% (Metacritic)|
+|![](https://retroachievements.org/Images/051995.png) [Top Gear GT Championship (Game Boy Advance)]( https://retroachievements.org/game/18369)|78% (Metacritic)|
 
 # Conclusion
 
@@ -110,3 +254,24 @@ Text
   * [Wikipedia](https://en.wikipedia.org/wiki/Castlevania:_Circle_of_the_Moon)
 * Tweety and the Magic Gems
   * [Wikipedia](https://en.wikipedia.org/wiki/Tweety_and_the_Magic_Gems)
+* Iridion 3D
+  * [Wikipedia](https://en.wikipedia.org/wiki/Iridion_3D)
+  * [Sales (VGchartZ)](https://www.vgchartz.com/game/15012/iridion-3d/?region=All)
+* F-Zero: Maximum Velocity
+  * [Wikipedia](https://en.wikipedia.org/wiki/F-Zero:_Maximum_Velocity)
+  * [Sales (VGchartZ)](https://www.vgchartz.com/game/3236/f-zero-maximum-velocity/?region=All)
+* Kuru Kuru Kururin
+  * [Wikipedia](https://en.wikipedia.org/wiki/Kuru_Kuru_Kururin)
+  * [Sales (VGchartZ)](https://www.vgchartz.com/game/3631/kurukuru-kururin/?region=All)
+* Konami Krazy Racers
+  * [Wikipedia](https://en.wikipedia.org/wiki/Konami_Krazy_Racers)
+  * [Sales (VGchartZ)](https://www.vgchartz.com/game/3624/konami-krazy-racers/?region=All)
+* Pinobee: Wings of Adventure
+  * [Wikipedia](https://en.wikipedia.org/wiki/Pinobee:_Wings_of_Adventure)
+  * [Sales (VGchartZ)](https://www.vgchartz.com/game/15363/pinobee-wings-of-adventure/?region=All)
+* Super Dodge Ball Advance
+  * [Wikipedia](https://en.wikipedia.org/wiki/Super_Dodge_Ball_Advance)
+  * [Sales (VGchartZ)](https://www.vgchartz.com/game/28453/super-dodge-ball-advance/?region=All)
+* GT Advance Championship Racing
+  * [Wikipedia](https://en.wikipedia.org/wiki/GT_Advance_Championship_Racing)
+  * [Sales (VGchartZ)](https://www.vgchartz.com/game/26972/gt-advance-championship-racing/?region=All)
