@@ -1,6 +1,8 @@
-Hello all and welcome to This Month in Retro! Today, we have a very special edition. Although I had not planned for it when I picked a random year to talk about, June 2001 is, in fact, the month when the Game Boy Advance was released in both North America and PAL regions! So today will mostly be a celebratory piece about the handheld itself, as well as most of the launch games, with a few other big hitters from other consoles this month as well. Which is good since aside from the Game Boy Advance launch, it was a pretty... boring month to say the least. So boring in fact that I only have 1 interesting Japanese-only game to talk about today. And yeah, that is absolutely saying something given the huge amount of interesting games I covered in last month's edition.
+Hello all and welcome to This Month in Retro! Today, we have a very special edition. Although I had not planned for it when I picked a random year to talk about, June 2001 is, in fact, the month when the Game Boy Advance was released in both North America and PAL regions! So today will be a celebratory piece about the handheld itself and all of the launch games.
 
-So how will this month's edition be structured? Firstly, I will be talking about the legacy of the actual handheld itself, after which I'll be going through several of the best releases, the worst releases, some hidden gems, and cover the set if they are currently available on RetroAchievements. Finally, I'll be going through a few other notable releases not on the Game Boy Advance, but that definitely define this month in gaming. So without further ado, let's take a look at one of Nintendo's biggest successes in the handheld industry!
+This unfortunately means that yes, I won't be talking about other games this month, neither from the western- or eastern side of the world. This article will already be completely filled with just the launch games alone, and I don't want to turn this into a five hour long documentary. It is a shame, but I can also assure you that there weren't too many interesting games to talk about this month regardless--either they are very well-known already like [Sonic Adventure 2](https://retroachievements.org/game/3417) so my commentary wouldn't really add much, or they just aren't... y'know, good. Especially on the Japanese side there was only one interesting game to talk about, which is [Star Ocean: Blue Sphere](https://retroachievements.org/game/5228). So yeah, I'll just keep it to the Game Boy Advance for this month!
+
+So how will this month's edition be structured? Firstly, I will be talking about the legacy of the actual handheld itself, talking about how it came to be and what impact it had on the gaming industry as a whole. After which I'll be going through several of the best releases, the worst releases, some hidden gems, and cover the achievement sets for the games if they are currently available on RetroAchievements. So without further ado, let's take a look at one of Nintendo's biggest successes in the handheld industry!
 
 ***
 
@@ -34,7 +36,7 @@ The Game Boy Advance is currently the 10th best-selling video game system, at a 
 
 # GBA Launch titles
 
-By combining both the releases from North America and PAL regions, there have been a total of 21 releases at launch. Now, out of those 21 releases, 5 can be considered mostly "ports". I'm not going to diminish their true quality and what new mechanics they brought to the table of course, but I'd rather cover original launch games than talk about what changes these games have over their console counterparts. All of them (aside from _Earthworm Jim_ and _Pitfall_) were on the higher end when it comes to the score ranking though, so I at least felt the need to mention them. And there is some interesting history behind some of them!
+By combining both the releases from North America and PAL regions, there have been a total of 21 releases at launch. Now, out of those 21 releases, 6 can be considered mostly "ports". I'm not going to diminish their true quality and what new mechanics they brought to the table of course, but I'd rather cover original launch games than talk about what changes these games have over their console counterparts. All of them (aside from _Earthworm Jim_ and _Pitfall_) were on the higher end when it comes to the score ranking though, so I at least felt the need to mention them. And there is some interesting history behind some of them!
 
 * _ChuChu Rocket!_ is the first ever SEGA game to be released on a Nintendo console, and would mark the start of a new era for SEGA.
 * _Rayman Advance_ was intentionally made to be easier than previous versions. Thank the lord for that given how complete BS the original releases were.
@@ -84,13 +86,13 @@ Well, let's just talk about the other highest-rated launch game then. Fortunatel
 |**Sales**|1,000,000|
 |**Average score**|91% (Metacritic), 88% (GameRankings)|
 
-After the overwhelming success of _Castlevania: Symphony of the Night_, the term "Metroidvania" was born. This new sub-genre would be the main gameplay style we would see in the handheld Castlevania games from here on out, with the first game being _Castlevania: Circle of the Moon_... or just _Castlevania_ in PAL regions. Totally not confusing at all. Circle of the Moon is considered offensive over here, please don't use those words together in one sentence. All joking aside though, this game did exactly what we wanted: take the game design of _Symphony of the Night_, and make another game like it. Although unlike its predecessor, this game feels more closely to a mix between Classicvania and Metroidvania, as main protagonist Nathan only has access to a whip instead of various weapons, and sub-weapons also make a return. Though as compensation, there is an extensive card system that brings a wide variety of effect by combining them, ranging from not useful at all to completely broken. You just need to be lucky to get these cards, which is a trend that continues with future games. And in true Metroidvania style, it is still a non-linear game through Dracula's castle, complete with backtracking and progress-based power-ups. But unfortunately, the score given to this game is also one very reflective of the time it released, as _Circle of the Moon_ is still seen as a good game, but often as the least favourite of all Metroidvania entries. It also doesn't help that Castlevania creator Koji Igarashi was not involved with this game, and eventually removed it from the series timeline as well. This game paved the way for the future of the franchise, but more games followed that ended up overshadowing it. Though for me personally, _Circle of the Moon_ is still a special game to me.
+After the overwhelming success of _Castlevania: Symphony of the Night_, the term "Metroidvania" was born. This new sub-genre would be the main gameplay style we would see in the handheld Castlevania games from here on out, with the first game being _Castlevania: Circle of the Moon_... or just _Castlevania_ in PAL regions. Totally not confusing at all. Circle of the Moon is considered offensive over here, please don't use those words together in one sentence. All joking aside though, this game did exactly what we wanted: take the game design of _Symphony of the Night_, and make another game like it. Although unlike its predecessor, this game feels more closely to a mix between Classicvania and Metroidvania, as main protagonist Nathan only has access to a whip instead of various weapons, and sub-weapons also make a return. Though as compensation, there is an extensive card system that brings a wide variety of effect by combining them, ranging from not useful at all to completely broken. You just need to be lucky to get these cards, which is a trend that continues with future games. And in true Metroidvania style, it is still a non-linear game through Dracula's castle, complete with backtracking and progress-based power-ups. But unfortunately, the score given to this game is also one very reflective of the time it released, as _Circle of the Moon_ is still seen as a good game, but often as the least favourite of all Metroidvania entries. It also doesn't help that Castlevania creator Koji Igarashi was not involved with this game, and eventually removed it from the series timeline as well. This game paved the way for the future of the franchise, but more games followed that ended up overshadowing it. Though for me personally, _Circle of the Moon_ is still a special game that I'll always cherish.
 
 The RetroAchievements set covers not only completion itself, but also getting every magic card and most of the important items that can be found. There are also multiple challenges, some involving the cards and others a particular play style. Do be warned though, because if you are planning to master this game completely, you will have to play through the game at least 5 times due to the unlockable modes after beating the game. Fans are overall pretty positive about the set, given how much potential the game has for achievements and also how much we've been getting closer to reaching the full potential within the past few years.
 
 ***
 
-Scores are a weird subject, as seen with the past two games receiving outstanding scores that is definitely not agreed on nowadays. Surprisingly, they are also the most extreme cases, as pretty much every other launch game scored between 70 and 90% where most people can agree on... when people know the games at least. Only 5 games scored under 70%, and only 1 of them under 50%. You know the worst part about it though? ...I actually have fond memories of that specific game.
+Scores are a weird subject, as seen with the past two games receiving outstanding scores that are definitely not agreed on nowadays. Surprisingly, they are also the most extreme cases, as pretty much every other launch game scored between 70 and 90% where most people can agree on... when people know the games at least. Only 5 games scored under 70%, and only 1 of them under 50%. You know the worst part about it though? ...I actually have fond memories of that specific game.
 
 |Game|
 |---|
@@ -200,7 +202,7 @@ The award for the most inoffensive- yet unremarkable game of the GBA launch prob
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/014315.png) [Super Dodge Ball Advance (Game Boy Advance)]( https://retroachievements.org/game/5710)|
+|![](https://retroachievements.org/Images/043880.png) [Super Dodge Ball Advance (Game Boy Advance)]( https://retroachievements.org/game/5710)|
 
 | | |
 |---|---|
@@ -226,13 +228,25 @@ Now, I am not 100% sure, but when I looked up gameplay for this game, I feel lik
 
 Remember in the last issue when I talked about the forming of company MTO, known for making gamez with the epic letter Z? This game is also made by them, but I am severely disappointed it's not called GT Advanze Championzhip Razing. All joking aside, this game features forty-five Japanese cars and thirty-two tracks from a 3D perspective, which is very impressive for a launch title. So much so that the game even ended up in a bidding war for publishers in the West, which THQ won. Then they realized they spent way too much and replaced the save feature with a password system, which uh, fans didn't really take lightly. Regardless, it is a very interesting title that got followed up by two more games, though none of these games have an achievement set yet unfortunately.
 
+|Game|
+|---|
+|![](https://retroachievements.org/Images/044292.png) [Army Men Advance (Game Boy Advance)]( https://retroachievements.org/game/8046)|
+
+| | |
+|---|---|
+|**Release dates**|NA: June 5, 2001 (...seriously, what is with games releasing before the GBA came out)|
+| |EU: June 22, 2001|
+|**Sales**|Unknown|
+|**Average score**|57% (Metacritic)|
+
+Now if we left critics out of the question, this game has a very high chance of being the actual worst game of the launch line-up. I'm surely not speaking for everyone but just a quick look at GameFAQs gave me the impression everyone hates this top-down shooter. I haven't played it myself but when I looked at some gameplay (that doesn't have any background music by the way), I can see why. Everything about the game is bland, from level design to actual gameplay. But if you are still interested in playing this game then please, don't let me stop you, as there is a RetroAchievements set available. It looks to be a pretty simple set that mostly just involves the player playing through every level as both characters, with the hardest one being to beat the game on hard without dying. This game doesn't have any masters yet, so if you're interested in claiming the title as the first master of a game loathed by the internet, there you go.
+
 ***
 
-And that's it for the Game Boy Advance Launch line-up! There are a total of 5 games which I haven't talked about, with most of them still doing good but they simply aren't games I enjoy. And even if you pay me money, I'm not going to talk about a football game, forget it. I'm totally letting by bias shine through here but if there's one thing I hate more than Mondays, it's football. Anyway, I hope you enjoyed this Game Boy Advance retrospective!
+And that's it for the Game Boy Advance Launch line-up! There are a total of 4 games which I haven't talked about, with most of them still doing good but they simply aren't games I enjoy. It was already very tough for me to talk about _Tony Hawk's Pro Skater 2_, so talking nonsense about games I don't enjoy will just be filler text anyway. And even if you pay me money, I'm never going to talk about a football game, forget it. I'm totally letting by bias shine through here but if there's one thing I hate more than Mondays, it's football. Anyway, I hope you enjoyed this Game Boy Advance retrospective!
 
 |Game|Score|
 |---|---|
-|![](https://retroachievements.org/Images/044292.png) [Army Men Advance (Game Boy Advance)]( https://retroachievements.org/game/8046)|57% (Metacritic)|
 |![](Image later) [Fire Pro Wrestling (Game Boy Advance)]( https://retroachievements.org/game/9329)|80% (Metacritic), 77% (GameRankings)|
 |![](Image later) [Ready 2 Rumble Boxing: Round 2 (Game Boy Advance)]( https://retroachievements.org/game/8067)|57% (Metacritic)|
 |![](https://retroachievements.org/Images/051995.png) [Top Gear GT Championship (Game Boy Advance)]( https://retroachievements.org/game/18369)|78% (Metacritic)|
@@ -275,3 +289,6 @@ Text
 * GT Advance Championship Racing
   * [Wikipedia](https://en.wikipedia.org/wiki/GT_Advance_Championship_Racing)
   * [Sales (VGchartZ)](https://www.vgchartz.com/game/26972/gt-advance-championship-racing/?region=All)
+* Army Men Advance
+  * [Wikipedia](https://en.wikipedia.org/wiki/Army_Men_Advance)
+  * [Reviews (GameFAQs)](https://gamefaqs.gamespot.com/gba/471235-army-men-advance/reviews)
