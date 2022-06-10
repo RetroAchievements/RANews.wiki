@@ -3,25 +3,25 @@ This month we have a new page being added to RANews in the form of Milestones! L
 
 ## Points Overall
 
-500,000 Points
+####500,000 Points
 |{% rauserpic MaxMilyin %}|{% rauserpic HippopotamusRex %}||
 
-400,000 Points
+####400,000 Points
 |{% rauserpic Sarconius %}|{% rauserpic Andrey199650 %}||
 
-300,000 Points
+####300,000 Points
 |{% rauserpic Wendigo %}|{% rauserpic guineu %}|{% rauserpic AmericanNinja %}|
 |{% rauserpic FabricioPrie %}|{% rauserpic ShadwSonic %}|{% rauserpic Xymjak %}|
 |{% rauserpic yopadato %}|{% rauserpic BerserkerBR %}|{% rauserpic mikeisafighter %}|
 
-200,000 Points
+####200,000 Points
 |{% rauserpic SeredaVadim %}|{% rauserpic metalbubble403 %}|{% rauserpic cochese788 %}|
 |{% rauserpic Draco655 %}|{% rauserpic Infernum %}|{% rauserpic Alexxi %}|
 |{% rauserpic Arekdias %}|{% rauserpic Veritasu %}|{% rauserpic ChronoGear %}|
 |{% rauserpic HolyShinx %}|{% rauserpic DUT %}|{% rauserpic Olafur %}|
 |{% rauserpic Wiiner %}|||
 
-200,000 Points
+####200,000 Points
 |{% rauserpic ramosgamer81 %}|{% rauserpic deng %}|{% rauserpic Bendyhuman %}|
 |{% rauserpic Pixelach %}|{% rauserpic marcelosnp %}|{% rauserpic Jungon %}|
 |{% rauserpic danibodom %}|{% rauserpic Valenstein %}|{% rauserpic Grahamtams %}|
@@ -31,7 +31,7 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% rauserpic oakley %}|{% rauserpic Nevermond12 %}|{% rauserpic AuburnRDM %}|
 |{% rauserpic CobaltZeroni %}|||
 
-175,000 Points
+####175,000 Points
 |{% rauserpic starlite %}|{% rauserpic spikeriley %}|{% rauserpic BahamutVoid %}|
 |{% rauserpic Zio %}|{% rauserpic Shootzy %}|{% rauserpic Annonith %}|
 |{% rauserpic FlavourSavior %}|{% rauserpic SamsamDaGameMan %}|{% rauserpic ImpliedKappa %}|
@@ -40,7 +40,7 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% rauserpic Thoreau %}|{% rauserpic darkwolf7786 %}|{% rauserpic FireSonic %}|
 |{% rauserpic MarcosRx %}|||
 
-150,000 Points
+####150,000 Points
 |{% rauserpic Pudpod %}|{% rauserpic Shishio64 %}|{% rauserpic Braek %}|
 |{% rauserpic TioRyu %}|{% rauserpic GOGZero %}|{% rauserpic chocolatiel %}|
 |{% rauserpic bonecrusher1022 %}|{% rauserpic leislonjose %}|{% rauserpic Ducke649 %}|
@@ -55,7 +55,7 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% rauserpic Jamiras %}|{% rauserpic xRidley %}|{% rauserpic Kinglink %}|
 |{% rauserpic Ryan914 %}|{% rauserpic IantasGames1995 %}|{% rauserpic zanyeyedzach %}|
 
-125,000 Points
+####125,000 Points
 |{% rauserpic Exoddis %}|{% rauserpic Shioxus %}|{% rauserpic bobolopster %}|
 |{% rauserpic danilofent97 %}|{% rauserpic Kuluk01 %}|{% rauserpic GIGsnake %}|
 |{% rauserpic deathbychipmunk %}|{% rauserpic Waishler %}|{% rauserpic Retrokaiser %}|
@@ -70,7 +70,7 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% rauserpic CMatador %}|{% rauserpic FmcCordeiro %}|{% rauserpic fabiotwotwo %}|
 |{% rauserpic FlamingDoom %}|{% rauserpic Sylrifaide %}|{% rauserpic Xotoco %}|
 
-100,000 Points
+####100,000 Points
 |{% rauserpic chrisjmuller1980 %}|{% rauserpic Pampa50 %}|{% rauserpic MrBird %}|
 |{% rauserpic RomaKiev %}|{% rauserpic Nora00 %}|{% rauserpic RetroRobb %}|
 |{% rauserpic matheus2653 %}|{% rauserpic Rub88 %}|{% rauserpic Nevanos %}|
@@ -104,7 +104,7 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% rauserpic Hdot12 %}|{% rauserpic KlydeKadell %}|{% rauserpic stfN1337 %}|
 |{% rauserpic Damniel %}|{% rauserpic JAM %}||
 
-75,000 Points
+####75,000 Points
 |{% rauserpic Adman77 %}|{% rauserpic supergiuu %}|{% rauserpic ParaParaKing %}|
 |{% rauserpic TheGameingChef %}|{% rauserpic BubbleRoxie %}|{% rauserpic SherryBirkin %}|
 |{% rauserpic AprendizPE %}|{% rauserpic MauricioReis %}|{% rauserpic Gr1nya %}|
@@ -158,7 +158,7 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% rauserpic Hoopernatorial %}|{% rauserpic Hunser %}|{% rauserpic Jaytwelve %}|
 |{% rauserpic Seneloide %}|{% rauserpic DiFed %}||
 
-50,000 Points
+####50,000 Points
 |{% rauserpic AngryPotato %}|{% rauserpic HardcoreGamer %}|{% rauserpic Pronin86 %}|
 |{% rauserpic IKINNIK %}|{% rauserpic FoliatedPupura %}|{% rauserpic goldsaint %}|
 |{% rauserpic Nikolay77 %}|{% rauserpic ToxicAntidote %}|{% rauserpic bcrew1375 %}|
