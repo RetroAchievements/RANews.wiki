@@ -916,6 +916,8 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% Bartis1989 %}|{% Yakurena %}||
 
 
+# Achievement Developer Milestones
+
 It's not only our players here on RetroAchievements that have milestones to reach. Below you will find below lists of all developers who qualified this month for the following milestones: achievements created, points awarded to users, achievements awarded to users, code notes created, and also leaderboards created.
 
 
