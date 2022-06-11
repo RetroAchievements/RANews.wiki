@@ -59,7 +59,7 @@ RetroAchievements has been online for a while now, and through the years tickets
 
 ### Do’s
 
-* Open a ticket if an achievement is not triggering and you went through the [checklist](https://docs.google.com/document/d/1cDnXwvuxa0l6wmvcKSQrTZA3crvG4w2YPgbCIHugeTI/edit#bookmark=id.4jaegg99yegr) to ensure you fulfill the criteria. This ticket can be used for a manual unlock (more on manual unlocks [here](https://docs.google.com/document/d/1cDnXwvuxa0l6wmvcKSQrTZA3crvG4w2YPgbCIHugeTI/edit#bookmark=id.uuibzre51w35))
+* Open a ticket if an achievement is not triggering and you went through the [checklist](https://github.com/RetroAchievements/RANews/wiki/In-depth-Guide:-The-Anatomy-Of-A-Good-Ticket#common-issues-checklist) to ensure you fulfill the criteria. This ticket can be used for a manual unlock (more on manual unlocks [here](https://github.com/RetroAchievements/RANews/wiki/In-depth-Guide:-The-Anatomy-Of-A-Good-Ticket#requesting-a-manual-unlock))
 * Open a ticket if an achievement is triggering at a moment that is not intended based on the achievement description
 
 ### Don’ts
@@ -72,7 +72,7 @@ RetroAchievements has been online for a while now, and through the years tickets
 ### Etiquette
 
 * Don’t be disrespectful/hateful towards developers when opening a ticket out of frustration.
-* Write as many details as possible in your ticket. (see how to write a helpful ticket [here](https://docs.google.com/document/d/1cDnXwvuxa0l6wmvcKSQrTZA3crvG4w2YPgbCIHugeTI/edit#bookmark=id.mopt4mpziiv))
+* Write as many details as possible in your ticket. (see how to write a helpful ticket [here](https://github.com/RetroAchievements/RANews/wiki/In-depth-Guide:-The-Anatomy-Of-A-Good-Ticket#how-to-submit-a-good-ticket))
 * The primary language on RetroAchievements is English, and so is the majority of developers. Make sure you write your ticket in English.
 
 ***
@@ -145,7 +145,7 @@ Most developers develop their achievements in RALibretro. As a developer, this i
 
 As a player, this is the field where you indicate what version of the emulator mentioned above you are currently using.
 
-Remember the [checklist?](https://docs.google.com/document/d/1cDnXwvuxa0l6wmvcKSQrTZA3crvG4w2YPgbCIHugeTI/edit#bookmark=id.4jaegg99yegr) This is a prime example of why some achievements do not trigger. Filling in an outdated version here will very quickly lead to the initial solution of developers asking you to update your emulator.
+Remember the [checklist?](https://github.com/RetroAchievements/RANews/wiki/In-depth-Guide:-The-Anatomy-Of-A-Good-Ticket#common-issues-checklist) This is a prime example of why some achievements do not trigger. Filling in an outdated version here will very quickly lead to the initial solution of developers asking you to update your emulator.
 
 ### Mode
 
@@ -202,7 +202,7 @@ In RALibretro you can find your save files in RALibretro > Saves.
 
 You fought hard and proud for that achievement, and you did your best on providing the developer with the most informative and high-quality ticket possible to provide the community with valuable content. Now you want your reward! 
 
-Apart from replaying the game, there is a process called the manual unlock at RetroAchievements. The following will be an explanation in the same style of the document, but gives no actual rights to any unlocks. For the official page on manual unlocks, click [here](https://docs.retroachievements.org/FAQ/#how-can-i-get-credit-for-an-achievement-i-earned-but-wasnt-awarded)
+Apart from replaying the game, there is a process called the manual unlock at RetroAchievements. The following will be an explanation in the same style of the document, but gives no actual rights to any unlocks. For the official page on manual unlocks, click [here].(https://docs.retroachievements.org/FAQ/#how-can-i-get-credit-for-an-achievement-i-earned-but-wasnt-awarded)
 
 ### Proof
 
