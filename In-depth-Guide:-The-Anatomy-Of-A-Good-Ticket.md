@@ -3,30 +3,30 @@
 ***
 
 ## Table Of Contents
-* Introduction
-* To Open, Or Not To Open, That Is The Question
-  * Do’s
-  * Don'ts
-  * Etiquette
-* Common Issues Checklist
-  * Check Your Emulator
-  * Check The Game Page, Achievement Page & Forum Topic
-  * Is Your Emulator Supported?
-* How To Submit A Good Ticket
-  * Getting To The Ticket Submission Form
-  * Dissecting The Form
-    * Issue
-    * Emulator
-    * Emulator Version
-    * Mode
-  * Let’s Get Down To Business!
-    * RetroAchievements Hash
-    * Description
-  * Save files
-* Requesting A Manual Unlock
-  * Proof
-  * Process
-* Closing Words
+* [Introduction](https://github.com/RetroAchievements/RANews/wiki/In-depth-Guide:-The-Anatomy-Of-A-Good-Ticket#introduction)
+* [To Open, Or Not To Open, That Is The Question](https://github.com/RetroAchievements/RANews/wiki/In-depth-Guide:-The-Anatomy-Of-A-Good-Ticket#to-open-or-not-to-open-that-is-the-question)
+  * [Do’s](https://github.com/RetroAchievements/RANews/wiki/In-depth-Guide:-The-Anatomy-Of-A-Good-Ticket#dos)
+  * [Don'ts](https://github.com/RetroAchievements/RANews/wiki/In-depth-Guide:-The-Anatomy-Of-A-Good-Ticket#donts)
+  * [Etiquette](https://github.com/RetroAchievements/RANews/wiki/In-depth-Guide:-The-Anatomy-Of-A-Good-Ticket#etiquette)
+* [Common Issues Checklist](https://github.com/RetroAchievements/RANews/wiki/In-depth-Guide:-The-Anatomy-Of-A-Good-Ticket#common-issues-checklist)
+  * [Check Your Emulator](https://github.com/RetroAchievements/RANews/wiki/In-depth-Guide:-The-Anatomy-Of-A-Good-Ticket#check-your-emulator)
+  * [Check The Game Page, Achievement Page & Forum Topic](https://github.com/RetroAchievements/RANews/wiki/In-depth-Guide:-The-Anatomy-Of-A-Good-Ticket#check-the-game-page-achievement-page--forum-topic)
+  * [Is Your Emulator Supported?](https://github.com/RetroAchievements/RANews/wiki/In-depth-Guide:-The-Anatomy-Of-A-Good-Ticket#is-your-emulator-supported)
+* [How To Submit A Good Ticket](https://github.com/RetroAchievements/RANews/wiki/In-depth-Guide:-The-Anatomy-Of-A-Good-Ticket#how-to-submit-a-good-ticket)
+  * [Getting To The Ticket Submission Form](https://github.com/RetroAchievements/RANews/wiki/In-depth-Guide:-The-Anatomy-Of-A-Good-Ticket#getting-to-the-ticket-submission-form)
+  * [Dissecting The Form](https://github.com/RetroAchievements/RANews/wiki/In-depth-Guide:-The-Anatomy-Of-A-Good-Ticket#dissecting-the-form)
+    * [Issue](https://github.com/RetroAchievements/RANews/wiki/In-depth-Guide:-The-Anatomy-Of-A-Good-Ticket#issue)
+    * [Emulator](https://github.com/RetroAchievements/RANews/wiki/In-depth-Guide:-The-Anatomy-Of-A-Good-Ticket#emulator)
+    * [Emulator Version](https://github.com/RetroAchievements/RANews/wiki/In-depth-Guide:-The-Anatomy-Of-A-Good-Ticket#emulator-version)
+    * [Mode](https://github.com/RetroAchievements/RANews/wiki/In-depth-Guide:-The-Anatomy-Of-A-Good-Ticket#mode)
+  * [Let’s Get Down To Business!](https://github.com/RetroAchievements/RANews/wiki/In-depth-Guide:-The-Anatomy-Of-A-Good-Ticket#lets-get-down-to-business)
+    * [RetroAchievements Hash](https://github.com/RetroAchievements/RANews/wiki/In-depth-Guide:-The-Anatomy-Of-A-Good-Ticket#retroachievements-hash)
+    * [Description](https://github.com/RetroAchievements/RANews/wiki/In-depth-Guide:-The-Anatomy-Of-A-Good-Ticket#description)
+  * [Save files](https://github.com/RetroAchievements/RANews/wiki/In-depth-Guide:-The-Anatomy-Of-A-Good-Ticket#save-files)
+* [Requesting A Manual Unlock](https://github.com/RetroAchievements/RANews/wiki/In-depth-Guide:-The-Anatomy-Of-A-Good-Ticket#requesting-a-manual-unlock)
+  * [Proof](https://github.com/RetroAchievements/RANews/wiki/In-depth-Guide:-The-Anatomy-Of-A-Good-Ticket#proof)
+  * [Process](https://github.com/RetroAchievements/RANews/wiki/In-depth-Guide:-The-Anatomy-Of-A-Good-Ticket#process)
+* [Closing Words](https://github.com/RetroAchievements/RANews/wiki/In-depth-Guide:-The-Anatomy-Of-A-Good-Ticket#closing-words)
 
 ***
 
