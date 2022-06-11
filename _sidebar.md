@@ -7,7 +7,7 @@
 * [RAnniversary](RAnniversary-June-2022)
 * [RASpotlight](RASpotlight-June-2022)
 * [Wish This Set](Wish-this-Set-June-2022)
-* [This Month In Retro](This-Month-In-Retro-June-2022)
+* [This Month In Retro](This-Month-In-Retro-June-2022:-GBA-Launch-Special)
 * [Milestones](Milestones-June-2022)
 
 ## May 2022
