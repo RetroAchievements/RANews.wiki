@@ -1,20 +1,26 @@
+## Intro
+
 This month we have a new page being added to RANews in the form of Milestones! Look in these lists to find where you land in all the users or your friends on RetroAchievements. It's not only our players here on RetroAchievements that have milestones to reach. Below you will find below lists of all developers who qualified this month for the following milestones: achievements created, points awarded to users, achievements awarded to users, code notes created, and also leaderboards created.
 
 
 ## Points Overall
 
 #### 500,000 Points
+
 |{% rauserpic MaxMilyin %}|{% rauserpic HippopotamusRex %}||
 
 #### 400,000 Points
+
 |{% rauserpic Sarconius %}|{% rauserpic Andrey199650 %}||
 
 #### 300,000 Points
+
 |{% rauserpic Wendigo %}|{% rauserpic guineu %}|{% rauserpic AmericanNinja %}|
 |{% rauserpic FabricioPrie %}|{% rauserpic ShadwSonic %}|{% rauserpic Xymjak %}|
 |{% rauserpic yopadato %}|{% rauserpic BerserkerBR %}|{% rauserpic mikeisafighter %}|
 
 #### 200,000 Points
+
 |{% rauserpic SeredaVadim %}|{% rauserpic metalbubble403 %}|{% rauserpic cochese788 %}|
 |{% rauserpic Draco655 %}|{% rauserpic Infernum %}|{% rauserpic Alexxi %}|
 |{% rauserpic Arekdias %}|{% rauserpic Veritasu %}|{% rauserpic ChronoGear %}|
@@ -22,6 +28,7 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% rauserpic Wiiner %}|||
 
 #### 200,000 Points
+
 |{% rauserpic ramosgamer81 %}|{% rauserpic deng %}|{% rauserpic Bendyhuman %}|
 |{% rauserpic Pixelach %}|{% rauserpic marcelosnp %}|{% rauserpic Jungon %}|
 |{% rauserpic danibodom %}|{% rauserpic Valenstein %}|{% rauserpic Grahamtams %}|
@@ -32,6 +39,7 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% rauserpic CobaltZeroni %}|||
 
 #### 175,000 Points
+
 |{% rauserpic starlite %}|{% rauserpic spikeriley %}|{% rauserpic BahamutVoid %}|
 |{% rauserpic Zio %}|{% rauserpic Shootzy %}|{% rauserpic Annonith %}|
 |{% rauserpic FlavourSavior %}|{% rauserpic SamsamDaGameMan %}|{% rauserpic ImpliedKappa %}|
@@ -41,6 +49,7 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% rauserpic MarcosRx %}|||
 
 #### 150,000 Points
+
 |{% rauserpic Pudpod %}|{% rauserpic Shishio64 %}|{% rauserpic Braek %}|
 |{% rauserpic TioRyu %}|{% rauserpic GOGZero %}|{% rauserpic chocolatiel %}|
 |{% rauserpic bonecrusher1022 %}|{% rauserpic leislonjose %}|{% rauserpic Ducke649 %}|
@@ -56,6 +65,7 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% rauserpic Ryan914 %}|{% rauserpic IantasGames1995 %}|{% rauserpic zanyeyedzach %}|
 
 #### 125,000 Points
+
 |{% rauserpic Exoddis %}|{% rauserpic Shioxus %}|{% rauserpic bobolopster %}|
 |{% rauserpic danilofent97 %}|{% rauserpic Kuluk01 %}|{% rauserpic GIGsnake %}|
 |{% rauserpic deathbychipmunk %}|{% rauserpic Waishler %}|{% rauserpic Retrokaiser %}|
@@ -71,6 +81,7 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% rauserpic FlamingDoom %}|{% rauserpic Sylrifaide %}|{% rauserpic Xotoco %}|
 
 #### 100,000 Points
+
 |{% rauserpic chrisjmuller1980 %}|{% rauserpic Pampa50 %}|{% rauserpic MrBird %}|
 |{% rauserpic RomaKiev %}|{% rauserpic Nora00 %}|{% rauserpic RetroRobb %}|
 |{% rauserpic matheus2653 %}|{% rauserpic Rub88 %}|{% rauserpic Nevanos %}|
@@ -105,6 +116,7 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% rauserpic Damniel %}|{% rauserpic JAM %}||
 
 #### 75,000 Points
+
 |{% rauserpic Adman77 %}|{% rauserpic supergiuu %}|{% rauserpic ParaParaKing %}|
 |{% rauserpic TheGameingChef %}|{% rauserpic BubbleRoxie %}|{% rauserpic SherryBirkin %}|
 |{% rauserpic AprendizPE %}|{% rauserpic MauricioReis %}|{% rauserpic Gr1nya %}|
@@ -159,6 +171,7 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% rauserpic Seneloide %}|{% rauserpic DiFed %}||
 
 #### 50,000 Points
+
 |{% rauserpic AngryPotato %}|{% rauserpic HardcoreGamer %}|{% rauserpic Pronin86 %}|
 |{% rauserpic IKINNIK %}|{% rauserpic FoliatedPupura %}|{% rauserpic goldsaint %}|
 |{% rauserpic Nikolay77 %}|{% rauserpic ToxicAntidote %}|{% rauserpic bcrew1375 %}|
@@ -283,17 +296,21 @@ This month we have a new page being added to RANews in the form of Milestones! L
 ## Retro Points Overall
 
 #### 2,000,000 Retro Points
+
 |{% rauserpic HippopotamusRex %}|||
 
 #### 1,500,000 Retro Points
+
 |{% rauserpic Sarconius %}|{% rauserpic MaxMilyin %}|{% rauserpic Wendigo %}|
 
 #### 1,000,000 Retro Points
+
 |{% rauserpic yopadato %}|{% rauserpic marcelosnp %}|{% rauserpic SeredaVadim %}|
 |{% rauserpic Xymjak %}|{% rauserpic Arekdias %}|{% rauserpic AmericanNinja %}|
 |{% rauserpic ChronoGear %}|{% rauserpic mikeisafighter %}|{% rauserpic Infernum %}|
 
 #### 750,000 Retro Points
+
 |{% rauserpic Alexxi %}|{% rauserpic DUT %}|{% rauserpic Andrey199650 %}|
 |{% rauserpic guineu %}|{% rauserpic Pixelach %}|{% rauserpic BerserkerBR %}|
 |{% rauserpic ShadwSonic %}|{% rauserpic earfly %}|{% rauserpic 323GONZALEZ1990 %}|
@@ -301,6 +318,7 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% rauserpic FabricioPrie %}|{% rauserpic metalbubble403 %}|{% rauserpic Wiiner %}|
 
 #### 500,000 Retro Points
+
 |{% rauserpic Shianderu %}|{% rauserpic BOP95 %}|{% rauserpic Zio %}|
 |{% rauserpic Valenstein %}|{% rauserpic BahamutVoid %}|{% rauserpic starlite %}|
 |{% rauserpic leislonjose %}|{% rauserpic Grahamtams %}|{% rauserpic Veritasu %}|
@@ -318,6 +336,7 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% rauserpic Nanashi %}|{% rauserpic Dancarnate %}|
 
 #### 250,000 Retro Points
+
 |{% rauserpic Glendaal %}|{% rauserpic FabinSS %}|{% rauserpic Golem %}|
 |{% rauserpic Aquator %}|{% rauserpic RomaKiev %}|{% rauserpic Shootzy %}|
 |{% rauserpic IantasGames1995 %}|{% rauserpic Shmelyoff %}|{% rauserpic dcmpinguim %}|
@@ -394,6 +413,7 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% rauserpic Timboslice11 %}|||
 
 #### 200,000 Retro Points
+
 |{% rauserpic Baobabastass %}|{% rauserpic chrisjmuller1980 %}|{% rauserpic zxmega %}|
 |{% rauserpic Rufio %}|{% rauserpic Altomar %}|{% rauserpic spiderzim %}|
 |{% rauserpic Frozt %}|{% rauserpic richterhayabusa %}|{% rauserpic supergiuu %}|
@@ -440,6 +460,7 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% rauserpic MysticGamer %}|{% rauserpic samuraikarasu %}||
 
 #### 150,000 Retro Points
+
 |{% rauserpic INNUENDO %}|{% rauserpic poopbucket %}|{% rauserpic MatheusBrazuca85 %}|
 |{% rauserpic Allucardz %}|{% rauserpic KyoTheCat %}|{% rauserpic AkumaEX %}|
 |{% rauserpic frenzymatt %}|{% rauserpic LETSPLAYmarkus %}|{% rauserpic Klarth18 %}|
@@ -523,9 +544,11 @@ This month we have a new page being added to RANews in the form of Milestones! L
 ## Hardcore Achievements
 
 #### 5000 Hardcore Achievements Earned
+
 |{% rauserpic PokeBaal %}|{% rauserpic CABBAGES %}||
 
 #### 4000 Hardcore Achievements Earned
+
 |{% rauserpic GreninjaMan %}|{% rauserpic NickDeleted %}|{% rauserpic pandarion %}|
 |{% rauserpic Spendragon %}|{% rauserpic MisfitMatt187 %}|{% rauserpic Corra %}|
 |{% rauserpic kabukiman5 %}|{% rauserpic AprendizDeHeroi %}|{% rauserpic Dartfree %}|
@@ -592,123 +615,128 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% rauserpic DarGar91 %}|{% rauserpic LootusMaximus %}|{% rauserpic RCAHS %}|
 
 #### 3000 Hardcore Achievements Earned
-|{% JRM8ANDORRA %}|{% MrOwnership %}|{% KingS1zzle %}|
-|{% Eustaquio %}|{% Strykeforce0 %}|{% jacobsclub72 %}|
-|{% Mrak2000 %}|{% SufferingSloth %}|{% FBernkastelKues %}|
-|{% thefrenchrunner %}|{% Gertrudes %}|{% heintsi %}|
-|{% Kaiserlucas %}|{% yngwiedmb %}|{% Serih %}|
-|{% pozzony %}|{% DEATHDragon %}|{% AirRazorX %}|
-|{% DemianNevile %}|{% kadenperfen %}|{% zemaduvant %}|
-|{% Schnitzel %}|{% Nekobri %}|{% macacocareca %}|
-|{% JensonJC %}|{% Jakalope %}|{% AngryPotato %}|
-|{% Szhymphild %}|{% Daroachie %}|{% ZintheDestroyr %}|
-|{% Fanera %}|{% Henxorr %}|{% xTr4ceur %}|
-|{% Hunser %}|{% Hitaka %}|{% ROTFLandmines %}|
-|{% paule01 %}|{% oldgamesftw %}|{% joker1000 %}|
-|{% Skystarmania %}|{% h4vok %}|{% PixelReality %}|
-|{% Zouiguipopo %}|{% Tiazar %}|{% dokaikan %}|
-|{% Ideasds %}|{% PunkRockIanXP %}|{% googoo91 %}|
-|{% SableSoldi3r %}|{% GuiltySlug %}|{% Hitsu2k %}|
-|{% Nightsuno %}|{% CrismiKiller %}|{% ISmileyzI %}|
-|{% acheaplemon %}|{% Dart %}|{% wd %}|
-|{% m17cf %}|{% Cryarionic %}|{% DiFed %}|
-|{% TehStaub %}|{% handfulofbits04 %}|{% Griffin %}|
-|{% RestlessTome %}|{% Magorus %}|{% jmcdra %}|
-|{% spiderzim %}|{% maritimeretro %}|{% NaulDrade %}|
-|{% Teriaaaaa %}|{% SonicZ16 %}|{% ruuzilla %}|
-|{% SonicRanticoot %}|{% Zerosignx %}|{% K1rbYat1Na %}|
-|{% mjeromee %}|{% GabrielHLF %}|{% Gau3r %}|
-|{% RockySilvaBR %}|{% Dopeypoke %}|{% Pablo %}|
-|{% gameslayer6701 %}|{% IronInvoker47 %}|{% blaze386 %}|
-|{% gde %}|{% Alisa %}|{% reflex33 %}|
-|{% rodolfoejc %}|{% Thundard %}|{% FaytSealion %}|
-|{% Snighter %}|{% IcePhoenix %}|{% RDPateau %}|
-|{% hardt %}|{% Alexander886 %}|{% AndersonCS %}|
-|{% Togeyosh %}|{% GbrielValdez %}|{% TucanoPadilha %}|
-|{% Emoon %}|{% shotobro %}|{% partnerslayer %}|
-|{% Satsubatsu347 %}|{% Retro1989 %}|{% TheRecognitionScene %}|
-|{% DarkStalkerBrasil %}|{% TheRealBillHicks %}|{% leravioli %}|
-|{% Bill %}|{% Bobbythegreat34 %}|{% ILLSeaBass %}|
-|{% Glitchy88 %}|{% Syrreal %}|{% Sneezeball %}|
-|{% Naitto %}|{% arcanjofr %}|{% PKstarship %}|
-|{% alphacomp %}|{% Arcademic %}|{% partTimeNinja %}|
-|{% ShyGuysBadVibes %}|{% SaveState2 %}|{% S0L0 %}|
-|{% JoeSlapBass %}|{% MjDias %}|{% Wes13 %}|
-|{% Dimmu %}|{% Bearfax62 %}|{% fabrizio78 %}|
-|{% aLexxLutorr %}|{% Luigimilesbob123 %}|{% TMK1984 %}|
-|{% SpikeArcanine %}|{% voranthe %}|{% slah %}|
-|{% Vaskur %}|{% Yajirobe %}|{% Panfuricus %}|
-|{% SophiaPower %}|{% TheParisi43 %}|{% Bowie %}|
-|{% Excessiveiser %}|{% Tyiiop %}|{% FelipeSilv %}|
-|{% tontogoldstein %}|{% neonknight %}|{% surfgirlgamer15 %}|
-|{% TuxedoMask %}|{% Langrizzer %}|{% Yatogashi2112 %}|
-|{% Dexterspet %}|{% s0uth %}|{% whiskeyriver %}|
-|{% lypsix %}|{% Throgg %}|{% GP770 %}|
-|{% badatrowing %}|{% tiagon %}|{% Orshen %}|
-|{% CptWolf %}|{% psyduck %}|{% GusStreamBR %}|
-|{% Ghal416 %}|{% BorisoffAnton91 %}|{% Swagneto %}|
-|{% mike50900 %}|{% out %}|{% DanielMaroto %}|
-|{% coolscribble %}|{% Elsos21 %}|{% mtgsolid %}|
-|{% SlashTangent %}|{% BenGhazi %}|{% patco23 %}|
-|{% Rarchie %}|{% Soschu %}|{% Ernesto %}|
-|{% Tehachapi %}|{% HydroBobOmb %}|{% Xanders08 %}|
-|{% outrun %}|{% AngerQuit %}|{% kcoconnor76 %}|
-|{% Dimedime %}|{% GebirgeBR %}|{% bilcassonato %}|
-|{% foxsevent %}|{% msalesbz %}|{% DeliciousCrabmeat %}|
-|{% diablo666 %}|{% Komojo %}|{% TheButcherKevin %}|
-|{% RichterMasters %}|{% D0ubleWhammy %}|{% Karkat %}|
-|{% DanTheEnigma %}|{% Nezumi26 %}|{% MoonDog %}|
-|{% Adultery %}|{% pela4vez %}|{% GrajixXx %}|
-|{% ikki5 %}|{% beav1s %}|{% DarknessZedzi %}|
-|{% arsentich %}|{% le %}|{% Jenius1 %}|
-|{% xnaivx %}|{% soulrider25 %}|{% Rapid %}|
-|{% InspectreGhost %}|{% OmaruSupimpa %}|{% Gneve %}|
-|{% felipepinho %}|{% rey2703 %}|{% napu %}|
-|{% Sting66614666 %}|{% feifabricio %}|{% Udav213 %}|
-|{% rocklima2 %}|{% DuggerVideoGames %}|{% PhantomSan %}|
-|{% Billnyhilist %}|{% brigand %}|{% rafaelksa013 %}|
-|{% KaokenX20 %}|{% richterhayabusa %}|{% LETSPLAYmarkus %}|
-|{% DoctorV %}|{% RetroDave82 %}|{% Zolbrod %}|
-|{% KrystaUnit %}|{% Nikus %}|{% Schlimtor %}|
-|{% ZeldoRetro %}|{% TheRockXXL %}|{% ggodeny1 %}|
-|{% LaikWQC %}|{% TheClassicOne88 %}|{% DrDro %}|
-|{% RobinLief %}|{% bdjeffyp %}|{% ledi %}|
-|{% KojiroS %}|{% Xeno665 %}|{% siouxerskate %}|
-|{% mariodoarmario %}|{% moeperson225 %}|{% bertsampson %}|
-|{% Sevelik51 %}|{% Namolos %}|{% Slyshock %}|
-|{% zaqsce147539 %}|{% TheWorstAmy %}|{% arnautg2002 %}|
-|{% AVSB007 %}|{% Jerboa %}|{% luizfilipekz %}|
-|{% JuniorArievilo %}|{% ronniehilton %}|{% Markisino %}|
-|{% CrazyRedReploid %}|{% Mioty %}|{% cavsfan2313 %}|
-|{% erpulev1993 %}|{% valts %}|{% Hagrogro %}|
-|{% Deansrule %}|{% PlasmaSnow12 %}|{% timsilva %}|
-|{% SilverTheFox %}|{% DanRenegados %}|{% alanvdb %}|
-|{% BRK %}|{% PepsimanVsJoe %}|{% TheGlassCellar %}|
-|{% senpaisama %}|{% MegaBlues %}|{% DarkZeroSider %}|
-|{% kiko12 %}|{% yendihunt %}|{% Samson %}|
-|{% SilveR10 %}|{% brightshadow %}|{% ObsoleteGamer2004 %}|
-|{% DJtheMan %}|{% RetroMowgli %}|{% ThePersonTwo %}|
-|{% GizmoMonkey %}|{% MrUkeda %}|{% banthis89 %}|
-|{% Gatero2020 %}|{% Felcome %}|{% brunoelric777 %}|
-|{% caricatur %}|{% Rosnake %}|{% KyoTheCat %}|
-|{% CasinoNeptune %}|{% Gaiden %}|{% soundogg %}|
-|{% GodzKinG %}|||
+
+|{% rauserpic JRM8ANDORRA %}|{% rauserpic MrOwnership %}|{% rauserpic KingS1zzle %}|
+|{% rauserpic Eustaquio %}|{% rauserpic Strykeforce0 %}|{% rauserpic jacobsclub72 %}|
+|{% rauserpic Mrak2000 %}|{% rauserpic SufferingSloth %}|{% rauserpic FBernkastelKues %}|
+|{% rauserpic thefrenchrunner %}|{% rauserpic Gertrudes %}|{% rauserpic heintsi %}|
+|{% rauserpic Kaiserlucas %}|{% rauserpic yngwiedmb %}|{% rauserpic Serih %}|
+|{% rauserpic pozzony %}|{% rauserpic DEATHDragon %}|{% rauserpic AirRazorX %}|
+|{% rauserpic DemianNevile %}|{% rauserpic kadenperfen %}|{% rauserpic zemaduvant %}|
+|{% rauserpic Schnitzel %}|{% rauserpic Nekobri %}|{% rauserpic macacocareca %}|
+|{% rauserpic JensonJC %}|{% rauserpic Jakalope %}|{% rauserpic AngryPotato %}|
+|{% rauserpic Szhymphild %}|{% rauserpic Daroachie %}|{% rauserpic ZintheDestroyr %}|
+|{% rauserpic Fanera %}|{% rauserpic Henxorr %}|{% rauserpic xTr4ceur %}|
+|{% rauserpic Hunser %}|{% rauserpic Hitaka %}|{% rauserpic ROTFLandmines %}|
+|{% rauserpic paule01 %}|{% rauserpic oldgamesftw %}|{% rauserpic joker1000 %}|
+|{% rauserpic Skystarmania %}|{% rauserpic h4vok %}|{% rauserpic PixelReality %}|
+|{% rauserpic Zouiguipopo %}|{% rauserpic Tiazar %}|{% rauserpic dokaikan %}|
+|{% rauserpic Ideasds %}|{% rauserpic PunkRockIanXP %}|{% rauserpic googoo91 %}|
+|{% rauserpic SableSoldi3r %}|{% rauserpic GuiltySlug %}|{% rauserpic Hitsu2k %}|
+|{% rauserpic Nightsuno %}|{% rauserpic CrismiKiller %}|{% rauserpic ISmileyzI %}|
+|{% rauserpic acheaplemon %}|{% rauserpic Dart %}|{% rauserpic wd %}|
+|{% rauserpic m17cf %}|{% rauserpic Cryarionic %}|{% rauserpic DiFed %}|
+|{% rauserpic TehStaub %}|{% rauserpic handfulofbits04 %}|{% rauserpic Griffin %}|
+|{% rauserpic RestlessTome %}|{% rauserpic Magorus %}|{% rauserpic jmcdra %}|
+|{% rauserpic spiderzim %}|{% rauserpic maritimeretro %}|{% rauserpic NaulDrade %}|
+|{% rauserpic Teriaaaaa %}|{% rauserpic SonicZ16 %}|{% rauserpic ruuzilla %}|
+|{% rauserpic SonicRanticoot %}|{% rauserpic Zerosignx %}|{% rauserpic K1rbYat1Na %}|
+|{% rauserpic mjeromee %}|{% rauserpic GabrielHLF %}|{% rauserpic Gau3r %}|
+|{% rauserpic RockySilvaBR %}|{% rauserpic Dopeypoke %}|{% rauserpic Pablo %}|
+|{% rauserpic gameslayer6701 %}|{% rauserpic IronInvoker47 %}|{% rauserpic blaze386 %}|
+|{% rauserpic gde %}|{% rauserpic Alisa %}|{% rauserpic reflex33 %}|
+|{% rauserpic rodolfoejc %}|{% rauserpic Thundard %}|{% rauserpic FaytSealion %}|
+|{% rauserpic Snighter %}|{% rauserpic IcePhoenix %}|{% rauserpic RDPateau %}|
+|{% rauserpic hardt %}|{% rauserpic Alexander886 %}|{% rauserpic AndersonCS %}|
+|{% rauserpic Togeyosh %}|{% rauserpic GbrielValdez %}|{% rauserpic TucanoPadilha %}|
+|{% rauserpic Emoon %}|{% rauserpic shotobro %}|{% rauserpic partnerslayer %}|
+|{% rauserpic Satsubatsu347 %}|{% rauserpic Retro1989 %}|{% rauserpic TheRecognitionScene %}|
+|{% rauserpic DarkStalkerBrasil %}|{% rauserpic TheRealBillHicks %}|{% rauserpic leravioli %}|
+|{% rauserpic Bill %}|{% rauserpic Bobbythegreat34 %}|{% rauserpic ILLSeaBass %}|
+|{% rauserpic Glitchy88 %}|{% rauserpic Syrreal %}|{% rauserpic Sneezeball %}|
+|{% rauserpic Naitto %}|{% rauserpic arcanjofr %}|{% rauserpic PKstarship %}|
+|{% rauserpic alphacomp %}|{% rauserpic Arcademic %}|{% rauserpic partTimeNinja %}|
+|{% rauserpic ShyGuysBadVibes %}|{% rauserpic SaveState2 %}|{% rauserpic S0L0 %}|
+|{% rauserpic JoeSlapBass %}|{% rauserpic MjDias %}|{% rauserpic Wes13 %}|
+|{% rauserpic Dimmu %}|{% rauserpic Bearfax62 %}|{% rauserpic fabrizio78 %}|
+|{% rauserpic aLexxLutorr %}|{% rauserpic Luigimilesbob123 %}|{% rauserpic TMK1984 %}|
+|{% rauserpic SpikeArcanine %}|{% rauserpic voranthe %}|{% rauserpic slah %}|
+|{% rauserpic Vaskur %}|{% rauserpic Yajirobe %}|{% rauserpic Panfuricus %}|
+|{% rauserpic SophiaPower %}|{% rauserpic TheParisi43 %}|{% rauserpic Bowie %}|
+|{% rauserpic Excessiveiser %}|{% rauserpic Tyiiop %}|{% rauserpic FelipeSilv %}|
+|{% rauserpic tontogoldstein %}|{% rauserpic neonknight %}|{% rauserpic surfgirlgamer15 %}|
+|{% rauserpic TuxedoMask %}|{% rauserpic Langrizzer %}|{% rauserpic Yatogashi2112 %}|
+|{% rauserpic Dexterspet %}|{% rauserpic s0uth %}|{% rauserpic whiskeyriver %}|
+|{% rauserpic lypsix %}|{% rauserpic Throgg %}|{% rauserpic GP770 %}|
+|{% rauserpic badatrowing %}|{% rauserpic tiagon %}|{% rauserpic Orshen %}|
+|{% rauserpic CptWolf %}|{% rauserpic psyduck %}|{% rauserpic GusStreamBR %}|
+|{% rauserpic Ghal416 %}|{% rauserpic BorisoffAnton91 %}|{% rauserpic Swagneto %}|
+|{% rauserpic mike50900 %}|{% rauserpic out %}|{% rauserpic DanielMaroto %}|
+|{% rauserpic coolscribble %}|{% rauserpic Elsos21 %}|{% rauserpic mtgsolid %}|
+|{% rauserpic SlashTangent %}|{% rauserpic BenGhazi %}|{% rauserpic patco23 %}|
+|{% rauserpic Rarchie %}|{% rauserpic Soschu %}|{% rauserpic Ernesto %}|
+|{% rauserpic Tehachapi %}|{% rauserpic HydroBobOmb %}|{% rauserpic Xanders08 %}|
+|{% rauserpic outrun %}|{% rauserpic AngerQuit %}|{% rauserpic kcoconnor76 %}|
+|{% rauserpic Dimedime %}|{% rauserpic GebirgeBR %}|{% rauserpic bilcassonato %}|
+|{% rauserpic foxsevent %}|{% rauserpic msalesbz %}|{% rauserpic DeliciousCrabmeat %}|
+|{% rauserpic diablo666 %}|{% rauserpic Komojo %}|{% rauserpic TheButcherKevin %}|
+|{% rauserpic RichterMasters %}|{% rauserpic D0ubleWhammy %}|{% rauserpic Karkat %}|
+|{% rauserpic DanTheEnigma %}|{% rauserpic Nezumi26 %}|{% rauserpic MoonDog %}|
+|{% rauserpic Adultery %}|{% rauserpic pela4vez %}|{% rauserpic GrajixXx %}|
+|{% rauserpic ikki5 %}|{% rauserpic beav1s %}|{% rauserpic DarknessZedzi %}|
+|{% rauserpic arsentich %}|{% rauserpic le %}|{% rauserpic Jenius1 %}|
+|{% rauserpic xnaivx %}|{% rauserpic soulrider25 %}|{% rauserpic Rapid %}|
+|{% rauserpic InspectreGhost %}|{% rauserpic OmaruSupimpa %}|{% rauserpic Gneve %}|
+|{% rauserpic felipepinho %}|{% rauserpic rey2703 %}|{% rauserpic napu %}|
+|{% rauserpic Sting66614666 %}|{% rauserpic feifabricio %}|{% rauserpic Udav213 %}|
+|{% rauserpic rocklima2 %}|{% rauserpic DuggerVideoGames %}|{% rauserpic PhantomSan %}|
+|{% rauserpic Billnyhilist %}|{% rauserpic brigand %}|{% rauserpic rafaelksa013 %}|
+|{% rauserpic KaokenX20 %}|{% rauserpic richterhayabusa %}|{% rauserpic LETSPLAYmarkus %}|
+|{% rauserpic DoctorV %}|{% rauserpic RetroDave82 %}|{% rauserpic Zolbrod %}|
+|{% rauserpic KrystaUnit %}|{% rauserpic Nikus %}|{% rauserpic Schlimtor %}|
+|{% rauserpic ZeldoRetro %}|{% rauserpic TheRockXXL %}|{% rauserpic ggodeny1 %}|
+|{% rauserpic LaikWQC %}|{% rauserpic TheClassicOne88 %}|{% rauserpic DrDro %}|
+|{% rauserpic RobinLief %}|{% rauserpic bdjeffyp %}|{% rauserpic ledi %}|
+|{% rauserpic KojiroS %}|{% rauserpic Xeno665 %}|{% rauserpic siouxerskate %}|
+|{% rauserpic mariodoarmario %}|{% rauserpic moeperson225 %}|{% rauserpic bertsampson %}|
+|{% rauserpic Sevelik51 %}|{% rauserpic Namolos %}|{% rauserpic Slyshock %}|
+|{% rauserpic zaqsce147539 %}|{% rauserpic TheWorstAmy %}|{% rauserpic arnautg2002 %}|
+|{% rauserpic AVSB007 %}|{% rauserpic Jerboa %}|{% rauserpic luizfilipekz %}|
+|{% rauserpic JuniorArievilo %}|{% rauserpic ronniehilton %}|{% rauserpic Markisino %}|
+|{% rauserpic CrazyRedReploid %}|{% rauserpic Mioty %}|{% rauserpic cavsfan2313 %}|
+|{% rauserpic erpulev1993 %}|{% rauserpic valts %}|{% rauserpic Hagrogro %}|
+|{% rauserpic Deansrule %}|{% rauserpic PlasmaSnow12 %}|{% rauserpic timsilva %}|
+|{% rauserpic SilverTheFox %}|{% rauserpic DanRenegados %}|{% rauserpic alanvdb %}|
+|{% rauserpic BRK %}|{% rauserpic PepsimanVsJoe %}|{% rauserpic TheGlassCellar %}|
+|{% rauserpic senpaisama %}|{% rauserpic MegaBlues %}|{% rauserpic DarkZeroSider %}|
+|{% rauserpic kiko12 %}|{% rauserpic yendihunt %}|{% rauserpic Samson %}|
+|{% rauserpic SilveR10 %}|{% rauserpic brightshadow %}|{% rauserpic ObsoleteGamer2004 %}|
+|{% rauserpic DJtheMan %}|{% rauserpic RetroMowgli %}|{% rauserpic ThePersonTwo %}|
+|{% rauserpic GizmoMonkey %}|{% rauserpic MrUkeda %}|{% rauserpic banthis89 %}|
+|{% rauserpic Gatero2020 %}|{% rauserpic Felcome %}|{% rauserpic brunoelric777 %}|
+|{% rauserpic caricatur %}|{% rauserpic Rosnake %}|{% rauserpic KyoTheCat %}|
+|{% rauserpic CasinoNeptune %}|{% rauserpic Gaiden %}|{% rauserpic soundogg %}|
+|{% rauserpic GodzKinG %}|||
 
 
 ## 100-Point Achievements
 
 #### 25 100-Point Achievements Earned
+
 |{% rauserpic HippopotamusRex %}|{% rauserpic leislonjose %}||
 
 #### 20 100-Point Achievements Earned
+
 |{% rauserpic donutweegee %}|{% rauserpic HolyShinx %}|{% rauserpic yopadato %}|
 |{% rauserpic danilofent97 %}|{% rauserpic BahamutVoid %}||
 
 #### 15 100-Point Achievements Earned
+
 |{% rauserpic Sarconius %}|{% rauserpic mikeisafighter %}|{% rauserpic earfly %}|
 |{% rauserpic Zio %}|||
 
 #### 10 100-Point Achievements Earned
+
 |{% rauserpic ChronoGear %}|{% rauserpic Shroomer %}|{% rauserpic Kuluk01 %}|
 |{% rauserpic AlexGatao %}|{% rauserpic Alexxi %}|{% rauserpic MaxMilyin %}|
 |{% rauserpic Arekdias %}|{% rauserpic SeredaVadim %}|{% rauserpic sharivan %}|
@@ -719,6 +747,7 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% rauserpic Wendigo %}|{% rauserpic GusStreamBR %}|{% rauserpic FabinSS %}|
 
 #### 5 100-Point Achievements Earned
+
 |{% rauserpic Nevanos %}|{% rauserpic Infernum %}|{% rauserpic Nevermond12 %}|
 |{% rauserpic RemS2 %}|{% rauserpic Skystarmania %}|{% rauserpic FlamingDoom %}|
 |{% rauserpic Aquator %}|{% rauserpic Rarchie %}|{% rauserpic deng %}|
@@ -748,20 +777,25 @@ This month we have a new page being added to RANews in the form of Milestones! L
 ## Site Awards
 
 #### 700 Site Awards Earned
+
 |{% rauserpic guineu %}|||
 
 #### 600 Site Awards Earned
+
 |{% rauserpic Bendyhuman %}|{% rauserpic MaxMilyin %}|{% rauserpic Infernum %}|
 
 #### 500 Site Awards Earned
+
 |{% rauserpic deng %}|{% rauserpic Andrey199650 %}|{% rauserpic Sarconius %}|
 |{% rauserpic Xymjak %}|{% rauserpic AuburnRDM %}|{% rauserpic ShadwSonic %}|
 
 #### 400 Site Awards Earned
+
 |{% rauserpic Wendigo %}|{% rauserpic HolyShinx %}|{% rauserpic mikeisafighter %}|
 |{% rauserpic Pixelach %}|||
 
 #### 300 Site Awards Earned
+
 |{% rauserpic DUT %}|{% rauserpic Draco655 %}|{% rauserpic HippopotamusRex %}|
 |{% rauserpic Thoreau %}|{% rauserpic Shootzy %}|{% rauserpic Jungon %}|
 |{% rauserpic BOP95 %}|{% rauserpic Nevermond12 %}|{% rauserpic Searo %}|
@@ -771,6 +805,7 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% rauserpic metalbubble403 %}|||
 
 #### 200 Site Awards Earned
+
 |{% rauserpic ChronoGear %}|{% rauserpic BerserkerBR %}|{% rauserpic NickGoat1990 %}|
 |{% rauserpic TheLooseGroose %}|{% rauserpic Annonith %}|{% rauserpic earfly %}|
 |{% rauserpic Alexxi %}|{% rauserpic Tiagoxxx %}|{% rauserpic BlotchJBMR %}|
@@ -790,6 +825,7 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% rauserpic Nanashi %}|{% rauserpic marcelosnp %}||
 
 #### 100 Site Awards Earned
+
 |{% rauserpic an7xuan %}|{% rauserpic Suffa28 %}|{% rauserpic multonic %}|
 |{% rauserpic SporyTike %}|{% rauserpic voiceofautumn %}|{% rauserpic deathbychipmunk %}|
 |{% rauserpic RomaKiev %}|{% rauserpic Shianderu %}|{% rauserpic Gamechamp %}|
@@ -856,64 +892,67 @@ This month we have a new page being added to RANews in the form of Milestones! L
 ## Leaderboards
 
 #### 1500 Leaderboards Joined
-|{% ShadwSonic %}|{% CobaltZeroni %}|{% AuburnRDM %}|
-|{% Olafur %}|||
+
+|{% rauserpic ShadwSonic %}|{% rauserpic CobaltZeroni %}|{% rauserpic AuburnRDM %}|
+|{% rauserpic Olafur %}|||
 
 #### 1000 Leaderboards Joined
-|{% guineu %}|{% Wiiner %}|{% MaddieKittyTV %}|
-|{% Shioxus %}|{% Draco655 %}|{% Bendyhuman %}|
-|{% FabricioPrie %}|{% deng %}|{% cochese788 %}|
-|{% Wendigo %}|{% Sarconius %}|{% Searo %}|
-|{% Kinglink %}|{% Andrey199650 %}|{% Chauckles %}|
-|{% StingX2 %}|{% Pudpod %}|{% zanyeyedzach %}|
-|{% Retrokaiser %}|{% FireSonic %}|{% JigokuNoBanken %}|
-|{% SporyTike %}|{% HippopotamusRex %}|{% xTyrea64 %}|
-|{% Aquator %}|{% ockerjj %}||
+
+|{% rauserpic guineu %}|{% rauserpic Wiiner %}|{% rauserpic MaddieKittyTV %}|
+|{% rauserpic Shioxus %}|{% rauserpic Draco655 %}|{% rauserpic Bendyhuman %}|
+|{% rauserpic FabricioPrie %}|{% rauserpic deng %}|{% rauserpic cochese788 %}|
+|{% rauserpic Wendigo %}|{% rauserpic Sarconius %}|{% rauserpic Searo %}|
+|{% rauserpic Kinglink %}|{% rauserpic Andrey199650 %}|{% rauserpic Chauckles %}|
+|{% rauserpic StingX2 %}|{% rauserpic Pudpod %}|{% rauserpic zanyeyedzach %}|
+|{% rauserpic Retrokaiser %}|{% rauserpic FireSonic %}|{% rauserpic JigokuNoBanken %}|
+|{% rauserpic SporyTike %}|{% rauserpic HippopotamusRex %}|{% rauserpic xTyrea64 %}|
+|{% rauserpic Aquator %}|{% rauserpic ockerjj %}||
 
 #### 500 Leaderboards Joined
-|{% AmericanNinja %}|{% bobolopster %}|{% Sef %}|
-|{% minibt %}|{% KangarooE12 %}|{% donutweegee %}|
-|{% rev %}|{% Jacobgharibian %}|{% Grahamtams %}|
-|{% BahamutVoid %}|{% AgentRibinski %}|{% BlotchJBMR %}|
-|{% JAM %}|{% TheJediSonic %}|{% BeekBeek85 %}|
-|{% Arekdias %}|{% FlavourSavior %}|{% Thoreau %}|
-|{% bman7 %}|{% Tymestalker %}|{% PixieGlow %}|
-|{% Kingsombra %}|{% ChronoGear %}|{% HolyShinx %}|
-|{% GalacticSpear %}|{% TheJewker %}|{% Shianderu %}|
-|{% Pixelach %}|{% VenHur %}|{% Jungon %}|
-|{% EverElsewhere %}|{% leislonjose %}|{% Pearate %}|
-|{% Daroachie %}|{% MiningMario %}|{% Xymjak %}|
-|{% Orph %}|{% DanielARP %}|{% WarioFan63 %}|
-|{% Delmaru %}|{% arthur4272 %}|{% Zouiguipopo %}|
-|{% Keny94140 %}|{% KingS1zzle %}|{% Signum %}|
-|{% LimeJinjo %}|{% Doggy227 %}|{% Fergdog %}|
-|{% Minibits %}|{% televandalist %}|{% MaxMilyin %}|
-|{% supergiuu %}|{% Gamechamp %}|{% Sylrifaide %}|
-|{% JetForceGeneric %}|{% ToxicAntidote %}|{% chocolatiel %}|
-|{% Lonoke31 %}|{% GreninjaMan %}|{% malasdair %}|
-|{% Rata %}|{% AlexGatao %}|{% EddieMcMerlin %}|
-|{% soundogg %}|{% Glendaal %}|{% Lilpaulo3232 %}|
-|{% Dario64 %}|{% plutopower %}|{% yoshter2011 %}|
-|{% oakley %}|{% QRS666 %}|{% Valenstein %}|
-|{% Sairotra %}|{% zandro %}|{% valts %}|
-|{% danilofent97 %}|{% multonic %}|{% Javisaur %}|
-|{% JMaio %}|{% Wes13 %}|{% Wimpyfox %}|
-|{% L4stMinuteHero %}|{% MGNS8M %}|{% HolyRayne %}|
-|{% Smoka %}|{% chrisjmuller1980 %}|{% S1324658709 %}|
-|{% Pampa50 %}|{% MrOwnership %}|{% fabiotwotwo %}|
-|{% Sevelik51 %}|{% TheoVellum %}|{% HeisenHower %}|
-|{% Dennis1543 %}|{% Spendragon %}|{% Jerboa %}|
-|{% cbanks %}|{% GusStreamBR %}|{% BenjiBrindar %}|
-|{% NgNvNn %}|{% hardcoregamertop %}|{% kdecks %}|
-|{% 14ausher %}|{% DomiSwitch %}|{% earfly %}|
-|{% LiamBull1996 %}|{% DrPixel %}|{% Waishler %}|
-|{% IantasGames1995 %}|{% Sodiak %}|{% Slime95 %}|
-|{% jared6502 %}|{% AlluminumMallard %}|{% Maize %}|
-|{% kryptin %}|{% Tuddywutwut %}|{% BenTobitt %}|
-|{% Adman77 %}|{% PMniac %}|{% RomaKiev %}|
-|{% Shootzy %}|{% bennz13 %}|{% roukanumachi %}|
-|{% AkumaTNT %}|{% Haruda %}|{% Keltron3030 %}|
-|{% Bartis1989 %}|{% Yakurena %}||
+
+|{% rauserpic AmericanNinja %}|{% rauserpic bobolopster %}|{% rauserpic Sef %}|
+|{% rauserpic minibt %}|{% rauserpic KangarooE12 %}|{% rauserpic donutweegee %}|
+|{% rauserpic rev %}|{% rauserpic Jacobgharibian %}|{% rauserpic Grahamtams %}|
+|{% rauserpic BahamutVoid %}|{% rauserpic AgentRibinski %}|{% rauserpic BlotchJBMR %}|
+|{% rauserpic JAM %}|{% rauserpic TheJediSonic %}|{% rauserpic BeekBeek85 %}|
+|{% rauserpic Arekdias %}|{% rauserpic FlavourSavior %}|{% rauserpic Thoreau %}|
+|{% rauserpic bman7 %}|{% rauserpic Tymestalker %}|{% rauserpic PixieGlow %}|
+|{% rauserpic Kingsombra %}|{% rauserpic ChronoGear %}|{% rauserpic HolyShinx %}|
+|{% rauserpic GalacticSpear %}|{% rauserpic TheJewker %}|{% rauserpic Shianderu %}|
+|{% rauserpic Pixelach %}|{% rauserpic VenHur %}|{% rauserpic Jungon %}|
+|{% rauserpic EverElsewhere %}|{% rauserpic leislonjose %}|{% rauserpic Pearate %}|
+|{% rauserpic Daroachie %}|{% rauserpic MiningMario %}|{% rauserpic Xymjak %}|
+|{% rauserpic Orph %}|{% rauserpic DanielARP %}|{% rauserpic WarioFan63 %}|
+|{% rauserpic Delmaru %}|{% rauserpic arthur4272 %}|{% rauserpic Zouiguipopo %}|
+|{% rauserpic Keny94140 %}|{% rauserpic KingS1zzle %}|{% rauserpic Signum %}|
+|{% rauserpic LimeJinjo %}|{% rauserpic Doggy227 %}|{% rauserpic Fergdog %}|
+|{% rauserpic Minibits %}|{% rauserpic televandalist %}|{% rauserpic MaxMilyin %}|
+|{% rauserpic supergiuu %}|{% rauserpic Gamechamp %}|{% rauserpic Sylrifaide %}|
+|{% rauserpic JetForceGeneric %}|{% rauserpic ToxicAntidote %}|{% rauserpic chocolatiel %}|
+|{% rauserpic Lonoke31 %}|{% rauserpic GreninjaMan %}|{% rauserpic malasdair %}|
+|{% rauserpic Rata %}|{% rauserpic AlexGatao %}|{% rauserpic EddieMcMerlin %}|
+|{% rauserpic soundogg %}|{% rauserpic Glendaal %}|{% rauserpic Lilpaulo3232 %}|
+|{% rauserpic Dario64 %}|{% rauserpic plutopower %}|{% rauserpic yoshter2011 %}|
+|{% rauserpic oakley %}|{% rauserpic QRS666 %}|{% rauserpic Valenstein %}|
+|{% rauserpic Sairotra %}|{% rauserpic zandro %}|{% rauserpic valts %}|
+|{% rauserpic danilofent97 %}|{% rauserpic multonic %}|{% rauserpic Javisaur %}|
+|{% rauserpic JMaio %}|{% rauserpic Wes13 %}|{% rauserpic Wimpyfox %}|
+|{% rauserpic L4stMinuteHero %}|{% rauserpic MGNS8M %}|{% rauserpic HolyRayne %}|
+|{% rauserpic Smoka %}|{% rauserpic chrisjmuller1980 %}|{% rauserpic S1324658709 %}|
+|{% rauserpic Pampa50 %}|{% rauserpic MrOwnership %}|{% rauserpic fabiotwotwo %}|
+|{% rauserpic Sevelik51 %}|{% rauserpic TheoVellum %}|{% rauserpic HeisenHower %}|
+|{% rauserpic Dennis1543 %}|{% rauserpic Spendragon %}|{% rauserpic Jerboa %}|
+|{% rauserpic cbanks %}|{% rauserpic GusStreamBR %}|{% rauserpic BenjiBrindar %}|
+|{% rauserpic NgNvNn %}|{% rauserpic hardcoregamertop %}|{% rauserpic kdecks %}|
+|{% rauserpic 14ausher %}|{% rauserpic DomiSwitch %}|{% rauserpic earfly %}|
+|{% rauserpic LiamBull1996 %}|{% rauserpic DrPixel %}|{% rauserpic Waishler %}|
+|{% rauserpic IantasGames1995 %}|{% rauserpic Sodiak %}|{% rauserpic Slime95 %}|
+|{% rauserpic jared6502 %}|{% rauserpic AlluminumMallard %}|{% rauserpic Maize %}|
+|{% rauserpic kryptin %}|{% rauserpic Tuddywutwut %}|{% rauserpic BenTobitt %}|
+|{% rauserpic Adman77 %}|{% rauserpic PMniac %}|{% rauserpic RomaKiev %}|
+|{% rauserpic Shootzy %}|{% rauserpic bennz13 %}|{% rauserpic roukanumachi %}|
+|{% rauserpic AkumaTNT %}|{% rauserpic Haruda %}|{% rauserpic Keltron3030 %}|
+|{% rauserpic Bartis1989 %}|{% rauserpic Yakurena %}||
 
 
 # Achievement Developer Milestones
@@ -921,16 +960,20 @@ This month we have a new page being added to RANews in the form of Milestones! L
 ## Achievements Created
 
 #### 5,000 Achievements Created
+
 |{% rauserpic voiceofautumn %}|{% rauserpic televandalist %}|{% rauserpic Salsa %}|
 |{% rauserpic SporyTike %}|||
 
 #### 4,000 Achievements Created
+
 |{% rauserpic MGNS8M %}|{% rauserpic SnowPin %}||
 
 #### 3,000 Achievements Created
+
 |{% rauserpic Alena %}|||
 
 #### 2,000 Achievements Created
+
 |{% rauserpic Dexterspet %}|{% rauserpic hardt %}|{% rauserpic stfN1337 %}|
 |{% rauserpic guindev %}|{% rauserpic zxmega %}|{% rauserpic mickyt888 %}|
 |{% rauserpic pinguupinguu %}|{% rauserpic TeddyWestside %}|{% rauserpic AlexGatao %}|
@@ -939,6 +982,7 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% rauserpic blendedsea %}|{% rauserpic MeCKooLL %}||
 
 #### 1,000 Achievements Created
+
 |{% rauserpic lordpsycho %}|{% rauserpic Delmaru %}|{% rauserpic ikki5 %}|
 |{% rauserpic FernandoFFS %}|{% rauserpic Altomar %}|{% rauserpic jplima %}|
 |{% rauserpic Bl4h8L4hBl4h %}|{% rauserpic caricatur %}|{% rauserpic Alfex %}|
@@ -950,6 +994,7 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% rauserpic TheMysticalOne %}|{% rauserpic mario2188 %}||
 
 #### 500 Achievements Created
+
 |{% rauserpic Scootaloo %}|{% rauserpic Rdannylor2 %}|{% rauserpic Pereira006 %}|
 |{% rauserpic dude1286 %}|{% rauserpic StingX2 %}|{% rauserpic Pebete %}|
 |{% rauserpic DarknessZedzi %}|{% rauserpic PabloTMF %}|{% rauserpic AlmightyXor %}|
@@ -967,15 +1012,18 @@ This month we have a new page being added to RANews in the form of Milestones! L
 ## Points Awarded
 
 #### 10,000,000 Points Awarded to Users
+
 |{% rauserpic Brian %}|{% rauserpic dude1286 %}|{% rauserpic Salsa %}|
 
 #### 5,000,000 Points Awarded to Users
+
 |{% rauserpic Jaarl %}|{% rauserpic Scott %}|{% rauserpic Pereira006 %}|
 |{% rauserpic Falconburns %}|{% rauserpic Dissection %}|{% rauserpic FernandoFFS %}|
 |{% rauserpic matheus2653 %}|{% rauserpic Rdannylor2 %}|{% rauserpic Dexterspet %}|
 |{% rauserpic SporyTike %}|{% rauserpic jplima %}|{% rauserpic Scootaloo %}|
 
 #### 2,500,000 Points Awarded to Users
+
 |{% rauserpic televandalist %}|{% rauserpic PManningFan1618 %}|{% rauserpic MeCKooLL %}|
 |{% rauserpic mickyt888 %}|{% rauserpic jackolantern %}|{% rauserpic stfN1337 %}|
 |{% rauserpic SirVG %}|{% rauserpic MGNS8M %}|{% rauserpic Totaya %}|
@@ -983,6 +1031,7 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% rauserpic zxmega %}|{% rauserpic Marverick23 %}||
 
 #### 1,000,000 Points Awarded to Users
+
 |{% rauserpic cirellio %}|{% rauserpic StingX2 %}|{% rauserpic SamuraiGoroh %}|
 |{% rauserpic ikki5 %}|{% rauserpic SherryBirkin %}|{% rauserpic feifabricio %}|
 |{% rauserpic Shmelyoff %}|{% rauserpic BrunoKiko %}|{% rauserpic GamerPupUK %}|
@@ -997,6 +1046,7 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% rauserpic ENZYME1 %}|{% rauserpic UNHchabo %}|{% rauserpic Stronghammer22 %}|
 
 #### 500,000 Points Awarded to Users
+
 |{% rauserpic Thundard %}|{% rauserpic Jamiras %}|{% rauserpic Nomstuff %}|
 |{% rauserpic Mutawarrior %}|{% rauserpic TeddyWestside %}|{% rauserpic PabloTMF %}|
 |{% rauserpic pgj1997 %}|{% rauserpic NgNvNn %}|{% rauserpic caricatur %}|
@@ -1013,6 +1063,7 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% rauserpic Celeryyy %}|{% rauserpic ShadwSonic %}||
 
 #### 250,000 Points Awarded to Users
+
 |{% rauserpic Wimpy %}|{% rauserpic MagusPC %}|{% rauserpic Viktorhark %}|
 |{% rauserpic SlashTangent %}|{% rauserpic RetroDave82 %}|{% rauserpic meleu %}|
 |{% rauserpic Kimitatsu %}|{% rauserpic jos %}|{% rauserpic Wolferhu %}|
@@ -1035,6 +1086,7 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% rauserpic Xunkar %}|{% rauserpic Gaians %}|{% rauserpic qwe %}|
 
 #### 100,000 Points Awarded to Users
+
 |{% rauserpic VTSTech %}|{% rauserpic Firebrand4 %}|{% rauserpic LordKuddy %}|
 |{% rauserpic Seldell %}|{% rauserpic raniejogos %}|{% rauserpic Prism %}|
 |{% rauserpic adamjohnny5 %}|{% rauserpic CrazyDiamond00 %}|{% rauserpic Brooks2000 %}|
@@ -1065,15 +1117,19 @@ This month we have a new page being added to RANews in the form of Milestones! L
 ## Achievements Awarded
 
 #### 1,000,000 Achievements Awarded to Users
+
 |{% rauserpic Brian %}|{% rauserpic Salsa %}||
 
 #### 750,000 Achievements Awarded to Users
+
 |{% rauserpic dude1286 %}|{% rauserpic Jaarl %}|{% rauserpic Scott %}|
 
 #### 500,000 Achievements Awarded to Users
+
 |{% rauserpic Dexterspet %}|{% rauserpic Dissection %}|{% rauserpic matheus2653 %}|
 
 #### 250,000 Achievements Awarded to Users
+
 |{% rauserpic FernandoFFS %}|{% rauserpic SporyTike %}|{% rauserpic mickyt888 %}|
 |{% rauserpic Pereira006 %}|{% rauserpic PManningFan1618 %}|{% rauserpic Scootaloo %}|
 |{% rauserpic Rdannylor2 %}|{% rauserpic SirVG %}|{% rauserpic Falconburns %}|
@@ -1083,6 +1139,7 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% rauserpic Totaya %}|||
 
 #### 100,000 Achievements Awarded to Users
+
 |{% rauserpic SamuraiGoroh %}|{% rauserpic Delmaru %}|{% rauserpic zxmega %}|
 |{% rauserpic Marverick23 %}|{% rauserpic pgj1997 %}|{% rauserpic UNHchabo %}|
 |{% rauserpic hardt %}|{% rauserpic BrunoKiko %}|{% rauserpic SherryBirkin %}|
@@ -1099,13 +1156,16 @@ This month we have a new page being added to RANews in the form of Milestones! L
 ## Code Notes
 
 #### 25,000 Code Notes Created
+
 |{% rauserpic televandalist %}|||
 
 #### 10,000 Code Notes Created
+
 |{% rauserpic SporyTike %}|{% rauserpic Alfex %}|{% rauserpic SnowPin %}|
 |{% rauserpic TheMysticalOne %}|{% rauserpic wilhitewarrior %}|{% rauserpic SamuraiGoroh %}|
 
 #### 5,000 Code Notes Created
+
 |{% rauserpic blendedsea %}|{% rauserpic NgNvNn %}|{% rauserpic monkeytoung %}|
 |{% rauserpic Alena %}|{% rauserpic TeddyWestside %}|{% rauserpic voiceofautumn %}|
 |{% rauserpic Bedtime %}|{% rauserpic Salsa %}|{% rauserpic guindev %}|
@@ -1113,6 +1173,7 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% rauserpic siouxerskate %}|||
 
 #### 2,500 Code Notes Created
+
 |{% rauserpic zxmega %}|{% rauserpic pinguupinguu %}|{% rauserpic Delmaru %}|
 |{% rauserpic MrOwnership %}|{% rauserpic AlexGatao %}|{% rauserpic DanielARP %}|
 |{% rauserpic MGNS8M %}|{% rauserpic raniejogos %}|{% rauserpic lordpsycho %}|
@@ -1127,6 +1188,7 @@ This month we have a new page being added to RANews in the form of Milestones! L
 |{% rauserpic Mutawarrior %}|{% rauserpic g0dm0d3 %}||
 
 #### 1,000 Code Notes Created
+
 |{% rauserpic Zaphnath %}|{% rauserpic Jamiras %}|{% rauserpic Kayesay %}|
 |{% rauserpic Som1 %}|{% rauserpic DoctorV %}|{% rauserpic msdmario %}|
 |{% rauserpic Lewis50248 %}|{% rauserpic Ryudo %}|{% rauserpic Infernox %}|
@@ -1156,22 +1218,27 @@ This month we have a new page being added to RANews in the form of Milestones! L
 ## Leaderboards Created
 
 #### 2,500 Leaderboards Created
+
 |{% rauserpic SporyTike %}|||
 
 #### 1,000 Leaderboards Created
+
 |{% rauserpic wolfman2000 %}|{% rauserpic lordpsycho %}||
 
 #### 500 Leaderboards Created
+
 |{% rauserpic valts %}|{% rauserpic pinguupinguu %}|{% rauserpic NgNvNn %}|
 |{% rauserpic JAM %}|{% rauserpic GalacticSpear %}|{% rauserpic SnowPin %}|
 
 #### 250 Leaderboards Created
+
 |{% rauserpic TeddyWestside %}|{% rauserpic MrOwnership %}|{% rauserpic AlexGatao %}|
 |{% rauserpic Searo %}|{% rauserpic KingS1zzle %}|{% rauserpic televandalist %}|
 |{% rauserpic KitLaska %}|{% rauserpic BahamutVoid %}|{% rauserpic raniejogos %}|
 |{% rauserpic MGNS8M %}|||
 
 #### 100 Leaderboards Created
+
 |{% rauserpic Bartis1989 %}|{% rauserpic zxmega %}|{% rauserpic TheJediSonic %}|
 |{% rauserpic deng %}|{% rauserpic Fridge %}|{% rauserpic timenoe %}|
 |{% rauserpic TheMysticalOne %}|{% rauserpic soltyd %}|{% rauserpic Bedtime %}|
