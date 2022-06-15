@@ -1,4 +1,4 @@
-Play This Set is a showcase for our passionate community members to talk about the games and achievement sets they love. Whether you're an achievement developer looking to promote your work or a player wanting to spread the word about your favorite hidden gem, we're always looking for new Play This Set submissions. If interested, submit your write-up as a private message to {% rauserpic RANews %}.
+Play This Set is a showcase for our passionate community members to write about the games and achievement sets they love. Whether you're an achievement developer looking to promote your work or a player wanting to spread the word about your favorite hidden gem, we're always looking for new Play This Set submissions. If interested, submit your write-up as a private message to {% rauserpic RANews %}.
 
 ## Dragon View (SNES)
 
