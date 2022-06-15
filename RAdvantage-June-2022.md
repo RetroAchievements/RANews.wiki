@@ -102,7 +102,7 @@ You can see the current time by pausing the game, or if you're playing with lead
 
 It's up to you how you'd like to run this game, but the following are my suggestions.
 
-# Run #1: The 100% Run | Aim for Normal/Best ending.
+### Run #1: The 100% Run | Aim for Normal/Best ending.
 
 I suggest you follow [this walkthrough](https://strategywiki.org/wiki/Castlevania_II:_Simon%27s_Quest/Berkeley_Mansion) on your first run, making sure you check all town signs for [Informed Traveler](https://retroachievements.org/achievement/67172) and get all clue books for [13 Raging Clues](https://retroachievements.org/achievement/67169). Limit any farming for hearts to mansions to minimize your time loss. As such, make your first purchase with your initial 50 hearts [the White Crystal](https://retroachievements.org/achievement/4245), which will allow you access to the first manor where you can farm to your heart's content.
 
@@ -121,7 +121,7 @@ One important tip: The first item of Dracula you'll get is [Dracula's rib](https
 
 Other than that, follow the guide and enjoy your first run! Staying inside as often as possible let me get all items in 8139 in game minutes, earning the best ending, so it's certainly possible to do!
 
-# Run #2: The "Perfect" Run | Aim for Normal/Worst ending.
+### Run #2: The "Perfect" Run | Aim for Normal/Worst ending.
 
 This run will be your stressful run, aiming for [A Belmont Legacy](https://retroachievements.org/achievement/18295). You have 3 lives, with no way to earn more. Luckily, going slow and making sure you farm levels when needed will leave most of the danger to instant death pits. A good tip for vertical moving platforms that you'll run into; when a platform is moving up you'll have an increased jump height. Likewise if it's moving down you'll have a decreased jump height. Be careful, you'll run into at least two areas you'll need to deal with these jumps.
 
@@ -129,7 +129,7 @@ This is a good time to make sure you earn the 3 damage-less boss achievements: [
 
 Assuming you're going for a normal/worst ending with this run, remember that you can heal in churches. If you have to idle in a safe outdoor area waiting for sunrise, feel free to do so. It's better to be safe than sorry while doing this.
 
-# Run #3: The "Wimpy" Run | Get whatever ending remains.
+### Run #3: The "Wimpy" Run | Get whatever ending remains.
 
 [Curse's Destruction](https://retroachievements.org/achievement/18301) is going to be a painful run. Your [dagger](https://retroachievements.org/achievement/4238) deals damage equal to the thorn whip, and will be your best friend for damage early on. Unfortunately it won't work on bosses, which will be the most grindy part of your run. The holy flame and silver/gold dagger deals damage equal to your current whip, which means you'll need 128 hits on death and both 256 hits on Camilla and Dracula. When preparing to face these bosses, you'll want to farm enough hearts to be able to kill them.
 
