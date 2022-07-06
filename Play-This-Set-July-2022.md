@@ -89,11 +89,11 @@ At the heart of this game is a short arcade mode with 2 bosses, both will have y
 
 The final attraction in this game is the item shop where you buy items, and then mix them to make new ones. There are a lot of things to make and you'll need to keep diving into Adventure mode to get the supplies. Normally this a mode most players would ignore but with the power of achievements how can you resist?!
 
-## /~Hack~ Rock n' Roll Racing (Mega Drive)
+## \~Hack~ Rock n' Roll Racing (Mega Drive)
 
 | Game                                                                                                                                                                                                                                                 | Console                     | Genre     |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
-| <a class="gameicon-link" href="https://retroachievements.org/game/17182" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/042828.png" alt="/~Hack~ Rock n' Roll Racing"> <span>/~Hack~ Rock n' Roll Racing</span></a> | Mega Drive | Racing |
+| <a class="gameicon-link" href="https://retroachievements.org/game/17182" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/042828.png" alt="\~Hack~ Rock n' Roll Racing"> <span>\~Hack~ Rock n' Roll Racing</span></a> | Mega Drive | Racing |
 
 * Set by: {% rauserpic DarknessZedzi %}
 * Write-up by: {% rauserpic JAM %}
