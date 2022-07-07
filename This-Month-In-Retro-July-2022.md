@@ -10,22 +10,37 @@ Also, I talked about the Atari Lynx II earlier and I wouldn't be surprised if th
 
 # Western Releases
 
-Text
+As usual I would like to start with the most critically acclaimed game of the month, and surprisingly... there weren't a lot of big hits this month. A lot of the games this month either went under the radar or were just received as average. So consider me quite surprised to see that the number one game of this month was a forgotten mascot from the 90s!
 
 |Game|
 |---|
-|![](RA Badge Link) [Game Name]( RA Link)|
+|![](https://retroachievements.org/Images/050292.png) [Bonk's Revenge]( https://retroachievements.org/game/2280)|
 
 | | |
 |---|---|
-|**Release dates**|JP: March 9, 1996|
-| |NA: May 13, 1996|
-|**Sales**|Sales|
-|**Average score**|Score|
+|**Release dates**|JP: July 19, 1996|
+| |NA: July ??, 1996|
+|**Sales**|???|
+|**Average score**|85.6% (Mobygames)|
 
-Text
+It's Bonk time baby! The mascot of the TurboGrafx-16 stars in his second 2D Platforming adventure through prehistory, where half of the moon had been stolen by his evil nemesis King Drool. To retrieve it, Bonk must use that oversized head of his for... anything you can imagine, like slamming it into enemies or climbing surfaces. Bonk is weird okay. He also attains new forms by eating meat, becoming closer to being PETA's nightmare every day. _Bonk's Revenge_ plays it relatively safe by being similar to the original game, but just... better. Don't fix what isn't broken after all. Not only were the critics at the time pretty positive about the game, but even fans nowadays still agree that the game holds up very well. Bonk would have one more adventure on the TurboGrafx-16 afterwards, after which he set his sights on the SNES and Game Boy. Those games would unfortunately be the final time we would see Bonk in the west however (aside from digital re-releases), as he was later relegated to mobile adventures and then... nothing. The prehistoric kid belonged to Hudson Soft after all, which now means that Bonk is in a jail known as Konami. May he rest in peace.
+
+The game has an achievement set available, testing the player's skills in minigames and expert mode. It is important to note that the different difficulties do not necessarily represent a tougher game, but how much you will see of the game. Practice ends after the first level, while intermediate ends after the fourth stage. So TL;DR: Play expert mode, and don't let the name scare you away!
 
 ***
+
+And then, nothing. The scores start dropping quickly to the 70s and below, which makes _Bonk's Revenge_ undoubtedly the most critically acclaimed game from this month. Was it the most popular or well-known though? After all, there was a third game in a popular RPG series released this month as well.
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/009084.png) [Phantasy Star III: Generations of Doom]( https://retroachievements.org/game/1435)|
+
+| | |
+|---|---|
+|**Release dates**|JP: July 19, 1996|
+| |NA: July ??, 1996|
+|**Sales**|???|
+|**Average score**|85.6% (Mobygames)|
 
 # Japanese-exclusive Releases
 
