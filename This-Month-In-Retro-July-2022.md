@@ -10,16 +10,16 @@ Also, I talked about the Atari Lynx II earlier and I wouldn't be surprised if th
 
 # Western Releases
 
-As usual I would like to start with the most critically acclaimed game of the month, and surprisingly... there weren't a lot of big hits this month. A lot of the games this month either went under the radar or were just received as average. So consider me quite surprised to see that the number one game of this month was a forgotten mascot from the 90s!
+As usual I would like to start with the most critically acclaimed game of the month, and surprisingly... there weren't a lot of candidates this month. A lot of the games this month either went under the radar or were just received as average. So consider me quite surprised to see that the number one game of this month was a forgotten mascot from the 90s!
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/050292.png) [Bonk's Revenge]( https://retroachievements.org/game/2280)|
+|![](https://retroachievements.org/Images/050292.png) [Bonk's Revenge (PC Engine)]( https://retroachievements.org/game/2280)|
 
 | | |
 |---|---|
-|**Release dates**|JP: July 19, 1996|
-| |NA: July ??, 1996|
+|**Release dates**|JP: July 19, 1991|
+| |NA: July ??, 1991|
 |**Sales**|???|
 |**Average score**|85.6% (Mobygames)|
 
@@ -29,18 +29,42 @@ The game has an achievement set available, testing the player's skills in miniga
 
 ***
 
-And then, nothing. The scores start dropping quickly to the 70s and below, which makes _Bonk's Revenge_ undoubtedly the most critically acclaimed game from this month. Was it the most popular or well-known though? After all, there was a third game in a popular RPG series released this month as well.
+But then, we have an interesting twist. Next up is a game from a popular RPG series that actually scored pretty well at release, but reviews beyond the 2000s brought it down much lower. I generally don't include reviews from far beyond the original release because they are not respective of how the game was received at the time, but it certainly is interesting to see how opinions have evolved over time!
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/009084.png) [Phantasy Star III: Generations of Doom]( https://retroachievements.org/game/1435)|
+|![](https://retroachievements.org/Images/009084.png) [Phantasy Star III: Generations of Doom (Mega Drive)]( https://retroachievements.org/game/1435)|
 
 | | |
 |---|---|
-|**Release dates**|JP: July 19, 1996|
-| |NA: July ??, 1996|
+|**Release dates**|JP: April 21, 1990|
+| |NA: July ??, 1991|
 |**Sales**|???|
-|**Average score**|85.6% (Mobygames)|
+|**Average score**|85.8% (Average from 9 reviews)|
+| |68% (GameRankings)|
+
+Only a year after the success  of _Phantasy Star II_, the third game in the series released in Japan. This game would continue to build on what the two previous games had accomplished, being a sequel set in a distant future. And when I say distant future, I mean that it's not only set a thousand years after the previous game (as events from that game do matter), but even more than that given it follows the story of three generations. At critical points throughout the game, the current main character gets to decide who he wants to marry, after which their kids will end up becoming the next main characters. As a result, the game feels more like a collection of side stories than a connected narrative. As for gameplay, this remains mostly the same 2D exploration game with a turn-based battle system, but with new features like auto-battling. Critics at the time were very pleased with the game, so how did the game suddenly lose its popularity in the current years not just among critics, but regular fans as well? One aspect that the critics pointed out is that it was made by a different team than the previous two games, resulting in a different style. But when asking the fans, their issues lay mostly with how slow the gameplay is. It ended up becoming a very divisive game in the end, with some calling it the worst of the original series while others see it as an overlooked gem. What camp do you fall in?
+
+The achievement set covers the entire game, with each achievement having the name of which character gets it behind them for easier navigation. I don't know too much about this set, but I've gathered that there are no missable achievements. Don't take my word for it though, as there are multiple endings and, as mentioned before, you play through it with three different generations of characters!
+
+***
+
+So far, we took a look at a TurboGrafx-16 game and a Mega Drive game. The big N is still missing, which could probably be attributed to the SNES not being released in the west yet. Westerns games still had to play on the NES and Game Boy for a few months longer, but there were some games released on there this month as well!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/043888.png) [Little Mermaid, The (NES)]( https://retroachievements.org/game/1802)|
+
+| | |
+|---|---|
+|**Release dates**|NA: July 01, 1991|
+| |JP: July 19, 1991|
+|**Sales**|At least 500,000|
+|**Average score**|63.3% (Mobygames)|
+
+Capcom is at it again with their licensed games based on Disney's movie, today's subject being _The Little Mermaid_. This one is a bit more interesting though, as you can't really make a platformer with a girl who has fish legs. Although it would have been funny seeing Ariel struggling to jump around and then falling on her face all the time. Or is that just me? Anyway, the reasonable idea was to make this still a side-scroller, but with free underwater movement. Ariel can flap her legs around to create bubbles that trap her foes, then throw them in four directions. It's a solid concept for what it is, but Capcom had a specific audience in mind for this game so it is very short and not too difficult as a result. That, and its release date is probably why the game is slightly overlooked, but people who have played the game are pretty positive about it. After all, easy games every now and then can be nice too right? As usual with Capcom games, the game was ported to the Game Boy a year later. Both versions have a RetroAchievements set!
+
+Perhaps unsurprisingly, due to the easy difficulty the set itself also isn't very difficulty. It has a very high mastery rate, and even the no-damage bosses don't really pose a lot of problems. If you want quick easy free points for a game that isn't garbage or shovelware or both, then this is the game for you! Someone did propose to make the set more challenging with achievement concepts in the forum though, so maybe we could see a revision for it some day?
 
 # Japanese-exclusive Releases
 
