@@ -49,7 +49,7 @@ The achievement set covers the entire game, with each achievement having the nam
 
 ***
 
-So far, we took a look at a TurboGrafx-16 game and a Mega Drive game. The big N is still missing, which could probably be attributed to the SNES not being released in the west yet. Westerns games still had to play on the NES and Game Boy for a few months longer, but there were some games released on there this month as well!
+So far, we took a look at a TurboGrafx-16 game and a Mega Drive game. The big N is still missing, which could probably be attributed to the SNES not being released in the west yet. Westerns games still had to play on the NES and Game Boy for a few months longer, but there were some games released on there this month as well! 
 
 |Game|
 |---|
@@ -65,6 +65,30 @@ So far, we took a look at a TurboGrafx-16 game and a Mega Drive game. The big N 
 Capcom is at it again with their licensed games based on Disney's movie, today's subject being _The Little Mermaid_. This one is a bit more interesting though, as you can't really make a platformer with a girl who has fish legs. Although it would have been funny seeing Ariel struggling to jump around and then falling on her face all the time. Or is that just me? Anyway, the reasonable idea was to make this still a side-scroller, but with free underwater movement. Ariel can flap her legs around to create bubbles that trap her foes, then throw them in four directions. It's a solid concept for what it is, but Capcom had a specific audience in mind for this game so it is very short and not too difficult as a result. That, and its release date is probably why the game is slightly overlooked, but people who have played the game are pretty positive about it. After all, easy games every now and then can be nice too right? As usual with Capcom games, the game was ported to the Game Boy a year later. Both versions have a RetroAchievements set!
 
 Perhaps unsurprisingly, due to the easy difficulty the set itself also isn't very difficulty. It has a very high mastery rate, and even the no-damage bosses don't really pose a lot of problems. If you want quick easy free points for a game that isn't garbage or shovelware or both, then this is the game for you! Someone did propose to make the set more challenging with achievement concepts in the forum though, so maybe we could see a revision for it some day?
+
+***
+
+A Nintendo platform also saw the arguably least critically acclaimed games of the month too. Of course, I'm talking about no other platform than the Game Boy. 
+
+***
+
+
+
+
+
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/011339.png) [High Speed (NES)]( https://retroachievements.org/game/4623)|
+
+| | |
+|---|---|
+|**Release dates**|NA: July ??, 1991|
+| |EU: March 24, 1994|
+|**Sales**|???|
+|**Average score**|68.7% (Mobygames)|
+
+You know that one company Rare? You know, the one that made _Banjo-Kazooie_ and stuff? They sure made a bunch of interesting stuff before they moved on to becoming a partner for Nintendo. Like a Pinball game based 
 
 # Japanese-exclusive Releases
 
