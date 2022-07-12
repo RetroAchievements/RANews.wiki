@@ -40,7 +40,7 @@ But then, we have an interesting twist. Next up is a game from a popular RPG ser
 |**Release dates**|JP: April 21, 1990|
 | |NA: July ??, 1991|
 |**Sales**|???|
-|**Average score**|85.8% (Average from 9 reviews)|
+|**Average score**|85.8% (Mobygames, Average from 9 reviews)|
 | |68% (GameRankings)|
 
 Only a year after the success  of _Phantasy Star II_, the third game in the series released in Japan. This game would continue to build on what the two previous games had accomplished, being a sequel set in a distant future. And when I say distant future, I mean that it's not only set a thousand years after the previous game (as events from that game do matter), but even more than that given it follows the story of three generations. At critical points throughout the game, the current main character gets to decide who he wants to marry, after which their kids will end up becoming the next main characters. As a result, the game feels more like a collection of side stories than a connected narrative. As for gameplay, this remains mostly the same 2D exploration game with a turn-based battle system, but with new features like auto-battling. Critics at the time were very pleased with the game, so how did the game suddenly lose its popularity in the current years not just among critics, but regular fans as well? One aspect that the critics pointed out is that it was made by a different team than the previous two games, resulting in a different style. But when asking the fans, their issues lay mostly with how slow the gameplay is. It ended up becoming a very divisive game in the end, with some calling it the worst of the original series while others see it as an overlooked gem. What camp do you fall in?
@@ -68,14 +68,25 @@ Perhaps unsurprisingly, due to the easy difficulty the set itself also isn't ver
 
 ***
 
-A Nintendo platform also saw the arguably least critically acclaimed games of the month too. Of course, I'm talking about no other platform than the Game Boy. 
+While we're on the subject of licensed games, we also come across one of the arguably least critically acclaimed game of the month. After all, it is a lightgun game on a system that doesn't even allow the usage of a lightgun! But that said, least critically acclaimed game in this case still means that it's an average game. There weren't really any truly horrendous games this month!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/004219.png) [Punisher, The: The Ultimate Payback (Game Boy)]( https://retroachievements.org/game/2494)|
+
+| | |
+|---|---|
+|**Release dates**|NA: July 01, 1991|
+|**Sales**|???|
+|**Average score**|58.6% (Mobygames)|
+
+Based on the NES version, _The Punisher: The Ultimate Payback_ is an over-the-shoulder railgun shooter for the Game Boy starring, you guessed it, The Punisher. It is pretty faithful to the original NES version, though this version comes with Spiderman and that automatically makes it better.. even though it makes absolutely no sense. But contrary to what I said before, the original NES version couldn't be played with an NES Zapper either so they didn't try to actually convert something that wouldn't work. As for the game itself, Frank Punishment Man goes through various New York City locations to shoot several Marvel characters known from his origin story. The game mostly got criticized for being short with very light players assistance, and the lack of faithfulness to the source material. As for how its looked upon nowadays... good question! I have no idea! The game is not really being talked about a lot anymore. But given that its based on a licensed character, we wouldn't really have to worry that an underwhelming character would result in him never getting any video games anymore.
+
+The Retroachievements set is looking to be a classic achievement set for arcadey games: get high scores and complete stages. While it doesn't cover anything ordinary, it's a solid set for a simple railgun shooter like this one. The average completion rate for the set is pretty high, so with a bit of practice you can definitely master this game as well.
 
 ***
 
-
-
-
-
+I'm going to quickly cover some other neat little games before I move on, as July 1991 didn't really have many other noteworthy games to be talking about. To be exact, most games I haven't talked about yet ended up being ports that released on pretty much every console at the time. So before we move on to the land of the rising sun, here's some more games!
 
 |Game|
 |---|
