@@ -7,7 +7,7 @@
 * [RAnniversary](RAnniversary-July-2022)
 * [RASpotlight](RASpotlight-July-2022)
 * [Wish This Set](Wish-this-Set-July-2022)
-* [This Month In Retro](This-Month-In-Retro-July-2022:-GBA-Launch-Special)
+* [This Month In Retro](This-Month-In-Retro-July-2022)
 
 ## June 2022
 * [Editorial](Editorial-June-2022)
@@ -16,7 +16,7 @@
 * [RAnniversary](RAnniversary-June-2022)
 * [RASpotlight](RASpotlight-June-2022)
 * [Wish This Set](Wish-this-Set-June-2022)
-* [This Month In Retro](This-Month-In-Retro-June-2022:-GBA-Launch-Special)
+* [This Month In Retro](This-Month-In-Retro-June-2022)
 * [Milestones](Milestones-June-2022)
 
 ## May 2022
