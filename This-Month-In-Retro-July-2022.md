@@ -99,7 +99,20 @@ I'm going to quickly cover some other neat little games before I move on, as Jul
 |**Sales**|???|
 |**Average score**|68.7% (Mobygames)|
 
-You know that one company Rare? You know, the one that made _Banjo-Kazooie_ and stuff? They sure made a bunch of interesting stuff before they moved on to becoming a partner for Nintendo. Like a Pinball game based 
+You know that one company Rare? You know, the one that made _Banjo-Kazooie_ and stuff? They sure made a bunch of interesting stuff before they moved on to becoming a partner for Nintendo. Like a Pinball game based on a machine with the same name! Of course, since this is a game, they could let their creative go loose a bit more with a police-themed game, like having helicopters fly around for bonus levels. The reason I mention this game specifically is because it is a genuinely great looking game on the system. As for everything else... well, it's Pinball! Another game that definitely won't blow you away but if you like Pinball, it's worth giving a shot. It doesn't have a set yet on RetroAchievements however.
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/053394.png) [Battle Unit Zeoth (Game Boy)]( https://retroachievements.org/game/4643)|
+
+| | |
+|---|---|
+|**Release dates**|NA: July 01, 1991|
+| |EU: 1991|
+|**Sales**|???|
+|**Average score**|N/A|
+
+_Battle Unit Zeoth_ is a sidescrolling futuristic shoot 'em up where the player takes control of a mecha. The interesting aspect about this game however, is that the mecha is always descending, so the player has to carefully propel it through the air with jet boosters. It's basically Flappy Bird except better! All joking aside though, this ended up becoming a pretty overlooked game with almost no reviews at all--both from critics and from fans. So if this sounds interesting to you, give it a try as there is a set for the game on RetroAchievements! And yet again, we have a set very much reminiscent of the arcade days: get high scores, and go through the game killing as much as possible while taking no damage as well. The game is fairly short, so take your time and master every aspect and you'll be done in no time!
 
 # Japanese-exclusive Releases
 
@@ -124,7 +137,10 @@ Text
 
 # Sources
 
-* Super Mario RPG: Legend of the Seven Stars
-  * [Wikipedia](https://en.wikipedia.org/wiki/Super_Mario_RPG)
-  * [Sales (based on best-selling SNES games)](https://en.wikipedia.org/wiki/List_of_best-selling_Super_Nintendo_Entertainment_System_video_games)
-  * [Critic Reviews](https://web.archive.org/web/20191209013848/https://www.gamerankings.com/snes/588739-super-mario-rpg-legend-of-the-seven-stars/index.html)
+Unless stated otherwise, the following sites have been used to create this article:
+
+* [Wikipedia](https://en.wikipedia.org/)
+* [Sales](https://www.vgchartz.com/)
+* [Critic Reviews (Mobygames)](https://www.mobygames.com)
+* [Critic Reviews (GameRankings)](https://web.archive.org/web/20180118033422/http://www.gamerankings.com/)
+* [Fan opinions (GameFAQs)](https://gamefaqs.gamespot.com/)
