@@ -116,24 +116,117 @@ _Battle Unit Zeoth_ is a sidescrolling futuristic shoot 'em up where the player 
 
 # Japanese-exclusive Releases
 
-Text
+While the western side didn't really have an astonishing line-up of games to offer, the Japanese side had a surprising amount to offer! Most of the interesting games ended up being either Platformers or Shoot 'em Ups, so if those interest you, I got a bunch to talk about today. More interestingly than anything though, almost all of the games I'm sharing with you today do have sets on Retroachievements! So let's work down the list of what games I personally find really interesting and see where we end up, starting with...
 
 |Game|
 |---|
-|![](RA Badge Link) [Game Name]( RA Link)|
+|![](https://retroachievements.org/Images/042866.png) [Magical Taruruuto-kun (Game Gear)]( https://retroachievements.org/game/12898)|
 
 | | |
 |---|---|
-|**Release date**|JP: ..|
-|**Sales**|Number|
+|**Release date**|JP: July 05, 1991|
 
-Text
+..._Magical Taruruuto-kun_! Of course I would start with a super duper cute game, who do you think I am? I am talking about the Game Gear version specifically by the way, because there were four games released for different systems with the exact same name. But what makes this one stand out is that, unlike its counterparts, it's a horizontal Shoot 'em Up! Based on the manga with the same name, Magical Taruruto flies through colourful stages with his bat-like wings to throw uh, magic I guess, at a bunch of silly enemies. There's unfortunately little information about the game on the internet, and perhaps unsurprisingly as a result, the game has never seen a fan translation. Not that it's really needed though, since it's very light on story and you usually know what you have to do in Shoot 'em Ups anyway.
+
+The RetroAchievements set will test not only if you can beat the game, but if you can do it without losing lives as well as beating the bosses without taking damage. It's a pretty short game, so repeated playthroughs won't take too long as a result. You can definitely see me playing this game in the near future as it's super adorable and I have a weak heart. And if you're interested, the Genesis version of the game also has an achievement set! That game is a platformer, but if you liked the source or this game, you'll probably end up liking that one too.
+
+***
+
+Shall we stick to licensed games for the time being? Another fairly well-known series from the early 90s saw a platforming game on the Famicom, namely Samurai Pizza Cats!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/049844.png) [Kyatto Ninden Teyandee | Samurai Pizza Cats (NES)]( https://retroachievements.org/game/4829)|
+
+| | |
+|---|---|
+|**Release date**|JP: July 19, 1991|
+
+The three main characters of the anime appear in a 2D Platformer for the famicom, with the specialty here being that you can switch between any of the three characters on the go, as well at the Otasuke members. All characters have unique special abilities to them to help them progress through an overall very solid platformer. That shouldn't come as a surprise, given that its developed by the studio behind _Ninja Gaiden_, Tecmo. This is shown by the general reputations the game has under western retro gamers, citing it as one of the better licensed platformers the system has seen. Many people were able to play it thanks to an excellent fan translation, which is definitely welcome for this game as it has a bit more (comical) dialogue than most other platformers at the time.
+
+Due to its popularity, the game also has one of the more detailed achievement sets on the system. It ranges from just beating the levels, to beating them on a secret hard mode with only specific characters, to not using some of the in-game mechanics to beat a level. If that set somehow is unable to satisfy you, there's also a subset to function as the real challenge, asking you to not take any damage in stages and attacking only using ninpo. If you want to discover why this licensed game is so beloved, now is a better time than any to find out!
+
+***
+
+Alright, that's it for the licensed games. It really shows how two of the better games we never got this month were licensed games, but we're definitely not stopping there. This month had a bunch more to offer, like a platformer where you play as a... car?!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/055044.png) [Banishing Racer (Game Boy)]( https://retroachievements.org/game/3609)|
+
+| | |
+|---|---|
+|**Release date**|JP: July 26, 1991|
+
+Yeah, I didn't make that up. While we've seen our fair share of crazy concepts in the current age, _Banishing Racer_ was ahead of the competition by letting you play as a car through a platformer. Though it sounds more interesting than it really is as there is little actual car things to do in the game. Grab any regular platformer where the character can jump, replace them with a car and voila, there's your game. That doesn't mean its a bad game of course, as its a solid platformer in its own right that does take the car theme pretty seriously, as every enemy is basically upcoming traffic. A pretty tough platformer too, as its one hit and back to the start! I can't blame them though, that makes complete sense. You don't go driving into traffic and then find a random power-up to restore your car's damage either now do you?
+
+The set however... is very basic. Beat every level and that's basically a mastery for you. Don't let that deceive you as some levels can get pretty tough but yeah, I would definitely like to see a more interesting set in the future.
+
+***
+
+Alright, there's one last Platformer to go and then we're done with that genre. Sorry to all non-Platformer fans, but it's evident that it was the most popular genre at the time after all! 
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/043731.png) [Ganso!! Yancha-Maru (Game Boy)]( https://retroachievements.org/game/2436)|
+
+| | |
+|---|---|
+|**Release date**|JP: July 11, 1991|
+
+_Ganso!! Yancha-Maru_ is the sequel to the arcade- and NES game _Kid Niki: Radical Ninja_, or known in Japan as _Kaiketsu Yancha Maru_. That game made it over to North America, but the sequel is something the west has never seen. That said, it is a game pretty similar to the original game: a simple 2D Platformer with a main character that has a spinning sword in front of him to attack enemies with, and a princess to rescue. The platforming and levels themselves are good enough but nothing outstanding, but that's more than enough for most people. This is another game that has not seen a translation, but is very light on text so you should have no problem understanding what is going on.
+
+Like the last game however, the set here is pretty simple: beat the game and you'll have almost everything. I'm not sure if a lot more can be done with the game as it is pretty short but hey, I'm looking forward to it happening!
+
+***
+
+Before I move on to the quick round of games, there's one final game to talk about in a pretty well-known franchise. And hey, it's not a Platformer or a Shoot 'em Up for once!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/043883.png) [Downtown Special: Kunio-kun no Jidaigeki da yo Zenin Shugo! (NES)]( https://retroachievements.org/game/5821)|
+
+| | |
+|---|---|
+|**Release date**|JP: July 26, 1991|
+
+The sequel to _River City Ransom_ and part of the _Kunio-Kun/River City_ franchise (which is a massive franchise I still can't wrap my head around trying to piece it together), _Downtown Special_ is another Beat 'em Up with very similar gameplay to the game before: easy to play and understand, with a lot more freedom given to the player in terms of character growth, techniques, and a more open structure to game progression. Instead of street gangs in modern Japan however, this game takes place in a historical play during the Edo period. It was a fairly popular game in Japan that saw many re-releases, but none of them have ever made it to the west. _River City Ransom_ had limited popularity at the time of its release, so that probably was one of the reasons behind it. Nowadays that game is seen as a classic with a cult following, making it no surprise that a fan translation was released as early as 1998.
+
+The achievement set is very varied, ranging from story- and gang achievements to maxing out the player's stats. Truly, it will bring out almost everything the game has to offer, and that's what I love to see. The achievement creator has also published a general guide on the forum so be sure to check that out! 
+
+***
+
+And that leaves us with two more games to talk about. I've grouped these two together as they are both Shoot 'em Ups without an achievement set and also without a translation... but given they are Shoot 'em Ups, you don't really need a translation. They are also fairly unknown, so maybe they are to your liking if you are a Shoot 'em Up fan?
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/043883.png) [Seirei Senshi Spriggan (CD) (PC Engine)]( https://retroachievements.org/game/14637)|
+
+| | |
+|---|---|
+|**Release date**|JP: July 19, 1991|
+
+_Seirei Senshi Spriggan_ was originally meant to release in the west, but that unfortunately never came to be. That said, I am slightly cheating here as it did come out on the PC Engine Mini only two years ago, but the game is still in Japanese so I'll count it. The game was developed by one of the kings of the Shoot 'em Up genre, Compile. The unique factor of this game however, is that the mecha the two main character pilot comes with three out of four elemental orbs that results in a wide variety of unique combinations for the main weapon. The combination of medieval themes combined with sci-fi is also a welcome addition. The game is very beloved in the Shoot 'em Up circle for the PC Engine, and would make for an excellent addition of RetroAchievements.
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/043883.png) [Vattle Giuce (Game Boy)]( https://retroachievements.org/game/9618)|
+
+| | |
+|---|---|
+|**Release date**|JP: July 12, 1991|
+
+What is a _Vattle Giuce_? Beats me. I wish I could tell you, but we're entering very obscure game territory where the most information I could find are a few comments left on various forums. It's obscurity is probably for good reason as it isn't necessarily that interesting, but it's an early Game Boy game that allows you to switch altitude so that's pretty interesting. It looks pretty good and there's a slight fantasy theme so that's right up my alley. I haven't played it yet, and thus I have little to say about it as a result, but if this ended up getting a RetroAchievements set I definitely wouldn't be objected to!
 
 ***
 
 # Conclusion
 
-Text
+And that's it for this month! Personally speaking, not a lot of the Western-released games this month were too ground breaking. _Bonk's Revenge_ was a solid platformer and _Phantasy Star III: Generations of Doom_ was an RPG with mixed reception, and I'm going to assume that both of them were also the big hitters for this month. Unfortunately none of the games I've talked about today had sales figures, aside from _The Little Mermaid_ getting a vague comment that it has more than 500.000 copies sold. So yeah, definitely blind assuming.
+
+Given that both the Platformer and Shoot 'em Up genres are some of my favourites, the Japanese side of today's month interested me far more. _Magical Taruruuto-kun_ and _Kyatto Ninden Teyandee_ are both on my playlist of games I'll probably be playing very soon, but the other games are also ones I'll be picking up eventually. What surprised me the most is that almost all worthwhile titles from this month already has a set available on RetroAchievements! It really shows the quality from this month's games huh?
+
+I hope you enjoyed this month's edition of This Month in Retro! Unfortunately due to a surgery and a swollen foot I wasn't able to do extensive research on all the titles as well as make an interesting paragraph, but I'm hoping that will not plague the next month, where I'll be taking you a bit further ahead to August of 2000! 
 
 # Sources
 
