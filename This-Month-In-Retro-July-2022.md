@@ -200,7 +200,7 @@ And that leaves us with two more games to talk about. I've grouped these two tog
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/043883.png) [Seirei Senshi Spriggan (CD) (PC Engine)]( https://retroachievements.org/game/14637)|
+|![](https://retroachievements.org/Images/060164.png) [Seirei Senshi Spriggan (CD) (PC Engine)]( https://retroachievements.org/game/14637)|
 
 | | |
 |---|---|
@@ -210,7 +210,7 @@ _Seirei Senshi Spriggan_ was originally meant to release in the west, but that u
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/043883.png) [Vattle Giuce (Game Boy)]( https://retroachievements.org/game/9618)|
+|![](https://retroachievements.org/Images/060165.png) [Vattle Giuce (Game Boy)]( https://retroachievements.org/game/9618)|
 
 | | |
 |---|---|
