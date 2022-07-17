@@ -8,6 +8,7 @@
 * [RASpotlight](RASpotlight-July-2022)
 * [Wish This Set](Wish-this-Set-July-2022)
 * [This Month In Retro](This-Month-In-Retro-July-2022)
+* [Milestones](Milestones-July-2022)
 
 ## June 2022
 * [Editorial](Editorial-June-2022)
