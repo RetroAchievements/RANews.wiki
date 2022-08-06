@@ -1,26 +1,43 @@
-Hello all and welcome to This Month in Retro! Today, I am taking you back to August 2000, a month after which Sonic the Hedgehog started his domination of the video game market. While everyone was recovering this month from the idea that something could counter the big N on the home console market, Atari had set their sights on dominating the handheld market by upgrading the Atari Lynx into the Atari Lynx II. Although it was a massive upgrade with a slick new model, a better screen, and better battery life, we all know how it ended up like pretty much anything Atari. It is a shame though, because the Atari Lynx II is arguably one of Atari's best systems ever--not that it's too hard to accomplish that but still.
-
-The other industry happening was that ASCII Entertainment Software Inc acquired NEXOFT corporation, a publisher with a small library of games. Some of those games are true hidden gems though, like [Gun-Nac](https://retroachievements.org/game/1728) and [Faria: A World of Mystery & Danger!](https://retroachievements.org/game/1681). ASCII Entertainment Software was the U.S. division of the now-defunct ASCII Corporation, but ended up becoming Agetec Inc. Some of the games they published include the first two [King's Field games](https://retroachievements.org/game/14050), [Armored Core: Project Phantasma](https://retroachievements.org/game/8081), [Aerogauge](https://retroachievements.org/game/10139), and many more.
-
-The game side of this month didn't have too many outstanding games, but there are still a few neat little gems to talk about. As with the first edition two issues back, I'll be splitting it up in two categories: games that came to the west for the first time, and games that have never left Japan to this date. That means that unfortunately I won't be talking about Final Fantasy II... IV... whatever, as it released in July in Japan but has seen a western release only a few months later. I'll be taking a look at some of the best games, the worst games, and some of the hidden gems, together with documenting their sales, scores, and achievement sets if available. Do keep in mind that the early 80s and 90s were all documented rather poorly, so scores may not always reflect the true quality. Of course, I'll be going in-depth when this is the case. 
-
-Also, I talked about the Atari Lynx II earlier and I wouldn't be surprised if there were some games released this month for the system, but release dates for these games have also been documented extremely poorly so I unfortunately won't be talking about any of them. If you have a good place that documents release dates for the Atari Lynx II or any other system, please let me know through a direct message on either Discord or RetroAchievements!
+Hello all and welcome to This Month in Retro! Today, I am taking you back to August 2000
 
 ***
 
 # Western Releases
 
-Text
+This month had several bigger hits on the western side! We'll be going over the most succesful ones in a bit, although the winner is probably obvious since... well, the plumber himself released another game this month. It's not that easy to overcome the man, the legend, the... tennis star?
 
 |Game|
 |---|
-|![](Badge Link) [Game Name]( Game Link)|
+|![](https://retroachievements.org/Images/040159.png) [Mario Tennis (Nintendo 64)]( https://retroachievements.org/game/10024)|
 
 | | |
 |---|---|
-|**Release date**|JP: August , 2000|
+|**Release dates**|JP: July 21, 2000|
+| |NA: August 28, 2000|
+| |PAL: November 3, 2000|
+|**Sales**|3,500,000|
+|**Average score**|87% (GameRankings), 91% (Metacritic)|
 
-Text
+The second game in the _Mario Tennis_ series, but commonly seen as the first since Nintendo wants us to ignore the Virtual Boy ever existed, Mario and friends duke it out with enemies in a competition of tennis. If karting or golf doesn't work, tennis is your next best friend after all! But as it always goes with sports and Mario, the games become beloved by many people due to their more simple- and accessible approach that make the games more easy to understand for people not familiar with the rules of the original sport. The same applies here, making all shots compatible with just two buttons, but how those buttons are used results in different effects. Like always, Mario took the world by storm and critics absolutely loved the game--GameSpot even going as far as having it a runner-up for the "Best Nintendo 64 Game" award. The fans are generally in agreement here, making it a strong "start" to a new sub-franchise that is still going on to this day. But... we all know that everything regarding the gameplay is irrelevant. The true only reason this game did so well is because it introduced WALUIGI LET'S GOOOOOOOO!!!! The game could have even scored a 10 and "Best Game of all Time" because Camelot asked Miyamoto to give Wario and Waluigi girlfriends for doubles since their good counterparts had them in Peach and Daisy, but he rejected the idea. What a shame.
+
+Now, while I am slightly familiar with the _Mario Tennis_ games... I'm probably going to butcher describing this achievement set since I have no idea what rings are. Please don't hate me. I asked around in the Discord and user [Delmaru](https://retroachievements.org/user/Delmaru) told me the rings achievements are for side modes where you have to hit the ball through rings multiple times, and upon doing so successfully, the difficulty is cleared. Aside from that, we also have achievements for the cups and playing as various characters. It sounds like  solid set, but multiple people in the comments have complained about bugged achievements so this is something to keep in mind.
+
+***
+
+But aha, I have baited you! I said that nothing could compete against the big plumber himself, but that's not entirely true! Although that is going to vary depending on who you ask.
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/040159.png) [Mario Tennis (Nintendo 64)]( https://retroachievements.org/game/10024)|
+
+| | |
+|---|---|
+|**Release dates**|JP: November 18, 1999|
+| |NA: August 15, 2000|
+|**Sales**|1,700,000|
+|**Average score**|87% (GameRankings), 94% (Metacritic)|
+
+***
 
 # Japanese-exclusive Releases
 
