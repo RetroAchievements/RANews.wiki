@@ -1,6 +1,6 @@
 ---
-issue: 2022-06
-order: 202206-06
+issue: 2022-08
+order: 202208-06
 layout: article
 title: Milestones
 author: Cadaxar
@@ -130,7 +130,7 @@ The following users and devs listed here reached a new milestone last month.
 
 ### 30,000 Hardcore Achievements Earned
 
-|{% rauserpic HippotamusRex %}|||
+|{% rauserpic HippopotamusRex %}|||
 
 ### 15,000 Hardcore Achievements Earned
 
@@ -155,6 +155,7 @@ The following users and devs listed here reached a new milestone last month.
 ## 100-Point Achievements
 
 ### 35 100-Point Achievements Earned
+
 |{% rauserpic donutweegee %}|||
 
 ### 25 100-Point Achievements Earned
@@ -216,7 +217,7 @@ The following users and devs listed here reached a new milestone last month.
 
 ### 2000 Leaderboards Joined
 
-|{% rauserpic AudurnRDM %}|||
+|{% rauserpic AuburnRDM %}|||
 
 ### 1500 Leaderboards Joined
 
@@ -286,6 +287,7 @@ The following users and devs listed here reached a new milestone last month.
 ## Achievements Awarded
 
 ### 100,000 Achievements Awarded to Users
+
 |{% rauserpic Searo %}|{% rauserpic MarioJunior10 %}|{% rauserpic Alfex %}|
 
 
