@@ -9,6 +9,7 @@
 * [Wish This Set](Wish-this-Set-August-2022)
 * [This Month In Retro](This-Month-In-Retro-August-2022)
 * [Milestones](Milestones-August-2022)
+* [Set of the Month](Set-of-the-Month-2022)
 
 ## July 2022
 [Editorial](Editorial-July-2022) - [Play This Set](Play-This-Set-July-2022) - [RAdvantage](RAdvantage-July-2022) - [RAnniversary](RAnniversary-July-2022) - [RASpotlight](RASpotlight-July-2022) - [Wish This Set](Wish-this-Set-July-2022) - [This Month In Retro](This-Month-In-Retro-July-2022) - [Milestones](Milestones-July-2022)
