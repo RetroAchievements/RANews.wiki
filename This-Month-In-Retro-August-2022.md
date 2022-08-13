@@ -1,4 +1,6 @@
-Hello all and welcome to This Month in Retro! Today, I am taking you back to August 2000
+Hello all and welcome to This Month in Retro! Today, I am taking you back to August 2000, otherwise known as the Acquisition War Month. I'm not even kidding here; Electronic Arts wins the worldwide interactive rights to _Harry Potter_ books and films, Pacific Century CyberWorks Japan K.K. announced the acquisition of the entire Jaleco company, and Ubisoft acquired Red Storm Entertainment, known for the _Tom Clancy_ games. There were also some smaller acquisitions, like an edutainment one that I won't talk about, and RTZ Interactive taking over Superscape Ltd. RTZ Interactive hadn't really done much at that point, but Superscape was actually responsible for the LEGO Creator games as well as publishing a mobile J2ME adaptation of _The Elder Scrolls IV: Oblivion_! Yeah, I kid you not, that exists. Gameday Software LLC was formed to release two shareware titles which is uh, job well done I suppose.
+
+Pretty busy month on that front for sure, but that's not what you came here for is it? You came here to see what games released during August 2000; which ones are considered the best, the worst, and maybe score some hidden gems while you're at it. I'll also be going over the RetroAchievements implementation while I'm at it, talking about opinions from the community as well as covering the more unique challenges and the difficulty. Fortunately for me, the 2000s and beyond are a bit better documented than the years before, so the critic reviews and sales are usually pretty accurate. Sales numbers for lesser-known games are still tough to find though, so they are marked with question marks instead. So without further ado, let's delve in!
 
 ***
 
@@ -235,7 +237,7 @@ It was very surprising to me that after the strong months we've had on the Japan
 
 As mentioned before, there were three contenders for Game of the Month on the western side. _Chrono Cross_ would win on the score side from the critics, but it ended up very divisive when players got their hands on it. Meanwhile _Mario Tennis_ has an overall consistent opinion and, let's be honest, the sales are higher simply because it is Mario while the other is an RPG. The worst game could potentially be _Lil' Monster_, but it's tough to say due to how unknown in it. I didn't actually talk about the game, but the title of worst game would probably belong to _The Ring: Terror's Realm_ for the Dreamcast. Not a lot of people were fond of this attempt at Survival Horror. It's pretty much the only game I looked up where there was far more negative opinions to be found rather than positive.
 
-Next month ---------text
+We go back in time again next month to the year 1986, where we will see a smaller release for a console over in the west for the first time. What system am I talking about? Find out next time in This Month in Retro!
 
 # Sources
 
