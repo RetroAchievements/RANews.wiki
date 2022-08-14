@@ -195,7 +195,7 @@ In term of set, there are lots of things doable between the core campaign and th
 
 | Game                                                                                                                                                                                                                                                 | Console                     | Genre     |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
-| <a class="gameicon-link" href="https://retroachievements.org/game/xxxxx" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/000001.png" alt="3D Grand Prix"> <span>3D Grand Prix</span></a> | Amstrad CPC | Racing |
+| <a class="gameicon-link" href="https://retroachievements.org/game/20319" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/061015.png" alt="3D Grand Prix"> <span>3D Grand Prix</span></a> | Amstrad CPC | Racing |
 
 * Write-up by: {% rauserpic ThisIsDumb %}
 
