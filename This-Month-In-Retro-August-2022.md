@@ -96,7 +96,7 @@ Who's a cute monster? Yes, you are! But apparently not a beloved cute monster, w
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/000001.png) [Space Marauder (Game Boy Color)]( https://retroachievements.org/game/0000)|
+|![](https://retroachievements.org/Images/060992.png) [Space Marauder (Game Boy Color)]( https://retroachievements.org/game/20315)|
 
 | | |
 |---|---|
@@ -189,7 +189,7 @@ Let's stay on the Game Boy Color for a bit longer as most of the interesting gam
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/000001.png) [Soul Getter: Houkago Bouken RPG (Game Boy Color)]( https://retroachievements.org/game/00000)|
+|![](https://retroachievements.org/Images/060993.png) [Soul Getter: Houkago Bouken RPG (Game Boy Color)]( https://retroachievements.org/game/20316)|
 
 | | |
 |---|---|
