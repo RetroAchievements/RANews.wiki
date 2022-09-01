@@ -8,9 +8,19 @@ So what will I be talking about then if I can't cover either of those two? Have 
 
 ***
 
-# Western Releases
+# The Master System
 
-As mentioned in the introduction, most game releases this month were on the Sega Master System due to the release in North America.
+As mentioned in the introduction, most game releases this month were on the Sega Master System due to the release in North America. Although the system officially launched with just two games, a total of six were released this month and I will be covering them all. Before I do that though... what exactly _is_ the Master System?
+
+SEGA was known for their massive success in the Arcades, especially in Japan. Also, rest in peace SEGA arcades, you will be missed. But in 1983, SEGA decided to enter the home video game console market with the SG-1000--which, funnily enough, was released on the exact same date as when the Famicom was released by the Nintendo. The rivalry started fairly early on... though it wasn't a fierce rivalry as the SG-1000 didn't really do that well. It did have a few revisions, but in 1985, a final iteration would be released called the Sega Mark III. And this is also when SEGA felt confident enough releasing their console in the west under the new name: Master System.
+
+The Master System is an 8-bit video game console, just like its predecessors but with enhanced graphical capabilities to make it even more powerful than its direct competition. For this release, Sega of America was specifically established to gain more market share in the west. Their primary goal at the time was to rebrand the Sega Mark III for a western release, with help of former Nintendo of America's vice president of sales. And you could definitely notice how much they wanted it to succeed over the NES. Although the pick for the name was completely random and based on throwing darts, the Master System was generally seen as the most obvious choice. After all, in a competition only one can be the "Master" right? Spoilers: it wasn't the Master System. The white grid design was also made to differentiate itself from the black NES packaging. Spoilers: that wasn't a good idea.
+
+It unfortunately still wasn't as successful though, simply because of Nintendo's licensing practices during this generation: games released for the Famicom were not allowed to release on other consoles. Their library was limited and they had to push out games under high pressure to keep a consistent release window. While SEGA has hoped to sell 400,000 to 750,000 consoles before the end of 1986, they managed to only sell 125,000--although other sources claim its 250,000. Regardless of which source is correct, they didn't even come close to approaching the NES. Even selling the distribution rights to toy company Tonka made pretty much no difference. The latter was also unwilling to really do anything so that was a pointless endeavor in general.
+
+In North America, the console only managed to have a meager 115 games; an extremely small library by today's standards. --best games
+
+Europe, Brazil.
 
 |Game|
 |---|
