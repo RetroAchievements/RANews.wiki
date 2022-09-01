@@ -4,7 +4,7 @@ The first franchise is the _Adventure Island_ series by Hudson Soft, making its 
 
 That also applies to the second franchise birthed this month, and one of my all-time favourites: _Castlevania_. I heavily considered breaking my own rules and talk about this game since it was originally released on the Famicom Disk System which we obviously never got, but the differences are too minimal for me to be able to. Next time for sure my beloved. But yeah, this series also started this month on the 26nd and, as many know, was a very successful franchise with over 30 games that was even a massive influence in birthing the Metroidvania genre. I don't think I really even have to mention how successful the franchise is, as it even has one of the better video game adaptations on Netflix. But of course, Konami does what Konami wants so I'm a sad hamster.
 
-So what will I be talking about then if I can't cover either of those two? Have no fear, Nepiki is here to share we also have a system release this month, being the Sega Master System in North America! Admittedly, that is also most of what I will be talking about today as the other systems didn't really see that many releases. I had to criss-cross a lot to find some Apple II releases, and I'm sure the MSX had a ton of releases this month but that system's release dates are so extremely poorly documented that I had to give up. Which is a shame because the MSX is a really cool piece of history that I would love to talk about, but it is what it is--the 80s were a different time when it comes to documentation. You know the drill: I'll be talking about western releases, japanese-exclusive releases, and their RetroAchievements integration if applicable. So without further ado, let's talk some games!
+So what will I be talking about then if I can't cover either of those two? Have no fear, Nepiki is here to share we also have a system release this month, being the Sega Master System in North America! Admittedly, that is also the only Western-related part I will be talking about today as the other systems didn't really see that many releases. I had to criss-cross a lot to find some Apple II releases that were at most passable, and I'm sure the MSX had a ton of releases this month but that system's release dates are so extremely poorly documented that I had to give up. Which is a shame because the MSX is a really cool piece of history that I would love to talk about, but it is what it is--the 80s were a different time when it comes to documentation. As always though, if you do have a source for older system release dates, please do let me know. Anyhow, you know the drill: I'll be talking about western releases, japanese-exclusive releases, and their RetroAchievements integration if applicable. So without further ado, let's talk some games!
 
 ***
 
@@ -18,170 +18,116 @@ The Master System is an 8-bit video game console, just like its predecessors but
 
 It unfortunately still wasn't as successful though, simply because of Nintendo's licensing practices during this generation: games released for the Famicom were not allowed to release on other consoles. Their library was limited and they had to push out games under high pressure to keep a consistent release window. While SEGA has hoped to sell 400,000 to 750,000 consoles before the end of 1986, they managed to only sell 125,000--although other sources claim its 250,000. Regardless of which source is correct, they didn't even come close to approaching the NES. Even selling the distribution rights to toy company Tonka made pretty much no difference. The latter was also unwilling to really do anything so that was a pointless endeavor in general.
 
-In North America, the console only managed to have a meager 115 games; an extremely small library by today's standards. --best games
+In North America, the console only managed to have a meager 115 games; an extremely small library by today's standards. That's not to say it lacked quality of course, as this console birthed franchises such as _Phantasy Star_ and of course _Alex Kidd_. And while Nintendo didn't allow games to be released on other consoles, ports were the loophole that made it possible with releases such as _Ghouls N' Ghosts_ and the first two games in the _Ys_ series. _Wonder Boy_ saw a good amount of coverage on this console as well with titles such as the amazing _Wonder Boy 3: The Dragon's Trap_, and there were a bunch of original titles too like _Psycho Fox_. And of course, the system was advertised as an "Arcade at home", so many 8-bit ports of such games were brought over as well, like _Fantasy Zone_ and _Hang On_. So while the library was certainly small, it did still have some quality games on there.
 
-Europe, Brazil.
+...But that's not where the story ends. While I am only looking at the less-than-stellar North-American release of the Master System, there is more to this story--namely Europe and especially Brazil. I'm not going to go too much in-depth about either for today, but whereas the console didn't come close to SEGA's expectations in North America, it had a much bigger success in the before-mentioned regions. PAL alone saw a total of 267 releases, easily doubling what was seen in North America. As a surprising twist to the story, the Master System did actually compete with the NES in Europe, even outselling it during multiple months. The NES was still slightly more successful in the end as the difference in sales is still estimated to be a total of 1 million, but the rivalry over here was actually pretty fierce.
 
-|Game|
-|---|
-|![](https://retroachievements.org/Images/040159.png) [Mario Tennis (Nintendo 64)]( https://retroachievements.org/game/10024)|
-
-| | |
-|---|---|
-|**Release dates**|JP: July 21, 2000|
-| |NA: August 28, 2000|
-| |PAL: November 3, 2000|
-|**Sales**|3,500,000|
-|**Average score**|87% (GameRankings), 91% (Metacritic)|
-
-The second game in the _Mario Tennis_ series, but commonly seen as the first since Nintendo wants us to ignore the Virtual Boy ever existed, Mario and friends duke it out with enemies in a competition of tennis. If karting or golf doesn't work, tennis is your next best friend after all! But as it always goes with sports and Mario, the games become beloved by many people due to their more simple- and accessible approach that make the games more easy to understand for people not familiar with the rules of the original sport. The same applies here, making all shots compatible with just two buttons, but how those buttons are used results in different effects. Like always, Mario took the world by storm and critics absolutely loved the game--GameSpot even going as far as having it as runner-up for the "Best Nintendo 64 Game" award. The fans are generally in agreement here, making it a strong "start" to a new sub-franchise that is still going on to this day. But... we all know that everything regarding the gameplay is irrelevant. The true only reason this game did so well is because it introduced WALUIGI LET'S GOOOOOOOO!!!! The game could have even scored a 10 and "Best Game of all Time" because Camelot asked Miyamoto to give Wario and Waluigi girlfriends for doubles since their good counterparts had them in Peach and Daisy, but he rejected the idea. What a shame.
-
-Now, while I am slightly familiar with the _Mario Tennis_ games... I'm probably going to butcher describing this achievement set since I have no idea what rings are. Please don't hate me. I asked around in the Discord and user [Delmaru](https://retroachievements.org/user/Delmaru) told me the rings achievements are for side modes where you have to hit the ball through rings multiple times, and upon doing so successfully, the difficulty is cleared. Aside from that, we also have achievements for the cups and playing as various characters. It sounds like a solid set, but multiple people in the comments have complained about bugged achievements so this is something to keep in mind.
+And then there's Brazil. Brazil's video game industry in general is quite interesting since Nintendo didn't have any foothold there until 1993, where it failed to compete since the market was dominated with NES clones. The Master System arrived earlier due to Tectoy reaching out to SEGA, and despite their hesitance due to Tonka's disgraceful performance, it was a massive success that lead to Tectoy claiming 80% of the Brazilian video game market. Brazil ended up with several exclusive games like Game Gear ports of _Sonic Blast_ and _Legend of Illusion Starring Mickey Mouse_, and even more impressive feats like _Dynamite Heady_ and _Street Fighter 2_. But perhaps the most well-known fact is that thanks to Tectoy, the Master System is still being kept alive to this day. I'm not kidding here; the system has been alive in Brazil since 1989, and has never been discontinued since then. This makes the Master System one of, if not the longest living gaming console in the entire history of video games. Quite interesting how a North-American and Japanese failure ended up so impactful in other regions huh?
 
 ***
 
-But aha, I have baited you! I said that nothing could compete against the big plumber himself, but that's not entirely true! Although that is going to vary depending on who you ask.
+# The Master System Launch Games
+
+Officially, there were only two launch games for the North American release. However, there were four more games released in the same month so I'm just going to include them here as well. It's definitely not as grand a launch as we would see from... well, pretty much any other major manufacturer system, but this was still during the 80s after all. I will be going through them in a random order today, from games that have achievements to games without. I was planning to go from worst critically acclaimed to best, but reviews are very unreliable before the 2000s and my only source was MobyGames so I scratched that idea. Sales are also completely unknown so I scrapped both of them for this edition. So first up, let's go over some Arcade ports!
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/059759.png) [Chrono Cross (PlayStation)]( https://retroachievements.org/game/11258)|
+|![](https://retroachievements.org/Images/010699.png) [Fantasy Zone (Master System)]( https://retroachievements.org/game/10025)|
 
 | | |
 |---|---|
-|**Release dates**|JP: November 18, 1999|
-| |NA: August 15, 2000|
-|**Sales**|1,700,000|
-|**Average score**|94% (Metacritic)|
+|**Release dates**|JP: June 15, 1986|
+| |NA: September ??, 1986|
+| |PAL: August ??, 1987|
 
-After the critically acclaimed _Chrono Trigger_, we would see another game set in the same world. _Chrono Cross_ lays the focus on parallel worlds rather than time traveling, with two worlds to be traveled between where an event in one world leaves an impact on the other. The party members also come from both worlds, with there being a total of 45 different playable characters! Though the battle system is different from its predecessor by incorporating an element and stamina system, the game still remains a turn-based role-playing game with overworld encounters rather than random ones. That is also why I said that opinions are varying depending on who you ask, because _Chrono Cross_ is NOT a sequel to _Chrono Trigger_. Many people at the time did not get that memo and were disappointed that this was not the sequel they were hoping for. But seen as an independent game, _Chrono Cross_ has garnered critical acclaim with impressively high scores. GameSpot even gave it a perfect 10, and that is an impressive feat. But yeah, just open GameFAQs and click the reviews tab and you'll see scores on both extreme ends of the scale. People either praise it as one of the best RPGs ever, or a confusing experience that left them to hate the game. Still, this game is absolutely worth giving a shot if you're a fan of RPGs, no questions asked. Square Enix has even released a remaster earlier this year, but we are playing on RetroAchievements so... on to the set!
+First up we have everyone's favourite sentient spaceship and one of the origins behind the Cute 'em Up subgenre, _Fantasy Zone_. This game was released in Arcades in March of the same year in Japan-only, making the Master System game Opa-Opa's first appearance in the west. And this certainly has been an influential game for not just the genre, but video games as a whole. Though other games are more famous for it, _Fantasy Zone_ is often seen as the game for popularizing the concept of a boss rush! But it also was a Shoot 'em Up where, instead of going through a stage in one direction, Opa-Opa could go either left- or right while the stage loops endlessly. Destroy all bases and pick up a few handy-dandy weapons from the shop that appears after having enough money from destroying enemies, and then kill the boss at the end to move on to the next stage. The original arcade release was highly successful, and the Master System release was highly praised as well (ignoring the critic score from MobyGames). Fans overall agree, although the difficulty was unwelcome for some so that's something to keep in mind. Funnily enough though, despite being a first-party SEGA game, it ended up being released on a serious amount of other systems at the time--including the NES! After all, it was very beloved and also resulted in various sequels during the late 80s and early 90s. Unfortunately Opa-Opa wouldn't really see its own games anymore after that, though its legacy lives on in the _Yakuza_ Arcades and as a racer in _Sonic & All-Stars Racing Transformed_.
 
-Most of the achievements of this set are regarding story and endings, battle techniques, and characters joining the party, so a simple playthrough should already take care of most of the set. That said, there are several missable achievements to take care of, and it's unlikely everything can be done in one playthrough. If you're planning to go for the mastery, be sure to prepare in advance! But like _Chrono Trigger_, this game also has a New Game+ mode, so focus on enjoying the game first and doing the clean-up later!
+The achievement set firstly covers all of the levels, and all of the weapons brought from the shop. While beating the game is already going to be tough enough, almost every other achievement will certainly test your Cute 'em Up skills, like never turning left, not ever entering the shop and a super high score on the second loop. You should definitely be prepared for a hard mastery here. _Super Fantasy Zone_ is currently the only other game in the series with a set, so if you would like to see more, check out the [[Series - Fantasy Zone]](https://retroachievements.org/game/6849) Hub!
 
 ***
 
-And... we are still not done with the amazing games from this month! It really is a packed month huh. So far both Nintendo- and PlayStation already had a contender for Game of the Month, but Sega also wanted a slice of the cake!
+From one beloved Arcade game into the next, SEGA has even more up their sleeves. Next up, it's time for some arcade racing with _Hang-On_!
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/053872.png) [Power Stone 2 (Dreamcast)]( https://retroachievements.org/game/3397)|
+|![](https://retroachievements.org/Images/012823.png) [Hang-On (Master System)]( https://retroachievements.org/game/10219)|
 
 | | |
 |---|---|
-|**Release dates**|JP: April 27, 2000|
-| |NA: August 23, 2000|
-| |PAL: August 24, 2000|
-|**Sales**|???|
-|**Average score**|87% (GameRankings), 87% (Metacritic)|
+|**Release dates**|JP: October 20, 1985|
+| |NA: September ??, 1986|
+| |PAL: October ??, 1987|
 
-The sequel to the innovative 3D fighting game was originally an arcade game before being ported to the Dreamcast, like many other games on the system. Although the sequel builds upon the first game, many people consider both games to be vastly different experiences from each other, particularly due to the introduction of multiplayer with up to four people. This resulted in player-to-player combat being a bit lower in focus, with the second game almost feeling like a party game where the focus is more on finding items in the dynamic stages. But the changes are by no means negative as _Power Stone 2_ still brought a lot to the table, like the Adventure mode that follows an unpredictable storyline. And for the people who would still rather have player-to-player combat, that option is covered too in the 1-on-1 mode. Both critics and fans are in agreement when it comes to the high praises, leaving _Power Stone 2_ as another beloved game from the era. The games ended up being ported to the PSP as well in a singular collection, but that was unfortunately also the final time we would see anything from the series. But hey, Capcom loves porting their fighting games nowadays so who knows?
+_Hang-On_ was yet another influential games to arcades, being one of the first Arcade games ever to use 16-bit graphics as well as a special Arcade System Board to simulate 3D effects. This Arcade cabinet did actually release outside of Japan, and was even the highest-grossing arcade game of 1985 AND 1986 in North America. Having it ported to the Master System was a no-brainer, even being a pack-in title for the console. The conversion to 8-bit was overall very faithful, with some minor understandable exclusions. The player has to race against time and other bikers to beat the clock, after which the time extends. Keep going as long as possible and a winner is you. The port was score positively by critics and beloved by fans at the same time. Nowadays it's not really talked much about anymore though, and that's for a very simple reason: _Super Hang-On_ exists, which is an Arcade conversion of the sequel to the original Arcade game. When anything from the franchise is ever re-released, be it in a compilation or a _Yakuza_ Arcade cabinet, it's almost guaranteed to be the original Arcade version or the Genesis version. Still, if you want to see the origins of the (small) franchise but in 8-bit, you can't go wrong with the Master System version.
 
-Be sure to read the forum topic before starting the set however, as the RetroArch cores are not stable enough for this set. While this core is being tinkered with, your only option until then is RALibRetro. As for the set itself, if you're looking for juicy points, this game will be for you. The set currently gives out a total of 2248 points, with some Adventure mode playthroughs beings 100 points each! Both Arcade- and Adventure mode is where most of your time will be spent, as well as the item creation the game offers. Some achievements may- or may not be inspired my members of the community too, can you guess who?
+The achievement set is overall pretty simple and shouldn't pose too much trouble if you can get a feel for the game: Beat stages on difficulties, complete courses, and do it again but with specific conditions. And since it is an Arcade game, points are obviously relevant here as well. Every base here is covered though, so have at it!
 
 ***
 
-All of the above three games are candidates for games of the month, meaning that we'll be looking at a few lesser-scored games or hidden gems from this month now! There were a lot of games released this month and I unfortunately can't cover them all, but I'll be going through them a bit more quickly to cover as many as I can. So let's start with a quick Game Boy Color block!
+Alright, one final Arcade port and then we'll be moving on to some original games. Released on pretty much every system imaginable at the time, we have _Choplifter_!
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/024949.png) [Dragon Dance (Game Boy Color)]( https://retroachievements.org/game/5129)|
+|![](https://retroachievements.org/Images/026841.png) [Choplifter (Master System)]( https://retroachievements.org/game/10020)|
 
 | | |
 |---|---|
-|**Release dates**|JP: December 18, 1998|
-| |NA: August ??, 2000|
-| |PAL: September 30, 2000|
-|**Sales**|???|
-|**Average score**|70% (GameRankings)|
+|**Release dates**|NA: September ??, 1986|
+| |PAL: August ??, 1987|
 
-Yay, more Break-out! Is Nepiki's bias showing through again? Why yes, yes it is! The only game from this block to have a set, _Dragon Dance_ is a brick breaking game where the paddle is replaced by a majestic Chinese dragon that grows smaller whenever the ball surpasses him. It's an interesting idea that doesn't really do much wrong, but also doesn't necessarily stand out. Still, are you tough enough to master the set? The game currently only has 1 master, so take this chance and become one of few! It is not going to be easy though, as you have to go through multiple levels without a game over, as well as beating the bosses with as little strength as possible. It's an extensive set for sure!
+A port of an arcade remake of a console game. That doesn't happen too often now does it? _Choplifter_ was originally designed for the _Apple II_ in 1982, after which SEGA released an Arcade remake in 1985. This version was then ported to the Master System and... the Famicom? WHAT ARE YOU DOING SEGA?? Regardless, the original version of _Choplifter_ and the re-releases were very positively received, so SEGA saw an opportunity here. Must say that it worked out well for them given how both the Arcade version and the Master System version also received positive critique! The player controls a helicopter in a side-scrolling action game, where they have to destroy enemy tanks and aircraft while the player tries to rescue hostages. Rescue 16 per stages and its on to the next one. The helicopter's direction is very important here, as not every direction can take care of every obstacle. It's a fairly simple- yet effective game, and fans overall agree with it as well. SEGA themselves would also make a few spiritual successors to the IP without the brand, namely _Air Rescue_. As for the original franchise itself, it did see some sequels on various Nintendo platforms and a HD remake for digital storefronts, but that's where the story ends.
 
-|Game|
-|---|
-|![](https://retroachievements.org/Images/000001.png) [Lil' Monster (Game Boy Color)]( https://retroachievements.org/game/4924)|
-
-| | |
-|---|---|
-|**Release dates**|JP: July 30, 1999|
-| |NA: August 31, 2000|
-|**Sales**|???|
-|**Average score**|45% (GameRankings)|
-
-Who's a cute monster? Yes, you are! But apparently not a beloved cute monster, what a shame. Yeah, this game didn't do too well with fans and critics, leaving it as a game nobody really knows about. That said, it does have a cult following so maybe it's more just an overlooked game than anything. You raise a cute little monster and give it some moves, then duke it out with other monsters. I have a weak heart so despite the reception not being too great, I am interested in it. There's no set for it yet unfortunately though, so I'll probably wait until that fateful day comes!
-
-|Game|
-|---|
-|![](https://retroachievements.org/Images/060992.png) [Space Marauder (Game Boy Color)]( https://retroachievements.org/game/20315)|
-
-| | |
-|---|---|
-|**Release dates**|JP: July 23, 1999|
-| |NA: August 28, 2000|
-|**Sales**|???|
-|**Average score**|62% (GameRankings)|
-
-Now this is a game you might have never heard of, but maybe the Japanese name will ring a bell? Otherwise known as _Burai Fighter Color_, _Space Marauder_ is the Game Boy Color version of _[Burai Fighter](https://retroachievements.org/game/1599)_, released almost 10 years after the original! While the horizontal shoot 'em up gameplay is the exact same, a few levels are different with a randomized layout, making this not a direct port. Most importantly of all though, it is a very, _very_ smooth game. In this franchise, only _[Burai Fighter Deluxe](https://retroachievements.org/game/6445)_ has a set, so consider checking that out if this concept sounds interesting!
+But the story doesn't end on RetroAchievements! I know I know, very smooth transition, thank you. The Master System version has a challenging achievement set with multiple 50-pointers, like beating the game without dying, rescuing a high amount of hostages on any round, and of course, points! Points points points, gotta love Arcade games. There are also multiple fun Easter Eggs to be found, and normal progression achievements are to be found here too of course. The set has been up for a while with very few masters, so if you think you're up for the challenge, now is the time!
 
 ***
 
-Man, there were so many Game Boy Color games this month, it's crazy. I wasn't even able to talk about the technical marvel that is the _[Perfect Dark](https://retroachievements.org/game/14039)_ port to this handheld, but let's head over to other systems before my Western time is over for today. But there isn't much interesting to talk about anymore, so what do I pick next... oh, I know!
+And that's it for the games that have an achievement set on RetroAchievements. I'm also really tired of Arcade ports so let's talk about one that isn't. Kinda. Next up, _Ghost House_!
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/049901.png) [Seaman (Dreamcast)]( https://retroachievements.org/game/3479)|
+|![](https://retroachievements.org/Images/061406.png) [Ghost House (Master System)]( https://retroachievements.org/game/10106)|
 
 | | |
 |---|---|
-|**Release dates**|JP: July 29, 1999|
-| |NA: August 9, 2000|
-|**Sales**|520,000 (JP only, NA numbers unknown)|
-|**Average score**|81% (GameRankings), 82% (Metacritic)|
+|**Release dates**|JP: April 21, 1986|
+| |NA: September ??, 1986|
+| |PAL: August ??, 1987|
 
-Hamha, it is I, Nepiki, to share a daily reminder that yes, _Seaman_ does exist and yes, it can hurt you. Everyone has heard of _Seaman_ at least once in their life right? That weird game where you talk to fish with human head through a microphone? Yeah, that one. It's an infamous game due to not just the fish having human head, but the conversations you can have with this fish while you're feeding it. It starts as an egg, transforms into a fish and finally becomes a frog it you take good care of this... thing. There's so much information about this game that I could be going on for a long while really, but one of them was that Shigeru Miyamoto, the man himself, was interested in the concept and wanted it on the Nintendo 64DD. That never happened of course, but the fact that more than one person thought this was a fantastic idea is amazing in and of itself. Due to how the game is set up though, seeing this game ever released with a RetroAchievements set is... highly unlikely. Until the microphone somehow works, we won't be having _Seaman_ on the site for a long while.
+It is very loosely based on an Arcade game called _Monster Bash_, but very loosely is not completely so we have an original game here! _Ghost House_ is a side-scrolling horror-action video game developed and published by SEGA, starring Mick the non-Belmont vampire hunter! Mick travels through a mansion and has to punch or jump on enemies to defeat them, and destroy five vampires at the end of each level to proceed on to the next. On his quest to slay the evil, elements of the mansion can be interacted with, like touching lights to freeze every enemy, as well as arrows that fly through the screen that Mick can jump on for extra points. _Ghost House_ was a game that was fairly well received on release; not oustanding, but also not too bad. Over the years though, both critics- and players instead view the game as a below-average game, having never seen any re-release and also never any follow-ups. I guess Mick wasn't popular enough to create a family of vampire hunters to hunt down Dracula, too bad.
 
 ***
 
-Alright, let's close it off with a quick round and then move on to the land where _Seaman_ was developed. Crazy people that they are.
+And there goes my break of Arcade ports. It was fun while it lasted. For the final two games, we have two more conversions. First up is _My Hero_!
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/000001.png) [Taz Express (Nintendo 64)]( https://retroachievements.org/game/11663)|
+|![](https://retroachievements.org/Images/061407.png) [My Hero (Master System)]( https://retroachievements.org/game/10771)|
 
 | | |
 |---|---|
-|**Release dates**|EU: August 1, 2000|
-|**Sales**|???|
-|**Average score**|62% (Moby Games)|
+|**Release dates**|JP: January 31, 1986|
+| |NA: September ??, 1986|
+| |PAL: August ??, 1987|
 
-I don't usually get to talk about PAL-exclusive games on this segment, usually because they aren't too interesting. Although it is a massive crime that I've had to skip talking about an _Asterix_ game multiple times in a row now. One day my love, one day... anyhow, I'm getting off-track. The Tasmanian Devil decides to become a delivery guy in this 3D platformer, having to carry a crate through entire levels while fending off enemies at the same time. Of course, he does so with his trademark tornado attack. The camera is always fixed, but it does alternate between 2D and top-down for example to give different perspectives every now and then. There's not really much else I can say about the game but if this looks interesting to you, the game does not have a set yet so be sure to request it!
-
-|Game|
-|---|
-|![](https://retroachievements.org/Images/052059.png) [Sega GT (Dreamcast)]( https://retroachievements.org/game/8392)|
-
-| | |
-|---|---|
-|**Release dates**|JP: February 17, 2000|
-| |NA: August 29, 2000|
-| |EU: December 1 2000|
-|**Sales**|130,000 (JP only, WW numbers unknown)|
-|**Average score**|84% (Metacritic)|
-
-I don't usually talk about Racing Simulators as I'm more a fan of Arcade-like experiences, but that doesn't mean I dislike them by any means. Designed to be a rival to Sony's popular _Gran Turismo_ series, _Sega GT_ lets the player compete in 22 different tracks to win licenses and cups to buy more cars and additional mechanical parts. In fact, there are more than 130 different cars to choose from from well-known manufacturers, with the European version getting even more than that from European manufacturers such as Alfa Romeo and Fiat. It did get overall positive reviews and was able to become a short-lived franchise, but it unfortunately never managed to even come close to the success _Gran Turismo_ had--though part of that was because of the Dreamcast itself.
-
-This game does have an Achievement Set available, which tasks the player to collect every car and win every cup there is in the game. Also interestingly, it has a currently untouched leaderboard! This is your chance to become the champion of _Sega GT_. You can thank me later for this tip. Be sure to also check the forum for additional tips and know-hows made by the developer himself!
+Released in 1985 for Arcades, _My Hero_ is a side-scrolling Beat 'em Up. Given that it predates many of the more famous games in the genre, this game's progress is a little bit different than what we're used to, namely that the game is an endless loop of three levels until the player runs out of lives. The story on the other hand is very familiar though: gang runs off with main protagonist's girlfriend, main protagonist gives chase and gives them a whopping. The differences between the Arcade version and home release are pretty minimal, but the latter does have less space so the ninja and ape/human enemies are omitted in favour of just the street gang. Which is a shame since the second- and third level are also based around said enemies, with the second being Edo-themed while the latter is loosely based on _Planet of the Apes_, but you can't have everything. Similarly to _Ghost House_ however, the game was originally well received but is now pretty much slammed upon by both critics- and players. I guess Takeshi... Steven... whatever his name is wasn't popular enough to keep beating up street gangs to save his girlfriend, too bad.
 
 ***
 
-And that's it! But to close off this segment, I would like to do something I haven't done yet and that is to list every game I _didn't_ talk about today. I won't deny that I am slightly biased towards a few genres, so I would feel it's only right to list the games I didn't talk about for readers who do like the games I personally don't care about or didn't feel noteworthy enough to be mentioned. I'm only doing this for the Western side though, because the Japanese have so many games with little information, and they also really love Pachinko. There's like, a million Pachinko games there every month, what the hell.
+Two examples of games that were harmless on release but not canned. Probably a good explanation for why they don't have a RetroAchievements set yet. Will the final game of today follow the same fate? Let's find out!
 
-| | | |
-|---|---|---|
-|[AeroWings 2: Air Strike (Dreamcast)](https://retroachievements.org/game/6365)|[Animorphs: Shattered Reality (PlayStation)](https://en.wikipedia.org/wiki/Animorphs:_Shattered_Reality)|[Armada - FX Racers (Game Boy Color)](https://retroachievements.org/game/5280)|
-|[Asterix & Obelix vs Caesar (Game Boy Color)](https://retroachievements.org/game/11674)|[ATV: Quad Power Racing (PlayStation)](https://retroachievements.org/game/17191)|[D2 (Dreamcast)](https://retroachievements.org/game/3503)|
-|[Deep Fighter (Dreamcast)](https://en.wikipedia.org/wiki/Deep_Fighter)|[Disney's Dinosaur (PlayStation)](https://retroachievements.org/game/5699)|[Grind Session (PlayStation)](https://retroachievements.org/game/5868)|
-|[Jeremy McGrath Supercross 2000 (Dreamcast)](https://en.wikipedia.org/wiki/Jeremy_McGrath_Supercross_2000)|[Mr. Driller (Game Boy Color)](https://retroachievements.org/game/8569)|[Perfect Dark (Game Boy Color)](https://retroachievements.org/game/14039)|
-|[Ring, The: Terror's Realm (Dreamcast)](https://retroachievements.org/game/8407)|[Sega Marine Fishing (Dreamcast)](https://retroachievements.org/game/10851)|[Spider-Man (Game Boy Color)](https://retroachievements.org/game/7286)|
-|[Sydney 2000 (Dreamcast)](https://en.wikipedia.org/wiki/Sydney_2000_(video_game))|[Test Drive Cycles (Game Boy Color)](https://retroachievements.org/game/13118)|[Ultimate Fighting Championship (Dreamcast)](https://retroachievements.org/game/364)|
+|Game|
+|---|
+|![](https://retroachievements.org/Images/061408.png) [Teddy Boy (Master System)]( https://retroachievements.org/game/10726)|
+
+| | |
+|---|---|
+|**Release dates**|JP: 20 October, 1985|
+| |NA: September ??, 1986|
+| |PAL: November ??, 1987|
+
+Based on the Japan-exclusive Arcade game _Teddy Boy Blues - Yohko Ishino_ from 1985, _Teddy Boy_ is a platform game set in an infinitely-repeating maze. The unnamed main protagonist has a gun to shrink monsters, after which he picks them up. -- Continue later
+
+***
 
 # Japanese-exclusive Releases
 
