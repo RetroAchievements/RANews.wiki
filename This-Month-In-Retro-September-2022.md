@@ -125,79 +125,43 @@ Two examples of games that were harmless on release but not canned. Probably a g
 | |NA: September ??, 1986|
 | |PAL: November ??, 1987|
 
-Based on the Japan-exclusive Arcade game _Teddy Boy Blues - Yohko Ishino_ from 1985, _Teddy Boy_ is a platform game set in an infinitely-repeating maze. The unnamed main protagonist has a gun to shrink monsters, after which he picks them up. -- Continue later
+Based on the Japan-exclusive Arcade game _Teddy Boy Blues - Yohko Ishino_ from 1985, _Teddy Boy_ is a platform game set in 50 distinct levels that functions as an infinitely-repeating maze. The unnamed main protagonist has a gun to shrink monsters, after which he picks them up to collect all of them, but before time runs out otherwise a life is lost, just as what happens when a monster is touched. So yeah, that description probably already perfectly described it as a typical score game you would see in Arcades, and you wouldn't be wrong there. The console conversion is pretty much one-to-one, but it misses part of the Arcade title. The game is based around a song title by the Japanese popstar Yohko Ishino, "Teddy Boy Blues", but all references are gone from the console port. I am so sorry fans of Yohko Ishino. At the time in Arcade it had decent success, but yet again like the previous two titles, the passing of time has not been kind to this game. "Generic" and "Repetitive" are the two most common words you see when this game is being talked about, and it's not hard to see why. I guess Teddy wasn't popular enough to... actually, I have no idea how to keep this running joke going so I'll just give up.
 
 ***
 
 # Japanese-exclusive Releases
 
-The Japanese coverage this month will be very short--in fact, it will only be about Game Boy Color games too. Aside from there not being too many big hitters, a lot of the games were too text-heavy with no translation in sight, there was too little information known about them, or they were fishing games. I'm serious, there were like, three different _Fishing Club_ games released this month and a bunch of others as well. I figured I would mention them because I know someone really liked fishing games so if you're reading this then hi! Anyway, let's move on to some games!
+You thought I only had a few games to talk about on the Western side? I hate to burst your bubble, but the Japanese side had it even worse--though mostly for the reason that most games released this month would eventually see an English release, like _Castlevania_ and _Adventure Island_. I have an extremely small amount of games to talk about today, with none of them having an achievement set either. Soo... quick round for today, starting with...
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/000001.png) [Magical Chase (Game Boy Color)]( https://retroachievements.org/game/12881)|
+|![](https://retroachievements.org/Images/013701.png) [Banana (NES)]( https://retroachievements.org/game/4822)|
 
 | | |
 |---|---|
-|**Release date**|JP: August 4, 2000|
+|**Release date**|JP: September 8, 1986|
 
-First up we have the port of _Magical Chase_ to the Game Boy Color. The game was initially developed for the TurboGrafx-16 which did end up seeing a North American release, but the Game Boy Color version was never released in the west. If you have played the TurboGrafx-16 version however, you are not really missing out on much as it is a 1-to-1 port with simplified visuals and music. That is of course not a bad thing, given that the original game was a well-received very cutesy horizontal shoot 'em up compared to the likes of _Cotton_. _Magical Chase_ ended up being a single IP that has never been revisited, and that probably won't ever be revisited either unless Square Enix decides it's time to bring her out of retirement again. The _TurboGrafx-16_ version does have a solid set available on RetroAchievements, but the Game Boy Color version does not. There is a translation available however! I wouldn't say you really need it, but the choice is yours.
+Ooooooh Bananaaaaaa. _Banana_ is a puzzle video game released exclusively for the Famicom in Japan, based on the _Mole Mole_ games released a year prior for all common PCs at the time. The game stars a mole which digs through dirt to collection fruits and vegetables. And today I've learned that the Banana is canonically the best fruit ever made since it is the only one that give benefits to the player in the form of power-ups. I didn't make the rules. Since it is a puzzle game, the fruit and vegetables have to be collected in a specific order, and the mole's daughter-in-law needs to be retrieved as well before the mole can leave. While it sounds simple on paper, this game is surprisingly impressive. There are 105 stages in total and if that wasn't enough, players can even design their own levels which can be stored on specially formatted cassette tapes to share it with other people. Remember, this was in 1986. The _Mole Mole_ games had a level editor too, but I still find it impressive so I will mention it. Did the critics and players find it impressive too? I have no idea. The game is very unknown and barely has any opinions floating around on the internet. Maybe a set on RetroAchievements can change that? Can you truly say you are living without having played a game literally called _Banana_ after all? I rest my case.
 
 ***
 
-Let's stay on the Game Boy Color for a bit longer as most of the interesting games this month were found here. Next up, we have two RPGs!
+I liked talking about _Banana_, what a cute little hidden gem. And it looks like I'll be talking about cute little hidden gems in general today as the next one is only slightly more well-known, mostly due to it having a similar theme and gameplay to another popular game released only a month prior.
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/060993.png) [Soul Getter: Houkago Bouken RPG (Game Boy Color)]( https://retroachievements.org/game/20316)|
+|![](https://retroachievements.org/Images/014047.png) [Space Hunter (NES)]( https://retroachievements.org/game/4826)|
 
 | | |
 |---|---|
-|**Release date**|JP: August 4, 2000|
+|**Release date**|JP: September 25, 1986|
 
-There was actually one very simple reason I've decided to talk about this game: the battles play out exactly like they do in _Breath of Fire_, specifically the first game in that series. That isometric view they use during battle is a 1-on-1 conversion and you can't tell me otherwise. It also has a really sweet OST that I wouldn't mind listening to on repeat. But this game is unfortunately very, _very_ unknown. The amount of information that I was able to gather is minimal, although it looks like you can combine up to three souls to perform magic attacks in battle. Yet somehow, it is a game with an English translation, albeit unfinished. While I don't know too much about it otherwise, it's a game I would like to see a complete translation of eventually, so my aim today is to bring attention to it for a potential future audience!
-
-|Game|
-|---|
-|![](https://retroachievements.org/Images/000001.png) [Dungeon Savior (Game Boy Color)]( https://retroachievements.org/game/2218)|
-
-| | |
-|---|---|
-|**Release date**|JP: August 4, 2000|
-
-Kind of funny how all three games I've talked about today have all released on the exact same date. Anyway, if you want an even more obscure game than the last one, _Dungeon Savior_ has you covered as this game has almost zero coverage on the internet whatsoever. Yet it surprisingly had a game page before I started writing this, so that's an interesting plot twist. Anyhow, _Dungeon Savior_ is a competitive dungeon RPG maker, where you build dungeons and fill them with traps- and monsters, and then attack other people their dungeons to capture theirs. It does have an impressive count of monsters and items to be found- and placed within these dungeons though! But yeah, that's all you're getting from me, I can't find out anything else. The relatively generic name probably didn't help as I found a lot of other games yet not this one. I'm at least sure there is no translation, and also none in the work, so I'm yet again bringing this to your attention but don't expect it on RetroAchievements anytime soon.
+_Space Hunter_ is an action-adventure game set in, you guessed it, space. The player has to go through seven maze-like asteroids to explore each one, find power-ups and weapons, defeat the boss and then move on to the next one. The similarities to a small series like _Metroid_ are a bit obvious, but due to it only being released a month later, this looks to be a funny coincidence rather than intentional inspiration. The female protagonist definitely wasn't inspired by _Metroid_ since that was something that wasn't even advertised right from the get-go. Also, she's a robot so there's that. Apparently in 2199 AD there was a robotic revolt that caused a global nuclear war, where humans left to space. Which means that _Star Ocean_ is a rip-off of _Space Hunter_ and you can't tell me otherwise. Regardless, space wasn't any less dangerous so humanity's thread of life was the main protagonist. It all sounds very solid, but _Space Hunter_ didn't really get the reputation it hoped to get. Even by 1986 its graphics were very outdated, and the explanation given by the game itself is very lacking, almost making a FAQ necessary. Though fortunately, it is game that is generous with its difficulty, having no true game-overs and also a password system. Players are mixed on the game overall, but it is still an interesting piece of history that predates many games that influenced the exploration genre as a whole.
 
 ***
-
-Now do you understand my suffering of having so little to talk about this month? I really tried, I swear. Oh well, let's move on to a game that I can actually write more than two sentences about!
-
-|Game|
-|---|
-|![](https://retroachievements.org/Images/017863.png) [Dance Dance Revolution GB (Game Boy Color)]( https://retroachievements.org/game/7130)|
-
-| | |
-|---|---|
-|**Release date**|JP: August 3, 2000|
-
-Ah finally, something I can talk about without even needing to go into the deep webz. After all, who doesn't know DDR? _Dance Dance Revolution GB_ is a port of _Dance Dance Revolution 2ndMIX_, originally released in Arcades and later ported over to the PlayStation 1 and Dreamcast as well. Obviously, the lyrics are missing and the songs have been converted into chiptunes, but they still sound pretty sweet if you ask me. I've already listening to Butterfly by SMiLE.dk more than a human ever should in their lives, so having a chiptune version of it is a nice alternative. The original release also came with a plastic pad to put over the Game Boy Color that would mimic dance pad moves, but it could also just be played with a D-Pad. You could probably be a mad lad and play the game on a dance pad through the emulator, but I don't know if that's the smartest idea. Don't let me stop you though! There are a total of 17 songs to play through, and link cable connectivity allows for competitive play against friends.
-
-The game does not have a translation, but it's not like you really need it. Hence why it was no problem for this game to get an achievement set! All songs ask you to do them on Maniac ficciulty, as well as a rank of at least A and also hitting perfect notes. You will have to get good at DDR, because the set is not holding back! There are also some Arcade playthroughs to be done, so good luck! And if you can't get enough, there are also sets available for the two sequels and the Disney Mix version. 
-
-***
-
-And... that's unfortunately going to be it for the Japanese side this month. I really tried to find more games to talk about, but this month just didn't have too many games that never left the land of the rising sun. But before I leave, I do want to shortly mention three games that I considered talking about, but left out for a reason I'll mention with them.
-
-* _Perfect Choro Q_ - Part of the Choro Q/Penny Racers franchise, this game is not a typical racing game like the others, but more a... role-playing golf-like game? I'm serious, you take turns and fire your cars towards walls to bounce them off and make it to the finish line. The concept sounds interesting, but it did look like a text-heavy game with no translation in sight, and not much else could be found out about it either.
-* _Nushi Tsuri Adventure: Kite no Bouken_ - This game actually _does_ have an English translation! Localized by fans as _Fishing King Adventure: Kite's Adventure_, this is a role-playing game combined with fishing. Unfortunately, this seemed to be more of a passion project as there is not much other information to be found other than what the translator has provided.
-* _Rune Jade_ - The only non-Game Boy Color game I planned to talk about, _Rune Jade_ is a Japanese MMORPG on the Dreamcast that plays like games such as _Diablo_. The best part about this game is that there is enough offline content, and that a fan actually went through the effort of translating most of this offline part. But yet again, that's where most of the information ends for me.
 
 # Conclusion
 
-It was very surprising to me that after the strong months we've had on the Japanese side in the past few issues, that I really had a lot of trouble to find interesting games to talk about. Meanwhile, the Western side had more than enough to talk about as indicated by the list at the end of the segment. How the tables have turned huh? Regardless, I hope I was able to bring some unknown Japanese games to your attention, because as a retro community, these are exactly the games we want to know about and appreciate for what they are.
-
-As mentioned before, there were three contenders for Game of the Month on the western side. _Chrono Cross_ would win on the score side from the critics, but it ended up very divisive when players got their hands on it. Meanwhile _Mario Tennis_ has an overall consistent opinion and, let's be honest, the sales are higher simply because it is Mario while the other is an RPG. The worst game could potentially be _Lil' Monster_, but it's tough to say due to how unknown in it. I didn't actually talk about the game, but the title of worst game would probably belong to _The Ring: Terror's Realm_ for the Dreamcast. Not a lot of people were fond of this attempt at Survival Horror. It's pretty much the only game I looked up where there was far more negative opinions to be found rather than positive.
-
-We go back in time again next month to the year 1986, where we will see a smaller release for a console over in the west for the first time. What system am I talking about? Find out next time in This Month in Retro!
+I think this edition of This Month in Retro is a good demonstration of why making editions for years prior to the 90s is a tough thing to do. The documentation is extremely bad, and the video game industry was still slowly recovering from the crash of '83. Sure, Atari was doing whatever Atari did, but outside of the lesser-known PCs, only Sega and Nintendo were really active during this time, followed by NEC near the end of the 80s. So yeah, for next time I'll definitely have to be a bit more thoughtful about whether picking a year from before the 90s is a good decision or not. There were a few more Japanese games I could have talked about, but one was just an education game for knitting while the other was about a girl fleeing from a rapist. I think you can understand why I didn't talk about either.
 
 # Sources
 
