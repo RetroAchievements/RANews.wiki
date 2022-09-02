@@ -12,6 +12,10 @@ So what will I be talking about then if I can't cover either of those two? Have 
 
 As mentioned in the introduction, most game releases this month were on the Sega Master System due to the release in North America. Although the system officially launched with just two games, a total of six were released this month and I will be covering them all. Before I do that though... what exactly _is_ the Master System?
 
+<p align="center">
+  <img width="460" height="300" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Sega-Master-System-Set.png/2560px-Sega-Master-System-Set.png">
+</p>
+
 SEGA was known for their massive success in the Arcades, especially in Japan. Also, rest in peace SEGA arcades, you will be missed. But in 1983, SEGA decided to enter the home video game console market with the SG-1000--which, funnily enough, was released on the exact same date as when the Famicom was released by the Nintendo. The rivalry started fairly early on... though it wasn't a fierce rivalry as the SG-1000 didn't really do that well. It did have a few revisions, but in 1985, a final iteration would be released called the Sega Mark III. And this is also when SEGA felt confident enough releasing their console in the west under the new name: Master System.
 
 The Master System is an 8-bit video game console, just like its predecessors but with enhanced graphical capabilities to make it even more powerful than its direct competition. For this release, Sega of America was specifically established to gain more market share in the west. Their primary goal at the time was to rebrand the Sega Mark III for a western release, with help of former Nintendo of America's vice president of sales. And you could definitely notice how much they wanted it to succeed over the NES. Although the pick for the name was completely random and based on throwing darts, the Master System was generally seen as the most obvious choice. After all, in a competition only one can be the "Master" right? Spoilers: it wasn't the Master System. The white grid design was also made to differentiate itself from the black NES packaging. Spoilers: that wasn't a good idea.
@@ -19,6 +23,10 @@ The Master System is an 8-bit video game console, just like its predecessors but
 It unfortunately still wasn't as successful though, simply because of Nintendo's licensing practices during this generation: games released for the Famicom were not allowed to release on other consoles. Their library was limited and they had to push out games under high pressure to keep a consistent release window. While SEGA has hoped to sell 400,000 to 750,000 consoles before the end of 1986, they managed to only sell 125,000--although other sources claim its 250,000. Regardless of which source is correct, they didn't even come close to approaching the NES. Even selling the distribution rights to toy company Tonka made pretty much no difference. The latter was also unwilling to really do anything so that was a pointless endeavor in general.
 
 In North America, the console only managed to have a meager 115 games; an extremely small library by today's standards. That's not to say it lacked quality of course, as this console birthed franchises such as _Phantasy Star_ and of course _Alex Kidd_. And while Nintendo didn't allow games to be released on other consoles, ports were the loophole that made it possible with releases such as _Ghouls N' Ghosts_ and the first two games in the _Ys_ series. _Wonder Boy_ saw a good amount of coverage on this console as well with titles such as the amazing _Wonder Boy 3: The Dragon's Trap_, and there were a bunch of original titles too like _Psycho Fox_. And of course, the system was advertised as an "Arcade at home", so many 8-bit ports of such games were brought over as well, like _Fantasy Zone_ and _Hang On_. So while the library was certainly small, it did still have some quality games on there.
+
+<p align="center">
+  <img width="460" height="300" src="https://c.tenor.com/O4jejbCKgswAAAAd/alex-kidd-miracle-world.gif">
+</p>
 
 ...But that's not where the story ends. While I am only looking at the less-than-stellar North-American release of the Master System, there is more to this story--namely Europe and especially Brazil. I'm not going to go too much in-depth about either for today, but whereas the console didn't come close to SEGA's expectations in North America, it had a much bigger success in the before-mentioned regions. PAL alone saw a total of 267 releases, easily doubling what was seen in North America. As a surprising twist to the story, the Master System did actually compete with the NES in Europe, even outselling it during multiple months. The NES was still slightly more successful in the end as the difference in sales is still estimated to be a total of 1 million, but the rivalry over here was actually pretty fierce.
 
@@ -145,7 +153,7 @@ Ooooooh Bananaaaaaa. _Banana_ is a puzzle video game released exclusively for th
 
 ***
 
-I liked talking about _Banana_, what a cute little hidden gem. And it looks like I'll be talking about cute little hidden gems in general today as the next one is only slightly more well-known, mostly due to it having a similar theme and gameplay to another popular game released only a month prior.
+I liked talking about _Banana_, what a cute little hidden gem. And it looks like I'll be talking about cute little hidden gems in general today as the next one is only slightly more well-known, mostly due to it having a similar theme and gameplay to another popular game released only a month prior. Also... it's the final game for today.
 
 |Game|
 |---|
@@ -162,6 +170,10 @@ _Space Hunter_ is an action-adventure game set in, you guessed it, space. The pl
 # Conclusion
 
 I think this edition of This Month in Retro is a good demonstration of why making editions for years prior to the 90s is a tough thing to do. The documentation is extremely bad, and the video game industry was still slowly recovering from the crash of '83. Sure, Atari was doing whatever Atari did, but outside of the lesser-known PCs, only Sega and Nintendo were really active during this time, followed by NEC near the end of the 80s. So yeah, for next time I'll definitely have to be a bit more thoughtful about whether picking a year from before the 90s is a good decision or not. There were a few more Japanese games I could have talked about, but one was just an education game for knitting while the other was about a girl fleeing from a rapist. I think you can understand why I didn't talk about either.
+
+As for how this month went: it may have not looked too impressive, but you have to remember that both _Castlevania_ and _Adventure Island_ were born this month, alongside a few other games I couldn't talk about due to their eventual release in the west. And the Master System, even if it wasn't too successful, was still an impactful system to the history of video games as well as the history of SEGA. It's tough to say what game I talked about today was the most well received due to reviews being unreliable, but I'd like to say either _Hang-On_ or _Fantasy Zone_. As for least successful, just pick either of the three, or the literal commercial failure I didn't talk about today due to a western release, _Super Xevious: Gump no Nazo_.
+
+Next month we have the official launch of the PlayStation 2, and very conveniently for me, it launched in October... at least, in North America again. I'm sorry my European fellows, I'm hurt just as much as you are. But this is the literal perfect moment to be talking about that launch so next month, join me as we go back to October 2000! I know I also talked about the year 2000 in August, but this is simply the perfect coincidence. We're almost there achievers!
 
 # Sources
 
