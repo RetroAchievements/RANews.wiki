@@ -9,23 +9,32 @@ These events are open to any community member who wants to participate.
 
 - Forum topic: <https://retroachievements.org/viewtopic.php?t=14767>
 - Period: January 2022 - Current
-- Host: {% rauserpic ikki5 %} and {% rauserpic Flara %}
-- Currently 1st place (with 39 points):
+- Host: {% rauserpic RAEvents %}
+- Currently 1st place (with 45 points):
   - {% rauserpic Braek %}
+  - {% rauserpic Buiwsterd %}
+  - {% rauserpic Tirbaba %}
+- Currently 2nd place (with 44 points):
   - {% rauserpic BubbleRoxie %}
-  - {% rauserpic GIGsnake %}
-  - {% rauserpic heintsi %}
-- Currently 2nd place (with 38 points):
   - {% rauserpic CMatador %}
+  - {% rauserpic Cryarionic %}
   - {% rauserpic DesertWorms %}
   - {% rauserpic DoctorV %}
+  - {% rauserpic Fergdog %}
+  - {% rauserpic FlamingDoom %}
+  - {% rauserpic GIGsnake %}
+  - {% rauserpic heintsi %}
   - {% rauserpic HolyRayne %}
+  - {% rauserpic LogicalFallacy %}
+  - {% rauserpic Lonoke31 %}
   - {% rauserpic NEOMAR %}
+  - {% rauserpic pitapocket17 %}
   - {% rauserpic Pudpod %}
+  - {% rauserpic Ryudo %}
+  - {% rauserpic TheJediSonic %}
   - {% rauserpic TheLooseGroose %}
-  - {% rauserpic Tirbaba %}
   - {% rauserpic Xeinok %}
-  
+
   
 <a href="#top">:top:</a>
 
@@ -37,6 +46,7 @@ These events are open to any community member who wants to participate.
 - Host: {% rauserpic Hotscrock %}
 - Previous Winners:
   - 2022:
+    - July: {% rauserpic AuburnRDM %}
     - June: {% rauserpic AuburnRDM %}
     - May: {% rauserpic Bendyhuman %}
     - April: {% rauserpic AuburnRDM %}
@@ -75,8 +85,9 @@ These events are open to any community member who wants to participate.
 - Period: July 2020 - Current
 - Host: {% rauserpic StingX2 %}, {% rauserpic televandalist %} and {% rauserpic AuburnRDM %}
 - Current Winners:
-  - Month 25: Best Gamer: {% rauserpic Cerlayjux %}, Best Dev Fixer: {% rauserpic Falcus %}
+  - Month 26 ???
 - Previous Winners:
+  - Month 25: Best Gamer: {% rauserpic Cerlayjux %}, Best Dev Fixer: {% rauserpic Falcus %}
   - Month 24: Best Gamer: {% rauserpic Sairotra %}, Best Dev Fixer: {% rauserpic Etron %}
   - Month 23: Best Gamer: {% rauserpic multonic %}, Best Dev Fixer: {% rauserpic kmpers %}
   - Month 22: Best Gamer: {% rauserpic freezestar %}, Best Dev Fixer: {% rauserpic Hotscrock %}
@@ -132,13 +143,12 @@ These events are open to any community member who wants to participate.
 - Forum topic: <https://retroachievements.org/viewtopic.php?t=15078>
 - Period: January 2022 - Current
 - Host: {% rauserpic StingX2 %}
-- Current Top 6:
-  - {% rauserpic WanderingHeiHo %} (75)
-  - {% rauserpic heintsi %} (64)
+- Current Top 5:
+  - {% rauserpic WanderingHeiHo %} (86)
+  - {% rauserpic heintsi %} (76)
   - {% rauserpic Cadaxar %} (56)
+  - {% rauserpic FlamingDoom %} (54)
   - {% rauserpic malasdair %} (54)
-  - {% rauserpic FlamingDoom %} (52)
-  - {% rauserpic Freezestar %} (52)
   
   
 <a href="#top">:top:</a>
@@ -149,8 +159,8 @@ These events are open to any community member who wants to participate.
 - Forum topic: <http://retroachievements.org/viewtopic.php?t=12108>
 - Period: January 2021 - Current
 - Host: {% rauserpic Bendyhuman %}
-- Currently 1st place finished with 245 points:
-  - {% rauserpic ShadwSonic %}
+- Currently 1st place with 266 points:
+  - {% rauserpic NickGoat1990 %}
 
 <a href="#top">:top:</a>
 
@@ -161,9 +171,9 @@ These events are open to any community member who wants to participate.
 - Period: July 2021 - Current
 - Host: {% rauserpic Searo %}
 - Top 3 Players:
-  - {% rauserpic AuburnRDM %} (300)
-  - {% rauserpic kmpers %} (199)
-  - {% rauserpic multonic %} (136)
+  - {% rauserpic AuburnRDM %} (303)
+  - {% rauserpic kmpers %} (200)
+  - {% rauserpic Emoon %} (151)
 
 <a href="#top">:top:</a>
 
@@ -175,6 +185,7 @@ The goal was to find all 10 differences between different parallel universes.
 
 - Winners of Spotting the Difference:
   - 2022:
+    - August: {% rauserpic Jungon %}
     - July: {% rauserpic Ryudo %}
     - June: {% rauserpic Ryudo %}
     - May: {% rauserpic TheFetishMachine %}
