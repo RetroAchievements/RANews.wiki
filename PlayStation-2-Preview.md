@@ -1,4 +1,4 @@
-EDITING IN PROGRESS PLEASE DON'T PUBLISH OR EDIT - Bendyhuman
+EDITING IN PROGRESS - Bendyhuman
 
 PlayStation 2 support is finally coming to RetroAchievements on October 1st! Our achievement developers have been hard at work, and the results are incredible. Appropriately for the best-selling console ever, this is by far the biggest console launch in RA history - a staggering 65 sets are ready for launch on day 1 (at the time of publication), and more keep pouring in nearly every day! We at RANews express an enormous THANK YOU to the developers, as well as the [PCSX2](https://pcsx2.net/) team for their cooperation in implementing achievement support, without whom this would not be possible.
 
@@ -86,7 +86,7 @@ By: {% rauserpic ventuz %}
 
 Dark Legacy is pure hack and slash greatness that encapsulates everything you love about the Gauntlet series. There are plenty of characters to choose from, each with their own unique attributes, from the classic Warrior, Valkyrie, Wizard, and Archer, to the several newcomers, including many unlockable characters. While it is perhaps best known as a couch co-op game, this achievement set shifts the focus from mindless violence with friends to mastering the game's mechanics and overcoming its greatest challenges.
 
-| Genre             |
+| Game                                                                                                                                                                                                                        | Genre             |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
 | <a class="gameicon-link" href="https://retroachievements.org/game/2680" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/053049.png" alt="Mega Man X8"> <span>Mega Man X8</span></a> | [2D Platforming](https://retroachievements.org/game/9368) |
 
@@ -169,6 +169,7 @@ You play as Hector, former employee of Dracula that betrayed him a few years pri
 | Game                                                                                                                                                                                                                        | Genre             |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
 | <a class="gameicon-link" href="https://retroachievements.org/game/19384" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/056861.png" alt="Taiko: Drum Master"> <span>Taiko: Drum Master</span></a> | [Rhythm](https://retroachievements.org/game/8745) |
+
 | Game                                                                                                                                                                                                                        | Genre             |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
 | <a class="gameicon-link" href="https://retroachievements.org/game/19385" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/056863.png" alt="Taiko no Tatsujin: Taiko Drum Masters"> <span>Taiko no Tatsujin: Taiko Drum Masters</span></a> | [Rhythm](https://retroachievements.org/game/8745) |
@@ -220,6 +221,7 @@ SOOONIC HEEEEROEEEESSS! Everyone who has heard this song at least once will auto
 | Game                                                                                                                                                                                                                        | Genre             |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
 | <a class="gameicon-link" href="https://retroachievements.org/game/19021" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/061146.png" alt=".hack//Infection"> <span>.hack//Infection</span></a> | Action RPG |
+
 | Game                                                                                                                                                                                                                        | Genre             |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
 | <a class="gameicon-link" href="https://retroachievements.org/game/20344" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/061281.png" alt=".hack//Infection \[Subset - Book of 1000]"> <span>.hack//Infection \[Subset - Book of 1000]</span></a> | Action RPG |
