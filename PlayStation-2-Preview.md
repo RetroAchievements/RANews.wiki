@@ -1,6 +1,4 @@
-EDITING IN PROGRESS - Bendyhuman
-
-PlayStation 2 support is finally coming to RetroAchievements on October 1st! Our achievement developers have been hard at work, and the results are incredible. Appropriately for the best-selling console ever, this is by far the biggest console launch in RA history - a staggering 65 sets are ready for launch on day 1 (at the time of publication), and more keep pouring in nearly every day! We at RANews express an enormous THANK YOU to the developers, as well as the [PCSX2](https://pcsx2.net/) team for their cooperation in implementing achievement support, without whom this would not be possible.
+PlayStation 2 support is finally coming to RetroAchievements on October 1st! Our achievement developers have been hard at work, and the results are incredible. Appropriately for the best-selling console ever, this is by far the biggest console launch in RA history - a staggering 68 sets are ready for launch on day 1 (at the time of publication), and more keep pouring in nearly every day! We at RANews express an enormous THANK YOU to the developers, as well as the [PCSX2](https://pcsx2.net/) team for their cooperation in implementing achievement support, without whom this would not be possible.
 
 We have compiled a brief preview of each of the games that will be available on launch day. These games represent a wide variety of what the PS2 has to offer, and we hope these synopses help make the decision of what to play a bit less daunting. Keep in mind that this list only includes the games that will be available on day 1; many of the [most requested](https://retroachievements.org/setRequestList.php?s=21) PS2 games are in active development and are expected in the coming months.
 
@@ -64,11 +62,39 @@ Mega Man X Collection is exactly what you want from a compilation disc. The sele
 
 | Game                                                                                                                                                                                                                        | Genre             |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/2624" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/058042.png" alt="TimeSplitters 2"> <span>TimeSplitters 2</span></a> | [Action](https://retroachievements.org/game/839), [Shooter](https://retroachievements.org/game/2707), [First-Person Shooter](https://retroachievements.org/game/4037) |
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/19737" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/058285.png" alt="TimeSplitters 2 \[Subset - Platinum Trophies]"> <span>TimeSplitters 2 \[Subset - Platinum Trophies]</span></a> | [Action](https://retroachievements.org/game/839), [Shooter](https://retroachievements.org/game/2707), [First-Person Shooter](https://retroachievements.org/game/4037) |
+
+By: {% rauserpic SlashTangent %}
+
+The year is 2401 and a still war rages between humanity and the TimeSplitters. Bent on destroying humanity, the TimeSplitters are a sadistic alien race that use time crystals to change the course of history so that our civilization crumbles apart. It’s up two space marines, Sergeant Cortez and Corporal Hart, to retrieve the time crystal from past time periods and restore the timeline.  For those elite space marines who are looking for a challenge, there is a TimeSplitters 2 bonus subset for acquiring a Platinum rank for each mission.
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/19027" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/058384.png" alt="Dance Dance Revolution EXTREME"> <span>Dance Dance Revolution EXTREME</span></a> | [Rhythm](https://retroachievements.org/game/8745) |
+
+By: {% rauserpic wolfman2000 %}
+
+DDR is back, but what makes this eighth entry so extreme? Quite a bit, actually! First off, the tracklist is massive, with 71 songs available in the North American version (which this set is based on). Achievements are available for beating each song on Heavy difficulty as well as earning full combos on Standard or higher. A selection of Challenge (Oni) and Nonstop courses are available too, plus a robust Mission Mode. This game and set encompasses all that is great about DDR, and is a solid choice for both series veterans and newcomers.
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
 | <a class="gameicon-link" href="https://retroachievements.org/game/1323" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/052680.png" alt="Katamari Damacy"> <span>Katamari Damacy</span></a> | Action Adventure |
 
 By: {% rauserpic blendedsea %}
 
 Katamari Damacy is a truly bizarre game that defies explanation. The plot is weird, the music is weird, and even the gameplay is weird. You play as the Prince of All Cosmos and are tasked with rolling around a ball to make it as large as possible within the time limit. Objects become stuck to the ball as you roll over them, and the bigger the ball grows, the larger the objects you can collect. It's a ridiculously satisfying gameplay loop that may sound absurd, but anyone who has played it understands just how addictive it is. This is definitely one to go into with an open mind.
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/19064" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/058046.png" alt="Okage: Shadow King"> <span>Okage: Shadow King</span></a> | [Role-Playing Game](https://retroachievements.org/game/902) |
+
+By: {% rauserpic Cadaxar %}
+
+Okage: Shadow King is a cult classic RPG with a unique visual atheistic similar to old Christmas cartoons. The battle system uses the traditional turn-based formula with the added option of combining attacks with other party members for more damage. Follow Ari who makes a deal an Evil King, Stan, to help save his sister from a curse. Meet new characters and companions as you travel the world defeating the fake Evil Kings who stole Stan’s power.
 
 | Game                                                                                                                                                                                                                        | Genre             |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
@@ -120,6 +146,18 @@ After a very successful trilogy of games on the PlayStation 1 as well as some sp
 
 | Game                                                                                                                                                                                                                        | Genre             |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/19097" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/058805.png" alt="Pac-Man World 2"> <span>Pac-Man World 2</span></a> | [3D Platforming](https://retroachievements.org/game/3012), [Collect-a-thon](https://retroachievements.org/game/7582) |
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/19890" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/059008.png" alt="Pac-Man World 2 \[Subset - Bonus]"> <span>Pac-Man World 2 \[Subset - Bonus]</span></a> | [3D Platforming](https://retroachievements.org/game/3012), [Collect-a-thon](https://retroachievements.org/game/7582) |
+
+By: {% rauserpic timenoe %}
+
+Still suffering from Pac-Man Fever? Unfortunately, we haven’t found a cure yet; however, two new Pac-Man sets are ready to get you through for a little while. The original four ghost antagonists Blinky, Inky, Pinky and Clyde have accidently released King Spooky by stealing the golden fruit from the Pac village.  Now King Spooky plans to continue his quest of eliminating all Pac-People and it’s up to Pac-Man to save the day again. Those Pac-Heads looking for even more can jump into the bonus subset full of unique challenges and speedruns.
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
 | <a class="gameicon-link" href="https://retroachievements.org/game/19840" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/058810.png" alt="Tim Burton's The Nightmare Before Christmas: Oogie's Revenge"> <span>Tim Burton's The Nightmare Before Christmas: Oogie's Revenge</span></a> | [Action-Adventure](https://retroachievements.org/game/2702), [Hack & Slash](https://retroachievements.org/game/8322) |
 
 By: {% rauserpic Bryan1150 %}
@@ -144,11 +182,27 @@ Are you ready, kids? Spongebob SquarePants: The Movie is a 3D collect-a-thon fol
 
 | Game                                                                                                                                                                                                                        | Genre             |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/19369" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/059226.png" alt="Stuntman: Ignition"> <span>Stuntman: Ignition</span></a> | Driving, Mission-based |
+
+By: {% rauserpic TeddyWestside %}
+
+Don't let the screenshots fool you - Stuntman: Ignition is no ordinary racing game. As a film stuntman, you go through a series of movie sets, where it's up to you to perform dangerous maneuvers in various vehicles in order to capture the perfect footage. From a gameplay perspective, this means checking off a list of tasks in each "scene". The replay value is driven by a ranking system in which you need to perform elaborate stunt combos to earn high scores.
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
 | <a class="gameicon-link" href="https://retroachievements.org/game/19844" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/058809.png" alt="Ty the Tasmanian Tiger 2: Bush Rescue"> <span>Ty the Tasmanian Tiger 2: Bush Rescue</span></a> | 3D Platforming |
 
 By: {% rauserpic blendedsea %}
 
 In the previous game, Ty defeated his nemesis Boss Cass and rescued his parents from an alternate realm. But of course, heroes can never reset and indeed, Cass' henchmen come to wreak havoc and successfully break their boss out of prison. Ty sets out on another 3D Platforming adventure, with this game giving the collect-a-thon aspect a back seat while a non-linear open world with a mission structure takes its place. Grab your boomerangs and some new mechanical body suits and defeat Boss Cass again! 
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/19934" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/059426.png" alt="Culdcept"> <span>Culdcept</span></a> | Board game, Digital collectible card game |
+
+By: {% rauserpic TeddyWestside %}
+
+Originally titled Culdcept Second Expansion, this is the first game in the Culdcept series to release outside of Japan. It's a board game at its core, with all the dice rolling RNG that such games entail, but with longform progression systems that would only work in a video game format. The more you play, the more cards you collect, which then leads to deckbuilding and fine-tuning your strategy for future games. There's a story mode as well, with plenty of goals to go for and medals to collect. This is the kind of game that inherently has an absurdly high replay value for completionists, so you can expect an appropriately beefy achievement set to go with it.
 
 | Game                                                                                                                                                                                                                        | Genre             |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
@@ -160,11 +214,27 @@ Taking place a year after the movie, the gang feels like there are more things n
 
 | Game                                                                                                                                                                                                                        | Genre             |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/19173" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/059172.png" alt="Ridge Racer V"> <span>Ridge Racer V</span></a> | [Racing](https://retroachievements.org/game/14240), [Arcade Racing](https://retroachievements.org/game/6934) |
+
+By: {% rauserpic Lewis50248 %}
+
+It's Ridge Racer! RIIIIIDGE RACER! By this point, the series had an established formula for success - arcadey racing with a focus on drifting. Your usual Grand Prix and Time Trials are present once again, with plenty to unlock, including cars, and medals, and even new modes! If you've played any of the existing Ridge Racer sets on RA, then you'll already know that mastery is no easy feat, requiring a perfect grasp of the game's unique physics.
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
 | <a class="gameicon-link" href="https://retroachievements.org/game/2805" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/059464.png" alt="Castlevania: Curse of Darkness"> <span>Castlevania: Curse of Darkness</span></a> | [Action](https://retroachievements.org/game/839), [Metroidvania](https://retroachievements.org/game/9591) |
 
 By: {% rauserpic Shmelyoff %}
 
 You play as Hector, former employee of Dracula that betrayed him a few years prior. Hector settled down and got married only to have his wife burned at the stake. She was accused of witchcraft by Hectors rival Isaac. So he sets out in pursuit when he encounters Trevor Belmont; yes, the same from Castlevania 3, because this is a sequel! Join Hector in a 3D Metroidvania adventure crafted by the genre's master, Igarashi.
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/2928" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/058092.png" alt="SSX 3"> <span>SSX 3</span></a> | Sports - Snowboarding |
+
+By: {% rauserpic Chawk %}
+
+As a follow up to the popular SSX Tricky, SSX 3 takes extreme snowboarding to the next level. Race down the slopes in an action base free for all or play in freestyle mode and rack up points by pulling off death-defying tricks on you way to becoming the SSX champion.  On top of the already amazing tricks are übers which increase your adrenaline meter and increase you repertoire with even more incredible tricks. Unlock more characters, boards, and new courses by winning races and scoring big in freestyle mode. 
 
 | Game                                                                                                                                                                                                                        | Genre             |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
@@ -188,6 +258,14 @@ Fans of Hit & Run often compare the game to the Grand Theft Auto series, and it'
 
 | Game                                                                                                                                                                                                                        | Genre             |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/19033" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/058091.png" alt="Ratatouille"> <span>Ratatouille</span></a> | [3D Platforming](https://retroachievements.org/game/3012), [Cooking Simulation](https://retroachievements.org/game/4936) |
+
+By: {% rauserpic Griffin %}
+
+Following the plot of the Pixar movie, Ratatouille is, you guessed it, a 3D collect-a-thon platformer! It does differentiate itself from your typical licensed game in a few ways, however. There's a decent variety in the gameplay, particularly in the cooking minigames. The presentation and controls are generally polished as well. The dream worlds are a particular standout, allowing the developers to expand the level design a bit beyond the setpieces from the movie. If you like Ratatouille, then you'll probably have some fun with the game as well.
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
 | <a class="gameicon-link" href="https://retroachievements.org/game/19069" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/057468.png" alt="Spyro: Enter the Dragonfly"> <span>Spyro: Enter the Dragonfly</span></a> | [3D Platforming](https://retroachievements.org/game/3012), [Collect-a-thon](https://retroachievements.org/game/7582) |
 
 By: {% rauserpic Excessiveiser %}
@@ -196,11 +274,19 @@ Similarly to Crash that was talked about earlier, Spyro is also one of the most 
 
 | Game                                                                                                                                                                                                                        | Genre             |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
-| <a class="gameicon-link" href="https://retroachievements.org/game/2787" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/059908.png" alt="Metal Gear Solid 2: Substance"> <span>Metal Gear Solid 2: Substance</span></a> | Action-adventure, stealth |
+| <a class="gameicon-link" href="https://retroachievements.org/game/19283" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/058245.png" alt="WRC Rally Evolved"> <span>WRC Rally Evolved</span></a> | [Racing](https://retroachievements.org/game/14240) |
 
-By: {% rauserpic wilhitewarrior %}, {% rauserpic SnowPin %}
+By: {% rauserpic suXin %}
 
-Considered by many to be the greatest bait and switch of all time. Metal Gear Solid 2 was promoted in a way unlike any other game in history. The trailer was an event in E3 that people sat and watched like their child being born, but Kojima was ahead of the game and he wasn't done with his magic. Despite all the information showing this to be another Solid Snake adventure...it wasn't. Instead you play as the mysterious Raiden on a mission to save the President on the Big Shell where a terrorist organization known as Dead Cell has taken over. Get ready to hop on Kojima's wild ride again.
+WRC Rally Evolved is the fourth game in the World Rally Championship series and the first on RA. There's an emphasis on realism here, with the option to play through the actual schedule of the 2005 WRC season. New to this entry are random events that occur mid-race, which add some nice variety even when revisiting familiar tracks. This is a huge set with tons of replayability for rally fans.
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/2831" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/034183.png" alt="Metal Gear Solid 3: Subsistence"> <span>Metal Gear Solid 3: Subsistence</span></a> | Action-Adventure, Stealth |
+
+By: {% rauserpic wilhitewarrior %}, {% rauserpic gollawiz %}
+
+Metal Gear Solid 3: Subsistence is an expanded release of the original Metal Gear Solid 3, featuring an optional 3rd person camera mode, improved Demo Theater mode, connectivity with the PSP games Metal Gear Acid 2, and finally the first incarnation of Metal Gear Online - which, obviously, you can't play anymore with the exception of fan-made servers. Aside from these new features, it is exactly the same game as the original: a stealth action game set during the Cold War in a jungle-like Soviet Union, with Snake out on a mission to avoid World War III from happening by rescuing a weapons designer as well as sabotaging an experimental super weapon.
 
 | Game                                                                                                                                                                                                                        | Genre             |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
@@ -212,11 +298,87 @@ Scooby-Doo, where are you! Mystery Inc. and everyone’s favorite Great Dane are
 
 | Game                                                                                                                                                                                                                        | Genre             |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/3212" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/061574.png" alt="Xenosaga Episode III: Also Sprach Zarathustra"> <span>Xenosaga Episode III: Also Sprach Zarathustra</span></a> | [Turn-based RPG](https://retroachievements.org/game/5663) |
+
+By: {% rauserpic FBernkastelKues %}
+
+The Xenosaga series finally comes to RA, albeit out of order. This is the third and final game in Monolith Soft's series of turn-based Sci-Fi RPGs, and paved the way for the eventual success of Xenoblade Chronicles. This is a very narrative driven series, and as this continues directly where the previous game left off, it would be impossible to talk about the plot without spoilers. It's a must play for fans of huge ambitious RPGs, made even better by an achievement set that not only rewards completionists, but adds in new challenges as well.
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/20090" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/060132.png" alt="Mashed: Drive to Survive"> <span>Mashed: Drive to Survive</span></a> | [Racing](https://retroachievements.org/game/14240), [Vehicular Combat](https://retroachievements.org/game/7811) |
+
+By: {% rauserpic Excessiveiser %}
+
+Mashed: Drive to Survive is an updated version of the vehicular combat racing game Mashed, released a month after the original that introduces game fixes, more weapons, vehicles, and tracks to race on. From a top-down perspective not unlike Micro Machines from the PlayStation onwards, the player races against three other vehicles through obstacles and obtain various weapon pickups to stop their opponents. When a racer is no longer in range of the camera, they are eliminated until only one remains. Don't think you are safe though, as the eliminated opponents can still obstruct you with missile strikes!
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/19390" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/061412.png" alt="Grappler Baki: Baki Saikyou Retsuden \| Fighting Fury"> <span>Grappler Baki: Baki Saikyou Retsuden \| Fighting Fury</span></a> | 3D Fighting |
+
+By: {% rauserpic Anic %}
+
+This is a fighting game based on the Grappler Baki manga and anime. Gameplay follows standard fighting game conventions, with a decent sized roster and plenty of moves and combos to master. In addition to the typical Tournament mode, the "Edit Baki" mode allows you to customize each character's moveset. The achievement set makes the most of this inclusion by requiring players to learn each possible move for each character.
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/19198" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/058073.png" alt="Incredible Hulk, The - Ultimate Destruction"> <span>Incredible Hulk, The - Ultimate Destruction</span></a> | [Sandbox](https://retroachievements.org/game/5496), [Action-Adventure](https://retroachievements.org/game/2702) |
+
+By: {% rauserpic MGNS8M %}
+
+Ultimate Destruction is sandbox action-adventure with a gamma-powered twist. Instead of the typical open world sandbox formula of stealing cars and completing jobs for various crime lords, you play as Bruce Banner, a scientist who was accidentally blasted with gamma radiation during an atomic test. Now whenever Bruce gets mad he transforms into the Incredible Hulk, a giant green monster with a simple mind and uncontrollable rage. The Hulk is constantly being chased by the military due to his destructive nature, making it nearly impossible for Bruce Banner to find a cure for his literal shadow.
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/2787" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/059908.png" alt="Metal Gear Solid 2: Substance"> <span>Metal Gear Solid 2: Substance</span></a> | Action-adventure, stealth |
+
+By: {% rauserpic wilhitewarrior %}, {% rauserpic SnowPin %}
+
+Considered by many to be the greatest bait and switch of all time. Metal Gear Solid 2 was promoted in a way unlike any other game in history. The trailer was an event in E3 that people sat and watched like their child being born, but Kojima was ahead of the game and he wasn't done with his magic. Despite all the information showing this to be another Solid Snake adventure...it wasn't. Instead you play as the mysterious Raiden on a mission to save the President on the Big Shell where a terrorist organization known as Dead Cell has taken over. Get ready to hop on Kojima's wild ride again.
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
 | <a class="gameicon-link" href="https://retroachievements.org/game/19366" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/056867.png" alt="Sonic Heroes"> <span>Sonic Heroes</span></a> | [3D Platforming](https://retroachievements.org/game/3012) |
 
 By: {% rauserpic DarkyAndreas %}
 
 SOOONIC HEEEEROEEEESSS! Everyone who has heard this song at least once will automatically sing along right? With a bit of a lighter tone after the Adventure games, Sonic Heroes returns with double the amount of playable characters spread across four teams, who all have their own motivation to go on a quest through fourteen varied stages and defeat Doctor Eggman at the end. While the expected A ranks and story clear achievements are here, the developer added a bunch of unique challenges as well, definitely bringing out everything this game has to offer!
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/19483" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/060967.png" alt="Tak: The Great Juju Challenge"> <span>Tak: The Great Juju Challenge</span></a> | Platform, Action-Adventure |
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/20303" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/060968.png" alt="Tak: The Great Juju Challenge \[Subset - Bonus]"> <span>Tak: The Great Juju Challenge \[Subset - Bonus]</span></a> | Platform, Action-Adventure |
+
+By: {% rauserpic pinguupinguu %}
+
+If you watched Nickelodeon in the mid-2000s, then you surely remember the aggressive marketing campaign for Tak. What started as a single game introducing a new IP eventually expanded into an entire series and even a TV show. The Great Juju Challenge is the third Tak game, a 3D action platformer like its predecessors, but this time themed around an in-universe competition. In terms of gameplay, this means each level is not only timed, but presents a score at the end based on your actions taken. A bonus set is also available with tight speedrun times balanced around glitch usage, with a big 100 pointer for anyone who can perform the entire any% run quickly enough.
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/19203" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/059598.png" alt="Punisher, The"> <span>Punisher, The</span></a> | Action |
+
+By: {% rauserpic wilhitewarrior %}
+
+Ever get tired of being bound by a moral code in goodie-two shoe superhero games? Well look no further, as the Punisher is an anti-hero that plays by his own rules. Ultimately, the Punisher wants to rid the streets of criminals; however, instead of locking them up in jail only to be released in a week on a technicality, the Punisher takes out the criminal permanently. Interrogate criminals to regain health or use them as bullet shields to protect you from the army of henchman out for your blood.
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/1335" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/053988.png" alt="Silent Hill 3"> <span>Silent Hill 3</span></a> | [Survival Horror](https://retroachievements.org/game/8816) |
+
+By: {% rauserpic herrshaun %}
+
+As follow up to the successful sequel, Silent Hill 3 is a survival horror game that doesn’t only rely on jump scares but instead builds a disturbing visceral world that makes you uneasy every step of the way. It starts as a regular day for Heather Mason who was out running a few errands when she fell asleep in a restaurant and dreamt of being in Silent Hill. After waking up she is chased by a mysterious cult who believes she will lead them to paradise. To discover the secret of why the cult is after her, Heather will need to go to the town of Silent Hill and confront the cult leader, Claudia Wolf.
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/2688" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/052756.png" alt="Ape Escape 2"> <span>Ape Escape 2</span></a> | [3D Platforming](https://retroachievements.org/game/3012), [Collect-a-thon](https://retroachievements.org/game/7582) |
+
+By: {% rauserpic ThatAmericanSlacker %}
+
+After having stopped the evil genius Specter and his army of intelligent monkeys, all seems to be at peace. That is, until Spike's cousin Jimmy was tasked by the professor to deliver monkey pants to the monkeys, but accidentally sends monkey helmets as well, making the return of Specter and his army an inevitability. Jimmy and his monkey sidekick have to go through multiple levels again with returning gadgets from the first game, as well as a few new ones, to capture all of the moneys again and stop Specter's plan to rule the world! 
 
 | Game                                                                                                                                                                                                                        | Genre             |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
@@ -229,3 +391,184 @@ SOOONIC HEEEEROEEEESSS! Everyone who has heard this song at least once will auto
 By: {% rauserpic SnowPin %}
 
 The World is the premiere MMO + VR experience, the only of its kind. Much of its creation and history is wrapped in mystery, and when Kite signs up on the encouragement of his friend Orca who is one of the games best players, he gladly follows his lead. Things are going fine until a girl in white appears attempting to give Orca the Book of Twilight, but a monster attacks and everything crashes (they didn't use the Playtesting group on RA, darn). Afterward, Orca falls into a coma in the real world, and now Kite needs to find out what happened to his friend. He meets a girl Black Rose and they end up in a cathedral where Kite's attacked and transformed by the Book of Twilight he received instead of Orca. Now Kite has the power to alter the world, making him the best chance to save the fantasy world and also a danger to everyone. A subset for the Book of 1000 is also available.
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/19012" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/061147.png" alt=".hack//Mutation"> <span>.hack//Mutation</span></a> | Action RPG |
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/20345" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/061282.png" alt=".hack//Mutation \[Subset - Book of 1000]"> <span>.hack//Mutation \[Subset - Book of 1000]</span></a> | Action RPG |
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/19013" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/061148.png" alt=".hack//Outbreak"> <span>.hack//Outbreak</span></a> | Action RPG |
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/20346" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/061283.png" alt=".hack//Outbreak \[Subset - Book of 1000]"> <span>.hack//Outbreak \[Subset - Book of 1000]</span></a> | Action RPG |
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/19019" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/061149.png" alt=".hack//Quarantine"> <span>.hack//Quarantine</span></a> | Action RPG |
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/20347" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/061284.png" alt=".hack//Quarantine \[Subset - Book of 1000]"> <span>.hack//Quarantine \[Subset - Book of 1000]</span></a> | Action RPG |
+
+By: {% rauserpic SnowPin %}
+
+Mutation, Outbreak, and Quarantine each serve as direct continuations to the story that began in .hack//Infection, and are meant to be played in order. You can even transfer your save data from each game to the next. While Kite remains the protagonist throughout, many different party members join you over the course of the tetralogy. The gameplay remains more or less consistent across each entry, but the story is the main driving force that will make you want to see things through to the end. For true completionists, each set also features a subset for the Book of 1000.
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/19917" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/060790.png" alt="Taz: Wanted"> <span>Taz: Wanted</span></a> | [3D Platforming](https://retroachievements.org/game/3012), [Collect-a-thon](https://retroachievements.org/game/7582) |
+
+By: {% rauserpic timenoe %}
+
+Taz the Tasmanian Devil is no stranger to his own platformer video games as shown by the generation before, and he continues his tornado-spinning adventures over here just as well. After he and his girlfriend are captured and held captive by Yosemite Sam, Taz manages to escape and tries to save his girlfriend, who is constantly being moved further away whenever he comes close. Sam keeps putting up new wanted posters, which are the main objectives for Taz to destroy in this collect-a-thon platformer through various colourful levels with several well-known characters from the franchise making an appearance as well!
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/1304" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/058558.png" alt="Dark Cloud"> <span>Dark Cloud</span></a> | [Action RPG](https://retroachievements.org/game/9132) |
+
+By: {% rauserpic Fridge %}
+
+Dark Cloud is the first game in a duology of games and the very first ones to be developed by Level-5, combining the beloved ARPG genre with elements of city-building games. Think something similar to ActRaiser, but in 3D! The lands have been destroyed by an evil creature called the Dark Genie, and it is up to the main protagonist Toan and the powers of the Fairy King to rebuild the lands and put an end to the evil baddie's plans. Toan alongside five other main characters venture through procedurally-generated dungeons to battle enemies and collect items that will benefit not just themselves, but also the rebuilding of the villages!
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/8548" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/058168.png" alt="Onimusha 3: Demon Siege"> <span>Onimusha 3: Demon Siege</span></a> | [Hack & Slash](https://retroachievements.org/game/8322) |
+
+By: {% rauserpic Pebete %}
+
+Onimusha 3 is the third game in the hack-and-slash action-adventure video game franchise developed by Capcom. The entire series is based on a fictional tale that takes place during the Sengoku period in Japan, where Oda Nobunaga has met his end but keeps being revived as the Demon King of the Sixth Heaven by demonic figures called the Genma. What this game brings to the table however, is that the main protagonist is transported to modern Paris while someone from that era is transported back to the Sengoku period. Both of them have to work together in different times to put an end to Nobunaga once again!
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/19189" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/061305.png" alt="Cold Fear"> <span>Cold Fear</span></a> | Survival horror, Third-person shooter, Action |
+
+By: {% rauserpic zizom %}
+
+Brrr, did someone turn up the AC? Why no, it's just Cold Fear for the PlayStation 2! You play as a member of the Coast Guard who boards a ship to discover a zombie outbreak, and it's up to you to keep it from spreading to the outside world. It's your classic survival horror setup, with the backing of Ubisoft allowing the budget for an impressive graphical presentation, with movements that make it feel like you're actually aboard a vessel on the sea. Just be warned - mastering the set requires beating the brutally difficult extreme difficulty, where a single hit results in death! Are you up for the challenge?
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/2780" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/061468.png" alt="Kingdom Hearts: Final Mix"> <span>Kingdom Hearts: Final Mix</span></a> | [Action RPG](https://retroachievements.org/game/9132) |
+
+By: {% rauserpic FBernkastelKues %}, {% rauserpic Delmaru %}
+
+Kingdom Hearts: Final Mix is an improved version over the very first game in the long-running franchise by the same name, adding some additional new cutscenes, enemies, and boss fights. Follow Sora and friends on their quest after their peaceful life on Destiny Islands ends abruptly by the unknown darkness, having them team up with characters from both Disney series and the Final Fantasy universe in this stylish action RPG. Sora adventures through multiple Disney-themed worlds in search for the cause of this darkness, like that of Aladdin and Alice in Wonderland!
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/3001" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/061301.png" alt="Okami"> <span>Okami</span></a> | [Action-Adventure](https://retroachievements.org/game/2702) |
+
+By: {% rauserpic gollawiz %}
+
+Okami is a 3D action-adventure game with a deep basis in Japanese mythology. You play as Amaterasu, the incarnation of a goddess in the form of a white wolf, and interact with the world by drawing symbols with the versatile Celestial Brush. The game is best known for its striking cel-shaded visual style, and although it has been remastered since, the PS2 original still looks stunning to this day. This isn't a game that is merely carried by its visuals, however, featuring Zelda inspired gameplay that has you earning new brush abilities, solving puzzles, and includes tons of optional side content. Okami became a cult classic despite poor initial sales, and if you haven't played it by now, this is the perfect opportunity to see why it's held in such high regard.
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/19339" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/061584.png" alt="LEGO Star Wars: The Video Game"> <span>LEGO Star Wars: The Video Game</span></a> | Action-Adventure |
+
+By: {% rauserpic Anic %}
+
+The Lego series by Traveller's Tales has ballooned into a truly massive franchise, with countless entries adapting all sorts of famous movies, but this is the original Lego Star Wars that started it all. This is a series that had its core gameplay formula pretty much figured out from the start - low difficulty level, tons of characters and collectables, and a lot of jokes along the way. This is no small game, either, adapting the entirety of the prequel trilogy. If you enjoy the Lego games, this first entry remains one of the greats all these years later.
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/20211" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/060169.png" alt="Time Crisis II"> <span>Time Crisis II</span></a> | Light Gun |
+
+By: {% rauserpic shnick1980 %}
+
+Being a huge hit in the arcades, Time Crisis II is a light gun game ported to the PlayStation 2.  The graphics of the game were improved in the port process and the game was bundled with a GunCon 2 which helped make it a hit on the console.  Help the Vital Situation, Swift Elimination International Intelligence Agency (VSSE) takedown Neodyne Industries and prevent them from launching their Starline Network. If you have two GunCon’s ready, bring a friend for some co-op action or dual wield in single player mode.
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="http://retroachievements.org/game/19927" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/059302.png" alt="Ty the Tasmanian Tiger 3: Night of the Quinkan"> <span>Ty the Tasmanian Tiger 3: Night of the Quinkan</span></a> | Action Adventure |
+
+By: {% rauserpic blendedsea %}
+
+For the third and final time on the PlayStation 2, Ty the Tasmanian Tiger returns in another 3D Platforming adventure. While it is mostly similar to what the previous game brought to the table in terms of gameplay, there are still some new major additions to be found here, like changing the functionality or elemental properties to the boomerang weapons, as well as having an actual melee combat system. And instead of dealing with Boss Cass, your task this time is to return to the magical dimension of "The Dreaming" that has been invaded by a new evil: the Quinkans!
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="http://retroachievements.org/game/2774" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/061510.png" alt="Jak and Daxter: The Precursor Legacy"> <span>Jak and Daxter: The Precursor Legacy</span></a> | 3D Platforming |
+
+By: {% rauserpic TeddyWestside %}
+
+Make way for another one of PlayStation's most beloved Platformer duos! Jak and Daxter: The Precursor Legacy is the first game in the series, starring two adventurous friends who aren't good at listening to warnings about the dangers they may come across, causing Daxter to fall down a pool of Dark Eco and transform into an ottsel. Now it is up do the duo to not only bring Daxter back to his regular form, but to coincidentally also save the world in this 3D collect-a-thon platformer!
+
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="http://retroachievements.org/game/19340" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/057919.png" alt="Legend of Spyro, The: A New Beginning"> <span>Legend of Spyro, The: A New Beginning</span></a> | [3D Platforming](http://retroachievements.org/game/3012), [Action-Adventure](http://retroachievements.org/game/2702) |
+
+By: {% rauserpic ThatAmericanSlacker %}, {% rauserpic zizom %}
+
+Take the subtitle "A New Beginning" literal here, as this game was made with the intention to be a reboot, as well as a prequel to the original Spyro the Dragon series. In this very first game in a new subseries with a total of three entries, Spyro is the dragon of the prophecy who is parted from his clan before birth due to a war, and it is his goal to reunite with his brethren while putting an end to the war. Unlike the main series, however, The Legend of Spyro series focuses more on action-based combat rather than collect-a-thon platforming.
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/20444" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/061586.png" alt="Dragon Ball Z: Budokai"> <span>Dragon Ball Z: Budokai</span></a> | [Fighting](https://retroachievements.org/game/8835) |
+
+By: {% rauserpic Delmaru %}
+
+Dragon Ball Z: Budokai is the first entry in a series of fighting video games based on the anime series by the same name. It combines the gameplay you're familiar with when it comes to 2D Fighting games with the unique mechanics of the anime, like ki blasts and special moves like Goku's Ka... me... ha... me... haaaaAAAA!  The plot of the game adapts a "what if" scenario of the first three story acts, focused on well-known antagonists (or anti-heroes) such as Vegeta, Frieza, and Cell. Oh, and aside from the usual game modes like Story and World Tournament, strongest man Hercule Satan gets his own mode. What is there not to love?!
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/5579" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/061678.png" alt="Guitar Hero III: Legends of Rock"> <span>Guitar Hero III: Legends of Rock</span></a> | Rhythm |
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/20373" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/061665.png" alt="Guitar Hero III: Legends of Rock \[Subset - Expert Full Combos]"> <span>Guitar Hero III: Legends of Rock \[Subset - Expert Full Combos]</span></a> | Rhythm |
+
+By: {% rauserpic SnowPin %}, {% rauserpic pinguupinguu %}
+
+Are you ready... TO ROCK?! Guitar Hero III is, as the name implies, the third entry in the Guitar Hero franchise, a music rhythm series that teaches how to play guitar with a controller designed after the music instrument - though no worries, you can just use regular controller inputs for this game. The game features a total of 73 songs spread across both solo and co-op career modes, ranging from classics like Welcome to the Jungle by Guns 'N Roses, to more modern songs like Stricken by Disturbed and of course, the infamous Through the Fire and Flames by DragonForce. I hope your guitar skills are up to the test, because you're going to need them - especially for the expert full combos subset!
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/2606" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/053369.png" alt="Resident Evil 4"> <span>Resident Evil 4</span></a> | [Survival Horror](https://retroachievements.org/game/8816) |
+
+By: {% rauserpic televandalist %}, {% rauserpic wilhitewarrior %}
+
+The fourth entry in the Resident Evil franchise stars Leon S. Kennedy as the main protagonist again after his debut in the second game. This entry paved new ways for the franchise due to it being the first on a new console, abandoning the fixed camera angles and slower survival horror gameplay in favour of more dynamic over-the-shoulder shooting action. This was definitely a good decision for the franchise, as it is not only often seen as one of the best Resident Evil games of all time, but also highly influential to the survival horror genre as a whole. Definitely a game you must not miss out on if you're a fan of the genre, which is good since it is accompanied by a truly massive achievement set!
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/20453" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/061636.png" alt="Time Crisis 3"> <span>Time Crisis 3</span></a> | Light Gun |
+
+By: {% rauserpic shnick1980 %}
+
+Another game of which we have seen the entry that came before earlier on this list, Time Crisis 3 continues the arcade-like rail shooter gameplay and improves upon the systems from the previous games. A new weapon system has been incorporated that allows switching between various guns, and despite being a port of the arcade version, it has some exclusive plot elements, features, and weapons not present in the arcade version. The Crisis Mission exercise menu also returns from the previous game, and will be a major part of this achievement set as well!
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/20276" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/060702.png" alt="Crash Nitro Kart"> <span>Crash Nitro Kart</span></a> | [Kart Racing](https://retroachievements.org/game/932) |
+
+By: {% rauserpic Excessiveiser %}
+
+After the great success of Crash Team Racing on the PlayStation 1, the Bandicoot tried to have his own shot at making the spin-off a series on its own. In comes the next game, Crash Nitro Kart, where the competitors have to race for an evil dictator's entertainment, otherwise he'll destroy the Earth. And since it is a kart racer, all the staples are here: drive through crates for weapons to obstruct opponents, and drift around to gain speed to become the champion! There are a bunch of different modes to choose from, with the main one of interest being the Adventure Mode, a short campaign following the earlier-described story.
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/5803" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/056888.png" alt="Final Fantasy XII: International Zodiac Job System"> <span>Final Fantasy XII: International Zodiac Job System</span></a> | [Role-Playing Game](https://retroachievements.org/game/902) |
+
+By: {% rauserpic siouxerskate %}, {% rauserpic SnowPin %}
+
+The original Final Fantasy XII was released worldwide in 2006, but Japan got an exclusive upgrade called the International Zodiac Job System - which can be played with an English patch! This upgrade made heavy changes to the character development system, introducing jobs to the game, as well as some tweaks to the battle system and a completely new challenging mode that will put you against one of the toughest challenges the series has ever seen. Aside from that, the complete Ivalice experience is kept intact, following a band of resistance fighting against the Archadian Empire.
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/2721" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/038649.png" alt="Dragon Quest VIII: Journey of the Cursed King"> <span>Dragon Quest VIII: Journey of the Cursed King</span></a> | [Role-Playing Game](https://retroachievements.org/game/902), [Turn-based RPG](https://retroachievements.org/game/5663) |
+
+| Game                                                                                                                                                                                                                        | Genre             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/20407" target="_blank" rel="noopener"> <img class="gameicon" src="https://retroachievements.org/Images/061579.png" alt="Dragon Quest VIII: Journey of the Cursed King \[Subset - Monster Loot Ledger]"> <span>Dragon Quest VIII: Journey of the Cursed King \[Subset - Monster Loot Ledger]</span></a> | [Role-Playing Game](https://retroachievements.org/game/902), [Turn-based RPG](https://retroachievements.org/game/5663) |
+
+By: {% rauserpic TheMysticalOne %}
+
+The eight entry in the long-running Dragon Quest franchise and the first to be released in PAL regions, Dragon Quest VIII: Journey of the Cursed King is the series' jump to the sixth generation. It retains most of the standards the series is known for, but upgrades it all to full 3D and comes with a beautiful cel-shaded look that would persist for the rest of the series. In this game, follow the silent protagonist and his party to defeat the court jester of the kingdom, Dhoulmagus, who has turned everyone in the castle into animals or plants - except for, of course, you!
