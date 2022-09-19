@@ -12,7 +12,7 @@ This brief column highlights yearly user anniversaries, as well as yearly develo
 | 4  | SevaanSevant**     | 9/6/2020      | 2                |
 | 5  | Kisumebuckets**    | 9/7/2020      | 2                |
 | 6  | Suffa28          | 9/8/2020      | 2                |
-| 7  | Wimpy            | 9/8/2020      | 2                |
+| 7  | Wimpy**            | 9/8/2020      | 2                |
 | 8  | theanxietybuster** | 9/10/2020     | 2                |
 | 9  | Dimedime         | 9/6/2021      | 1                |
 | 10 | Soulsderfuchs    | 9/8/2021      | 1                |
