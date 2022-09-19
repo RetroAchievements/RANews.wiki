@@ -21,6 +21,7 @@ This brief column highlights yearly user anniversaries, as well as yearly develo
 | 13 | LogicalFallacy   | 9/15/2021     | 1                |
 | 14 | DoctorV          | 9/23/2021     | 1                |
 | 15 | ArcaneJames**      | 9/23/2021     | 1                |
+
 ** = No Longer Active
 
 ## User Anniversaries 
