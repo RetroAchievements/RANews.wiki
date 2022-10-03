@@ -1,4 +1,6 @@
-### Needs to be updated with October data
+### **Needs to be updated with October data**
+
+---
 
 Here's the list of events that are open to join. This is a good way for players to get involved with the RA community.
 
