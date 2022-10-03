@@ -60,4 +60,3 @@ CONGRATULATIONS! You beat this hard as hell achievement! You'd be pumped like I 
 
 Hope it serves you well too! :)
 
-(And that's the end of the guide! If you need me to just make more spacing so it's easily readable, you can ask me, but if you can do it yourself, then it's easy to do!)
