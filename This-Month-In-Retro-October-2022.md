@@ -28,7 +28,7 @@ While the before-mentioned games alone already made the PlayStation 2 a system w
 
 # The PlayStation 2 Launch Games
 
-Text
+There were a total of 26 launch games on the PlayStation 2. I'm not going to talk about every single one of them simply because that would take far too long (and I definitely don't want to talk about Sports games), but I'll go over the majority. First, I would like to tackle two games that have sets available already since the launch of the PlayStation 2 on RetroAchievements!
 
 |Game|
 |---|
@@ -48,7 +48,8 @@ The achievement set firstly covers all of the levels, and all of the weapons bro
 
 # Conclusion
 
-Text
+Games with set: Eternal Ring, Ridge Racer V
+Games with claim: Tekken Tag Tournament
 
 # Sources
 
