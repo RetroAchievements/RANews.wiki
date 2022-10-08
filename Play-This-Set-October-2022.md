@@ -1,10 +1,10 @@
 Play This Set is a showcase for our passionate community members to write about the games and achievement sets they love. Whether you're an achievement developer looking to promote your work or a player wanting to spread the word about your favorite hidden gem, we're always looking for new Play This Set submissions. If interested, submit your write-up as a private message to {% rauserpic RANews %}.
 
-## \~Hack~ Donkey Kong Country 1 & 2: Boss Blitz | Brigand Barrage (SNES)
+## \~Hack~ Donkey Kong Country 1 & 2: Boss Blitz \| Brigand Barrage (SNES)
 
 | Game                                                                                                                                                                                                                                                 | Console                     | Genre     |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
-| <a class="gameicon-link" href="https://retroachievements.org/game/7873" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/045162.png" alt="\~Hack~ Donkey Kong Country 1 & 2: Boss Blitz | Brigand Barrage"> <span>\~Hack~ Donkey Kong Country 1 & 2: Boss Blitz | Brigand Barrage</span></a> | SNES | [2D Platforming](https://retroachievements.org/game/9368) |
+| <a class="gameicon-link" href="https://retroachievements.org/game/7873" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/045162.png" alt="\~Hack~ Donkey Kong Country 1 & 2: Boss Blitz \| Brigand Barrage"> <span>\~Hack~ Donkey Kong Country 1 & 2: Boss Blitz \| Brigand Barrage</span></a> | SNES | [2D Platforming](https://retroachievements.org/game/9368) |
 
 * Set by: {% rauserpic GalacticSpear %}
 * Write-up by: {% rauserpic MrBird %}
