@@ -32,17 +32,19 @@ There were a total of 26 launch games on the PlayStation 2. I'm not going to tal
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/010699.png) [Fantasy Zone (Master System)]( https://retroachievements.org/game/10025)|
+|![](https://retroachievements.org/Images/061402.png)[Eternal Ring (PlayStation 2)]( https://retroachievements.org/game/2723)|
 
 | | |
 |---|---|
-|**Release dates**|JP: June 15, 1986|
-| |NA: September ??, 1986|
-| |PAL: August ??, 1987|
+|**Release dates**|JP: March 4, 2000|
+| |NA: October 26, 2000|
+| |EU: December 22, 2000|
+|**Sales**|300.000|
+|**Average score**|62% (Critics), 64% (Users)|
 
-First up we have everyone's favourite sentient spaceship and one of the origins behind the Cute 'em Up subgenre, _Fantasy Zone_. This game was released in Arcades in March of the same year in Japan-only, making the Master System game Opa-Opa's first appearance in the west. And this certainly has been an influential game for not just the genre, but video games as a whole. Though other games are more famous for it, _Fantasy Zone_ is often seen as the game for popularizing the concept of a boss rush! But it also was a Shoot 'em Up where, instead of going through a stage in one direction, Opa-Opa could go either left- or right while the stage loops endlessly. Destroy all bases and pick up a few handy-dandy weapons from the shop that appears after having enough money from destroying enemies, and then kill the boss at the end to move on to the next stage. The original arcade release was highly successful, and the Master System release was highly praised as well (ignoring the critic score from MobyGames). Fans overall agree, although the difficulty was unwelcome for some so that's something to keep in mind. Funnily enough though, despite being a first-party SEGA game, it ended up being released on a serious amount of other systems at the time--including the NES! After all, it was very beloved and also resulted in various sequels during the late 80s and early 90s. Unfortunately Opa-Opa wouldn't really see its own games anymore after that, though its legacy lives on in the _Yakuza_ Arcades and as a racer in _Sonic & All-Stars Racing Transformed_.
+The first title of today is an Action RPG developed by the beloved game studio FromSoftware. In this game, the player controls a young magician called Cain Morgan sent out to investigate a mysterious island in search of the Eternal Ring. But in a surprising twist, the island is inhabited my many creatures standing in Cain's way! I never saw that coming. Played in first-person like most FromSoftware titles of the time such as _King's Field_, the player alternates between rings inhabiting one of six elements to dewfeat enemies.. 
 
-The achievement set firstly covers all of the levels, and all of the weapons brought from the shop. While beating the game is already going to be tough enough, almost every other achievement will certainly test your Cute 'em Up skills, like never turning left, not ever entering the shop and a super high score on the second loop. You should definitely be prepared for a hard mastery here. _Super Fantasy Zone_ is currently the only other game in the series with a set, so if you would like to see more, check out the [[Series - Fantasy Zone]](https://retroachievements.org/game/6849) Hub!
+
 
 ***
 
