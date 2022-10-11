@@ -1,6 +1,6 @@
 Hello all and welcome to This Month in Retro! As you've very likely noticed, this month is when we finally got the PlayStation 2 on Retro Achievements! Very conveniently for me, October 2000 is also when we first saw the same system in the west--specifically in North America. So although we have talked about the year 2000 not too long ago, this moment was simply too convenient for me to talk about the release. And that's exactly what we will be doing today! ...Which does unfortunately mean that I'm skipping out on other releases, as well as Japanese releases. A real shame, as some very high profile games released this month as well, such as Pokémon Gold and Silver. Oh well, maybe I'll talk about them when we head back to October 2000 in like... 20 years from now. Maybe. I promise we'll go back to the old format next month.
 
-So how will today's article be structured? I'll first talk about the history of the PlayStation 2, including what happened before, during, and after release, as well as the legacy it left behind. After that, I'll go over the launch games. There were a total of 26 titles ready for launch, and I'll try to cover as many as I can. Unfortunately I won't be able to cover every single one of them, but I'll at the very least list them for reference sake. I'll also go over the achievements set if applicable, since some of them already have sets developed for the RetroAchievements launch! And of course, we have the usual: Sale figures, critic reception, and the release dates for other sides of the world. So without further ado, let's explore the arguably most hyped console for Retro Achievements... ever!
+So how will today's article be structured? I'll first talk about the history of the PlayStation 2, including what happened before, during, and after release, as well as the legacy it left behind. After that, I'll go over the launch games. There were a total of 26 titles ready for launch, and I'll try to cover as many as I can. Unfortunately I won't be able to cover every single one of them, but I'll at the very least list them for reference sake. I'll also go over the achievements set if applicable, since some of them already have sets developed for the RetroAchievements launch! And of course, we have the usual: Sale figures, critic reception, and the release dates for other sides of the world. Because everything from this generation onwards is far better documented, every score is gathered from Metacritic with both the critic- and user scores displayed. Finally, no more jumping through a bunch of hoops for... at least one month! So without further ado, let's explore the arguably most hyped console for Retro Achievements... ever!
 
 ***
 
@@ -32,7 +32,7 @@ There were a total of 26 launch games on the PlayStation 2. I'm not going to tal
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/061402.png)[Eternal Ring (PlayStation 2)]( https://retroachievements.org/game/2723)|
+|![](https://retroachievements.org/Images/061402.png)[ Eternal Ring (PlayStation 2)]( https://retroachievements.org/game/2723)|
 
 | | |
 |---|---|
@@ -42,9 +42,23 @@ There were a total of 26 launch games on the PlayStation 2. I'm not going to tal
 |**Sales**|300.000|
 |**Average score**|62% (Critics), 64% (Users)|
 
-The first title of today is an Action RPG developed by the beloved game studio FromSoftware. In this game, the player controls a young magician called Cain Morgan sent out to investigate a mysterious island in search of the Eternal Ring. But in a surprising twist, the island is inhabited my many creatures standing in Cain's way! I never saw that coming. Played in first-person like most FromSoftware titles of the time such as _King's Field_, the player alternates between rings inhabiting one of six elements to dewfeat enemies.. 
+The first title of today is an Action RPG developed by the beloved game studio FromSoftware. In this game, the player controls a young magician called Cain Morgan sent out to investigate a mysterious island in search of the Eternal Ring. But in a surprising twist, the island is inhabited my many creatures standing in Cain's way! I never saw that coming. Played in first-person like most FromSoftware titles of the time such as _King's Field_, the player fights with a sword and alternates between rings inhabiting one of six elements to defeat enemies. Combining them can result in a good variety of spells that range from offensive- to defensive. This magic system also definitely garnered the most praise, which is good because most else at the time wasn't viewed as favourably. The common word that both critics- and players used to describe this game with was "rushed", with many people agreeing that it could have used more refinement time. Definitely not a bad game as reviews were overall still well above negative whereas some people gave it higher scores than the average may imply, but it wasn't the grand RPG everyone was looking forward to. Fortunately, FromSoftware was long from done on the PlayStation 2, with several follow-ups to older franchises like the before-mentioned _King's Field_.
 
+The set will face you with no-damage bosses, as well as a good emphasis on the extensive magic system, asking the player to collect all of the elemental rings. There are also a bunch of unique challenges like sticking to only the most basic elemental rings throughout the entire game, or beating it within 14 in-game days without the usage of the Power of Time ring. Some fun miscellaneous achievements have also been included, like destroying every single Gargoyle without actually fighting them! Definitely a worthy set to check out, and at the point of writing, you could still become the first master of the game!
 
+|Game|
+|---|
+|![](https://retroachievements.org/Images/059172.png)[ Ridge Racer V (PlayStation 2)]( https://retroachievements.org/game/19173)|
+
+| | |
+|---|---|
+|**Release dates**|JP: March 4, 2000|
+| |NA: October 26, 2000|
+| |EU: November 24, 2000|
+|**Sales**|1.240.000|
+|**Average score**|78% (Critics), 75% (Users)|
+
+RIIIIIIIDGE RACERRRRRR! Sorry, couldn't resist making that joke. Winning the award for the most OCD-triggering title in the series due to being the only one with a Roman Numeral of the numbered entries, the definitely-not-5th entry in this franchise brings the high-speed drift arcade racing into the next generation. With 7 courses spread throughout Ridge City, racing fans can enjoy drifting through the city on a good variety of musical genres like Trance and Death Metal. Enough replayability is also ensured, with a total of 6 modes ranging from the usual Grand Prix mode as well as Time Attack and Endurance. _Ridge Racer V_ was met with an overall positive reception from both critics- and players, with the flashy graphics and high speed on display being a strong asset. It couldn't escape common criticism like a lack of innovation and also not having too much meat on its bone, but both of these did not stop this game from becoming a beloved entry in the series. 
 
 ***
 
