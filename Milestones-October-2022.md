@@ -91,7 +91,7 @@ The following users and devs listed here reached a new milestone last month.
 |{% rauserpic MrBird %}|{% rauserpic Lokomelo %}|{% rauserpic Keny94140 %}|
 |{% rauserpic FabinSS %}|{% rauserpic bobolopster %}||
 
-### 5000 Hardcore Achievements Earned
+### 5,000 Hardcore Achievements Earned
 
 |{% rauserpic Zouiguipopo %}|{% rauserpic vcnomeucolo %}|{% rauserpic Urraca3k %}|
 |{% rauserpic Tzvin %}|{% rauserpic Swagneto %}|{% rauserpic spikeriley %}|
@@ -154,15 +154,15 @@ The following users and devs listed here reached a new milestone last month.
 
 ## Leaderboards
 
-### 2000 Leaderboards Joined
+### 2,000 Leaderboards Joined
 
 |{% rauserpic ToxicAntidote %}|{% rauserpic Retrokaiser %}||
 
-### 1500 Leaderboards Joined
+### 1,500 Leaderboards Joined
 
 |{% rauserpic minibt %}|||
 
-### 1000 Leaderboards Joined
+### 1,000 Leaderboards Joined
 
 |{% rauserpic soltyd %}|{% rauserpic NickGoat1990 %}|{% rauserpic Lonoke31 %}|
 |{% rauserpic Lokomelo %}|{% rauserpic HolyRayne %}|{% rauserpic Doggy227 %}|
