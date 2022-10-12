@@ -58,14 +58,31 @@ The set will face you with no-damage bosses, as well as a good emphasis on the e
 |**Sales**|1.240.000|
 |**Average score**|78% (Critics), 75% (Users)|
 
-RIIIIIIIDGE RACERRRRRR! Sorry, couldn't resist making that joke. Winning the award for the most OCD-triggering title in the series due to being the only one with a Roman Numeral of the numbered entries, the definitely-not-5th entry in this franchise brings the high-speed drift arcade racing into the next generation. With 7 courses spread throughout Ridge City, racing fans can enjoy drifting through the city on a good variety of musical genres like Trance and Death Metal. Enough replayability is also ensured, with a total of 6 modes ranging from the usual Grand Prix mode as well as Time Attack and Endurance. _Ridge Racer V_ was met with an overall positive reception from both critics- and players, with the flashy graphics and high speed on display being a strong asset. It couldn't escape common criticism like a lack of innovation and also not having too much meat on its bone, but both of these did not stop this game from becoming a beloved entry in the series. 
+RIIIIIIIDGE RACERRRRRR! Sorry, couldn't resist making that joke. Winning the award for the most OCD-triggering title in the series due to being the only one with a Roman Numeral of the numbered entries, the definitely-not-5th entry in this franchise brings the high-speed drift arcade racing into the next generation. With 7 courses spread throughout Ridge City, racing fans can enjoy drifting through the city on a good variety of musical genres like Trance and Death Metal. Enough replayability is also ensured, with a total of 6 modes ranging from the usual Grand Prix mode as well as Time Attack and Endurance. _Ridge Racer V_ was met with an overall positive reception from both critics- and players, with the flashy graphics and high speed on display being a strong asset. It couldn't escape common criticism like a lack of innovation and also not having too much meat on its bone, but both of these did not stop this game from becoming a beloved entry in the series that is still ongoing to this day.
+
+This set will have you win every cup and collect every car there is to get. Not only that, but there are a bunch of time trials to master as well and a bunch of medals to obtain. You simply won't master this set until you've mastered the game, which is good!
+
+***
+
+Next up on the list is the current only game that is already claimed and in progress. Who knows, by the time you're reading this, the set may already be live!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/061594.png)[ Tekken Tag Tournament (PlayStation 2)]( https://retroachievements.org/game/3150)|
+
+| | |
+|---|---|
+|**Release dates**|JP: March 30, 2000|
+| |NA: October 26, 2000|
+| |EU: November 24, 2000|
+|**Sales**|4.050.000|
+|**Average score**|85% (Critics), 84% (Users)|
+
+We are sticking to Namco for a bit longer with another entry in one of their beloved franchises, _Tekken Tag Tournament_. Released in Arcade exclusively in Japan a year prior, this is the fourth entry in the series as well as a spin-off to the franchise as a whole. That is because it is both a hybrid of _Tekken 2_ and _Tekken 3_ when it comes to the fighting mechanics and character roster of a whoppins 35 characters, but also because of its unique feature indicated by the name: tag battling.
 
 ***
 
 # Conclusion
-
-Games with set: Eternal Ring, Ridge Racer V
-Games with claim: Tekken Tag Tournament
 
 # Sources
 
