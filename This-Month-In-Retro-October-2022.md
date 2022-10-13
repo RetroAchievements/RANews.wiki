@@ -78,9 +78,96 @@ Next up on the list is the current only game that is already claimed and in prog
 |**Sales**|4.050.000|
 |**Average score**|85% (Critics), 84% (Users)|
 
-We are sticking to Namco for a bit longer with another entry in one of their beloved franchises, _Tekken Tag Tournament_. Released in Arcade exclusively in Japan a year prior, this is the fourth entry in the series as well as a spin-off to the franchise as a whole. That is because it is both a hybrid of _Tekken 2_ and _Tekken 3_ when it comes to the fighting mechanics and character roster of a whoppins 35 characters, but also because of its unique feature indicated by the name: tag battling.
+We are sticking to Namco for a bit longer with another entry in one of their beloved franchises, _Tekken Tag Tournament_. Released in Arcade exclusively in Japan a year prior, this is the fourth entry in the series as well as a spin-off to the franchise as a whole. That is because it is both a hybrid of _Tekken 2_ and _Tekken 3_ when it comes to the fighting mechanics and character roster of a whoppins 35 characters, but also because of its unique feature indicated by the name: tag battling. This feature allows the player to switch to one other pre-selected character with the tap of a button, stringing combos together and preserving the health of both fighters in a strategic way as only one empty life bar means a defeat, and both characters' health are added to each other to determine a winner in case of a timeout. This mode is further embraced in the Team Battle option, where eight characters are chosen that each replace another member when they are defeated. This fresh take on the series was greatly appreciated by critics and fans alike, since it doesn't fix what isn't broken while introducing only more strong assets. This led to a remaster in 2011, alongside a sequel, both for the PlayStation 3, Xbox 360, and Nintendo Wii U.
 
 ***
+
+Every game beyond this point does not have a set yet, or isn't claimed yet. If you like what you are reading, be sure to head over to the page for them to leave a set request! I'll be going through a select few in random order, mostly the more unknown ones that you may have not heard of before, starting with...
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/062760.png)[ Summoner (PlayStation 2)]( https://retroachievements.org/game/19071)|
+
+| | |
+|---|---|
+|**Release dates**|NA: October 26, 2000|
+| |EU: April 6, 2001|
+|**Sales**|510.000|
+|**Average score**|74% (Critics), 76% (Users)|
+
+_Summoner_ is an action RPG where the player and companions come together to summon monsters and fight against the tyrannical emperor to protect their home. A prophecy foretells that the emperor's reign will end by the hands of this summoner, and instead of not looking for a fight so that the prophecy doesn't come true, he does the exact opposite, real smart. What is interesting though, is that this game features a hybrid combat system, interchanging between turn-based and real-time mechanics. The characters have to take turn, after which they attack in real-time to do as much damage as possible before their turn is over. And of course, summoning is an obvious important part of battle as well, with the main protagonist being able to conjure monsters to his side, acting as their own party members with their own magic spells and attacks. The game was fairly well received by the audience, praising its story- and gameplay with minor complaints going out to this feeling like a slightly rushed game to meet the release of the PlayStation 2. Fortunately though, it did well enough for Volition and THQ, with a sequel releasing two years later that also did good, and both original games being redistributed on modern PC storefronts like Steam and GOG.
+
+***
+
+If you are looking for more Action RPG games, then FromSoftware, yet again, has you covered for the PlayStation 2 release!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/062761.png)[ Evergrace (PlayStation 2)]( https://retroachievements.org/game/3213)|
+
+| | |
+|---|---|
+|**Release dates**|JP: April 27, 2000|
+| |NA: October 26, 2000|
+| |EU: March 30, 2001|
+|**Sales**|350.000|
+|**Average score**|59% (Critics), 80% (Users)|
+
+Released only a month after _Eternal Ring_ in Japan, _Evergrace_ is another Action RPG exclusively released for the PlayStation 2. Unlike that game however, this game is set in third-person with two distinct main characters that can be switched between at any save point, each with their own storyline and battle techniques to dive into. This is handled fairly well though, as both characters have their experience based on items- and equipments they have rather than fighting monsters over and over, alongside combining specialized crystal to improve physical abilities. And other than that, it's mostly what you expect from an Action RPG of this era: venture through various dungeons and stop the power of darkness from overtaking the peaceful land both character inhabit. That's also why critics weren't really too fond of the game back in the day as aside from the dual-protagonist system, there wasn't really much that hasn't been done better in other games. And although the Metacritic score for users is 80%, this is based on a low review count, as players over on GameFAQs are fairly in agreement with the critics on the overall score. Still, the fact that it is at 80% certainly does mean that the game may certainly be enjoyable depending on your tastes. Maybe if you are a diehard FromSoftware fan, as there are a bunch of references to older games like _King's Field_ and _Shadow Tower_! And they were also not done with this game just yet, as a prequel would be released one year later to... mixed reception as well. Also jeez, how fast can they pump out games???
+
+***
+
+The fun part is, we're not even done with FromSoftware. Yeah, I'm dead serious. But we'll come back to them later before I lose my sanity. Instead, let's switch it up a bit and move over to a Racing block! Ah I love my racing blocks. Three more racing games were released for the PlayStation 2 launch, starting with...
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/062762.png)[ Midnight Club: Street Racing (PlayStation 2)]( https://retroachievements.org/game/3111)|
+
+| | |
+|---|---|
+|**Release dates**|NA: October 26, 2000|
+| |EU: November 24, 2000|
+|**Sales**|2.630.000|
+|**Average score**|78% (Critics), 77% (Users)|
+
+_Midnight Club: Street Racing_ is the first entry in the franchise with the same name, inspired by the Japanese Street Racing team Mid Night Club. After all, the game as a whole is all about street racing through cities based on London and New York City. The player drives around in an open-world fashion in these cities, finding events to race in for money to unlock a wide variety of new cars. That's also what makes this game a breath of fresh air as there are no per-determined circuits or tracks to race on. More often than not, there's only a destination and it's up to you to find the quickest way there. But of course, since the races take place in the middle of a city, there are regular cars also driving on the road that the player has to skillfully maneuver around. Given that the game is published by Rockstar, thinking of something similar to _Grand Theft Auto_ but with the only emphasis being on racing gives you a good idea of how this game plays out. The game did fairly well with critics- and players alike, prompting the developers to release three more games and three expanded versions in the franchise up to 2009, after which it unfortunately was never seen again.
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/000001.png)[ Smuggler's Run (PlayStation 2)]( https://retroachievements.org/game/21113)|
+
+| | |
+|---|---|
+|**Release dates**|NA: October 26, 2000|
+| |EU: November 24, 2000|
+|**Sales**|1.560.000|
+|**Average score**|79% (Critics), 69% (Users)|
+
+Coincidentally also published by Rockstar, _Smuggler's Run_ is a video game where the player is tasked to smuggle illegal cargo by using a wide variety of different vehicles like dune buggies, rally cars, and military vehicles. This is done through three large open levels, being based around snow, desert, and forest terrain, where the player has to go through about 10 missions per level in the career mode. Given the nature of the game's themeing, this is also less a game where you are racing on per-determined tracks and rather just have a destination to reach, and it's up to you on how effective you can do so while avoiding the border patrol. Aside from the career mode, there is also a free roam mode and a mode called Turf War, three different mini-games based on actual racing and fighting rival gangs. It was received fairly well due to its open-ended design that gave the players a lot of freedom, but as you probably already guessed from me describing the game, it being short is one of its biggest downfalls, resulting in the player's creativity determining the replayability of this game. Or, if they ended up liking it, they could move over to the only sequel the game has gotten, which more or less offers what the first game had in store with a few new maps.
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/000001.png)[ Wild Wild Racing (PlayStation 2)]( x)|
+
+| | |
+|---|---|
+|**Release dates**|JP: September 14, 2000|
+| |NA: October 26, 2000|
+| |EU: November 24, 2000|
+|**Sales**|350.000|
+|**Average score**|64% (Critics), -% (Users)|
+
+And for the final racing game of the day, we have _Wild Wild Racing_, an off-road racing game exclusive to the PlayStation 2. In this game, people take their all-terrain vehicles all across the globe in five real-world locations to race against the computer or other players. What I found particularly interesting about this game while reading the Wikipedia however, is that upgrading your car and accessing new vehicles is not limited to just winning races, but instead also through a bunch of mini-games. I'm a simple hamster to please, but racing through a track while collecting letters, playing golf with your car, and completing a stunt course sounds like fun to me. Whether it is actually fun, well, that's what I'll have to find out myself. Critics- and players weren't really that positive about it, saying it's a fun racer but one that doesn't really innovate and feels low quality, and the controls also varies depending on who you ask. After all, no innovation = bad game. But hey, if you would like to see this game, be sure to give it a set request!
+
+***
+
+Block Armored Core 2/Gungriffon Blaze
+Dynasty Warriors 2
+Block Silent Scope/Timesplitters/X-Squad
+FantaVision
+Orphen: Scion of Sorcery
+Swing Away Golf
+Block DOA2 Hardcore/Street Fighter EX3
 
 # Conclusion
 
