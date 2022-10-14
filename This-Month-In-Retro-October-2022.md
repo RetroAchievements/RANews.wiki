@@ -134,7 +134,7 @@ _Midnight Club: Street Racing_ is the first entry in the franchise with the same
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/000001.png)[ Smuggler's Run (PlayStation 2)]( https://retroachievements.org/game/21113)|
+|![](https://retroachievements.org/Images/062782.png)[ Smuggler's Run (PlayStation 2)]( https://retroachievements.org/game/21113)|
 
 | | |
 |---|---|
@@ -165,7 +165,7 @@ Let's take a break from the genre blocks with a calm relaxing puzzle game. And s
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/000001.png)[ Fantavision (PlayStation 2)]( https://retroachievements.org/game/20956)|
+|![](https://retroachievements.org/Images/062783.png)[ Fantavision (PlayStation 2)]( https://retroachievements.org/game/20956)|
 
 | | |
 |---|---|
@@ -183,7 +183,7 @@ The PlayStation 2 would also see some sequels to games seen on previous consoles
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/000001.png)[ Dynasty Warriors 2 (PlayStation 2)]( https://retroachievements.org/game/19047)|
+|![](https://retroachievements.org/Images/062785.png)[ Dynasty Warriors 2 (PlayStation 2)]( https://retroachievements.org/game/19047)|
 
 | | |
 |---|---|
@@ -201,7 +201,7 @@ While _Dynasty Warriors_ would ditch the Fighting genre, another strong name in 
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/000001.png)[ Street Fighter EX3 (PlayStation 2)]( https://retroachievements.org/game/20831)|
+|![](https://retroachievements.org/Images/062784.png)[ Street Fighter EX3 (PlayStation 2)]( https://retroachievements.org/game/20831)|
 
 | | |
 |---|---|
