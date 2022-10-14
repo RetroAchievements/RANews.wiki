@@ -157,17 +157,85 @@ Coincidentally also published by Rockstar, _Smuggler's Run_ is a video game wher
 |**Sales**|350.000|
 |**Average score**|64% (Critics), -% (Users)|
 
-And for the final racing game of the day, we have _Wild Wild Racing_, an off-road racing game exclusive to the PlayStation 2. In this game, people take their all-terrain vehicles all across the globe in five real-world locations to race against the computer or other players. What I found particularly interesting about this game while reading the Wikipedia however, is that upgrading your car and accessing new vehicles is not limited to just winning races, but instead also through a bunch of mini-games. I'm a simple hamster to please, but racing through a track while collecting letters, playing golf with your car, and completing a stunt course sounds like fun to me. Whether it is actually fun, well, that's what I'll have to find out myself. Critics- and players weren't really that positive about it, saying it's a fun racer but one that doesn't really innovate and feels low quality, and the controls also varies depending on who you ask. After all, no innovation = bad game. But hey, if you would like to see this game, be sure to give it a set request!
+And for the final racing game of the day, we have _Wild Wild Racing_, an off-road racing game exclusive to the PlayStation 2. In this game, people take their all-terrain vehicles all across the globe in five real-world locations to race against the computer or other players. What I found particularly interesting about this game while reading the Wikipedia however, is that upgrading your car and accessing new vehicles is not limited to just winning races, but instead also through a bunch of mini-games. I'm a simple hamster to please, but racing through a track while collecting letters, playing golf with your car, and completing a stunt course sounds like fun to me. Whether it is actually fun, well, that's what I'll have to find out myself. Critics- and players weren't really that positive about it, saying it's a fun racer but one that doesn't really innovate and feels low quality, and the controls also varies depending on who you ask. After all, no innovation = bad game. But hey, if you would like to see this game on RetroAchievements, be sure to give it a set request!
+
+***
+
+Let's take a break from the genre blocks with a calm relaxing puzzle game. And surprisingly, also the only puzzle game, as well as the only first-party Sony game in the launch line-up!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/000001.png)[ Fantavision (PlayStation 2)]( https://retroachievements.org/game/20956)|
+
+| | |
+|---|---|
+|**Release dates**|JP: March 9, 2000|
+| |NA: October 26, 2000|
+| |EU: November 24, 2000|
+|**Sales**|470.000|
+|**Average score**|72% (Critics), 71% (Users)|
+
+_FantaVision_ is a puzzle game where the player uses a cursor to select three of the same-coloured fireworks to detonate them for a score bonus. Make a streak of three and add some power-ups into the mix and that's your game. Think of something like _Missile Command_, but instead with colourful fireworks. I wish I had more to say about the game, but it was very clear what the intention of this game was: demonstrating the PlayStation 2's capabilities, specifically the particle system. You can definitely have fun with this game, but replayability is a massive weak point of the game as noted by many critics, who though of the game to be just above average. The same critics also nominated it for multiple awards like "Best Puzzle game of 2000", yet again proving that critics can't make up their mind for one second. I'm not here trying to bash the game though, I'm a neutral hamster. The gameplay itself has been received generally positively after all, so it could definitely function as a pick-up-and-play game. And hey, it has multiplayer specifically added to the western versions so there's that.
+
+***
+
+The PlayStation 2 would also see some sequels to games seen on previous consoles. We already mentioned a few, and there are also some upcoming, but there is one that is arguably the most interesting of them all due to being one of the kickstarters to a sub-genre of the Hack 'n Slash genre:
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/000001.png)[ Dynasty Warriors 2 (PlayStation 2)]( https://retroachievements.org/game/19047)|
+
+| | |
+|---|---|
+|**Release dates**|JP: August 3, 2000|
+| |NA: October 26, 2000|
+| |EU: November 24, 2000|
+|**Sales**|830.000|
+|**Average score**|75% (Critics), 84% (Users)|
+
+_Dynasty Warriors 2_ is a sequel to a fighting game based on the novel _Romance of the Three Kingdoms_. But instead of continuing with one-on-one fights in the Fighting genre, developer Omega Force was more interested in larger battles. Why hurt one dude, while you could hurt a hundred? A thousand? The sky is the limit! This resulted in a genre shift to the Hack 'n Slash genre, and also birthed a new sub-genre commonly referred to as Musou, or Warriors. You could argue that other games invented it earlier, but the fact that it is directly named after this series goes to show how impactful it has been. In this game, you select any of the novel's main characters, take to the battlefield and slaughter as many opponents as you can with over the top combos. Overtake important spots of a map and take out opponent generals to win the fight. I personally find these games to be really satisfying to play, and critics were generally favourable as well but did point out that it felt a bit simple, which is criticism the sub-genre often gets. Players were far more positive than the critics however, absolutely falling in love with the concept. This was a breath of fresh air, and resulted in the _Dynasty Warriors_ franchise continuing with this gameplay for all future entries. That series alone is already at 9 mainline games, but a bunch of spin-off games originated from it as well, like _Samurai Warriors_, _Dynasty Warriors Gundam_, and the gameplay is found in completely unrelated franchises like the popular _Hyrule Warriors_ and _One Piece_ video games. And we all have _Dynasty Warriors 2_ to thank for that.
+
+***
+
+While _Dynasty Warriors_ would ditch the Fighting genre, another strong name in the streets was still going strong. We saw _Tekken_ earlier in this launch line-up, and now its time for its biggest rival to get the spotlight.
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/000001.png)[ Street Fighter EX3 (PlayStation 2)]( https://retroachievements.org/game/20831)|
+
+| | |
+|---|---|
+|**Release dates**|JP: March 4, 2000|
+| |NA: October 26, 2000|
+| |EU: March 2, 2001|
+|**Sales**|850.000|
+|**Average score**|64% (Critics), 79% (Users)|
+
+The final entry in the _Street Fighter EX_ subseries, _Street Fighter EX3_ would continue the 2D fighting gameplay with 3D graphics. The core gameplay is fairly similar to its predecessor _Street Fighter EX2 Plus_, but ironically just like _Tekken Tag Tournament_, a tag mode is introduced that allows the player to switch between two characters, offering more combo potential as a result. There are also a few changes, like the "Guard Break" system being removed in favour of the new "Surprise Blow" mechanic. There are a total of three modes to choose from, with the Original Mode being most similar to the campaign in terms of progression, Arena Mode for customizable battles where you can alter the amount of opponents you fight in one battle, and the Character Edit mode where the new protagonist Ace can compete in challenges to unlock new moves, making him a completely customizable character. The reviews were generally positive, and the overall score would be higher if there wasn't a critic giving it 1 star for... no reason. What is this, user reviews? But the main complaints towards this game came in the form of, you guessed it, feeling rushed. That's something we haven't heard before in this launch line-up! But it also didn't really stand out amongst strong competitors, like the before-mentioned _Tekken Tag Tournament_, and _Dead or Alive 2_ and _Soul Calibur_ that released earlier. Still, it's a _Street Fighter_ game through-and-through, making it one fans will very likely enjoy.
+
+***
+
+We got two more blocks to look at, which I'm going through a bit quicker. I'm not really experienced in either, so my commentary wouldn't really add that much to the game's description. So first off, we got the shooters!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/000001.png)[ TimeSplitters (PlayStation 2)]( https://retroachievements.org/game/2623)|
+
+| | |
+|---|---|
+|**Release dates**|NA: October 26, 2000|
+| |EU: November 24, 2000|
+|**Sales**|430.000|
+|**Average score**|81% (Critics), 79% (Users)|
+
+The sequel already has a set on the site, but said sequel wouldn't exist without the first game: _TimeSplitters_! This PlayStation 2 exclusive is a first-person shooter with time-traveling as theme, having a story following 18 separate characters that spans 100 years. The game strikes a resemblance to other popular shooters of the generations before, _GoldenEye 007_ and _Perfect Dark_; not all too surprising given that the development team consist of multiple ex Rare employees. This already made for a strong selling point, and they did not disappoint at all. Alongside the campaign, there is also an Arcade Mode for simple player vs bots gameplay that also comes with multiplayer, an unlockable challenge mode, and a level creator.
 
 ***
 
 Block Armored Core 2/Gungriffon Blaze
-Dynasty Warriors 2
 Block Silent Scope/Timesplitters/X-Squad
-FantaVision
 Orphen: Scion of Sorcery
 Swing Away Golf
-Block DOA2 Hardcore/Street Fighter EX3
 
 # Conclusion
 
