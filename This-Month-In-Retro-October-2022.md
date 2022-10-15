@@ -290,12 +290,21 @@ And with that, we've reached the end. Out of all 26 games, I've talked about 15 
 
 Which finally leaves us with 8 games unaccounted for. It's not really too hard to figure out why I didn't talk about most of the games, but I'm listing them regardless for the people who do like these games. All the power to you after all!
 
-Block Armored Core 2/Gungriffon Blaze
-Block Silent Scope/Timesplitters/X-Squad
-Orphen: Scion of Sorcery
-Swing Away Golf
+| | | |
+|---|---|---|
+|[ESPN International Track & Field](https://en.wikipedia.org/wiki/International_Track_%26_Field_2000)|[ESPN Winter X-Games Snowboarding](https://en.wikipedia.org/wiki/ESPN_Winter_X-Games_Snowboarding)|[Madden NFL 2001](https://en.wikipedia.org/wiki/Madden_NFL_2001)|
+|[NHL 2001](https://en.wikipedia.org/wiki/NHL_2001)|[Q-Ball: Billiards Master](https://en.wikipedia.org/wiki/Q-Ball:_Billiards_Master)|[Ready 2 Rumble Boxing: Round 2](https://en.wikipedia.org/wiki/Ready_2_Rumble_Boxing:_Round_2)|
+|[Swing Away Golf](https://en.wikipedia.org/wiki/Swing_Away_Golf)|[X-Squad](https://en.wikipedia.org/wiki/X-Squad)|[]()|
 
 # Conclusion
+
+And that's the PlayStation 2 launch! We had a good variety of games to look at, covering most of the genres there are. Ironically no Platformers though. It was also a shame to see Sony themselves having nothing to offer aside from _Fantavision_, but they would make up for that not too long after. The launch itself wasn't the most stellar we've ever seen in terms of console-defining games, but there were still a bunch of games that would be impactful to the industry as a whole, like _Dynasty Warriors 2_ and _Midnight Club: Street Racing_.
+
+In terms of sales, _Tekken Tag Tournament_ crushed the competition by a wide margin--at least, if VGChartz is reliable. But it also is one of the best-performing game review-wise so I can definitely believe it. According to critics though, _Dead or Alive 2: Hardcore_ is the best-performing game with a whopping review score of 91%! The sales for this game were around 1 million so definitely worthy of being one of the best launch titles as well. The other best-performing games were, unsurprisingly, _Madden NFL 2001_ and _NHL 2001_. Not going to give them any more credit though, nope, I refuse.
+
+As for the worst-performing games, that's a tough one. _Evergrace_ and _Orphen: Scion of Sorcery_ definitely had the toughest time trying to convince the critics, but they were overall still above average, which does show the quality of this launch line-up as there are no definitive failures. 
+
+Next edition
 
 # Sources
 
