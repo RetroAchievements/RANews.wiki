@@ -219,7 +219,7 @@ We got a few more games to look at, which I'm going through a bit quicker. I'm n
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/000001.png)[ TimeSplitters (PlayStation 2)]( https://retroachievements.org/game/2623)|
+|![](https://retroachievements.org/Images/062824.png)[ TimeSplitters (PlayStation 2)]( https://retroachievements.org/game/2623)|
 
 | | |
 |---|---|
@@ -236,7 +236,7 @@ Next up, we got one final Action RPG to look at, with this one being an adaptati
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/000001.png)[ Orphen - Scion of Sorcery (PlayStation 2)]( https://retroachievements.org/game/20757)|
+|![](https://retroachievements.org/Images/062825.png)[ Orphen - Scion of Sorcery (PlayStation 2)]( https://retroachievements.org/game/20757)|
 
 | | |
 |---|---|
@@ -254,7 +254,7 @@ Remember when I said we would come back to FromSoftware? That time is now. With 
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/000001.png)[ Armored Core 2 (PlayStation 2)]( https://retroachievements.org/game/3316)|
+|![](https://retroachievements.org/Images/062826.png)[ Armored Core 2 (PlayStation 2)]( https://retroachievements.org/game/3316)|
 
 | | |
 |---|---|
@@ -268,7 +268,7 @@ _Armored Core 2_ is the fourth entry in the _Armored Core_ franchise, and an ind
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/000001.png)[ GunGriffon Blaze (PlayStation 2)]( https://retroachievements.org/game/19182)|
+|![](https://retroachievements.org/Images/062827.png)[ GunGriffon Blaze (PlayStation 2)]( https://retroachievements.org/game/19182)|
 
 | | |
 |---|---|
