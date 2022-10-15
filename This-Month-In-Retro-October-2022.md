@@ -302,9 +302,9 @@ And that's the PlayStation 2 launch! We had a good variety of games to look at, 
 
 In terms of sales, _Tekken Tag Tournament_ crushed the competition by a wide margin--at least, if VGChartz is reliable. But it also is one of the best-performing game review-wise so I can definitely believe it. According to critics though, _Dead or Alive 2: Hardcore_ is the best-performing game with a whopping review score of 91%! The sales for this game were around 1 million so definitely worthy of being one of the best launch titles as well. The other best-performing games were, unsurprisingly, _Madden NFL 2001_ and _NHL 2001_. Not going to give them any more credit though, nope, I refuse.
 
-As for the worst-performing games, that's a tough one. _Evergrace_ and _Orphen: Scion of Sorcery_ definitely had the toughest time trying to convince the critics, but they were overall still above average, which does show the quality of this launch line-up as there are no definitive failures. 
+As for the worst-performing games, that's a tough one. _Evergrace_ and _Orphen: Scion of Sorcery_ definitely had the toughest time trying to convince the critics, but they were overall still above average, which does show the quality of this launch line-up as there are no definitive failures. The worst-selling game does unfortunately look to be _GunGriffon Blaze_ however. Again, take sales figures with a grain of salt, but it is quite a shame to see a cult classic having so much trouble reaching an audience. Let's revive it with RetroAchievements shall we?
 
-Next edition
+For the next edition, I'm going to focus on more retro years again. After all, we've seen the 2000s a few times now, while my roots lay with the early 90s. So with that in mind, next time we're taking a look at 1994!
 
 # Sources
 
