@@ -215,7 +215,7 @@ The final entry in the _Street Fighter EX_ subseries, _Street Fighter EX3_ would
 
 ***
 
-We got two more blocks to look at, which I'm going through a bit quicker. I'm not really experienced in either, so my commentary wouldn't really add that much to the game's description. So first off, we got the shooters!
+We got a few more games to look at, which I'm going through a bit quicker. I'm not really experienced with either of the upcoming games, so my commentary wouldn't really add that much to the game's description. So first off, we got a popular FPS!
 
 |Game|
 |---|
@@ -228,9 +228,67 @@ We got two more blocks to look at, which I'm going through a bit quicker. I'm no
 |**Sales**|430.000|
 |**Average score**|81% (Critics), 79% (Users)|
 
-The sequel already has a set on the site, but said sequel wouldn't exist without the first game: _TimeSplitters_! This PlayStation 2 exclusive is a first-person shooter with time-traveling as theme, having a story following 18 separate characters that spans 100 years. The game strikes a resemblance to other popular shooters of the generations before, _GoldenEye 007_ and _Perfect Dark_; not all too surprising given that the development team consist of multiple ex Rare employees. This already made for a strong selling point, and they did not disappoint at all. Alongside the campaign, there is also an Arcade Mode for simple player vs bots gameplay that also comes with multiplayer, an unlockable challenge mode, and a level creator.
+The sequel already has a set on the site, but said sequel wouldn't exist without the first game: _TimeSplitters_! This PlayStation 2 exclusive is a first-person shooter with time-traveling as theme, having a story following 18 separate characters that spans 100 years. The game strikes a resemblance to other popular shooters of the generations before, _GoldenEye 007_ and _Perfect Dark_; not all too surprising given that the development team consist of multiple ex Rare employees. This already made for a strong selling point, and they did not disappoint at all. Alongside the campaign, there is also an Arcade Mode for simple player vs bots gameplay that also comes with multiplayer, an unlockable challenge mode, and a level creator. Critics- and fans were generally positive towards the game, often referencing the other two shooter games from Rare to amplify their feelings. This game ended up getting two more sequels, after which it became a hell for _TimeSplitters_ fans due to games getting cancelled left and right. But rumours spread by the developers themselves are going around that a new game is planned so here's to hoping!
 
 ***
+
+Next up, we got one final Action RPG to look at, with this one being an adaptation of a multimedia franchise in Japan!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/000001.png)[ Orphen - Scion of Sorcery (PlayStation 2)]( https://retroachievements.org/game/20757)|
+
+| | |
+|---|---|
+|**Release dates**|JP: August 3, 2000|
+| |NA: October 26, 2000| 
+| |EU: November 24, 2000|
+|**Sales**|310.000|
+|**Average score**|54% (Critics), 73% (Users)|
+
+If you were in an Anime phase during the late 90s, _Sorcerous Stabber Orphen_ is one that you may be familiar with. It is an anime based on main character Orphen looking to reverse a demonic transformation on his sister, discovering all of the world's secrets in the process. That plot doesn't really seem to be too relevant to this game however, as it functions on Orphen's other pastime activity: getting rich. He and three other travellers strand on an island Ys-style, with the story being replayable after beating it for alternate outcomes that eventually lead to a true end. The game features a real-time battle system in a turn-based structure, where the player has to anticipate opponent's attacks while dishing out some damage back at them. The overworld is completely in 3D, with platforming and puzzles being key elements to discovering treasure. The game ended up being received with mixed opinions however, with most negative opinions going out towards the lackluster story and poor localization. Fans are slightly more positive about it, who quite funnily appreciate the story more than the gameplay. All in all, I think fans of the _Sorcerous Stabber Orphen_ series will appreciate this far more, and if that's you, be sure to leave your set request on it!
+
+***
+
+Remember when I said we would come back to FromSoftware? That time is now. With the final block of today's This Month in Retro, let's take a look at mech games--which is a genre I am absolutely 100% not familiar with so uh, I'll try my best!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/000001.png)[ Armored Core 2 (PlayStation 2)]( https://retroachievements.org/game/3316)|
+
+| | |
+|---|---|
+|**Release dates**|JP: August 3, 2000|
+| |NA: October 26, 2000| 
+| |EU: March 23, 2001|
+|**Sales**|790.000|
+|**Average score**|78% (Critics), 85% (Users)|
+
+_Armored Core 2_ is the fourth entry in the _Armored Core_ franchise, and an indirect sequel to _Armored Core: Master of Arena_. It takes place 70 years after said game, after the colonization of Mars has been successful. Can't say everything is at peach now though, as a powerful organization called the Frighteners are overthrowing the frightened government. The gameplay is fairly similar to what has been seen before, with the player taking control of their own Armored Core to take to the arena and duke it out with other pilots in a third-person shooter. The complex mech-building aspect is as good as ever, and there is a local multiplayer function as well so that you can prove to your friends that your mech is the best there has ever been. The reception has been very positive as a result, with special credits going out to the graphical qualities. Only the controls were addressed as negatively, with there still not being any analog controls. It will also require a lot of investment as the complexity mentioned earlier wasn't just for show, but if you are willing to invest that time, you are in for a great experience. The _Armored Core_ franchise would go on for a bit longer, and this game got a direct sequel as well called _Armored Core 2: Another Age_.
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/000001.png)[ GunGriffon Blaze (PlayStation 2)]( https://retroachievements.org/game/19182)|
+
+| | |
+|---|---|
+|**Release dates**|JP: August 10, 2000|
+| |NA: October 26, 2000| 
+| |EU: July 12, 2002|
+|**Sales**|110.000|
+|**Average score**|73% (Critics), -% (Users)|
+
+_GunGriffon Blaze_ is part of the short-lived _GunGriffon_ franchise. Just like the game before, the player pilots a mech and dukes it out with military vehicles, as well as other mech pilots, in an arena in a first-person shooter perspective. It takes place in a post-apocalyptic setting, where the world is splintered into different unstable fractions, while you are part of the only Western Alliance that does have a desire for a peaceful world. It's also probably one of the more colourful post-apocalyptic worlds that doesn't deal with a nuclear aftermath or something amongst those lines. The game got above average reviews, but still ended up being kind of forgotten, potentially making this one of, if not the worst performing game of the line-up. Which is a shame since it looks to be a solid game with a cult following. Critics always comparing this to _Armored Core 2_ probably didn't help with the sales, leaving this series with one final game after which it was never seen again.
+
+***
+
+And with that, we've reached the end. Out of all 26 games, I've talked about 15 in total. Let me first go over some games that I was planning to talk about but didn't:
+
+* [Dead or Alive 2: Hardcore](https://retroachievements.org/game/19124) - I do like the _Dead or Alive_ games, but this game already saw an Arcade- and Dreamcast release beforehand, so I didn't really feel the need to address it again.
+* [Silent Scope](https://retroachievements.org/game/21107) - Same reason as _Dead or Alive 2: Hardcore_, this Rail Shooter game already saw an Arcade- and Dreamcast release beforehand.
+* [Unreal Tournament](https://retroachievements.org/game/329) - Yet again, another port of a game that was already popular on PC. I feel like I'm a broken record.
+
+Which finally leaves us with 8 games unaccounted for. It's not really too hard to figure out why I didn't talk about most of the games, but I'm listing them regardless for the people who do like these games. All the power to you after all!
 
 Block Armored Core 2/Gungriffon Blaze
 Block Silent Scope/Timesplitters/X-Squad
@@ -244,9 +302,6 @@ Swing Away Golf
 Unless stated otherwise, the following sites have been used to create this article:
 
 * [Wikipedia](https://en.wikipedia.org/)
-* [Giantbomb (for games that didn't have Wikipedia pages)](https://www.giantbomb.com/)
 * [Sales](https://www.vgchartz.com/)
-* [Critic Reviews (Mobygames)](https://www.mobygames.com)
 * [Critic Reviews (Metacritic)](https://www.metacritic.com)
-* [Critic Reviews (GameRankings)](https://web.archive.org/web/20180118033422/http://www.gamerankings.com/)
 * [Fan opinions (GameFAQs)](https://gamefaqs.gamespot.com/)
