@@ -147,7 +147,7 @@ Coincidentally also published by Rockstar, _Smuggler's Run_ is a video game wher
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/000001.png)[ Wild Wild Racing (PlayStation 2)]( x)|
+|![](https://retroachievements.org/Images/062886.png)[ Wild Wild Racing (PlayStation 2)]( https://retroachievements.org/game/21366)|
 
 | | |
 |---|---|
