@@ -117,7 +117,7 @@ Between the game's unique levels, the animal inventory system, the speedruns on 
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
 | <a class="gameicon-link" href="https://retroachievements.org/game/19046" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/062357.png" alt="Drakengard"> <span>Drakengard</span></a> | PlayStation 2 | [Role-Playing Game](https://retroachievements.org/game/902), [Action RPG](https://retroachievements.org/game/9132), [Hack & Slash](https://retroachievements.org/game/8322) |
 
-* Writeup by: {% rauserpic malasdair %}
+* Writeup by: {% rauserpic AssClownKing %}
 
 <figure style="text-align:center;float:left;width:50%;height:50%">
 <img src="https://media.retroachievements.org/Images/062359.png">
