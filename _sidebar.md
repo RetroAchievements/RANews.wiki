@@ -1,16 +1,19 @@
 # [Home](Home)
 
+## November 2022
+* [Editorial](Editorial-November-2022)
+* [Play This Set](Play-This-Set-November-2022)
+* [RAdvantage](RAdvantage-November-2022)
+* [RAnniversary](RAnniversary-November-2022)
+* [RASpotlight](RASpotlight-November-2022)
+* [Wish This Set](Wish-this-Set-November-2022)
+* [This Month In Retro](This-Month-In-Retro-November-2022)
+* [Milestones](Milestones-November-2022)
+* [Set of the Month](Set-of-the-November-2022)
+* [Current Events](Current-Events-November-2022)
+
 ## October 2022
-* [Editorial](Editorial-October-2022)
-* [Play This Set](Play-This-Set-October-2022)
-* [RAdvantage](RAdvantage-October-2022)
-* [RAnniversary](RAnniversary-October-2022)
-* [RASpotlight](RASpotlight-October-2022)
-* [Wish This Set](Wish-this-Set-October-2022)
-* [This Month In Retro](This-Month-In-Retro-October-2022)
-* [Milestones](Milestones-October-2022)
-* [Set of the Month](Set-of-the-October-2022)
-* [Current Events](Current-Events-October-2022)
+[Editorial](Editorial-October-2022) - [Play This Set](Play-This-Set-October-2022) - [RAdvantage](RAdvantage-October-2022) - [RAnniversary](RAnniversary-October-2022) - [RASpotlight](RASpotlight-October-2022) - [Wish This Set](Wish-this-Set-October-2022) - [This Month In Retro](This-Month-In-Retro-October-2022) - [Milestones](Milestones-October-2022) - [Set of the Month](Set-of-the-October-2022) - [Current Events](Current-Events-October-2022)
 
 ## September 2022
 [Editorial](Editorial-September-2022) - [Play This Set](Play-This-Set-September-2022) - [RAdvantage](RAdvantage-September-2022) - [RAnniversary](RAnniversary-September-2022) - [RASpotlight](RASpotlight-September-2022) - [Wish This Set](Wish-this-Set-September-2022) - [This Month In Retro](This-Month-In-Retro-September-2022) - [Milestones](Milestones-September-2022) - [Set of the Month](Set-of-the-September-2022) - [Current Events](Current-Events-September-2022)
