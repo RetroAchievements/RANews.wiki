@@ -37,7 +37,7 @@ The achievement set covers both games and will test your skill in both to the ma
 | |NA: December 10, 1994|
 | |PAL: November 3, 2000|
 |**Sales**|???|
-|**Average score**|NES: 80% (MobyGames, based on 1 review) |
+|**Average score**|NES: 80% (MobyGames, based on 1 review)|
 | |SNES: 67% (GameRankings, based on 1 review), 65% (MobyGames, based on 5 reviews)|
 
 And that wasn't the only Mario-related puzzle game either! Released on two consoles at the same time with the NES version being the last officially-licensed NES game in North America, _Wario's Woods_ is another object-falling puzzle game, but this time with Toad waiting at the bottom to line them up together horizontally, vertically or diagonally. Both monsters- and bombs drop, and the player needs to get rid of all the coloured monsters by having at least one bomb in the line-up. Toad does have a few moves up his arsenal to make it easier, give that he isn't able to reach everything. Oh, and as for why the game is named after Wario... he's the villain who only shows up during cutscenes, as he took over the peaceful woods and branded them as his own. That's the only relation it has to Wario really. Critics at the time weren't too fond of the game however, citing it as being a bit too complex--especially on the controls side. And of course, critics loved to compare such a game to other similar games in the genre, and mentioned that it couldn't compete with either _Dr. Mario_ or _Tetris_. It was seen as nothing more than a Tetris clone with a slightly unique twist, but fans were a bit more positive on it, mostly appreciating the difficulty that came with it.
@@ -46,26 +46,61 @@ The NES version doesn't have a set yet, but is currently claimed so maybe we'll 
 
 ***
 
-That's enough puzzle games for today. There's only so many I can talk about before my descriptions growing stale after all. Instead, let's go see what the Sega kids were getting this month!
+That's enough puzzle games for today. There's only so many I can talk about before my descriptions growing stale after all. Instead, let's go see what the Atari kids were getting this month!
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/029880.png) [Mega Man: The Wily Wars (Mega Drive)]( https://retroachievements.org/game/116)|
+|![](https://retroachievements.org/Images/040881.png) [Bubsy in Fractured Furry Tales (Atari Jaguar)]( https://retroachievements.org/game/16880)|
 
 | | |
 |---|---|
-|**Release dates**|JP: October 21, 1994|
-| |NA: December 31, 1994|
-| |EU: April 3, 1995|
-|**Sales**|???|
-|**Average score**|90% (GameRankings, based on 1 review), 76% (MobyGames, based on 9 reviews)|
+|**Release dates**|NA: December 9, 1994|
+| |PAL: January ??, 1995|
+| |JP: July ??, 1995|
+|**Sales**|At least 50.000|
+|**Average score**|NES: 69% (MobyGames, based on 7 reviews)|
 
-Mega Man didn't show his face often on Sega consoles, but when he did on the Sega Genesis, he did so in one the coolest packages ever. Not that a lot of Americans got to experience it when it launched, since it was only done via the digital Sega Channel service. While subscription service are all the rage nowadays, I don't know a single person who was actually subscribed to Sega Channel. But then again, I'm not American, I'm Nepiki. Putting all that aside though, what makes this package so cool is that it is the first- and only time the first three _Mega Man_ games have ever been remade. Not only that, but there was an additional mode called Wily Tower, where weapons from all three Mega Man games can be used in new stages with new bosses. The game was received well by critics, though there were a few performance- and design issues holding it back from being definitive remakes that would surpass the originals. Still, its unique status have resulted in high demand by fans for Capcom to re-release this game, and so they did on Sega Mini Consoles and Nintendo Switch Online. As we are speaking, there is also a fan-made homebrew in development called [Mega Man: The Sequel Wars](https://twitter.com/mmsequelwars) that is attempting to recreate Mega Man 4 to 6 in the same style for the Genesis, so be sure to keep an eye out for that one!
+So, I stray away from the Nintendo consoles and the first character I come across is Bubsy huh? I see how it is. Alright, let's get this over with then. _Bubsy in Fractured Furry Tales_ is the third entry in the much beloved Bubsy franchise, that has remained exclusive to the Atari Jaguar to this day. Like its two predecessors, this game is a 2D platformer starring Bubsy the Bobcat, taking place across worlds inspired by fairy tales such as _Alice's Adventures in Wonderland_ and _Hansel and Gretel_. However, these all end up corrupted and Bubsy is the chosen one set out to fix them. This game was part of an agreement between Atari and Accolade to bring five exclusive titles to their platform, with this originally being a port of the first game that ended up becoming its own project. It does still largely play like the first game for that reason... for better or worse. It didn't get bashed by reviewers too much as it did end up with an average score in the end, citing that the 14 Bubsy fans would really enjoy this, but others may look elsewhere due to high difficulty and sloppy controls. Player scores were far lower, but whether that's due to it being a bad game or just cool to hate on Bubsy is a question I can't answer. After all, it was on the Atari Jaguar; it was doomed from the start not to have many people play it, so it's rare to find opinions about it in the first place.
 
-The set covers all three games and the bonus mode, with a few less difficult challenges like damage-less that the original NES games have, perhaps making this version a bit more appealing to those looking for a slightly more casual playthrough. Still, there are some unique challenges that take advantage of some of this game's unique features, like score balls in _Mega Man 1 WW_, so definitely one that is able to differentiate itself from the originals!
+Despite its reputations, _Bubsy in Fractured Furry Tales_ was the first achievement set to be released for the system! It's a pretty straightforward set without too many challenges, but it does cover the entire game and that's what matters the most after all. So if you can get the Jaguar emulator running fine and can endure this game, then a new mastery might end up in your possession!
 
 ***
 
+Although it would be easy to give the title of "Worst game of the month" to Bubsy, it actually had some pretty fierce competition from games all about competition. This resulted in not just one, but two Fighting games aiming for that title. One of them is _Rise of the Robots_ on the SNES, and as much as I would like to talk about it since it's a childhood game of mine, it was a game released on pretty much everything and also earlier than December. So instead, I'll just be talking about _Kasumi Ninja_ today.
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/044568.png) [Kasumi Ninja (Atari Jaguar)]( https://retroachievements.org/game/8150)|
+
+| | |
+|---|---|
+|**Release dates**|NA: December 21, 1994|
+| |PAL: December 21, 1994|
+| |JP: July ??, 1995|
+|**Sales**|At least 24.000|
+|**Average score**|NES: 62% (MobyGames, based on 7 reviews)|
+
+There is no better way to describe _Kasumi Ninja_ than by directly calling it a _Mortal Kombat_ rip-off. That's not even meant to be mean-spirited as that was literally the intention behind the game: bring the ultra-violent fighting genre to the Jaguar. Digitized graphics are here, one-on-one fighting, and the bloodiest blood the bloody Jaguar has seen. So yeah, _Mortal Kombat_, just with a sprinkle of bad controls and slow gameplay. Ironically the story is kind of okay though? There is a secret island in the ocean where ninjas are trained, with three elder ninjas keeping the cosmic balance between good and evil to keep the netherworld portal closed. One of the elders is possessed, kills the others and wants to destroy the world. But yeah, despite the score still looking to be in the positive digits, it was panned by critics. Somehow a sequel was in the works, but that was cancelled once Atari went out of business, and probably for the better. Gamer opinions were yet again a bit tougher to find due to, y'know, this being an Atari Jaguar game, but the ones I could find do cite it as one of the worst fighting games ever so I think it's safe to say most people didn't like this very much.
+
+Somehow though, this game ended up getting an achievement set! It features fights against all characters on various difficulties, with added requirements to not lose a round against them. While those may sound menacing, the game is so uh, specific that there seems to be specific strategies to accomplishing them. I'm not going to find out though, thank you very much.
+
+***
+
+...Let's just move back to Nintendo instead. The SNES was during its prime in 1994, so as much as I try to look at other consoles, all interesting releases simply just happened here. I just talked about two of the worst received games released this month, so time to move on to some better games, starting with:
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/044568.png) [Kasumi Ninja (Atari Jaguar)]( https://retroachievements.org/game/8150)|
+
+| | |
+|---|---|
+|**Release dates**|NA: December 21, 1994|
+| |PAL: December 21, 1994|
+| |JP: July ??, 1995|
+|**Sales**|At least 24.000|
+|**Average score**|NES: 62% (MobyGames, based on 7 reviews)|
+
+***
 
 # Japanese-exclusive Releases
 
