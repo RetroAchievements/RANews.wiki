@@ -58,7 +58,7 @@ That's enough puzzle games for today. There's only so many I can talk about befo
 | |PAL: January ??, 1995|
 | |JP: July ??, 1995|
 |**Sales**|At least 50.000|
-|**Average score**|NES: 69% (MobyGames, based on 7 reviews)|
+|**Average score**|69% (MobyGames, based on 7 reviews)|
 
 So, I stray away from the Nintendo consoles and the first character I come across is Bubsy huh? I see how it is. Alright, let's get this over with then. _Bubsy in Fractured Furry Tales_ is the third entry in the much beloved Bubsy franchise, that has remained exclusive to the Atari Jaguar to this day. Like its two predecessors, this game is a 2D platformer starring Bubsy the Bobcat, taking place across worlds inspired by fairy tales such as _Alice's Adventures in Wonderland_ and _Hansel and Gretel_. However, these all end up corrupted and Bubsy is the chosen one set out to fix them. This game was part of an agreement between Atari and Accolade to bring five exclusive titles to their platform, with this originally being a port of the first game that ended up becoming its own project. It does still largely play like the first game for that reason... for better or worse. It didn't get bashed by reviewers too much as it did end up with an average score in the end, citing that the 14 Bubsy fans would really enjoy this, but others may look elsewhere due to high difficulty and sloppy controls. Player scores were far lower, but whether that's due to it being a bad game or just cool to hate on Bubsy is a question I can't answer. After all, it was on the Atari Jaguar; it was doomed from the start not to have many people play it, so it's rare to find opinions about it in the first place.
 
@@ -78,7 +78,7 @@ Although it would be easy to give the title of "Worst game of the month" to Bubs
 | |PAL: December 21, 1994|
 | |JP: July ??, 1995|
 |**Sales**|At least 24.000|
-|**Average score**|NES: 62% (MobyGames, based on 7 reviews)|
+|**Average score**|62% (MobyGames, based on 7 reviews)|
 
 There is no better way to describe _Kasumi Ninja_ than by directly calling it a _Mortal Kombat_ rip-off. That's not even meant to be mean-spirited as that was literally the intention behind the game: bring the ultra-violent fighting genre to the Jaguar. Digitized graphics are here, one-on-one fighting, and the bloodiest blood the bloody Jaguar has seen. So yeah, _Mortal Kombat_, just with a sprinkle of bad controls and slow gameplay. Ironically the story is kind of okay though? There is a secret island in the ocean where ninjas are trained, with three elder ninjas keeping the cosmic balance between good and evil to keep the netherworld portal closed. One of the elders is possessed, kills the others and wants to destroy the world. But yeah, despite the score still looking to be in the positive digits, it was panned by critics. Somehow a sequel was in the works, but that was cancelled once Atari went out of business, and probably for the better. Gamer opinions were yet again a bit tougher to find due to, y'know, this being an Atari Jaguar game, but the ones I could find do cite it as one of the worst fighting games ever so I think it's safe to say most people didn't like this very much.
 
@@ -86,19 +86,56 @@ Somehow though, this game ended up getting an achievement set! It features fight
 
 ***
 
-...Let's just move back to Nintendo instead. The SNES was during its prime in 1994, so as much as I try to look at other consoles, all interesting releases simply just happened here. I just talked about two of the worst received games released this month, so time to move on to some better games, starting with:
+...Let's just move back to Nintendo instead. The SNES was during its prime in 1994, so as much as I try to look at other consoles, all interesting releases simply just happened here. I just talked about two of the worst received games released this month, so time to move on to some better games. I'm going down the list first with games that already have a set, until we reach the ones that don't have one yet. So let's move on to some lightning rounds of interesting games released this month!
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/044568.png) [Kasumi Ninja (Atari Jaguar)]( https://retroachievements.org/game/8150)|
+|![](https://retroachievements.org/Images/052427.png) [Biker Mice From Mars (SNES)]( https://retroachievements.org/game/241)|
 
 | | |
 |---|---|
-|**Release dates**|NA: December 21, 1994|
-| |PAL: December 21, 1994|
-| |JP: July ??, 1995|
-|**Sales**|At least 24.000|
-|**Average score**|NES: 62% (MobyGames, based on 7 reviews)|
+|**Release dates**|NA: December ??, 1994|
+| |PAL: January ??, 1995|
+|**Sales**|???|
+|**Average score**|67% (GameRankings, based on 3 reviews), 68% (MobyGames, based on 8 reviews)|
+
+First up is an adaptation of the animated series by the same name, _Biker Mice From Mars_. The series started in 1993 and lasted three seasons, and like anything that can be turned into a video game, Konami took a shot at it. It is a racer in an isometric perspective, where the player controls one of the mice through various races, earning money in the progress that can be used to upgrade your bike or hinder other racers. Each of the mice also have their own strengths in racing, so there's definitely a mice for every spice. It got an overall positive reception from the critics, and even more so from the fans who really enjoy this game.
+
+The achievement sets focuses a lot on the upgrading aspect, with all bike- and weapon upgrades seeing their own achievement. Of course, due to how different the mice are from each other, beating the game as all of them will bring you closer to you goal as well, with the final obstacle being that you have to beat the game on the highest difficulty. From looking at the wall and the forums the set may be a bit buggy so do keep that in mind.
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/059040.png) [Uniracers | Unirally (SNES)]( https://retroachievements.org/game/1295)|
+
+| | |
+|---|---|
+|**Release dates**|NA: December ??, 1994|
+| |PAL: April 27, 1995|
+|**Sales**|300.000|
+|**Average score**|79% (GameRankings, based on 5 reviews), 81% (MobyGames, based on 7 reviews)|
+
+Sticking with the racing theme for now, we have a very unique one with _Uniracers_, or _Unirally_ for our European brethren. It is unique in multiple ways in that it not only features unicycles without an actual rider on them, but also that the entire game takes place in 2D--something not commonly seen in racing games. And given that the unicycle isn't really known for being a speedy vehicle and rather for stunts, the developers integrated that in the gameplay as well, making you go faster after each successful stunt. And you really do go fast, so it's a good idea to read up on this game before playing because the developers were clever enough to make sure you always knew what was coming up by colouring the rails you're riding on. The reception on the game was positive from both the critics and especially the fans, but it unfortunately just wasn't meant to be as the game faced a lawsuit due to having the unicycles look similar to Pixar's _Red's Dream_. Pretty much everyone can agree that it is complete nonsense, except for the judge himself, resulting in the game having to cease producing copies and for it to never be seen again beyond the SNES, with no hopes of it happening ever either.
+
+Go for gold with this achievement set, as there is an achievement in doing so for every tour! Master some tricks while you're at it and you'll have the mastery of this simple- yet effective set in no time!
+
+***
+
+Next up are a few games that don't have a set yet. Some of these look really interesting so if you got a set request remaining, one of these may be up for consideration!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/059040.png) [Uniracers | Unirally (SNES)]( https://retroachievements.org/game/1295)|
+
+| | |
+|---|---|
+|**Release dates**|NA: December ??, 1994|
+| |PAL: April 27, 1995|
+|**Sales**|300.000|
+|**Average score**|79% (GameRankings, based on 5 reviews), 81% (MobyGames, based on 7 reviews)|
+
+Sticking with the racing theme for now, we have a very unique one with _Uniracers_, or _Unirally_ for our European brethren. It is unique in multiple ways in that it not only features unicycles without an actual rider on them, but also that the entire game takes place in 2D--something not commonly seen in racing games. And given that the unicycle isn't really known for being a speedy vehicle and rather for stunts, the developers integrated that in the gameplay as well, making you go faster after each successful stunt. And you really do go fast, so it's a good idea to read up on this game before playing because the developers were clever enough to make sure you always knew what was coming up by colouring the rails you're riding on. The reception on the game was positive from both the critics and especially the fans, but it unfortunately just wasn't meant to be as the game faced a lawsuit due to having the unicycles look similar to Pixar's _Red's Dream_. Pretty much everyone can agree that it is complete nonsense, except for the judge himself, resulting in the game having to cease producing copies and for it to never be seen again beyond the SNES, with no hopes of it happening ever either.
+
+Go for gold with this achievement set, as there is an achievement in doing so for every tour! Master some tricks while you're at it and you'll have the mastery of this simple- yet effective set in no time!
 
 ***
 
