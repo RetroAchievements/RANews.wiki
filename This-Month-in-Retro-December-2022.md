@@ -124,82 +124,129 @@ Next up are a few games that don't have a set yet. Some of these look really int
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/059040.png) [Uniracers | Unirally (SNES)]( https://retroachievements.org/game/1295)|
+|![](https://retroachievements.org/Images/065279.png) [Street Racer (SNES)]( https://retroachievements.org/game/2943)|
+
+| | |
+|---|---|
+|**Release dates**|JP: December 02, 1994|
+| |PAL: December 08, 1994|
+| |NA: December ??, 1994|
+|**Sales**|???|
+|**Average score**|80% (GameRankings, based on 2 reviews), 90% (MobyGames, based on 3 reviews)|
+
+_Super Mario Kart_ surely wasn't the only Kart Racer on the platform! Although if you were expecting this to be a _Street Fighter_ Kart Racer, I'm sorry to disappoint but you wouldn't be far off either, since this game does take inspiration from both mentioned games and combines them into one, resulting in a go-kart themed game where you punch the other racers in the face. It also puts in a dose of comedy, having a bunch of unique characters that do also come with their own power-ups, encouraging to test out different characters. Aside from that, we have a standard racer here with multiple championships to go through! Though there weren't many reviews to be found by critics, the one that were online were all fairly positive, sometimes even calling it a Kart Racer that surpasses the king. Gamers were slightly less positive on it but still regard it as a solid racer for any fan to check out. _Street Racer_ would also see multiple ports to systems such as the Game Boy, PlayStation, and Sega consoles, but the SNES version is generally agreed on to be the best.
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/065280.png) [Metal Morph (SNES)]( https://retroachievements.org/game/21879)|
 
 | | |
 |---|---|
 |**Release dates**|NA: December ??, 1994|
-| |PAL: April 27, 1995|
-|**Sales**|300.000|
-|**Average score**|79% (GameRankings, based on 5 reviews), 81% (MobyGames, based on 7 reviews)|
+|**Sales**|???|
+|**Average score**|50% (GameRankings, based on 1 review), 61% (MobyGames, based on 2 reviews)|
 
-Sticking with the racing theme for now, we have a very unique one with _Uniracers_, or _Unirally_ for our European brethren. It is unique in multiple ways in that it not only features unicycles without an actual rider on them, but also that the entire game takes place in 2D--something not commonly seen in racing games. And given that the unicycle isn't really known for being a speedy vehicle and rather for stunts, the developers integrated that in the gameplay as well, making you go faster after each successful stunt. And you really do go fast, so it's a good idea to read up on this game before playing because the developers were clever enough to make sure you always knew what was coming up by colouring the rails you're riding on. The reception on the game was positive from both the critics and especially the fans, but it unfortunately just wasn't meant to be as the game faced a lawsuit due to having the unicycles look similar to Pixar's _Red's Dream_. Pretty much everyone can agree that it is complete nonsense, except for the judge himself, resulting in the game having to cease producing copies and for it to never be seen again beyond the SNES, with no hopes of it happening ever either.
+_Metal Morph_ is a blend between two genres, alternating between a run and gun and a rail shooter. But what the developers have added to differentiate itself from the competition in both genres is the titular MetalMorphosis. The main character and the ship he is controlling can transform into a metal blob at any time, navigating through otherwise inaccessible spaces and negating all damage. Still, not everything is at it seems, since the main character also dies in one hit. And with deaths having the potential to be very cheap such as being off-screen, this can lead to some anger moments. Critics and gamers also 100% agree with each other that the shooting segments weren't very fun, resulting in _Metal Morph_ being a mixed and eventually forgotten game, leaving no legacy behind whatsoever.
 
-Go for gold with this achievement set, as there is an achievement in doing so for every tour! Master some tricks while you're at it and you'll have the mastery of this simple- yet effective set in no time!
+|Game|
+|---|
+|![](https://retroachievements.org/Images/065281.png) [Hurricanes (SNES)]( https://retroachievements.org/game/21880)|
+
+| | |
+|---|---|
+|**Release dates**|NA: December ??, 1994|
+| |PAL: December ??, 1994|
+|**Sales**|???|
+|**Average score**|53% (MobyGames, based on 6 reviews)|
+
+Normally I wouldn't look twice at a game like this. I mean, it's football-related; everyone knows that football and I are arch enemies. But, to give credit where it is due, it is a platformer. Still with a football theme, but it is a platformer. Based on the animated show with the same name, _Hurricanes_ follows two different protagonist going through 2D Platforming levels, using their football skills (also known as just kicking a ball) to prevent a villainous team from stopping them to participate in the World Cup. Simple premise, but what works that works. Critics didn't really think too much of it though, and gamers were pretty much on the same line: it's a functional game, just very much what you would expect from any 2D Platformer. But hey, if you aren't me and actually do like football, maybe this will interest you!
+
+***
+
+It is time to bring the western side to a close this month. There's one final game I wanted to look at... or rather, games, since we got both an SNES and Game Boy game with the same name! Hey, I talk about something not from the SNES, we're moving up!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/009717.png) [Tiny Toon Adventures: Wacky Sports Challenge | Tiny Toon Adventures: Wild & Wack (SNES)]( https://retroachievements.org/game/1354)|
+
+| | |
+|---|---|
+|**Release dates**|JP: September 30, 1994|
+| |NA: December ??, 1994|
+| |PAL: April 25, 1996|
+|**Sales**|???|
+|**Average score**|69% (GameRankings, based on 2 reviews), 60% (MobyGames, based on 7 reviews)|
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/000001.png) [Tiny Toon Adventures: Wacky Sports (Game Boy)]( https://retroachievements.org/game/4974)|
+
+| | |
+|---|---|
+|**Release dates**|JP: 24 November, 1994|
+| |NA: December ??, 1994|
+| |PAL: January ??, 1995|
+|**Sales**|???|
+|**Average score**|56% (MobyGames, based on 8 reviews)|
+
+Two for the price of one, what a way to end today's Western release. _Tiny Toon Adventures: Wacky Sports_ is a sports party game, taking a bit of a more cartoony approach to some Olympic sports like bungee jumping and obstacle courses. This is one of the few games that works with the SNES Multitap, allowing up to four players at once. This doesn't apply to the Game Boy version however, which is completely single player and also features its own events, making both games share the same idea but with different gameplay. It's a very straightforward concept and one that should work well for any big cartoon, yet critics somehow weren't too fond of it. I couldn't really find out why since almost every negative review is in a language that's not English, but gamers are at least more positive on it... at least, the few I could find. I really wish I could find out more since they look like harmless games, but apparently they went completely under the radar. Fortunately that didn't mean too much to _Tiny Toon Adventures_ as a whole since that series kept pumping out games at a nice rate, but these ones definitely aren't talked about often.
+
+The Game Boy version does not have a set yet, but the SNES version does with a pretty extensive one at that! The game has a total of four difficulty modes, and the three highest have to be approached in regard to every event. Qualify, get some high scores, and beat the game as each of the four characters without losing a life! It is one of the older sets of the site but also one that doesn't have too many masters, so be prepared for a difficult journey.
 
 ***
 
 # Japanese-exclusive Releases
 
-The Japanese coverage this month will be very short--in fact, it will only be about Game Boy Color games too. Aside from there not being too many big hitters, a lot of the games were too text-heavy with no translation in sight, there was too little information known about them, or they were fishing games. I'm serious, there were like, three different _Fishing Club_ games released this month and a bunch of others as well. I figured I would mention them because I know someone really liked fishing games so if you're reading this then hi! Anyway, let's move on to some games!
+Remember when I teased at the beginning that the Japanese side this month would be a bit more special to me? Well, here we are. You may have heard of the backlog site [Infinite Backlog](https://infinitebacklog.nl/) before. There was a news post made both in the Discord community as well as on the site itself. Very recently, a list feature was introduced where people can create their own personal- and/or informational lists to the public. I myself took a shot at this as well, resulting in three separate lists:
 
-|Game|
-|---|
-|![](https://retroachievements.org/Images/000001.png) [Magical Chase (Game Boy Color)]( https://retroachievements.org/game/12881)|
+* [All Western-released RPGs on the SNES](https://infinitebacklog.nl/users/nepiki/lists/212)
+* [All Japanese-exclusive RPGS on the SNES with fan-translation](https://infinitebacklog.nl/users/nepiki/lists/56)
+* [All Japanese-exclusive RPGS on the SNES without fan-translation](https://infinitebacklog.nl/users/nepiki/lists/58)
 
-| | |
-|---|---|
-|**Release date**|JP: August 4, 2000|
+And it just so happens that this month, a surprising amount of those lists were released. I'll go only over the translated ones since the non-translated ones will be tougher to get a set due to how much knowledge of the Japanese knowledge is needed. This includes the following titles: 
 
-First up we have the port of _Magical Chase_ to the Game Boy Color. The game was initially developed for the TurboGrafx-16 which did end up seeing a North American release, but the Game Boy Color version was never released in the west. If you have played the TurboGrafx-16 version however, you are not really missing out on much as it is a 1-to-1 port with simplified visuals and music. That is of course not a bad thing, given that the original game was a well-received very cutesy horizontal shoot 'em up compared to the likes of _Cotton_. _Magical Chase_ ended up being a single IP that has never been revisited, and that probably won't ever be revisited either unless Square Enix decides it's time to bring her out of retirement again. The _TurboGrafx-16_ version does have a solid set available on RetroAchievements, but the Game Boy Color version does not. There is a translation available however! I wouldn't say you really need it, but the choice is yours.
+* _The Last Battle_
+* _Sugoro Quest ++ Dicenics_
+* _Albert Odyssey 2_
+* _Hao Taikai Ryu Knight_
 
-***
-
-Let's stay on the Game Boy Color for a bit longer as most of the interesting games this month were found here. Next up, we have two RPGs!
-
-|Game|
-|---|
-|![](https://retroachievements.org/Images/060993.png) [Soul Getter: Houkago Bouken RPG (Game Boy Color)]( https://retroachievements.org/game/20316)|
-
-| | |
-|---|---|
-|**Release date**|JP: August 4, 2000|
-
-There was actually one very simple reason I've decided to talk about this game: the battles play out exactly like they do in _Breath of Fire_, specifically the first game in that series. That isometric view they use during battle is a 1-on-1 conversion and you can't tell me otherwise. It also has a really sweet OST that I wouldn't mind listening to on repeat. But this game is unfortunately very, _very_ unknown. The amount of information that I was able to gather is minimal, although it looks like you can combine up to three souls to perform magic attacks in battle. Yet somehow, it is a game with an English translation, albeit unfinished. While I don't know too much about it otherwise, it's a game I would like to see a complete translation of eventually, so my aim today is to bring attention to it for a potential future audience!
-
-|Game|
-|---|
-|![](https://retroachievements.org/Images/000001.png) [Dungeon Savior (Game Boy Color)]( https://retroachievements.org/game/2218)|
-
-| | |
-|---|---|
-|**Release date**|JP: August 4, 2000|
-
-Kind of funny how all three games I've talked about today have all released on the exact same date. Anyway, if you want an even more obscure game than the last one, _Dungeon Savior_ has you covered as this game has almost zero coverage on the internet whatsoever. Yet it surprisingly had a game page before I started writing this, so that's an interesting plot twist. Anyhow, _Dungeon Savior_ is a competitive dungeon RPG maker, where you build dungeons and fill them with traps- and monsters, and then attack other people their dungeons to capture theirs. It does have an impressive count of monsters and items to be found- and placed within these dungeons though! But yeah, that's all you're getting from me, I can't find out anything else. The relatively generic name probably didn't help as I found a lot of other games yet not this one. I'm at least sure there is no translation, and also none in the work, so I'm yet again bringing this to your attention but don't expect it on RetroAchievements anytime soon.
+ I'll also go through them a bit quicker since like I said, the amount of Japanese games released this month is pretty high and I can't talk in-depth about every single one while also talking about non-RPGs. So let's get on to it!
 
 ***
 
-Now do you understand my suffering of having so little to talk about this month? I really tried, I swear. Oh well, let's move on to a game that I can actually write more than two sentences about!
-
 |Game|
 |---|
-|![](https://retroachievements.org/Images/017863.png) [Dance Dance Revolution GB (Game Boy Color)]( https://retroachievements.org/game/7130)|
+|![](https://retroachievements.org/Images/064692.png) [Wonder Project J: Kikai no Shounen Pino (SNES)]( https://retroachievements.org/game/3978)|
 
 | | |
 |---|---|
-|**Release date**|JP: August 3, 2000|
+|**Release date**|JP: December 9, 1994|
 
-Ah finally, something I can talk about without even needing to go into the deep webz. After all, who doesn't know DDR? _Dance Dance Revolution GB_ is a port of _Dance Dance Revolution 2ndMIX_, originally released in Arcades and later ported over to the PlayStation 1 and Dreamcast as well. Obviously, the lyrics are missing and the songs have been converted into chiptunes, but they still sound pretty sweet if you ask me. I've already listening to Butterfly by SMiLE.dk more than a human ever should in their lives, so having a chiptune version of it is a nice alternative. The original release also came with a plastic pad to put over the Game Boy Color that would mimic dance pad moves, but it could also just be played with a D-Pad. You could probably be a mad lad and play the game on a dance pad through the emulator, but I don't know if that's the smartest idea. Don't let me stop you though! There are a total of 17 songs to play through, and link cable connectivity allows for competitive play against friends.
+There's no better place to start than with the only game that has an achievement set, and very recently too! _Wonder Project J: Kikai no Shounen Pino_ is technically not an RPG, but it's difficult to truly attribute one genre to this game so close enough. This game is loosely based on the story of Pinocchio, with the main protagonist being a robot named Pino, developed by Dr. Geppetto, and accompanied by a fairy named Tinker. It's not even hiding the inspiration really, but that's fine since _Wonder Project J_ is a really interesting and unique game where you raise the robot to become more human, with a ton of emotions to keep in mind while doing so. As a result, most people refer to this game more as a "Life Simulation" game, and that would definitely be closest to what it is. Very unique, and also a highly impressive game for the system that did end up seeing a sequel due to its success.
 
-The game does not have a translation, but it's not like you really need it. Hence why it was no problem for this game to get an achievement set! All songs ask you to do them on Maniac ficciulty, as well as a rank of at least A and also hitting perfect notes. You will have to get good at DDR, because the set is not holding back! There are also some Arcade playthroughs to be done, so good luck! And if you can't get enough, there are also sets available for the two sequels and the Disney Mix version. 
+If you want the mastery, it is time to prove whether you have what it takes to make the lovable robot into a human. Raise all its emotional stats to the max and activate circuits in the heart, and that mastery will be yours in no time.
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/025353.png) [Dokapon 3-2-1 - Arashi wo Yobu Yujo (SNES)]( https://retroachievements.org/game/2790)|
+
+| | |
+|---|---|
+|**Release date**|JP: December 2, 1994|
+
+Since we were talking about one game that defies genre, we might as well cover the next one too. If you've heard the title _Dokapon_ before, you're probably familiar with them being board games with a heavy emphasis on RPG mechanics, like leveling up, gaining gear, and battling it out. _Dokapon 3-2-1_ is exactly that as well, and it coincidentally is also the game where the PlayStation 2 and Nintendo Wii title _Dokapon Kingdom_ is a remake of. It is the second game in the franchise by the same name, where a group of heroes duke it out with each other to see who can save the kingdom first rather than making the logical decision of working together. Overall the games are pretty fun, but I hope you can deal with a bit of RNG getting in the way of your prize!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/018569.png) [Daikaijuu Monogatari (SNES)]( https://retroachievements.org/game/2761)|
+
+| | |
+|---|---|
+|**Release date**|JP: December 22, 1994|
+
+Alright, let's move on to the true RPGs, starting with _Daikaijuu Monogatari_, commonly known by the unofficial fan-translated title _Super Shell Monsters Story_. A hero is summoned from another world due to the awakening of the evil demon king Fat Badger, and this hero must go out to find friendly shell monsters around the world to form a team and defeat this evil once and for all in turn-based combat that looks to be similar to games like _Lufia_ in terms of display... and high encounter rate. It's a solid game all-around which resulted in it getting a sequel on the same system, as well as a manga adaptation.
 
 ***
-
-And... that's unfortunately going to be it for the Japanese side this month. I really tried to find more games to talk about, but this month just didn't have too many games that never left the land of the rising sun. But before I leave, I do want to shortly mention three games that I considered talking about, but left out for a reason I'll mention with them.
-
-* _Perfect Choro Q_ - Part of the Choro Q/Penny Racers franchise, this game is not a typical racing game like the others, but more a... role-playing golf-like game? I'm serious, you take turns and fire your cars towards walls to bounce them off and make it to the finish line. The concept sounds interesting, but it did look like a text-heavy game with no translation in sight, and not much else could be found out about it either.
-* _Nushi Tsuri Adventure: Kite no Bouken_ - This game actually _does_ have an English translation! Localized by fans as _Fishing King Adventure: Kite's Adventure_, this is a role-playing game combined with fishing. Unfortunately, this seemed to be more of a passion project as there is not much other information to be found other than what the translator has provided.
-* _Rune Jade_ - The only non-Game Boy Color game I planned to talk about, _Rune Jade_ is a Japanese MMORPG on the Dreamcast that plays like games such as _Diablo_. The best part about this game is that there is enough offline content, and that a fan actually went through the effort of translating most of this offline part. But yet again, that's where most of the information ends for me.
 
 # Conclusion
 
