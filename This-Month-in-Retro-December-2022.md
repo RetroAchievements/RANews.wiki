@@ -179,7 +179,7 @@ It is time to bring the western side to a close this month. There's one final ga
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/000001.png) [Tiny Toon Adventures: Wacky Sports (Game Boy)]( https://retroachievements.org/game/4974)|
+|![](https://retroachievements.org/Images/065453.png) [Tiny Toon Adventures: Wacky Sports (Game Boy)]( https://retroachievements.org/game/4974)|
 
 | | |
 |---|---|
@@ -248,7 +248,7 @@ Alright, let's move on to the true RPGs, starting with _Daikaijuu Monogatari_, c
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/000001.png) [Dual Orb II (SNES)]( https://retroachievements.org/game/2829)|
+|![](https://retroachievements.org/Images/065454.png) [Dual Orb II (SNES)]( https://retroachievements.org/game/2829)|
 
 | | |
 |---|---|
@@ -296,7 +296,7 @@ A translation patch is available for this game, but this is not yet linked to th
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/000001.png) [Wagyan Paradise (SNES)]( https://retroachievements.org/game/3957)|
+|![](https://retroachievements.org/Images/065454.png) [Wagyan Paradise (SNES)]( https://retroachievements.org/game/3957)|
 
 | | |
 |---|---|
