@@ -167,7 +167,7 @@ It is time to bring the western side to a close this month. There's one final ga
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/009717.png) [Tiny Toon Adventures: Wacky Sports Challenge | Tiny Toon Adventures: Wild & Wack (SNES)]( https://retroachievements.org/game/1354)|
+|![](https://retroachievements.org/Images/009717.png) [Tiny Toon Adventures: Wacky Sports Challenge \| Tiny Toon Adventures: Wild & Wack (SNES)]( https://retroachievements.org/game/1354)|
 
 | | |
 |---|---|
@@ -244,17 +244,89 @@ Since we were talking about one game that defies genre, we might as well cover t
 |---|---|
 |**Release date**|JP: December 22, 1994|
 
-Alright, let's move on to the true RPGs, starting with _Daikaijuu Monogatari_, commonly known by the unofficial fan-translated title _Super Shell Monsters Story_. A hero is summoned from another world due to the awakening of the evil demon king Fat Badger, and this hero must go out to find friendly shell monsters around the world to form a team and defeat this evil once and for all in turn-based combat that looks to be similar to games like _Lufia_ in terms of display... and high encounter rate. It's a solid game all-around which resulted in it getting a sequel on the same system, as well as a manga adaptation.
+Alright, let's move on to the true RPGs, starting with _Daikaijuu Monogatari_, commonly known by the unofficial fan-translated title _Super Shell Monsters Story_. A hero is summoned from another world due to the awakening of the evil demon king Fat Badger, and this hero must go out to find friendly shell monsters around the world to form a team and defeat this evil once and for all in turn-based combat that looks to be similar to games like _Lufia_ in terms of display... and high encounter rate. It's a solid game all-around which resulted in it getting a sequel on the same system, as well as a manga adaptation. It's certainly one of the more overlooked translated RPGs on the SNES, so for that alone it is definitely worth giving a shot!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/000001.png) [Dual Orb II (SNES)]( https://retroachievements.org/game/2829)|
+
+| | |
+|---|---|
+|**Release date**|JP: December 29, 1994|
+
+_Dual Orb II_ is the sequel to the other Japanese-exclusive title _Dual Orb_, released a year prior. That game unfortunately has not seen a translation patch yet though, but from what I could gather, knowledge of the first game isn't necessary to enjoy this game. While the first game had a more Dragon Warrior-like setting, this plot features the revival of an evil scientist by, who else, the empire. This scientist worked together with another to make major advancements in the world of science- and technology, but after discovering an orb of infinite power, the other scientist had to stop him from using it for world domination. Now, many years later, it is up to an heaven-sent Paladin and his teammates to stop him once and for all with a battle system looking very much like it was the predecessor to the likes of _Grandia_! Fans who have played the fan translation are overall positive on it, though they do pretty much all comment on the difficulty being pretty high, so beware.
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/000001.png) [Aretha II: Ariel no Fushigi na Tabi (SNES)]( game link)|
+
+| | |
+|---|---|
+|**Release date**|JP: December 02, 1994|
+
+The second game in a trilogy exclusively developed for the Super Famicom, _Aretha II: Ariel no Fushigi na Tabi_ is a direct sequel to the first game. Fortunately, this time the first game also has a translation ready, but none of the games have an achievement set yet. Following the events of the first game, young princess Ariel enjoys her time of peace until that peace is threatened... again. Insert shocked face emoji here. It will probably happen in the third game too. She gathers her old companions and set out to destroy evil again so she can rule in peace without having to worry about an ultimate evil. This is done in a first-person perspective, with the unique feature of this battle system being the collecting of souls after battle that have multiple purposes like creating armour.
+
+***
+
+Alright, that's enough RPGs for now. I will be sticking on the Super Famicom just a bit longer though, simply because most games were released for that system not just in the west, but in Japan as well. For now though, let's take it a bit easier with some sweet platformers, with two of them already having sets!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/059958.png) [Pokonyan! Henpokorin Adventure (SNES)]( https://retroachievements.org/game/19916)|
+
+| | |
+|---|---|
+|**Release date**|JP: December 22, 1994|
+
+Released exclusively for the Super Famicom is _Pokonyan! Henpokorin Adventure_. A very unknown game as it has barely any information on the internet, which is a shame since it looks like a fun platforming time! It features a tanuki as main protagonist, prankster creatures who are known for transforming into other objects or creatures, and that's exactly the selling point of this game. Our main protagonist can transform into various animals like a bird or kangaroo to change up the platforming, but on his own he's nothing to scoff at either as he's very fast on his feet to reach speeds seen usually on the Genesis instead. Unfortunately this game does not have a translation patch, but due to its nature as a platformer, knowledge of the language is barely needed.
+
+The game is fairly short, therefore being a good candidate for more challenging achievements that have to do with beating the game, such as no deaths or a specific amount of points. There's an achievement for beating the game within 10 minutes after all, so this is a game designed to be mastered! Are you up for the task?
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/005649.png) [Mickey no Tokyo Disneyland Daibouken (SNES)]( https://retroachievements.org/game/3244)|
+
+| | |
+|---|---|
+|**Release date**|JP: December 16, 1994|
+
+It was always a bit odd to me that some Disney games were never localized during the 16-bit era, but this one is at least slightly understandable. After all, it's based on the Tokyo version of Disneyland, with all of the levels being designed after attractions from this theme park as well. Mickey has to go through all of these places because Pete told his friends that they had a day-off, and slave driver Mickey won't allow that to happen. He goes through a bunch of platforming levels not too different from other Mickey platformers, though what separates this game from the others are the unique balloon mechanics. Mickey can blow up balloons at any time to float upwards or shoot across the screen by popping them, as well as using water balloons for puzzles or destroying his enemies. If you are looking for another solid Disney platformer to add to your line-up, this is definitely one worth considering.
+
+A translation patch is available for this game, but this is not yet linked to the achievement set so keep that in mind. Not that you really need it but it's always good to keep in mind. The achievement set it pretty extensive with a lot of collecting to do in levels and taking no damage or deaths, so there's a lot to do here!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/000001.png) [Wagyan Paradise (SNES)]( https://retroachievements.org/game/3957)|
+
+| | |
+|---|---|
+|**Release date**|JP: December 16, 1994|
+
+_Wagyan Paradise_ definitely wins the price for cutest game this month and, as a result, probably the game I would like to see get an achievement set the most. This game does lack a translation patch unfortunately though, but as it is a platformer, minimal knowledge of the language is needed to enjoy the game. It is a follow up to _Wagyan Land_ for the Famicom which did get a translation patch, so that could possibly get a set too. Anyway, I'm getting off track. After choosing your gender and age, resulting in you controlling either Takuto or Karin, with the difficulty also being influenced by whether you are six years or younger. Strange events occur around their home island, so they go out on a side-scrolling platformer adventure to find the cause. The cute robotic animals are pacifists though, so they won't hurt enemies but stun them instead, with the ability to use them as platforms afterwards. It's just a really cute platformer overall with great level design. A translation patch would be ideal, but it is certainly playable as is!
+
+***
+
+Alright, this edition of This Month in Retro is looooong so there's one final game I wanted to talk about. After all, remember that the PlayStation 1 was born this month? There weren't really any Japanese-exclusive launch games worth talking about... that is, except for one. What else but the king of them all, the debut game of one of the greatest game development studios ever? Of course, I'm talking about...
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/034058.png) [King's Field (PlayStation)]( https://retroachievements.org/game/14050)|
+
+| | |
+|---|---|
+|**Release date**|JP: December 16, 1994|
+
+_King's Field_! Arguably the daddy of the Souls-like genre, the very first _King's Field_ game was released during this month. And to avoid confusion: The _King's Field_ that we got is actually _King's Field II_ in Japan; we never got the very first game. Which is a big shame since this game is highly influential to pretty much everything FromSoftware has created afterwards. _King's Field_ is a first-person Action RPG taking place in an underground labyrinth to discover the source of the invasion of monsters. This is done through a difficult combat system that needs to be carefully approached, as it is pretty easy to leave yourself open and defeated as a result due to the stamina system, where you can only slash and cast spells when the bar is full. The dungeon itself has five levels which can be backtracked between after unlocking portals, and there is also a bunch of gear to be found so exploration is always encouraged. This high difficulty did initially result in bad sales, but word of mouth eventually did the job and the game became a commercial success, making FromSoftware's debut game one for the ages.
+
+This game has a translation patch that is fortunately linked to the achievement set. And what a nice set it is with over 100 achievements to get! A lot of them are focused on collecting items and learning about your enemies, but of course, there is also the classic: beat game without die. You can do it!
 
 ***
 
 # Conclusion
 
-It was very surprising to me that after the strong months we've had on the Japanese side in the past few issues, that I really had a lot of trouble to find interesting games to talk about. Meanwhile, the Western side had more than enough to talk about as indicated by the list at the end of the segment. How the tables have turned huh? Regardless, I hope I was able to bring some unknown Japanese games to your attention, because as a retro community, these are exactly the games we want to know about and appreciate for what they are.
+1994 was a huge year for gaming, and even though it already looks like I talked about so many games, there were far more released this month than I was able to talk about. But despite the quantity, the amount of stand-out games was on the lower side. On the western side, it's really tough to determine any game that stood above the rest, while it is quite easy to find out which are the worst. The Japanese side had even more games where it was the opposite; tough to find the worst games, easy to find great games. Quite a funny contrast isn't it?
 
-As mentioned before, there were three contenders for Game of the Month on the western side. _Chrono Cross_ would win on the score side from the critics, but it ended up very divisive when players got their hands on it. Meanwhile _Mario Tennis_ has an overall consistent opinion and, let's be honest, the sales are higher simply because it is Mario while the other is an RPG. The worst game could potentially be _Lil' Monster_, but it's tough to say due to how unknown in it. I didn't actually talk about the game, but the title of worst game would probably belong to _The Ring: Terror's Realm_ for the Dreamcast. Not a lot of people were fond of this attempt at Survival Horror. It's pretty much the only game I looked up where there was far more negative opinions to be found rather than positive.
-
-We go back in time again next month to the year 1986, where we will see a smaller release for a console over in the west for the first time. What system am I talking about? Find out next time in This Month in Retro!
+Since we went to the 2000s two times in a row last time, let's go back further to 1990 for January. Hope to see you there!
 
 # Sources
 
