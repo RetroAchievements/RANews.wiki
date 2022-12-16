@@ -258,7 +258,7 @@ _Dual Orb II_ is the sequel to the other Japanese-exclusive title _Dual Orb_, re
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/000001.png) [Aretha II: Ariel no Fushigi na Tabi (SNES)]( game link)|
+|![](https://retroachievements.org/Images/065460.png) [Aretha II: Ariel no Fushigi na Tabi (SNES)]( https://retroachievements.org/game/21899)|
 
 | | |
 |---|---|
