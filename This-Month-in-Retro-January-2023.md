@@ -8,22 +8,41 @@ As for this issue, I'll only be focusing on the western releases. The Japanese-e
 
 # Western Releases
 
-I already slightly eluded to it, but the western side this month took it a bit slower compared to the month before where we had such massive hits as _Donkey Kong Country_. That's not to say that this month was complete drought though, as there were still somehow two Mario-related games released!
+Today's feature will mostly focus on the NES as most other consoles didn't have too many releases, but I will try to spice it up regardless. There weren't too many big named either, but we do have a bunch of hidden gems that I would love to share with you all of which a lot of are on my play queue as well, such as:
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/054629.png) [Tetris and Dr. Mario (SNES)]( https://retroachievements.org/game/1259)|
+|![](https://retroachievements.org/Images/008548.png) [Magic of Scheherazade, The (NES)]( https://retroachievements.org/game/1818)|
 
 | | |
 |---|---|
-|**Release dates**|NA: December 30, 1994|
-| |PAL: November 3, 2000|
+|**Release dates**|JP: September 3, 1987|
+| |PAL: January 15, 1990|
 |**Sales**|???|
-|**Average score**|87% (MobyGames, based on 7 reviews)|
+|**Average score**|N/A|
 
-What's better than one puzzle game? If your answer is two, then you are a genius. _Tetris & Dr. Mario_ are enhanced remakes of the originals for the NES and Game Boy. Both games feature the same block- or pill-dropping gameplay beloved by puzzle fans all over the world, with the unique feature being the "mixed match" multiplayer mode. In this mode, two players have to play matches between both games interchangeably to end up with the most points at the end. If you only prefer one of the two games though, don't fret as there is still an independent multiplayer mode for both. Features from both the originals have been taken as well, such as the music and A/B-type modes from Game Boy _Tetris_. Suffice to say, for fans of both puzzle games this ended up being a really neat package, with the unique multiplayer mode getting the most praise. Fans are unsurprisingly in agreement since well... it's _Tetris_ and _Dr. Mario_ but better and in one package. It would be hard to mess this up, and fortunately, they didn't.
+_The Magic of Scheherazade_ is an action RPG developed for the NES, taking inspiration after the Arabian tales _One Thousand and One Nights_. The amnesiac hero travels through time in the hopes to save princess Scheherazade from the evil wizard Sabaron, and does so in an action-adventure setting with the ability to attack monsters on the overworld, but also having the occasional turn-based battles happen. Reviewers at the time have therefore often called this game as a fusion between both _The Legend of Zelda_ and _Dragon Warrior_, with a nice touch of the action part having more RPG elements as well. Though funnily enough, this game ended up with a mixed reception due to being compared to both by critics as that was also their main critique due to it not feeling as polished as either to them, but at the same time it was also praised for the gameplay and graphics so... make up your mind critics! Fans were far more positive on the game, so comparing it to other games doesn't always pay off, and it's better to just see it as its own unique product, which it definitely was. A sequel was also in the plans for a very long time, appearing in magazines quite frequently under the title _Golden Empire_, but this was unfortunately never meant to be, leaving this as a title that would never get its time to shine beyond the NES.
 
-The achievement set covers both games and will test your skill in both to the max. After all, both puzzle games have higher difficulties and speed, and you won't be getting the mastery if you can't beat either while enduring multiple matches back to back.
+But that's what we are here for! A solid set is available for the game, focusing mostly on the main story but also having some diversions such as obtaining some magic and recruiting all party members to join your cause. It's a fairly lengthy game for the NES, so you'll definitely get your time worth here.
+
+***
+
+It was not too uncommon for more popular games to have their fair share of "inspired" games, or just blatant rip-offs. _Mega Man_ would see it's fair share of such titles like _The Krion Conquest_, but _Castlevania_ certainly also had several. On the NES, the most infamous would probably be:
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/049183.png) [8 Eyes (NES)]( https://retroachievements.org/game/1512)|
+
+| | |
+|---|---|
+|**Release dates**|JP: September 27, 1988|
+| |PAL: January ??, 1990|
+|**Sales**|???|
+|**Average score**|N/A|
+
+You couldn't try looking closer to _Castlevania_ than _8 Eyes_ does. The animations and graphics all scream _Castlevania_, be it from simple things like walking on stairs and jumping. And while it's easy to just call it a rip-off and leave it at that, _8 Eyes_ does still try to be its own product--mostly when it comes to the story, which funnily enough is different between versions. In the Japanese version for example, we unashamedly take control of James Bond who goes to the Balkans where a dark ritual involving the resurrection of demons is taking place, which was not cool enough for the North American version so have a post-apocalyptic story instead. Both stories do involve the titular 8 Eyes, which are all collected at the end of each level that can be played in whatever order you please. In that regard it also follows a _Mega Man_ structure, as all bosses at the end of these levels have a weakness that is also obtained from other bosses. But what does actually make this game unique is that it allows for multiplayer: one character taking control of the main character, while the other controls his accompanying eagle. The reception from critics was hard to find, but players were overall mixed on it, citing that the original ideas are fun but that it is held back by being unnecessarily challenging and having worse controls than, well, _Castlevania_. It's certainly worth a look if you're a fan of the inspiration though, and funnily enough this game somehow made it beyond the NES shackles by Piko Interactive acquiring the rights and re-releasing it on Steam as well as on the Evercade.
+
+Talk achievements.
 
 ***
 
