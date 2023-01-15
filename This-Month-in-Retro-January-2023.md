@@ -17,7 +17,7 @@ Today's feature will mostly focus on the NES as most other consoles didn't have 
 | | |
 |---|---|
 |**Release dates**|JP: September 3, 1987|
-| |PAL: January 15, 1990|
+| |NA: January 15, 1990|
 |**Sales**|???|
 |**Average score**|N/A|
 
@@ -36,13 +36,70 @@ It was not too uncommon for more popular games to have their fair share of "insp
 | | |
 |---|---|
 |**Release dates**|JP: September 27, 1988|
-| |PAL: January ??, 1990|
+| |NA: January ??, 1990|
 |**Sales**|???|
 |**Average score**|N/A|
 
 You couldn't try looking closer to _Castlevania_ than _8 Eyes_ does. The animations and graphics all scream _Castlevania_, be it from simple things like walking on stairs and jumping. And while it's easy to just call it a rip-off and leave it at that, _8 Eyes_ does still try to be its own product--mostly when it comes to the story, which funnily enough is different between versions. In the Japanese version for example, we unashamedly take control of James Bond who goes to the Balkans where a dark ritual involving the resurrection of demons is taking place, which was not cool enough for the North American version so have a post-apocalyptic story instead. Both stories do involve the titular 8 Eyes, which are all collected at the end of each level that can be played in whatever order you please. In that regard it also follows a _Mega Man_ structure, as all bosses at the end of these levels have a weakness that is also obtained from other bosses. But what does actually make this game unique is that it allows for multiplayer: one character taking control of the main character, while the other controls his accompanying eagle. The reception from critics was hard to find, but players were overall mixed on it, citing that the original ideas are fun but that it is held back by being unnecessarily challenging and having worse controls than, well, _Castlevania_. It's certainly worth a look if you're a fan of the inspiration though, and funnily enough this game somehow made it beyond the NES shackles by Piko Interactive acquiring the rights and re-releasing it on Steam as well as on the Evercade.
 
-Talk achievements.
+This game comes with a very solid set that brings the most out of every individual level: find all power-ups, use no subweapons, have a specified amount of health when reaching the boss, beat him, and do so on the hardest difficulty. If you are a fan of achievement spam and are good at games, then this is certainly worth a look because it's going to be satisfying as all hell.
+
+***
+
+Since we're talking about platformers, let's talk about one that went very under the radar to the point of being unknown to most people. And it's a shame since it really shouldn't be!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/035843.png) [Clash at Demonhead (NES)]( https://retroachievements.org/game/1620)|
+
+| | |
+|---|---|
+|**Release dates**|JP: January 27, 1989|
+| |NA: January ??, 1990|
+|**Sales**|???|
+|**Average score**|N/A|
+
+When I say unknown, I truly mean unknown, as I could find literally no critic opinions for this game aside from a single line on Wikipedia stating that some random outlet gave it a 5 out of 10. It just went completely under that radar, which is a massive shame since the game looks solid. It is a 2D Platformer as stated before, but with some nice open-endedness that even results in it getting the Metroidvania tag on various places before the term even existed. But yeah, all levels can be selected at any time and explored in multiple way as well, leading to a total of over 40 routes to take that benefit from our hero getting upgrades like flight and teleportation. All this to rescue a kidnapped professor who created the Doomsday Bomb capable of destroying the world. Maybe... don't make such a weapon? Thanks? Regardless, the story does go into interesting place, especially for an NES game, making this a title well ahead of its time. And despite critic opinions being non-existent, players absolutely love this game, with every single review on GameFAQs being above an 8. Every aspect of the game gets praise, be it the gameplay, story, or the free-roaming exploration. Unfortunately I don't think it's an unreasonable guess to say the game didn't do too well, with the IP never seeing a return beyond the NES release and no hopes of a sequel ever being made.
+
+Awesome games deserve awesome sets, and set developer Psyduck realised that as well. There are a lot of unique challenges to be found here, be it from going through several routes staying out of pits or approaching bosses with different strategies. Really unique and refreshing set, with currently a low amount of masters, so make sure to take your place on that leaderboard!
+
+***
+
+Let's take a small break from Nintendo and see what Sega had to offer this month. They had a pretty fun game this month that normally wouldn't be on my radar, but my best friend told me about it once and managed to convince me. Can his words convince you too?
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/063197.png) [Herzog Zwei (Mega Drive)]( https://retroachievements.org/game/585)|
+
+| | |
+|---|---|
+|**Release dates**|JP: December 15, 1989|
+| |NA: January 11, 1990|
+| |PAL: 1990|
+|**Sales**|???|
+|**Average score**|75% (MobyGames, based on 7 reviews)|
+
+So the reason I say it was a game I would normally overlook is because _Herzog Zwei_ is a Real-Time Strategy game, a genre I'm not a fan of. But what convinced me is that it is not simply _just_ a Real-Time Strategy game, but one where you control a transforming mecha that flies around the map to do the RTS stuff as well as transform into a robot to fight the enemy. Genre-defying games are reasons why games like _ActRaiser_ are amongst my favourites, so this certainly does interest me. German people also probably realized that the title translates to "Herzog Two", as this game is indeed a sequel but to a currently Japanese-exclusive game for home computers. And although the initial reception in America wasn't great, the European market saw more potential in the game as is often cited as one of the inspirations to many big RTS franchises like _Starcraft_ and _Command & Conquer_, as well as the MOBA genre as a whole. Therefore, the retrospective legacy this game has received is very positive, marking is as an influential game to the genre and just being beloved by a lot of people. So much so that it is one of the few titles I'm talking about today that did leave the shackles of its original release, receiving a SEGA Ages edition on the Nintendo Switch with new features such as online multiplayer, as well as being one of the games available on the Sega Genesis Mini 2.
+
+The set asks of you to have a victory on every available map on all difficulties, as well as getting enough credits to acquire units for your side. It's a simpler set, but if you are inexperienced in RTS games like I am, this may very well be a good starting point!
+
+***
+
+Back to Nintendo we go, but let's make a short stop at the Game Boy to see what we have there!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/044099.png) [Motocross Maniacs (Game Boy)]( https://retroachievements.org/game/1395)|
+
+| | |
+|---|---|
+|**Release dates**|JP: September 20, 1989|
+| |NA: January ??, 1990|
+| |PAL: 1990|
+|**Sales**|???|
+|**Average score**|73% (MobyGames, based on 8 reviews)|
+
+_Motocross Maniacs_ is, unsurprisingly, a Motocross Racing game developed exclusively for the Game Boy by Konami. In this game, the player is tasked to go through multiple levels while avoiding to crash as much as possible--which is very easy to do with all the loops and pits there are to cross. Crashing takes up precious time, with the player being on a time limit to complete the current stage they are on. Although is looks simple on the outside, _Motocross Maniacs_ is a surprisingly complex game to master 
 
 ***
 
