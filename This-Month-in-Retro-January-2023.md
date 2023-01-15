@@ -99,7 +99,22 @@ Back to Nintendo we go, but let's make a short stop at the Game Boy to see what 
 |**Sales**|???|
 |**Average score**|73% (MobyGames, based on 8 reviews)|
 
-_Motocross Maniacs_ is, unsurprisingly, a Motocross Racing game developed exclusively for the Game Boy by Konami. In this game, the player is tasked to go through multiple levels while avoiding to crash as much as possible--which is very easy to do with all the loops and pits there are to cross. Crashing takes up precious time, with the player being on a time limit to complete the current stage they are on. Although is looks simple on the outside, _Motocross Maniacs_ is a surprisingly complex game to master 
+_Motocross Maniacs_ is, unsurprisingly, a Motocross Racing game developed exclusively for the Game Boy by Konami. In this game, the player is tasked to go through multiple levels while avoiding to crash as much as possible by controlling both the front- and back of the motorcycle as well as the speed--and crashing is very easy to do with all the loops and pits there are to cross. Crashing takes up precious time, with the player being on a time limit to complete the current stage they are on. Although is looks simple on the outside, _Motocross Maniacs_ is a surprisingly complex game to master--which is good since it is a fairly short game overall with only eight levels, which isn't too unusual for games released near the Game Boy's birth. Fortunately the length wasn't really an issue to most people, as the addicting gameplay made many people return to it after they beat it, which is always good for a portable title. Konami themselves agreed on that, and made two more games in the series afterwards for the Game Boy Color and Game Boy Advance.
+
+The goal of this achievement set is pretty simple: qualify on all courses, and make sure to do so as well without crashing. There are some additional achievements for ghost riders as well, but it's pretty straightforward otherwise. No complaints here though, as it fits the game well!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/046361.png) [Wizards & Warriors Chapter X - The Fortress of Fear (Game Boy)]( https://retroachievements.org/game/6983)|
+
+| | |
+|---|---|
+|**Release dates**| |NA: January ??, 1990|
+| |PAL: November ??, 1990|
+|**Sales**|???|
+|**Average score**|73% (MobyGames, based on 8 reviews)|
+
+
 
 ***
 
