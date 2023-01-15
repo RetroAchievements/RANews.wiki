@@ -109,12 +109,14 @@ The goal of this achievement set is pretty simple: qualify on all courses, and m
 
 | | |
 |---|---|
-|**Release dates**| |NA: January ??, 1990|
+|**Release dates**|NA: January ??, 1990|
 | |PAL: November ??, 1990|
 |**Sales**|???|
 |**Average score**|73% (MobyGames, based on 8 reviews)|
 
+NES franchises making the jump to the Game Boy was a very common occurrence, so seeing _Wizards & Warriors_ make the move was an unsurprising but still pleasant surprise. Although the "Chapter X" part of it sure did raise a lot of confusion with players at the time, especially as it chronologically takes place after the second game. Other confusing thoughts were caused by that game taking a slightly more hack 'n slash approach with linear progression, but other than that it was still the same _Wizards & Warriors_ we all love. Except... it wasn't? Early Game Boy conversions had a tough time, and this game was no different, suffering from blurring caused by scrolling and slow, challenging gameplay with no continues. Over the years, the reputation for this game only worsened, with there not being a single positive review on GameFAQs, and other outlets also taking their critical shot at it. Eventually a true 3rd game in the series followed and this game was quickly left forgotten. But this is just me mirroring what the internet says, so maybe they're all wrong and there is a good game to be found here?
 
+talk achievements
 
 ***
 
