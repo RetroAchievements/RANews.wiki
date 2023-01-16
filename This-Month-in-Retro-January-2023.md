@@ -114,9 +114,27 @@ The goal of this achievement set is pretty simple: qualify on all courses, and m
 |**Sales**|???|
 |**Average score**|73% (MobyGames, based on 8 reviews)|
 
-NES franchises making the jump to the Game Boy was a very common occurrence, so seeing _Wizards & Warriors_ make the move was an unsurprising but still pleasant surprise. Although the "Chapter X" part of it sure did raise a lot of confusion with players at the time, especially as it chronologically takes place after the second game. Other confusing thoughts were caused by that game taking a slightly more hack 'n slash approach with linear progression, but other than that it was still the same _Wizards & Warriors_ we all love. Except... it wasn't? Early Game Boy conversions had a tough time, and this game was no different, suffering from blurring caused by scrolling and slow, challenging gameplay with no continues. Over the years, the reputation for this game only worsened, with there not being a single positive review on GameFAQs, and other outlets also taking their critical shot at it. Eventually a true 3rd game in the series followed and this game was quickly left forgotten. But this is just me mirroring what the internet says, so maybe they're all wrong and there is a good game to be found here?
+NES franchises making the jump to the Game Boy was a very common occurrence, so seeing _Wizards & Warriors_ make the move was an unsurprising but still pleasant surprise. Although the "Chapter X" part of it sure did raise a lot of confusion with players at the time, especially as it chronologically takes place after the second game. Other confusing thoughts were caused by that game taking a slightly more hack 'n slash approach with linear progression, but other than that it was still the same _Wizards & Warriors_ we all love. Except... it wasn't? Early Game Boy conversions had a tough time, and this game was no different, suffering from blurring caused by scrolling and slow, challenging gameplay with no continues. Over the years, the reputation for this game only worsened, with there not being a single positive review on GameFAQs, and other outlets also taking their critical shot at it. Eventually a true 3rd game in the series followed and this game was quickly left forgotten. But this is just me mirroring what the internet says, so maybe they're all wrong and there is a good game to be found here? Only you yourself can give an answer to that question!
 
-talk achievements
+Given that there aren't too many levels, developer MGNS8M still managed to bring the most out of it with not only progression achievements, but doing the levels without dying, as well as collecting every gem and gem-chest before reaching the boss. The one achievement that especially looks fun is reaching the first boss with less than 100 points, since we do have a points system here as well just like the good ol' days!
+
+***
+
+Let's finish it up with one final game. I've kept the big one for last this time, as it is one of the few that is part of a major franchise still on-going to this day, as well as one of the more popular NES games in general. Ladies and gents, I bring you...
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/020323.png) [River City Ransom (NES)]( https://retroachievements.org/game/1452)|
+
+| | |
+|---|---|
+|**Release dates**|JP: April 25, 1989|
+| |NA: January ??, 1990|
+| |PAL: 1991|
+|**Sales**|???|
+|**Average score**|70% (MobyGames, based on 8 reviews)|
+
+text
 
 ***
 
