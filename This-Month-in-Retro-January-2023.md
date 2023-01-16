@@ -8,7 +8,7 @@ As for this issue, I'll only be focusing on the western releases. The Japanese-e
 
 # Western Releases
 
-Today's feature will mostly focus on the NES as most other consoles didn't have too many releases, but I will try to spice it up regardless. There weren't too many big named either, but we do have a bunch of hidden gems that I would love to share with you all of which a lot of are on my play queue as well, such as:
+Today's feature will mostly focus on the NES as most other consoles didn't have too many releases, but I will try to spice it up regardless. There weren't too many big names either, but we do have a bunch of hidden gems that I would love to share with you all of which a lot of are on my play queue as well, such as:
 
 |Game|
 |---|
@@ -134,7 +134,9 @@ Let's finish it up with one final game. I've kept the big one for last this time
 |**Sales**|???|
 |**Average score**|70% (MobyGames, based on 8 reviews)|
 
-text
+Although it is the third game in the franchise to be localized, _River City Ransom_ is the name we westerners usually associate with this beat 'em up side of the kunio-kun franchise. Part of that is because of the legacy it has left behind, seeing multiple re-releases of the game as well as a remake on the Game Boy Advance. This specific side of the franchise would see a resurgence around the early 2010's, and is still ongoing with WayForward's _River City Girls_. It's a confusing franchise for me as I've demonstrated a few months ago when I tackled the thought-to-be-but-not-really Japanese exclusive game taking place in a Japanese play, but I think that's the gist of it? Anyway, back to the game. What made _River City Ransom_ so cool compared to its fellow beat 'um up brethren is that it takes place in a non-linear open world fashion, with a gameplay system similar to _Double Dragon_ where the player can move around, kick and punch, and grab items to use to their advantage. As good as that sounds however, the game ended up getting mixed reviews outside of Japan, with one incompetent reviewer from saying he'd rather sit in a vat of horse manure than to play it. Was I mean? Probably, but can you disagree? As mentioned before however, it left quite the legacy behind and is retrospectively seen as one of the more impressive NES games by modern-day critics and players alike. Nowadays, almost no one has much negative to say about the game, and that shows it was a game ahead of its time.
+
+The achievement set brings out the most of the game, focusing not only on the bosses you'll encounter along the way but also all the upgrades you can buy, techniques you can perform, and a few unique challenges to spice it up. It will keep you busy for a good few hours!
 
 ***
 
@@ -164,7 +166,13 @@ text
 
 # Conclusion
 
-Text
+And that's it for this month! Personally speaking, this was far more convenient for me to write than the amount of games I normally do, but I am of course open to feedback. Let me know how you liked this edition of This Month in Retro, I'm always happy to hear from you guys!
+
+While there weren't a lot of big names this month like the first party franchises from Nintendo and Sega, I would say we still have a great month here if you are looking for some lesser-known games. Especially _The Magic of Scheherazade_ and _Clash at Demonhead_, with those two already being on my to-play queue for a while, and now that I've written about them especially. No real big misses either, as even the games I haven't linked weren't bad--just not too interesting. I am certainly curious if _Wizards & Warriors Chapter X_ is as bad as the internet makes it out to be though, but that's something I will discover eventually when I do a short series playthrough.
+
+Next month is my birthday, so I figured we will jump ahead a few years to the month and year when I was born. What year is it? You'll find out next month! May have just birthed one of the biggest franchises of all time, but we aren't going to be talking about that unfortunately. Oh well, see you next time!
+
+***
 
 # Sources
 
