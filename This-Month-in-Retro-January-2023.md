@@ -120,6 +120,30 @@ talk achievements
 
 ***
 
+# Other interesting releases this month
+
+## Games with achievement sets
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/053942.png) [Boy and His Blob, A: Trouble on Blobolonia (NES)]( https://retroachievements.org/game/1590)|
+|![](https://retroachievements.org/Images/005919.png) [Demon Sword (NES)]( https://retroachievements.org/game/1648)|
+|![](https://retroachievements.org/Images/062620.png) [Double Dragon II: The Revenge (NES)]( https://retroachievements.org/game/1661)|
+|![](https://retroachievements.org/Images/012931.png) [RoadBlasters (NES)]( https://retroachievements.org/game/1912)|
+|![](https://retroachievements.org/Images/011308.png) [Twin Cobra (NES)]( https://retroachievements.org/game/2048)|
+
+## Games without achievement sets
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/007361.png) [Chessmaster, The (NES)]( https://retroachievements.org/game/1615)|
+|![](https://retroachievements.org/Images/012307.png) [Infiltrator (NES)]( https://retroachievements.org/game/1754)|
+|![](https://retroachievements.org/Images/036957.png) [Ganbare Goemon Gaiden: Kieta Ougon Kiseru (NES)]( https://retroachievements.org/game/2615)|
+|![](https://retroachievements.org/Images/011331.png) [Rock 'n' Ball (NES)]( https://retroachievements.org/game/1918)|
+|![](https://retroachievements.org/Images/009152.png) [Top Gun - The Second Mission (NES)]( https://retroachievements.org/game/2038)|
+
+***
+
 # Conclusion
 
 Text
