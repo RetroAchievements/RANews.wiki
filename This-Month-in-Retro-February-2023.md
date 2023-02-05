@@ -1,6 +1,6 @@
 Hello all and welcome to This Month in Retro! As hinted at last month, we're checking out February 1996 this time. Why? Well, it's the month and year I was born in! And there goes my biggest kept secret... probably. And what a special month it is! Not just because of my birthday mind you, but also because this month is where the birth of one of, if not the biggest media franchises ever happened: Pokémon! ...Which is unfortunately something I won't be talking about today, as the west would not see the yellow mouse until two years later, and talking about _Pokémon Green_ is kind of redundant, let's be honest. There wasn't really much else to this month though in terms of industry happenings, but I don't think it's much of a stretch to say that the birth of Pokémon alone already makes it one of the more impactful months in the history of video games.
 
-Despite that, the month in the west was... pretty lackluster. I'll still try to talk about a few games, but don't get your hopes up as it was a pretty lame month. Fortunately that doesn't really apply to the east, where the focus will lay today. Anyway, you know the drill: the western side will take a look at games released this month for the first time, even if they were released in Japan earlier, complete with sales figures and critic scores if available. The eastern side won't go into detail as much due to the data not being readily available, but I'll try to cover them as much as I can. So without further ado, let's see what February 1996 had to offer!
+Despite that, the month in the west was... pretty lackluster. I'll still try to talk about a few games, but don't get your hopes up as it was a pretty lame month. The Japanese side did have more games this month, but there are not many with translation available so this month's article will be shorter than we are used to. Anyway, you know the drill: the western side will take a look at games released this month for the first time, even if they were released in Japan earlier, complete with sales figures and critic scores if available. The eastern side won't go into detail as much due to the data not being readily available, but I'll try to cover them as much as I can. So without further ado, let's see what February 1996 had to offer!
 
 ***
 
@@ -63,7 +63,7 @@ _Assault Rigs_ is a vehicular tank combat game developed by Psygnosis, famous fo
 
 # Japanese-exclusive Releases
 
-Fortunately, the Japanese side of today's article has many more games up their sleeve. Of course, as mentioned in the introduction, it's not really a surprise that _Pocket Monster Red/Green_ were the most successful games this month. They literally kickstarted one of the biggest media franchises ever, and there was no other game that did such a feat this month as good as they may be. Still, that did not stop them from releasing some high quality titles, including one of the most popular fan-translated RPGs on the Super Famicom!
+Fortunately, the Japanese side of today's article has many more games up their sleeve... but unfortunately only few with translations. Of course, as mentioned in the introduction, it's not really a surprise that _Pocket Monster Red/Green_ were the most successful games this month. They literally kickstarted one of the biggest media franchises ever, and there was no other game that did such a feat this month as good as they may be. Still, that did not stop them from releasing some high quality titles, including one of the most popular fan-translated RPGs on the Super Famicom!
 
 |Game|
 |---|
@@ -75,7 +75,39 @@ Fortunately, the Japanese side of today's article has many more games up their s
 
 _Bahamut Lagoon_ was another of Squaresoft's RPGs that to this day has never made it to the west, which is a shame since it is yet again another excellent RPG for the system. It has a more tactical approach to the genre, featuring a grid-based turn-based combat system where players raise dragons that fight alongside them. These dragons can also evolve into different types and are controlled with simple commands, making it a very funny coincidence this game released in the same month as Pokémon did. It also had the original "Final Fantasy Tactics" working title, but that was eventually dropped during development with the game having no other links to the franchise. Aside from a kingdom being invaded by the evil empire; that's a Final Fantasy classic! Although this game has still not seen a western release, it had a translation patch as early as 2002, with an improved one released in 2021 that is also the basis for the RetroAchievements set. And even with it being slightly tougher to access for more casual SNES fans, it is still a title met with much praise over here in the west, and if Square-Enix is planning to remaster more Super Famicom RPGs in the future, _Bahamut Lagoon_ is certainly one of the biggest candidates.
 
-And such a well-received game deserves an awesome set, and developer Alena certainly lived up to all the expectations with a massive set of 150 achievements! 
+And such a well-received game deserves an awesome set, and developer Alena certainly lived up to all the expectations with a massive set of 150 achievements! Due to me not having played the set yet and also not wanting to spoil myself, I can't really say much about the achievements themselves, but they are all nicely put in story order, with the developer having a post on the game's forum with all the missables so be sure to check that out!
+
+***
+
+And as was standard with Squaresoft during the 90s, they didn't really have any issue pumping out many quality games quickly after another--even in the same month if they had to. This is shown yet again with a franchise that is recently getting a bit more love in the west from Square-Enix themselves, _Front Mission_. But this title may not be the tactical RPG you are expecting!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/048330.png) [Front Mission: Gun Hazard (SNES)]( https://retroachievements.org/game/1408)|
+
+| | |
+|---|---|
+|**Release date**|JP: February 23, 1996|
+
+While the franchise is often known for their top-down turn-based strategy gameplay, _Front Mission: Gun Hazard_ instead opts for a side-scrolling shooter with RPG elements. It's not too surprising either as many of the key development staff of this game have worked on titles with a similar fashion, such as _Cybernator_ which the game is heavily inspired by. Although it is the second game in the franchise, it is a spin-off title that takes place in a completely separate universe from the numbered games. In this game, mech pilot Albert Grabner is rescued from prison after attempting to help the president of Norway flee the country after a coup d'état by fellow Bergen Army member Ark Hellbrand, which is the most epic name ever and I would probably give that name to my kid if I alone had that decision. Anyhow, I'm getting off-track. Albert takes to his mech in a side-scrolling action platformer setting, with the RPG elements involving upgrading the mech and recruiting people to his cause. My description undoubtedly does not do it justice, as this is yet again a much beloved game that unfortunately never left the country of the rising sun. But hey, with the first three numbered _Front Mission_ games getting remakes for the Nintendo Switch, it certainly is not an impossibility that day may come in the near future. In the meantime, Aeon Genesis has provided us with a very solid translation patch that is used as the basis for the RetroAchievements set.
+
+We have a lot of coincidences today with this set yet again being developed by Alena, with a total of 112 this time. As with the last game, I can't really say much about the achievements without the desire to spoil myself, but it's also yet again neatly sorted in story order, with user 1337haXXor having a small guide on the forums for those who want to approach it. And if that wasn't enough of a challenge, a subset is also available to those who dare!
+
+***
+
+
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/048330.png) [Front Mission: Gun Hazard (SNES)]( https://retroachievements.org/game/1408)|
+
+| | |
+|---|---|
+|**Release date**|JP: February 23, 1996|
+
+While the franchise is often known for their top-down turn-based strategy gameplay, _Front Mission: Gun Hazard_ instead opts for a side-scrolling shooter with RPG elements. It's not too surprising either as many of the key development staff of this game have worked on titles with a similar fashion, such as _Cybernator_ which the game is heavily inspired by. Although it is the second game in the franchise, it is a spin-off title that takes place in a completely separate universe from the numbered games. In this game, mech pilot Albert Grabner is rescued from prison after attempting to help the president of Norway flee the country after a coup d'état by fellow Bergen Army member Ark Hellbrand, which is the most epic name ever and I would probably give that name to my kid if I alone had that decision. Anyhow, I'm getting off-track. Albert takes to his mech in a side-scrolling action platformer setting, with the RPG elements involving upgrading the mech and recruiting people to his cause. My description undoubtedly does not do it justice, as this is yet again a much beloved game that unfortunately never left the country of the rising sun. But hey, with the first three numbered _Front Mission_ games getting remakes for the Nintendo Switch, it certainly is not an impossibility that day may come in the near future. In the meantime, Aeon Genesis has provided us with a very solid translation patch that is used as the basis for the RetroAchievements set.
+
+We have a lot of coincidences today with this set yet again being developed by Alena, with a total of 112 this time. As with the last game, I can't really say much about the achievements without the desire to spoil myself, but it's also yet again neatly sorted in story order, with user 1337haXXor having a small guide on the forums for those who want to approach it. And if that wasn't enough of a challenge, a subset is also available to those who dare!
 
 ***
 
