@@ -63,7 +63,7 @@ _Assault Rigs_ is a vehicular tank combat game developed by Psygnosis, famous fo
 
 # Japanese-exclusive Releases
 
-Fortunately, the Japanese side of today's article has many more games up their sleeve... but unfortunately only few with translations. Of course, as mentioned in the introduction, it's not really a surprise that _Pocket Monster Red/Green_ were the most successful games this month. They literally kickstarted one of the biggest media franchises ever, and there was no other game that did such a feat this month as good as they may be. Still, that did not stop them from releasing some high quality titles, including one of the most popular fan-translated RPGs on the Super Famicom!
+Fortunately, the Japanese side of today's article has many more games up their sleeve... but unfortunately only few with translations, forcing me to neglect titles such as _Bakumatsu Kourinden Oni_. Of course, as mentioned in the introduction, it's not really a surprise that _Pocket Monster Red/Green_ were the most successful games this month. They literally kickstarted one of the biggest media franchises ever, and there was no other game that did such a feat this month as good as they may be. Still, that did not stop them from releasing some high quality titles, including one of the most popular fan-translated RPGs on the Super Famicom!
 
 |Game|
 |---|
@@ -95,27 +95,34 @@ We have a lot of coincidences today with this set yet again being developed by A
 
 ***
 
-
+Let's stick to the Super Famicom for one more game, as none of the remaining ones have a translation or a set. I am going to break my rule here for a bit as this game did release on other platforms in Japan first, but I have to come up with something after all. Which means it's time for a genre I... don't think I've talked about before yet on this show?
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/048330.png) [Front Mission: Gun Hazard (SNES)]( https://retroachievements.org/game/1408)|
+|![](https://retroachievements.org/Images/062270.png) [Tokimeki Memorial: Densetsu no Ki no Shita de (SNES)]( https://retroachievements.org/game/3913)|
 
 | | |
 |---|---|
-|**Release date**|JP: February 23, 1996|
+|**Release date**|JP: February 9, 1996|
 
-While the franchise is often known for their top-down turn-based strategy gameplay, _Front Mission: Gun Hazard_ instead opts for a side-scrolling shooter with RPG elements. It's not too surprising either as many of the key development staff of this game have worked on titles with a similar fashion, such as _Cybernator_ which the game is heavily inspired by. Although it is the second game in the franchise, it is a spin-off title that takes place in a completely separate universe from the numbered games. In this game, mech pilot Albert Grabner is rescued from prison after attempting to help the president of Norway flee the country after a coup d'état by fellow Bergen Army member Ark Hellbrand, which is the most epic name ever and I would probably give that name to my kid if I alone had that decision. Anyhow, I'm getting off-track. Albert takes to his mech in a side-scrolling action platformer setting, with the RPG elements involving upgrading the mech and recruiting people to his cause. My description undoubtedly does not do it justice, as this is yet again a much beloved game that unfortunately never left the country of the rising sun. But hey, with the first three numbered _Front Mission_ games getting remakes for the Nintendo Switch, it certainly is not an impossibility that day may come in the near future. In the meantime, Aeon Genesis has provided us with a very solid translation patch that is used as the basis for the RetroAchievements set.
+Dating simulators! That's... something I don't really have any experience with whatsoever aside from that one viral game that shall not be named. The original game was developed for the TurboGrafx-16, after which it was ported to the Super Famicom as the first of many, making it all the way to disc-based systems of the next generation, the Game Boy Color, and the PlayStation Portable. And hey, it shows how little knowledge I have of the genre, as this first title in a surprisingly massive franchise is often seen as one of the biggest influences to the dating sim genre that doesn't go for sexual content. Instead, it's a cute high-school story where the player controls a male freshman where he has to balance dating a lot of girls at the same time, because once they aren't given enough attention, they'll start getting angry and gossip bad rumours about you to their friends that make future dating a bit tougher. Consider me even more shocked to learn that the writer is Koji Igarashi of all people. You know, just one of the major faces behind the _Castlevania_ franchise, with this being the title that gave him permission to start working on the _Castlevania_ team due to the success of the game. Spread across multiple consoles, it already sold 1.1 million copies by 1996 alone, not to mention all future sales that happened. And to this day, it is still greatly appreciated for what it has done for the genre, receiving a fan translation only just last year that is used as the basis for this achievement set.
 
-We have a lot of coincidences today with this set yet again being developed by Alena, with a total of 112 this time. As with the last game, I can't really say much about the achievements without the desire to spoil myself, but it's also yet again neatly sorted in story order, with user 1337haXXor having a small guide on the forums for those who want to approach it. And if that wasn't enough of a challenge, a subset is also available to those who dare!
+It doesn't matter if you have a favourite girl, because you'll be dating them all in this game if you want that mastery. Make girls fall in love with you and take them out on special events during each season, while also making sure you are still doing good at school at the same time. There is also a subset available, making this game pretty massive for the achievements juice!
+
+***
+
+And... yeah, that's everything... again. I feel really bad for having such a short article but there simply isn't more for me to talk about. At the very least, I wanted to list a few games that, despite not having a translation, may at the very least be mostly playable in Japanese without knowledge of the language.
+
+* [Hyper Crazy Climber](https://psxdatacenter.com/games/J/H/SLPS-00248.html) - Based on that Arcade title _Crazy Climber_, this PlayStation 1 title is a faithful recreation of the climbing game where you scale mountains and skyscrapers while avoiding stuff thrown downwards. Given it's simplicity as an Arcade title, this game should be relatively easy to understand without knowledge of the language.
+* [Vehicle Cavalier](https://psxdatacenter.com/games/J/V/SLPS-00232.html) - While this one does have more Japanese text, it's a 3D Mech Arena game that is simple to understand: beat enemies, get money, upgrade your mech, rinse and repeat. All four face buttons are different equipped weapons, so it may take a bit of trial and error but it's certainly a playable game.
 
 ***
 
 # Conclusion
 
-1994 was a huge year for gaming, and even though it already looks like I talked about so many games, there were far more released this month than I was able to talk about. But despite the quantity, the amount of stand-out games was on the lower side. On the western side, it's really tough to determine any game that stood above the rest, while it is quite easy to find out which are the worst. The Japanese side had even more games where it was the opposite; tough to find the worst games, easy to find great games. Quite a funny contrast isn't it?
+I was quite shocked that we ended up with such a lackluster month when it also has the birth of Pokémon. This was completely unplanned by the way as I thought to do my birth month and year as a funny celebration, but wow there just wasn't anything to talk about beyond the games mentioned. Still, a low amount of game does not necessarily mean a bad month, as both _Alien Trilogy_ for the western side and pretty much every Japanese entry showed that quality is still more important than quantity. While it looks like the western side has a clear winner and loser this month, the Japanese-side doesn't really. _Bahamut Lagoon_ is one of the most beloved RPGs to not leave the country, with _Front Mission: Gun Hazard_ sharing a similar fate. And despite my inferior knowledge, it cannot be understated that _Tokimeki Memorial_ did a lot for the dating sim genre. So yeah, Japan definitely had the long end of the stick!
 
-Since we went to the 2000s two times in a row last time, let's go back further to 1990 for January. Hope to see you there!
+We've been in the 90s for a few months now, so I think it's only right that we go see what the 2000s has to offer. After all, with the PlayStation 2 having support now, there are a bunch of great games to talk about. So why don't we jump ahead all the way to 2004? See you next time and stay achieving!
 
 # Sources
 
