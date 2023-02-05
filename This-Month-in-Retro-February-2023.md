@@ -63,7 +63,7 @@ _Assault Rigs_ is a vehicular tank combat game developed by Psygnosis, famous fo
 
 # Japanese-exclusive Releases
 
-Fortunately, the Japanese side of today's article has many more games up their sleeve. Of course, as mentioned in the introduction, it's not really a surprised that _Pocket Monster Red/Green_ were the most successful games this month. They literally kickstarted one of the biggest media franchises ever, and there was no other game that did such a feat this month as good as they may be. Still, that did not stop them from releasing some high quality titles, including one of the most popular fan-translated RPGs on the Super Famicom!
+Fortunately, the Japanese side of today's article has many more games up their sleeve. Of course, as mentioned in the introduction, it's not really a surprise that _Pocket Monster Red/Green_ were the most successful games this month. They literally kickstarted one of the biggest media franchises ever, and there was no other game that did such a feat this month as good as they may be. Still, that did not stop them from releasing some high quality titles, including one of the most popular fan-translated RPGs on the Super Famicom!
 
 |Game|
 |---|
@@ -73,9 +73,9 @@ Fortunately, the Japanese side of today's article has many more games up their s
 |---|---|
 |**Release date**|JP: February 9, 1996|
 
-There's no better place to start than with the only game that has an achievement set, and very recently too! _Wonder Project J: Kikai no Shounen Pino_ is technically not an RPG, but it's difficult to truly attribute one genre to this game so close enough. This game is loosely based on the story of Pinocchio, with the main protagonist being a robot named Pino, developed by Dr. Geppetto, and accompanied by a fairy named Tinker. It's not even hiding the inspiration really, but that's fine since _Wonder Project J_ is a really interesting and unique game where you raise the robot to become more human, with a ton of emotions to keep in mind while doing so. As a result, most people refer to this game more as a "Life Simulation" game, and that would definitely be closest to what it is. Very unique, and also a highly impressive game for the system that did end up seeing a sequel due to its success.
+_Bahamut Lagoon_ was another of Squaresoft's RPGs that to this day has never made it to the west, which is a shame since it is yet again another excellent RPG for the system. It has a more tactical approach to the genre, featuring a grid-based turn-based combat system where players raise dragons that fight alongside them. These dragons can also evolve into different types and are controlled with simple commands, making it a very funny coincidence this game released in the same month as Pokémon did. It also had the original "Final Fantasy Tactics" working title, but that was eventually dropped during development with the game having no other links to the franchise. Aside from a kingdom being invaded by the evil empire; that's a Final Fantasy classic! Although this game has still not seen a western release, it had a translation patch as early as 2002, with an improved one released in 2021 that is also the basis for the RetroAchievements set. And even with it being slightly tougher to access for more casual SNES fans, it is still a title met with much praise over here in the west, and if Square-Enix is planning to remaster more Super Famicom RPGs in the future, _Bahamut Lagoon_ is certainly one of the biggest candidates.
 
-If you want the mastery, it is time to prove whether you have what it takes to make the lovable robot into a human. Raise all its emotional stats to the max and activate circuits in the heart, and that mastery will be yours in no time.
+And such a well-received game deserves an awesome set, and developer Alena certainly lived up to all the expectations with a massive set of 150 achievements! 
 
 ***
 
