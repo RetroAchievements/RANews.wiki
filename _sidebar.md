@@ -1,5 +1,7 @@
 # [Home](Home)
 
+* [Current Events](Current-Events)
+
 ## February 2023
 * [Editorial](Editorial-February-2023)
 * [Play This Set](Play-This-Set-February-2023)
@@ -10,7 +12,7 @@
 * [This Month In Retro](This-Month-In-Retro-February-2023)
 * [Milestones](Milestones-February-2023)
 * [Set of the Month](Set-of-the-February-2023)
-* [Current Events](Current-Events-February-2023)
+* [Current Events](Current-Events)
 
 ## January 2023
 [Editorial](Editorial-January-2023) - [Play This Set](Play-This-Set-January-2023) - [RAdvantage](RAdvantage-January-2023) - [RAnniversary](RAnniversary-January-2023) - [RASpotlight](RASpotlight-January-2023) - [Wish This Set](Wish-this-Set-January-2023) - [This Month In Retro](This-Month-In-Retro-January-2023) - [Milestones](Milestones-January-2023) - [Set of the Month](Set-of-the-January-2023) - [Current Events](Current-Events-January-2023)
