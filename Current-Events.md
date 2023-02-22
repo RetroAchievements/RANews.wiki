@@ -10,7 +10,7 @@ These events are open to any community member who wants to participate.
 - Forum topic: <https://retroachievements.org/viewtopic.php?t=19685>
 - Period: January 2023 - December 2023
 - Host: {% rauserpic RAEvents %}
-- Users tied in 1st with 9 poiints:
+- Users tied in 1st with 9 points:
 
 |{% rauserpic 8bitsmephisto %}|{% rauserpic AlexDD266 %}|{% rauserpic BahamutVoid %}|
 |{% rauserpic bigdud24 %}|{% rauserpic BizarroStormy %}|{% rauserpic Braek %}|
