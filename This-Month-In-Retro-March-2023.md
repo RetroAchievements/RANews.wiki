@@ -39,10 +39,50 @@ The PlayStation 2 saw a lot of games this month, with varying degrees of interes
 |**Release dates**|NA: March 30, 2004|
 | |JP: April 15, 2004|
 | |PAL: September 3, 2004|
-|**Sales**|70.000|
+|**Sales**|70.000 (No Japanese sales recorded)|
 |**Average score**|75% (Critics), 81% (Users)|
 
 The sequel to _Crimson Sea_ was released a bit over two years after the original. While the former is an Xbox exclusive, the sequel funnily enough ended up being exclusive to its biggest rival, the PlayStation 2. This duology features a third-person hack-and-slash/shooter style of gameplay with some RPG elements incorporated. _Crimson Sea 2_ takes place two years after the original game, with Sho being sent out once more to defend the Theophilus star system from a force called the Menace. Sho has access to a variety of weapons that all have different ranges, that each consist of three customizable parts. The sequel adds upon the first game by introducing a non-linear mission structure, as well as two new combo moves to make battles more engaging. The game ended up being positively received by both critics- and fans, with many praises going towards the gameplay and great, fluid controls accompanying it. The main criticisms towards it is the repetition, which... may be an understandable claim given that this was developed by Koei and features some elements from the _Warriors_ franchise. In some regards, it is even cited as being the spiritual successor to the _Dynasty Warriors: Gundam_ subseries! The series hasn't seen a new game since these two, with the latter only being re-released on PlayStation Network as a PS2 classic game. It also currently does not have an achievement set so if you are interested and got some requests open, consider placing it there!
+
+***
+
+Back to the Game Boy Advance we go with another sequel! I have actually played the first game too this time so hey, got a bit of background information to go on! ...But I also have the memory span of a goldfish so I'm not sure how much that is going to help me.
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/046731.png) [Shining Soul II (Game Boy Advance)]( https://retroachievements.org/game/7095)|
+
+| | |
+|---|---|
+|**Release dates**|JP: July 24, 2003|
+| |PAL: March 26, 2004|
+| |NA: April 20, 2004|
+|**Sales**|80.000 (no Japanese sales recorded)|
+|**Average score**|74% (Critics), 87% (Users)|
+
+It is not uncommon for the _Shining_ series to take on a variety of different genres within the RPG spectrum, like strategy, turn-based, and the one of this duology, action. Both games have a top down hack-and-slash dungeon crawling structure not unlike titles such as _Diablo_. And this game is certainly an improvement over the original, which ended up with a bit of a mixed reception due to being a bit basic and bland. Whereas that game had four classes to choose from, the sequel doubles that amount and are far more customizable when it comes to weapons, abilities, spells, and attributes. Despite being a sequel, it has little connection to the original game aside from some little references and can therefore be easily played without the feeling of missing out. Which is definitely a good thing, as the reception for _Shining Soul II_ has been much better. Unsurprisingly, the varied progression system I mentioned earlier is the main point of praise, but the combat system as a whole does see many positive aspects like having a total of three weapons equipped at all times to choose between. Unsurprisingly the story is the game's weak point when comparing it to the games that came before this sub-series of games, but stories also aren't really _that_ important in these kinds of games.
+
+Without spoiling myself too much, most of the set is looking to be story-related with playing the game both on normal- and on advanced mode. I was surprised to find out there wasn't an achievement for beating the game with every class, though maybe that would also be too long? 
+
+***
+
+For the final game of the western side, we have a game that finally left Japan after a bit over 8 years. One that I'm still unsure about why it never left Japan to begin with, but that's the case with more Disney games than just this one. Of course, I'm talking about...
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/051485.png) [Magical Quest 3 starring Mickey & Donald (Game Boy Advance)]( https://retroachievements.org/game/572)|
+
+| | |
+|---|---|
+|**Release dates**|JP: November 21, 2003|
+| |NA: March 19, 2004|
+| |NA: June 14, 2005|
+|**Sales**|20.000 (No Japanese sales recorded)|
+|**Average score**|58% (Critics)|
+
+The _Magical Quest_ series of Disney games started on the SNES, with the first two being localized no problem yet the third one missing out, which I'm going to assume is due to it being released later in the SNES' lifetime while the next generation was already going strong. With the trilogy being re-released on the GBA, it was finally time for the game to be localized. Replacing Minnie from the last game, this game features Donald on a quest to save his nephews who are transported and later captured in Storybook land. The game is overall similar to what the game before offered, with the costumes returning that provide our heroes with different abilities--even more differentiated by a costume having different strengths and weaknesses depending on who has it on. Surprisingly though, despite critics saying they like the game, scores do not really reflect it. Totally normal to call a game "downright fantastic" and then give it a 6 out of 10 right? But it was frowned upon for being too short and easy so I guess that answers that. There is also surprisingly barely any player opinions to be found about this game, which shocks me even more. I guess they made the right call not localizing it earlier?
+
+The set will put you in both heroes' positions to beat the game, and complete it on hard mode as well--with an extra added challenge to do so without any of the heart containers found in the levels. There are also no-damage achievements for the bosses, but it looks like the game has a generous save system so that is something you will be able to practice well!
 
 ***
 
@@ -50,23 +90,14 @@ The sequel to _Crimson Sea_ was released a bit over two years after the original
 
 ## Games with achievement sets
 
-|Game|
-|---|
-|![](https://retroachievements.org/Images/053942.png) [Boy and His Blob, A: Trouble on Blobolonia (NES)]( https://retroachievements.org/game/1590)|
-|![](https://retroachievements.org/Images/005919.png) [Demon Sword (NES)]( https://retroachievements.org/game/1648)|
-|![](https://retroachievements.org/Images/062620.png) [Double Dragon II: The Revenge (NES)]( https://retroachievements.org/game/1661)|
-|![](https://retroachievements.org/Images/012931.png) [RoadBlasters (NES)]( https://retroachievements.org/game/1912)|
-|![](https://retroachievements.org/Images/011308.png) [Twin Cobra (NES)]( https://retroachievements.org/game/2048)|
+No games released this month have achievement sets.
 
 ## Games without achievement sets
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/007361.png) [Chessmaster, The (NES)]( https://retroachievements.org/game/1615)|
-|![](https://retroachievements.org/Images/012307.png) [Infiltrator (NES)]( https://retroachievements.org/game/1754)|
-|![](https://retroachievements.org/Images/036957.png) [Ganbare Goemon Gaiden: Kieta Ougon Kiseru (NES)]( https://retroachievements.org/game/2615)|
-|![](https://retroachievements.org/Images/011331.png) [Rock 'n' Ball (NES)]( https://retroachievements.org/game/1918)|
-|![](https://retroachievements.org/Images/009152.png) [Top Gun - The Second Mission (NES)]( https://retroachievements.org/game/2038)|
+|![](https://retroachievements.org/Images/026323.png) [Wade Hixton's Counter Punch (Game Boy Advance)]( https://retroachievements.org/game/7731)|
+|![](https://retroachievements.org/Images/061445.png) [Rascal Racers (PlayStation)]( https://retroachievements.org/game/17527)|
 
 ***
 
