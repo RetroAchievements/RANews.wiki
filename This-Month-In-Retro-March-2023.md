@@ -90,7 +90,7 @@ The set will put you in both heroes' positions to beat the game, and complete it
 
 ## Games with achievement sets
 
-No games released this month have achievement sets.
+No games released this month have achievement sets other than the above mentioned.
 
 ## Games without achievement sets
 
@@ -103,22 +103,39 @@ No games released this month have achievement sets.
 
 # Japanese-exclusive Releases
 
-Text
+The further ahead we jump into modern years, the tougher it becomes to find Japanese-exclusive titles that also have translations available. After all, while earlier platforms usually had a few platformers here and there, during these eras when a game wasn't localized, it was usually because they were Anime-related games or visual novels. Like no kidding, that's more than half of the list I have gathered. The first one I'll be talking about today is an Anime-related game, but it actually got a fan-made translation. And this also finally gives me the opportunity to talk about my favourite Anime of all time!
 
 |Game|
 |---|
-|![](badge link) [title]( game link)|
+|![](https://retroachievements.org/Images/021122.png) [Fullmetal Alchemist: Stray Rondo (Game Boy Advance)]( https://retroachievements.org/game/13634)|
 
 | | |
 |---|---|
-|**Release dates**|JP: September 3, 1987|
-| |NA: January 15, 1990|
-|**Sales**|???|
-|**Average score**|N/A|
+|**Release dates**|JP: March 25, 2004|
 
-text
+Hell yeah that's right, _Fullmetal Alchemist Brotherhood_ is (like many people) my favourite Anime of all time. The series as a whole actually got a bunch of games, of which several did make it to the west. That didn't happen to this game, _Fullmetal Alchemist: Stray Rondo_, known under its Japanese name as _Hagane no Renkinjutsushi: Meisou no Rinbukyoku_, which is the first game in a duology made for the Game Boy Advance. Both of these games are turn-based RPGs, where both Edward and Alphonse can do the usual melee combat to defeat their enemies, but more interestingly is that they have access to materials for alchemy to use as weapons, like Edward's favourite oversized cannon. Some other characters like fan-favourites Roy and Armstrong are also playable, in a story that starts similarly to what we are familiar with in the source material which becomes its own tale over the course of the game, with several unique characters not seen elsewhere in the franchise. As mentioned before, this game as well as the sequel both have translations available and would therefore definitely be potential candidates to receive an achievement set in the future. Once I have another spot open, I definitely know where I'm going to put my request!
 
 ***
+
+And... that's where the fan translations end. As unfortunate as it is, none of the other games of this month had a translation. So are there games out there that you can easily play without a translation? Not many, but let's see what we have with... another Anime-related game!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/060676.png) [One Piece: Going Baseball (Game Boy Advance)]( https://retroachievements.org/game/5079)|
+
+| | |
+|---|---|
+|**Release dates**|JP: March 11, 2004|
+
+So full disclosure first: I am not a _One Piece_ fan and haven't really watched much of it either, so I'm probably going to butcher some things. But given how popular the Anime is in the RetroAchievements community, it would be a disservice not to mention this game. Though do keep in mind that baseball itself is not too tough to understand and play with, the game does feature a story mode taking place during the Skypiea arc, so you will miss out on some story--or an explanation as to why these pirates are playing baseball of all things. But yeah, aside from that the baseball is what you would expect from... well, a baseball game. The player can choose between eight teams starring several well-known characters in the _One Piece_ universe, with Luffy and the Straw Hat crew obviously making up for the default team to choose. All characters also have a bunch of unique special moves to spice up the baseball gameplay. So yeah, if you're a fan of the _One Piece_ series and don't mind that there isn't a translation yet, this may certainly be up your alley.
+
+***
+
+And that's it for the Japanese side since all other games? Yeah, good luck playing them without knowledge of the language. Still, I do want to mention them with a short summary because I don't want to cop out every week, so here's a lightning round!
+
+* [PoPoLoCrois: Tsuki no Okite no Bouken](https://gamefaqs.gamespot.com/ps2/918965-popolocrois-tsuki-no-okite-no-bouken) - I've actually played the _PoPoLoCrois_ game which came out on PSP (which, by the way, does not have a set yet). What I didn't realize is that this franchise is actually bigger than just that game, which already is a compilation of multiple PlayStation 1 games. This game is the sequel to another Japanese-only PlayStation 2 RPG, both forming a duology set 15 years after the original games with the son of main protagonist Pietro taking the helm this time. I wasn't too big a fan of the originals due to a low difficulty and slow pace, but that is a slightly unpopular opinion as it is a beloved RPG by many, and seeing the PlayStation 2 titles translated surely would be a dream come true for them.
+* [Sakura Taisen Monogatari: Mysterious Paris](https://gamefaqs.gamespot.com/ps2/561895-sakura-taisen-monogatari-mysterious-paris) - The _Sakura Taisen_ series also saw a release this month with a spin-off featuring the characters and setting from _Sakura Taisen 3_. As a spin-off, the battles are omitted for a pure Japanese-style adventure, with a more mystery text-based adventure taking the forefront. I obviously didn't cover this game in full detail because, as you can imagine, it's hard to really recommend a very text-heavy game that has no translation. Still, is is a bigger well-known franchise and should be covered as a result.
+* [PukuPuku Tennen Kairanban: Koi no Cupid Daisakusen](https://gamefaqs.gamespot.com/gba/919682-pukupuku-tennen-kairanban-koi-no-cupid-daisakusen) - I don't really know a lot about this game but it looks cute, and veteran readers of This Month in Retro know I have a weakness for cute stuff. 
 
 # Conclusion
 
