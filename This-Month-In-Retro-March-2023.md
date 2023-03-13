@@ -98,6 +98,10 @@ No games released this month have achievement sets other than the above mentione
 |---|
 |![](https://retroachievements.org/Images/026323.png) [Wade Hixton's Counter Punch (Game Boy Advance)]( https://retroachievements.org/game/7731)|
 |![](https://retroachievements.org/Images/061445.png) [Rascal Racers (PlayStation)]( https://retroachievements.org/game/17527)|
+|![](https://retroachievements.org/Images/069752.png) [Need for Speed: Porsche Unleashed (Game Boy Advance)]( https://retroachievements.org/game/7752)|
+|![](https://retroachievements.org/Images/069753.png) [Sabre Wulf (Game Boy Advance)]( https://retroachievements.org/game/5988)|
+|![](https://retroachievements.org/Images/069754.png) [MTX Mototrax (PlayStation 2)]( https://retroachievements.org/game/22385)|
+|![](https://retroachievements.org/Images/069755.png) [Tom Clancy's Rainbow Six 3 (PlayStation 2)]( https://retroachievements.org/game/21162)|
 
 ***
 
@@ -141,7 +145,7 @@ And that's it for the Japanese side since all other games? Yeah, good luck playi
 
 # Conclusion
 
-Imagine jumping into the far future to talk about PlayStation 2 games, literally to just cover one. Surprisingly there wasn't a lot to talk about or the game in question was multi-platform and released elsewhere earlier. So much for me being optimistic to talk about a lot of PlayStation 2 games... oh well! There were still a bunch of interesting releases this month, though relatively tame compared to most other months with no real Game of the Year contenders. _Mega Man: Battle Chip Challenge_ was probably the most successful in terms of sales, although critics certainly weren't too kind on it. That honour would probably go to _Crimson Sea 2_, at least of the games I've talked about since _Metal Gear: The Twin Snakes_ is the obvious champion of this month. As for Japan, no idea since the majority ended up being text-heavy titles with no translations, but even then it's probably safe to assume either of the two new franchises birthed this month did the best.
+Imagine jumping into the far future to talk about PlayStation 2 games, literally to just cover one. Surprisingly there wasn't a lot to talk about or the game in question was multi-platform and released elsewhere earlier. So much for me being optimistic to talk about a lot of PlayStation 2 games... oh well! There were still a bunch of interesting releases this month, though relatively tame compared to most other months with no real Game of the Year contenders. _Mega Man: Battle Chip Challenge_ was probably the most successful in terms of sales, although critics certainly weren't too kind on it. That honour would probably go to _Crimson Sea 2_, at least of the games I've talked about since _Metal Gear: The Twin Snakes_ is the obvious champion of this month. As for Japan, no idea since the majority ended up being text-heavy titles with no translations, but even then it's probably safe to assume either of the two new franchises birthed this month did the best. Though there was also the PlayStation 2 version of _Dragon Quest V_! And if I had to be super technical I guess I could have talked about it due to the PlayStation 2 version never leaving Japan but yeah, that's really pushing the limits.
 
 Jumping to the future didn't work, abort mission. Back to 1992 we go for next month! I'm hoping that month will be a banger since I felt like the two months I've done back-to-back were a bit lacking in true hits. But hey, it's just me throwing darts at some years so I have no idea; RNG baby! Anyway, Nepiki out, see you next time!
 
