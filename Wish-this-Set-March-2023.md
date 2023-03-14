@@ -151,3 +151,24 @@ Why should you want a set for this game?
 3) The Mystery - Something really cool about achievements is it gives players and developers alike a reason to explore nooks and crannies of more obscure games. There's fairly minimal info on this game and certain sidequests have little information. For instance, there's a optional item in a cave you are warned NOT to take. But taking it seems to have no affect, and the item itself can't be used. An interested dev could potential shed some light on this or other achievement-worthy features that may otherwise never be public knowledge with the enticement of achievements.
 
 <br clear="right"/>
+
+## Thousand Arms (PlayStation)
+
+| Game                                                                                                                                                                                                                                                 | Console                     | Genre     |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/11372" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/053468.png" alt="Thousand Arms"> <span>Thousand Arms</span></a> | PlayStation | [Role-Playing Game](https://retroachievements.org/game/902) |
+
+* Writeup by: {% rauserpic ladynadiad %}
+
+<figure style="text-align:center;float:left;width:50%;height:50%">
+<img src="https://media.retroachievements.org/Images/046299.png">
+<figcaption></figcaption>
+</figure>
+
+Thousand Arms is definitely a rather unique game. It's a combination of turn based RPG and dating sim. That may sound like a strange combination but it works here. You play as Meis Triumph, a Spirit Blacksmith apprentice. Spirit Blacksmiths grow in skill by gaining the affection of the ladies they meet. Good thing Meis is a flirt and womanizer.
+
+As you progress you take the girls out on dates to try and increase their affection and as their affection increases, Meis' ability to make more powerful weapons increases. Otherwise the game is pretty normal turn based RPG fare. The story itself is goofy and doesn't try to be in the least bit serious. It's also anime styled and contains some anime cutscenes even. The art is quite nice for PS1 and the music is great too.
+
+Overall Thousand Arms is a very unique and fun RPG with a nice spin of adding dating sim mechanics to the normal fare and a fun story. While it isn't the game for you if you want a serious and emotional story, it's a very solid game for those looking for something silly and lighthearted that makes zero effort to be serious even if the events in the plot are serious to the characters. Whoever ends up making a set for this should have lots of fun with it and so will players once it has a set!
+
+<br clear="left"/>
