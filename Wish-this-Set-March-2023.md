@@ -172,3 +172,45 @@ As you progress you take the girls out on dates to try and increase their affect
 Overall Thousand Arms is a very unique and fun RPG with a nice spin of adding dating sim mechanics to the normal fare and a fun story. While it isn't the game for you if you want a serious and emotional story, it's a very solid game for those looking for something silly and lighthearted that makes zero effort to be serious even if the events in the plot are serious to the characters. Whoever ends up making a set for this should have lots of fun with it and so will players once it has a set!
 
 <br clear="left"/>
+
+## Fate/Extra (PlayStation Portable)
+
+| Game                                                                                                                                                                                                                                                 | Console                     | Genre     |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/18159" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/051910.png" alt="Fate/Extra"> <span>Fate/Extra</span></a> | PlayStation Portable | Role-Playing Game |
+
+* Writeup by: {% rauserpic Nepiki %}
+
+<figure style="text-align:center;float:right;width:50%;height:50%">
+<img src="https://media.retroachievements.org/Images/051908.png">
+<figcaption></figcaption>
+</figure>
+
+I am a massive fan of the Fate series, as indicated by me having spent too much time on it... and money... mostly time though! But to an outsider, the franchise may seem a bit overwhelming with how many there are. Fear not, as Fate/Extra is a solid starting point that we retro achievers will especially enjoy! This is a secluded sub-series of RPG games making its debut on the PSP, featuring most staples established in the other parts of the franchise, such as the summoning of historical or mythological heroes in one of seven Servant Classes, duking it out one-on-one to be the final one standing and claim the prize waiting at the end. But it's not just a case of fighting the enemy and winning, but finding out the true name of your opponent to give you an edge in battle. The Servant Class names hide their identity, but knowing their true name will also reveal their weak spot they had in history. Think of something like once Achilles' true name is known, aiming for his heel is the way to go.
+
+But not only is it important to learn the true name of your opponent's Servant, but also of your own. This game gives you the choice of three servants that are linked to the difficulty mode of the game, with Archer being the easiest and Caster the most difficult to play with. And while these difficulty modes are rightfully assigned to each of the Servants, it still is worth it to check the game out as all of them, as the bond between the main character and the Servant is one of the strongest points the game has. Together with the story, Fate/Extra is a tale of bonds, deepening the one you have with your own Servant while having people you may know being on opposing sides simply because that is how this Grail War works. Be prepared for loss, because when a Servant dies, their Master's life will come to an end as well.
+
+But what I especially like about Fate/Extra is how information gathering is woven into the gameplay. Knowing your opponent truly is key, as the game features a rock-paper-scissors battle system with you not knowing what the opponent will do, but the better you get to know them, the more easy it becomes to recognize patterns and actually see what they are going to attack with. Admittedly it is a double-edged sword as it really sucks when you are fighting regular enemies and they do everything you didn't expect until you've fought them a few times. It still works fairly well though, and I do enjoy the contrast between gathering information in the school during day, and in the digital "dungeons" during night.
+
+Oh, and this game has the most sick jazz tunes, so if that didn't convince you I don't know what will.
+
+<br clear="right"/>
+
+## Tom & Jerry Tales (Game Boy Advance)
+
+| Game                                                                                                                                                                                                                                                 | Console                     | Genre     |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/6188" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/025548.png" alt="Tom & Jerry Tales"> <span>Tom & Jerry Tales</span></a> | Game Boy Advance | Platforming |
+
+* Writeup by: {% rauserpic TheJohanx %}
+
+<figure style="text-align:center;float:left;width:50%;height:50%">
+<img src="https://media.retroachievements.org/Images/025547.png">
+<figcaption></figcaption>
+</figure>
+
+Tom & Jerry Tales is a platforming game released in 2006 based on the TV show of the same name. In this game we control Jerry across many areas of the famous house where their adventures unfold. The game has 2 types of gameplay: platforming and minigames. In the platforming segments, you have to collect all cheese pieces to move on from the zone while dodging enemies and hazards; if you die, you have to start over. As for the minigames, you have to beat Tom in them in order to continue.
+
+I remember playing this game as a kid and having lots of fun. I always started a new game since I never wrote down my passwords (yeah, sadly this game uses passwords to continue your game). I never made it to the end, so I would love to have an excuse to replay this game which is pretty decent for a licensed one!
+
+<br clear="left"/>
