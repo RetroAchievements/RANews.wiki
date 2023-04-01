@@ -129,7 +129,49 @@ It feels like it has been a while, but this month we also have a Japanese-only l
 
 I remember talking about the Game Gear variant with the same name in I believe the very first instance of This Month in Retro! I've also played it since then and I had a great time with it, can certainly recommend it if you are looking for a cute horizontal Shoot 'em Up. But as eluded in the introduction, I am not allowed to talk about Shoot 'em Ups today! _Magical Taruruuto-kun_ is a Japanese multimedia franchise that saw a total of four games on different systems all sharing the same name, but that were completely different games from each other. The game we have today is a side-scrolling platformer made by... Game Freak? With Ken Sugimori as director, Satoshi Tajiri as producer, and Junichi Masuda on sounds? Yeah, we have the unofficial Pokémon prequel on our hands here. Anyway, enough joking, time to talk about the game. Our protagonist Taruruuto-kun platforms through multiple stages and has the ability to grab- and throw objects, which funnily enough has his face plastered on them when they are grabbed. He can also glide with his wings and switch between multiple magic spells to help him defeat the magic troll Raivar. Speaking from experience with the Game Gear title, if you set your expectations to a very cutesy and charming game then this will be right up your alley. And I'm sure that next time I'll talk about _Magical Taruruuto-kun_ again, I can also give you an opinion on this variant!
 
+The game does not have a fan-made translation, though given that it's a cute platformer, you don't really need it. See for yourself with the achievement set! It is a very short and linear game, so progression achievements and a few damageless challenges for the four levels are the name of the game here. But everything for that cute mastery badge am I right??
 
+***
+
+A long-running (mostly) Japanese-exclusive JRPG franchise would also see its third entry this month, as well as its first on the SNES. Funny how this month has a lot of third games huh. Can you guess what JRPG franchise I'm talking about?
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/047480.png) [Heracles no Eikou III - Kamigami no Chinmoku \| Herakles no Eikou III (SNES)]( https://retroachievements.org/game/3003)|
+
+| | |
+|---|---|
+|**Release dates**|JP: April 24, 1992|
+
+_Herakles no Eikou_, known in the west as _Glory of Heracles_ thanks to it literally having one game release in the west on the Nintendo DS, is a long-running Japanese RPG franchise based on the world of Greek Mythology. Heracles himself was only the main protagonist of the first game however, as this game features an immortal character who has lost his memory. He's not alone though, as he meets other protagonists sharing the same fate, and they go on a quest together to recover their memories as well as put a stop to monsters emerging from Hades. This is done through a gameplay mostly similar to other retro RPGs like the _Dragon Quest_ series, with a first-person perspective battle system as well as the usual combat mechanics. It's in that regard not really too unique, but that's fine as the story definitely is the main attraction here. Japanese fans generally consider this entry to be the best in the series, consisting of five mainline games and a spin-off. Almost every Japanese-only game has been fully fan-translated so far, with the first game currently being available on RetroAchievements. If you are a fan of classic JRPGs, then this is certainly a franchise worth putting a set request into!
+
+***
+
+For the final two games we are also sticking to the SNES. It's been a very Nintendo-sided issue this month, but that's just how it is I'm afraid; other systems were either lacking in games, or lacking in fan-translations. The latter does apply to the following games as well, but I would at least argue it doesn't matter too much for the first one.
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/000001.png) [F-1 Grand Prix (SNES)]( https://retroachievements.org/game/23118)|
+
+| | |
+|---|---|
+|**Release dates**|JP: April 28, 1992|
+
+Formula One-related video games aren't a rarity nowadays, and that also applies to the retro days. Though it doesn't matter how old the system is, F-1 games almost always had a behind-the-car view. While certainly not the first of its kind, _F-1 Grand Prix_ has a top-down perspective instead which is fairly interesting given how fast these cars actually go. Yet, looking at gameplay, it's not really similar to other top-down racing games like _Micro Machines_ since you still have the staples of the sport, like making pit stops to repair damage. Collisions will result in damaged components after all, which is very easy to do when racing so fast. Fortunately the game does portray everything well, with the car's damage, the map, and upcoming turns always visible on screen. Aside from that, you know what to expect: race to become first, and tune your car for it to be even faster. This game is also the first in a series spanning seven games including spin-offs, with the two sequels after retaining the top-down perspective, while the next generation games do opt in for something closer to the modern Formula One games we are used to. Those also did come over to the west, though none of the games in this series has a RetroAchievements set yet.
+
+***
+
+And then, the final game for today. I did slightly cheat with this one, as I always promises to only include text-heavy games if they had a translation, and this one doesn't. It's just a bit... unusual, and I couldn't really not talk about this game after looking it up and studying its existence. You could see that as a blessing or a curse by the way!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/025081.png) [Maka Maka (SNES)]( https://retroachievements.org/game/8546)|
+
+| | |
+|---|---|
+|**Release dates**|JP: April 24, 1992|
+
+So, we have a JRPG called _Maka Maka_. A game so obscure it doesn't even have a page on MobyGames, which is usually my source for critic opinions and descriptions of a game. Not even a Romhacking page! No, I got my information from TVtropes of all places. And this is certainly one of those games where the developers must have been using something while thinking of the story. It takes place on an earth where all kinds of random stuff is just normal every day business, like giant cannibalistic aliens and evil faceless ant-men. Add to that a dose of quirky Japanese humor and yeah, this is one of _those_ games. Fair warning though, it is almost universally agreed upon that, despite being a generic JRPG, it is an absolutely horrible game with tons of glitches due to being shipped out in bulk while the game was still in prototype phase. Which is funny because even though it's so terrible, people also felt compelled to continue playing it just for all the weird stuff that is happening. It's for that reason that I felt the need to include this game but yeah, do keep in mind that this is absolutely not a game you should put a lot of effort into playing.
 
 ***
 
