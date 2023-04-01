@@ -75,18 +75,21 @@ As expected, in a game where you are meant to become the best driver, the achiev
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/048038.png) [Devilish: The Next Possession | Bad Omen (Mega Drive)]( https://retroachievements.org/game/4229)|
+|![](https://retroachievements.org/Images/019717.png) [Raiden Trad (SNES)]( https://retroachievements.org/game/3409)|
+|![](https://retroachievements.org/Images/006294.png) [Super Adventure Island (SNES)]( https://retroachievements.org/game/1198)|
+|![](https://retroachievements.org/Images/031403.png) [Xardion (SNES)]( https://retroachievements.org/game/1342)|
+|![](https://retroachievements.org/Images/060533.png) [Earnest Evans (Mega Drive)]( https://retroachievements.org/game/107)|
+|![](https://retroachievements.org/Images/028527.png) [Syd of Valis (Mega Drive)]( https://retroachievements.org/game/4467)|
 
 ## Games without achievement sets
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/026323.png) [Wade Hixton's Counter Punch (Game Boy Advance)]( https://retroachievements.org/game/7731)|
-|![](https://retroachievements.org/Images/061445.png) [Rascal Racers (PlayStation)]( https://retroachievements.org/game/17527)|
-|![](https://retroachievements.org/Images/069752.png) [Need for Speed: Porsche Unleashed (Game Boy Advance)]( https://retroachievements.org/game/7752)|
-|![](https://retroachievements.org/Images/069753.png) [Sabre Wulf (Game Boy Advance)]( https://retroachievements.org/game/5988)|
-|![](https://retroachievements.org/Images/069754.png) [MTX Mototrax (PlayStation 2)]( https://retroachievements.org/game/22385)|
-|![](https://retroachievements.org/Images/069755.png) [Tom Clancy's Rainbow Six 3 (PlayStation 2)]( https://retroachievements.org/game/21162)|
+|![](https://retroachievements.org/Images/048038.png) [Devilish: The Next Possession \| Bad Omen (Mega Drive)*]( https://retroachievements.org/game/4229)|
+|![](https://retroachievements.org/Images/011516.png) [Advanced Dungeons & Dragons: Pool of Radiance (NES)]( https://retroachievements.org/game/1523)|
+|![](https://retroachievements.org/Images/013166.png) [Toxic Crusaders (NES)*]( https://retroachievements.org/game/2043)|
+
+Sets with an asterisk are currently claimed.
 
 ***
 
