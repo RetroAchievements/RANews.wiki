@@ -69,6 +69,26 @@ As expected, in a game where you are meant to become the best driver, the achiev
 
 ***
 
+Given that we are doing really well with the variety in genres today, let's make the final western release I'm talking about a strategy RPG. This time not on the SNES, so rejoice Sega fans, I have thought about you!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/047103.png) [Crystal Warriors (Game Gear)]( https://retroachievements.org/game/11711)|
+
+| | |
+|---|---|
+|**Release dates**|JP: December 13, 1992|
+| |NA: April ??, 1992|
+| |PAL: 1992|
+|**Sales**|???|
+|**Average score**|77% (MobyGames, 12 reviews)|
+
+We move on to the Sega Game Gear with the title _Crystal Warriors_, a first-party Sega-developed title in the strategy RPG genre. The game stars sorceress princess Iris who roams across the land in search of the elemental stones stolen by an evil emperor. You know, just your average RPG villain, never seen before and stuff. So don't really expect an amazing story out of this game, but it does have gameplay that most fans of games similar to this one will enjoy, such as _Fire Emblem_ and the _Shining_ series. Many standards of the genre is also present for that reason, such as a rock-paper-scissors weakness system but with elemental magic given that magic is a major part of the game. Other than that, it's one side versus another in multiple levels with different terrains to distinguish themselves from each other. Though easily the least known game I'm talking about today on the western side, it was received well and to this date has a cult following, many praising it for its portability at the time and just a solid element of strategy behind it. It did also end up receiving a Japanese-only sequel called _Royal Stone: Hirakareshi Toki no Tobira_ which also has a fan translation and an achievement set available on the site. These did end up being the only two games in this "series", but Sega has not forgotten them as the latter Japanese-only was part of the Game Gear Micro line-up.
+
+Love the achievement icons for this game by the way. A solid set that covers both progression and optional grinding to make sure no evil emperor will ever show his face again in video games. Probably. Beat every level, recruit all named characters, and buy up everything you can! 
+
+***
+
 # Other interesting western releases this month
 
 ## Games with achievement sets
@@ -88,6 +108,8 @@ As expected, in a game where you are meant to become the best driver, the achiev
 |![](https://retroachievements.org/Images/048038.png) [Devilish: The Next Possession \| Bad Omen (Mega Drive)*]( https://retroachievements.org/game/4229)|
 |![](https://retroachievements.org/Images/011516.png) [Advanced Dungeons & Dragons: Pool of Radiance (NES)]( https://retroachievements.org/game/1523)|
 |![](https://retroachievements.org/Images/013166.png) [Toxic Crusaders (NES)*]( https://retroachievements.org/game/2043)|
+|![](https://retroachievements.org/Images/041690.png) [Sol-Deace (Mega Drive)]( https://retroachievements.org/game/643)|
+|![](https://retroachievements.org/Images/000001.png) [Traysia (Mega Drive)]( https://retroachievements.org/game/4361)|
 
 Sets with an asterisk are currently claimed.
 
