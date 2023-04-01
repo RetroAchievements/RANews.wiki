@@ -27,11 +27,55 @@ The achievement set doesn't really need an introduction as it is one of the most
 
 ***
 
+And _The Legend of Zelda: A Link to the Past_ wasn't the only NES franchise to make the jump to the SNES with a critically acclaimed debut. Next up, we have a popular Run and Gun video game series that may have torn some hairs out back in the day!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/066748.png) [Contra III: The Alien Wars (SNES)]( https://retroachievements.org/game/344)|
+
+| | |
+|---|---|
+|**Release dates**|JP: February 28, 1992|
+| |NA: April 6, 1992|
+| |PAL: November 19, 1992|
+|**Sales**|??? (130.000 in Japan)|
+|**Average score**|86% (GameRankings, 10 reviews)
+| |87% (MobyGames, 24 reviews)|
+
+_Contra III: The Alien Wars_, known as _Super Probotector: Alien Rebels_ in PAL regions, is the third home console entry in the _Contra_ franchise. The aliens defeated in the previous entries were tired of it and decided to launch an all-out war against earth, with two bad dudes being the only defense Earth needs. And if you've seen a particular boss battle from this game where the heroes jump between missiles high in the air while shooting the enemy and avoiding incoming hazards, yeah, I think Earth will be safe. That is, if you are able to get past this boss given how tough the _Contra_ games usually are. Featuring a total of six stages with a boss at the end, what may sound like a short journey could become the complete opposite depending on your skill. The game mostly features side-scrolling run and gun gameplay, but does sometimes alternate it with a top-down perspective that takes advantage of Mode 7. This clever us also saw a lot of praise from critics, as well as the gameplay overall with a good challenge provided. Nowadays it is still seen as one of the best _Contra_ games, as well as ranking on the higher end of many SNES lists. Players overall agree, with a few negative opinions here and there that mostly apply to the GBA re-release named _Contra Advance: The Alien Wars_. No surprise then that whenever this game got ported, which in recent years has been pretty frequently, the SNES version is used. That's also the only really good thing to come out of _Contra_ anymore because, y'know, Konami.
+
+While the GBA port also has a set, I'll only cover the SNES version today given that's what we were talking about. And the set developer has made sure that, despite there being only six stages, that the set would still be loaded with challenges. Complete every stage on any difficulty, without taking hit, and do the same but on hard difficulty. If you love dopamine, try to do all four at once for those sweet unlocks! But your skill is going to be a requirement, as the hardest achievement of them all wants you to beat the game without getting hit even once. Good luck with that!
+
+***
+
+Let us do one more SNES game and then move on to other consoles. This month was absolutely packed with outstanding games, so narrowing it down to only a few games was really tough to do. And the best part is that fans of almost every genre got their money's worth this month. Case in point, racing game fans!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/051929.png) [Top Gear (SNES)]( https://retroachievements.org/game/502)|
+
+| | |
+|---|---|
+|**Release dates**|JP: March 27, 1992|
+| |NA: April 16, 1992|
+| |PAL: November 19, 1992|
+|**Sales**|???|
+|**Average score**|78% (GameRankings, 2 reviews)
+| |82% (MobyGames, 7 reviews)|
+
+Not to be confused with the TV series by the same name, _Top Gear_ is the first game in the franchise by the same name, and also one of the earlier Racing games for the SNES. This series is preceded by another franchise by the same developers called _Lotus_, which made its name on the Amiga and Mega Drive. Similarities between the two are very apparent, with most of the music tracks being remixed from these games as well. In _Top Gear_, your goal is to become the fastest driver across several nations, with the ability to choose between an automatic or manual transmission over four unique cars. To add some realism™ into the mix, players must also refill their fuel at pits because if they run out, the race is over. Critics- and players alike received this game very positively, with it having high speed while keeping great performance. The only annoyance some players had was that the split-screen will always be on even when alone, similar to what we've seen with _Super Mario Kart_, though the developers' excuse was to give the sense of competition with the other racer displayed always being just a bit faster than you are. Although most people know the franchise for the first few SNES games, it did make it all the way to the GBA and PlayStation 2. The series has not received new games since then, but it, alongside other racing games at the time such as _OutRun_, have been incredibly important to racing games as a whole, with awesome indie titles such as _Horizon: Chase Turbo_ taking the helm.
+
+As expected, in a game where you are meant to become the best driver, the achievement set also wants you to end up in first place. Consider my shock. There are a surprisingly good amount of race tracks though, so this goal is still a good one to work towards. Furthermore, there are challenges for the highest difficulty, as well as some tackling the game's unique mechanics, like winning a race while out of fuel. And of course, there are leaderboards accompanying this set as well, so don't just try to become the best driver in-game, but also the best driver in general!
+
+***
+
 # Other interesting western releases this month
 
 ## Games with achievement sets
 
-No games released this month have achievement sets other than the above mentioned.
+|Game|
+|---|
+|![](https://retroachievements.org/Images/048038.png) [Devilish: The Next Possession | Bad Omen (Mega Drive)]( https://retroachievements.org/game/4229)|
 
 ## Games without achievement sets
 
