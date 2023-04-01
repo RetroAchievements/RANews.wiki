@@ -117,17 +117,19 @@ Sets with an asterisk are currently claimed.
 
 # Japanese-exclusive Releases
 
-Text
+It feels like it has been a while, but this month we also have a Japanese-only line-up where I can at the very least talk about four games. It's an Easter miracle! Shout-out to [Star Parodier](https://retroachievements.org/game/14028) which I really wanted to talk about... but then I forgot it did officially get localized on the Wii Virtual Console. Sure, you can't get it anymore now, but I would still be breaking the rules. Same applies to [Spriggan Mk. II](https://retroachievements.org/game/16983), which did officially release on the PC Engine Mini. Still not convenient, but the Shoot 'em Up gods have forbidden me to talk about the genre today apparently. Oh well, maybe next time. Let's see what else was up in the lands of the rising sun!
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/021122.png) [Fullmetal Alchemist: Stray Rondo (Game Boy Advance)]( https://retroachievements.org/game/13634)|
+|![](https://retroachievements.org/Images/045959.png) [Magical Taruruuto-kun (Mega Drive)]( https://retroachievements.org/game/10568)|
 
 | | |
 |---|---|
-|**Release dates**|JP: March 25, 2004|
+|**Release dates**|JP: April 24, 1992|
 
-Text
+I remember talking about the Game Gear variant with the same name in I believe the very first instance of This Month in Retro! I've also played it since then and I had a great time with it, can certainly recommend it if you are looking for a cute horizontal Shoot 'em Up. But as eluded in the introduction, I am not allowed to talk about Shoot 'em Ups today! _Magical Taruruuto-kun_ is a Japanese multimedia franchise that saw a total of four games on different systems all sharing the same name, but that were completely different games from each other. The game we have today is a side-scrolling platformer made by... Game Freak? With Ken Sugimori as director, Satoshi Tajiri as producer, and Junichi Masuda on sounds? Yeah, we have the unofficial Pokémon prequel on our hands here. Anyway, enough joking, time to talk about the game. Our protagonist Taruruuto-kun platforms through multiple stages and has the ability to grab- and throw objects, which funnily enough has his face plastered on them when they are grabbed. He can also glide with his wings and switch between multiple magic spells to help him defeat the magic troll Raivar. Speaking from experience with the Game Gear title, if you set your expectations to a very cutesy and charming game then this will be right up your alley. And I'm sure that next time I'll talk about _Magical Taruruuto-kun_ again, I can also give you an opinion on this variant!
+
+
 
 ***
 
