@@ -177,7 +177,11 @@ So, we have a JRPG called _Maka Maka_. A game so obscure it doesn't even have a 
 
 # Conclusion
 
-Text
+This was easily one of the best months I've written for in a long while. The Western side had so many releases I also wanted to talk about that I almost feel guilty that I couldn't, while the Japanese side also wasn't too bad; it was just unfortunate (for me) that most great games did actually get released in the west so I couldn't talk about them.
+
+It's not really too hard to guess which game won this month on pretty much every front, and that's not even me being biased. There weren't even really any misses in the games I didn't include, which says a lot. The Japanese side didn't have any massive hits this month (aside from _Kirby's Dream Land_ obviously), but still a solid line-up. Just um, watch out for _Maka Maka_. It could either be one of the weirdest experiences ever or just complete garbage that you never want to look at again.
+
+Next time, we're going to see what May 1999 has to offer! It may end up being a bit... bananas. But what kind of bananas? See you next time!
 
 ***
 
