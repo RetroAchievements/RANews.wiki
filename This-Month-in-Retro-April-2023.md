@@ -109,7 +109,7 @@ Love the achievement icons for this game by the way. A solid set that covers bot
 |![](https://retroachievements.org/Images/011516.png) [Advanced Dungeons & Dragons: Pool of Radiance (NES)]( https://retroachievements.org/game/1523)|
 |![](https://retroachievements.org/Images/013166.png) [Toxic Crusaders (NES)*]( https://retroachievements.org/game/2043)|
 |![](https://retroachievements.org/Images/041690.png) [Sol-Deace (Mega Drive)]( https://retroachievements.org/game/643)|
-|![](https://retroachievements.org/Images/000001.png) [Traysia (Mega Drive)]( https://retroachievements.org/game/4361)|
+|![](https://retroachievements.org/Images/070817.png) [Traysia (Mega Drive)]( https://retroachievements.org/game/4361)|
 
 Sets with an asterisk are currently claimed.
 
@@ -151,7 +151,7 @@ For the final two games we are also sticking to the SNES. It's been a very Ninte
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/000001.png) [F-1 Grand Prix (SNES)]( https://retroachievements.org/game/23118)|
+|![](https://retroachievements.org/Images/070816.png) [F-1 Grand Prix (SNES)]( https://retroachievements.org/game/23118)|
 
 | | |
 |---|---|
