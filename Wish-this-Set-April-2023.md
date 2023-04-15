@@ -171,3 +171,51 @@ In the main mode of the game called "Big Game Mode", you choose one of a selecti
 This is a great game that was released on a dead on arrival console. I hope it gets a RetroAchievements set someday.
 
 <br clear="left"/>
+
+## \~Hack~ SMB Extended (NES)
+
+| Game                                                                                                                                                                                                                                                 | Console                     | Genre     |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/24044" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/000001.png" alt="\~Hack~ SMB Extended"> <span>\~Hack~ SMB Extended</span></a> | NES | 2D Platforming |
+
+* Write-up by: {% rauserpic diablo666 %}
+
+<figure style="text-align:center;float:right;width:50%;height:50%">
+<img src="https://media.retroachievements.org/Images/071293.png">
+<figcaption></figcaption>
+</figure>
+
+Why would I like to see this get a set?
+
+1. Although I have tried it for a long time, replaying it now, I understand that this is an underestimated hack that exists among the community (not only romhackers, but players).
+
+2. It's a full-fledged experience to feel new, but also similar to [Mario 1](https://retroachievements.org/game/1446).
+
+3. There are three patches - one main and two additional ones. A full-fledged experience for this creation can be made by combining: "original hack" + "graphic and music changes" + "introduction of character selection (i.e. of two brothers)".
+
+4. I just want to test myself once again, but in a serious way to earn the mastery and give others the same experience.
+
+<br clear="right"/>
+
+## Vanguard Bandits (PlayStation)
+
+| Game                                                                                                                                                                                                                                                 | Console                     | Genre     |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/9007" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/049793.png" alt="Vanguard Bandits"> <span>Vanguard Bandits</span></a> | PlayStation | [Strategy](https://retroachievements.org/game/3074) |
+
+* Write-up by: {% rauserpic Alarju %}
+
+<figure style="text-align:center;float:left;width:50%;height:50%">
+<img src="https://shrines.rpgclassics.com/psx/vanguard/battlescreen.jpg">
+<figcaption></figcaption>
+</figure>
+
+Vanguard Bandits (originally called Epica Stella in Japan) is a Tactical RPG developed by Human Entertainment and released in 1998 for PlayStation 1. Its story takes place on the continent of Eptina, in a middle ages themed era, where the war between the Junaris Empire and Pharastia Kingdom is currently happening. For a war in medieval times most people would probably imagine knights with sword and shield and armies fighting in melee combat. and they would probably be right, except for the fact that in Vanguard Bandits the swords and armor are not held nor worn by soldiers, but rather piloted by them.
+
+The main aesthetic difference is probably the contrast of presenting a story in a medieval world at war, however, with soldiers piloting giant mechanic robots in combat, how could it even be possible? It’s not left without explanation (I’ll not spoil for you), and there’s no intuitive one. There’s no modern setting, Eptina really is a piece of land quite inspired in medieval Europe, and the characters live the same way intended, with no overlapping fantasy nor steampunk features, so the contradiction ends up making the identity of the game. The ATACs (as the giant mechas are called in game) feature a so important role in the aesthetic that, for a mostly 2D game, all of their attacks receive a 3D animation which is the only moment 3D animation happens in this game, showing off the ATAC with visual details and fluid movements.
+
+The battle system, which is the main mechanic of the game, really extracts the most of the Tactical RPG sub-genre; it DEMANDS the use of strategy and tactical positioning in order to win, which makes battles no walk in the park. For comparison purposes, the style is similar to [Final Fantasy Tactics](https://retroachievements.org/game/11246), so battles are played on an isometric grid where each character is positioned in one square, taking actions like moving or attacking. The comparison ends right there, though - Vanguard Bandits measures how much you can move and attack by the AP bar (Action Points), and each type of attack or even terrain where your ATAC moves consumes a different amount of AP. Added to this there is still the FP bar (Fatigue Points), which increases more or less depending on which attack your character performs OR receives. If the FP bar is filled, your ATAC freezes, not only losing one turn but leaving you completely open to enemy attacks. Of course, the same rules apply for enemies as well, which can be exploited by the player.
+
+Finally, a set for Vanguard Bandits would certainly have plenty of content for completionists. The story is linear to some extent, making it perfectly possible to build progression achievements, but it splits into 3 branches at some specific moment, leading to completely different story paths, companions in your party, and game endings, with one of these branches being a bonus, unlocked only after closing the game in the other two, with a total SARCASTIC and non-serious content. There’s still lists of ATACs met to fill, unique abilities characters can learn, missions to complete, and more. Being a strategy game, I still think there's plenty of room for challenge for any creative dev. Vaguard Bandits is not the most innovative game in the Tactical RPG genre, but not always the innovative can be positive, sometimes working with what is known delivering a quality product has the same or better result, and this game can pretty much be an example of that.
+
+<br clear="left"/>
