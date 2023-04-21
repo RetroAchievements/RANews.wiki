@@ -12,6 +12,7 @@
 * [This Month In Retro](This-Month-In-Retro-April-2023)
 * [Milestones](Milestones-April-2023)
 * [Set of the Month](Set-of-the-April-2023)
+* [It's a Long Way to the Top](Long-Way-to-the-Top-April-2023)
 
 ## March 2023
 [Editorial](Editorial-March-2023) - [Play This Set](Play-This-Set-March-2023) - [RAdvantage](RAdvantage-March-2023) - [RAnniversary](RAnniversary-March-2023) - [RASpotlight](RASpotlight-March-2023) - [Wish This Set](Wish-this-Set-March-2023) - [This Month In Retro](This-Month-In-Retro-March-2023) - [Milestones](Milestones-March-2023) - [Set of the Month](Set-of-the-March-2023) - [Current Events](Current-Events)
