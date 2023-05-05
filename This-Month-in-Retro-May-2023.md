@@ -51,11 +51,11 @@ The _Lunar_ series is a small franchise of JRPG games, with the first game being
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/019717.png) [Raiden Trad (SNES)]( https://retroachievements.org/game/3409)|
-|![](https://retroachievements.org/Images/006294.png) [Super Adventure Island (SNES)]( https://retroachievements.org/game/1198)|
-|![](https://retroachievements.org/Images/031403.png) [Xardion (SNES)]( https://retroachievements.org/game/1342)|
-|![](https://retroachievements.org/Images/060533.png) [Earnest Evans (Mega Drive)]( https://retroachievements.org/game/107)|
-|![](https://retroachievements.org/Images/028527.png) [Syd of Valis (Mega Drive)]( https://retroachievements.org/game/4467)|
+|![](https://retroachievements.org/Images/040185.png) [Hot Wheels: Turbo Racing (Nintendo 64)]( https://retroachievements.org/game/10912)|
+|![](https://retroachievements.org/Images/025641.png) [Star Wars - Episode I: Racer (Nintendo 64)]( https://retroachievements.org/game/10161)|
+|![](https://retroachievements.org/Images/037093.png) [Shadowgate 64: Trials of the Four Towers (Nintendo 64)]( https://retroachievements.org/game/10614)|
+|![](https://retroachievements.org/Images/002060.png) [Super Mario Bros. Deluxe (Game Boy Color)]( https://retroachievements.org/game/732)|
+|![](https://retroachievements.org/Images/055556.png) [Super Mario Bros. Deluxe (Game Boy Color)]( https://retroachievements.org/game/732)|
 
 ## Games without achievement sets
 
