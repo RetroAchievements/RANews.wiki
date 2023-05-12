@@ -67,6 +67,26 @@ The achievement set comes with a total of 92 achievements, focusing on a playthr
 
 ***
 
+Wow, what a great line-up of games we have so far! It would be a shame if there was an infamous game that may ruin the streak... right?
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/040255.png) [Superman: The New Superman Aventures | Superman 64 (Nintendo 64)]( https://retroachievements.org/game/10310)|
+
+| | |
+|---|---|
+|**Release dates**|NA: May 28, 1999|
+| |PAL: July 23, 1999|
+|**Sales**|410.000|
+|**Average score**|23% (GameRankings, 15 reviews)|
+| |32% (MobyGames, 24 reviews)|
+
+People are seeing the other interesting western releases of this month in just a bit and then wonder why in the name of all that is holy do I talk about this game but I just couldn't not do this okay? This game is so infamously bad that the month is defined by it, even if there were so many good releases. So where do I even start? _Superman: The New Superman Aventures_ is so comically bad that it even has a typo in its name! I could blame the French for it as "Aventures" is the French word for Adventures and the game is developed by French studio Titus Interactive, but given their track record I'll just blame it on them instead. Based on the animated television series, the player takes control over the strongest superhero in a virtual world as evil mastermind Lex Luthor trapped his acquaintances in there. To rescue them, he does not use his overpowered abilities to save them in a nanosecond, but instead resorts to following Lex's commands and do very... weird missions, mostly involving flying through a lot of rings, punching people, and other meaningless tasks. While flying through rings might not sound terribly boring (at least, it doesn't to me), technical- and control issues make it a difficult endeavor. Add in the music and graphics and then we have literally every aspect of the game being negatively received by the critics. Somehow the game did get surprisingly strong sales, though that's probably more to attribute to the IP the game is based on. Titus did claim customer feedback has been very good but nobody really believed that. Just looking at the internet, pretty much everyone anomalously agrees the game is, for a lack of better words, complete trash, with it still being seen as one of the worst games ever more than 20 years later not including the shovelware we see on digital storefronts.
+
+
+
+***
+
 # Other interesting western releases this month
 
 ## Games with achievement sets
