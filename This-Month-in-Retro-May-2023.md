@@ -81,9 +81,9 @@ Wow, what a great line-up of games we have so far! It would be a shame if there 
 |**Average score**|23% (GameRankings, 15 reviews)|
 | |32% (MobyGames, 24 reviews)|
 
-People are seeing the other interesting western releases of this month in just a bit and then wonder why in the name of all that is holy do I talk about this game but I just couldn't not do this okay? This game is so infamously bad that the month is defined by it, even if there were so many good releases. So where do I even start? _Superman: The New Superman Aventures_ is so comically bad that it even has a typo in its name! I could blame the French for it as "Aventures" is the French word for Adventures and the game is developed by French studio Titus Interactive, but given their track record I'll just blame it on them instead. Based on the animated television series, the player takes control over the strongest superhero in a virtual world as evil mastermind Lex Luthor trapped his acquaintances in there. To rescue them, he does not use his overpowered abilities to save them in a nanosecond, but instead resorts to following Lex's commands and do very... weird missions, mostly involving flying through a lot of rings, punching people, and other meaningless tasks. While flying through rings might not sound terribly boring (at least, it doesn't to me), technical- and control issues make it a difficult endeavor. Add in the music and graphics and then we have literally every aspect of the game being negatively received by the critics. Somehow the game did get surprisingly strong sales, though that's probably more to attribute to the IP the game is based on. Titus did claim customer feedback has been very good but nobody really believed that. Just looking at the internet, pretty much everyone anomalously agrees the game is, for a lack of better words, complete trash, with it still being seen as one of the worst games ever more than 20 years later not including the shovelware we see on digital storefronts.
+People are seeing the other interesting western releases of this month in just a bit and then wonder why in the name of all that is holy do I talk about this game, but I just couldn't not do this okay? This game is so infamously bad that the month is defined by it, even if there were so many good releases. So where do I even start? _Superman: The New Superman Aventures_ is so comically bad that it even has a typo in its name! I could blame the French for it as "Aventures" is the French word for Adventures and the game is developed by French studio Titus Interactive, but given their track record I'll just blame it on them instead. Based on the animated television series, the player takes control over the strongest superhero in a virtual world as evil mastermind Lex Luthor trapped his acquaintances in there. To rescue them, he does not use his overpowered abilities to save them in a nanosecond, but instead resorts to following Lex's commands and do very... weird missions, mostly involving flying through a lot of rings, punching people, and other meaningless tasks. While flying through rings might not sound terribly boring (at least, it doesn't to me), technical- and control issues make it a difficult endeavor. Add in the music and graphics and then we have literally every aspect of the game being negatively received by the critics. Somehow the game did get surprisingly strong sales, though that's probably more to attribute to the IP the game is based on. Titus did claim customer feedback has been very good but nobody really believed that. Just looking at the internet, pretty much everyone anomalously agrees the game is, for a lack of better words, complete trash, with it still being seen as one of the worst games ever more than 20 years later not including the shovelware we see on digital storefronts. Suffice to say, this is a game best left forgotten.
 
-
+But I know you, you little sadist. If it has a set, it must be played. You probably won't be surprised to hear that indeed, this game does have an achievement set. And hey, if the flying does sound interesting to you and you can somehow deal with the abysmal controls then you are in luck as you are tasked to do so without missing a single ring! Also to beat the game in the first place you have to play on the hardest difficulty sooooo good luck! I don't envy you!
 
 ***
 
@@ -97,35 +97,58 @@ People are seeing the other interesting western releases of this month in just a
 |![](https://retroachievements.org/Images/025641.png) [Star Wars - Episode I: Racer (Nintendo 64)]( https://retroachievements.org/game/10161)|
 |![](https://retroachievements.org/Images/037093.png) [Shadowgate 64: Trials of the Four Towers (Nintendo 64)]( https://retroachievements.org/game/10614)|
 |![](https://retroachievements.org/Images/002060.png) [Super Mario Bros. Deluxe (Game Boy Color)]( https://retroachievements.org/game/732)|
-|![](https://retroachievements.org/Images/055556.png) [Super Mario Bros. Deluxe (Game Boy Color)]( https://retroachievements.org/game/732)|
 
 ## Games without achievement sets
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/048038.png) [Devilish: The Next Possession \| Bad Omen (Mega Drive)*]( https://retroachievements.org/game/4229)|
-|![](https://retroachievements.org/Images/011516.png) [Advanced Dungeons & Dragons: Pool of Radiance (NES)]( https://retroachievements.org/game/1523)|
-|![](https://retroachievements.org/Images/013166.png) [Toxic Crusaders (NES)*]( https://retroachievements.org/game/2043)|
-|![](https://retroachievements.org/Images/041690.png) [Sol-Deace (Mega Drive)]( https://retroachievements.org/game/643)|
-|![](https://retroachievements.org/Images/070817.png) [Traysia (Mega Drive)]( https://retroachievements.org/game/4361)|
-
-Sets with an asterisk are currently claimed.
+|![](https://retroachievements.org/Images/000001.png) [Next Tetris, The (PlayStation)]( https://retroachievements.org/game/16991)|
+|![](https://retroachievements.org/Images/000001.png) [Warzone 2100 (PlayStation)]( https://retroachievements.org/game/16645)|
+|![](https://retroachievements.org/Images/000001.png) [Fighter Maker (PlayStation)]( https://retroachievements.org/game/5890)|
 
 ***
 
 # Japanese-exclusive Releases
 
-Text
+Unfortunately for the Japanese side, we don't have the most exciting month. A lot of them came down to low-budget Anime games, low-budget puzzle games, or visual novels that are unlikely to get a translation in the near future. Still, I didn't want to let you guys down so I do have some games to talk about that are fairly interesting! Some unfortunately don't have a translation yet, but with a month this barren I think it's acceptable to talk about them. Machine translation is apparently decent nowadays so hey, the possibility exists! But first up, let's talk about a game that actually does have a translation:
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/045959.png) [Magical Taruruuto-kun (Mega Drive)]( https://retroachievements.org/game/10568)|
+|![](https://retroachievements.org/Images/000001.png) [Last Legion UX (Nintendo 64)]( https://retroachievements.org/game/11431)|
 
 | | |
 |---|---|
-|**Release dates**|JP: April 24, 1992|
+|**Release dates**|JP: May 28, 1999|
 
-Text
+A game with a most impressive Wikipedia page that has two sentences, _Last Legion UX_ is a third-person arena shooter where the players controls a big mech called Legions. These Legions are currently used to fight for control over earth, with two opposing forces being the main competitors. One of the two decided to mess with the past to get their victory instead and send some Legions back in time, but conveniently one of the opposing side's Legion joined the travel. So now instead of fighting in the future, we fight in the past! Apparently a ton of upgrade material was sent along as well, as our mech can be fully customized for battle, be it through shields or through weapons. The mechs are very versatile as well, being able to make full use of the vertical space by jumping quite high while still attacking. With a campaign mode available as well as single-player and multi-player matches, this certainly is a game that could work as an achievement set. And hey, this game actually does have a fully completed English translation available!
+
+***
+
+The next game unfortunately doesn't have a translation yet. And that is a shame, because this is easily one of the coolest RPGs I have covered on the Japanese-exclusive side in a really long time. I immediately fell in love with it, and I hope you do too!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/000001.png) [London Seirei Tantei-dan (PlayStation)]( https://retroachievements.org/game/11431)|
+
+| | |
+|---|---|
+|**Release dates**|JP: May 20, 1999|
+
+_London Seirei Tantei-dan_ is an RPG set in Victorian London. A really underrepresented setting in video games, and when I finally discover one, it's Japanese-only, big shame. Especially when you also realise that the main protagonist is a mischievous homeless orphan who roams the streets of London, bumps into a famous detective, and then get taken in by him to become his assistance. So it literally becomes a turn-based RPG where you are solving detective cases in Victorian London, how awesome is that?? The game looks to follow a standard turn-based RPG system, but with the specific detective cases allowing for different options, as well as spirits which are a main theme of the game. Now unfortunately as mentioned before, this game does not have a translation and to my knowledge, none is in development either. More unfortunately, the game seems to be very unknown, so I hope I was able to bring this game to more people their attention because this sounds like one of those really neat games that have been lost to time.
+
+***
+
+Which brings me to yet another text-heavy game without a translation. But hey, this title sounds interesting and two of the franchise's games did make it to the west, so no harm in bringing it up right?
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/072430.png) [Culdcept Expansion (PlayStation)]( https://retroachievements.org/game/16317)|
+
+| | |
+|---|---|
+|**Release dates**|JP: May 01, 1999|
+
+_London Seirei Tantei-dan_ is an RPG set in Victorian London. A really underrepresented setting in video games, and when I finally discover one, it's Japanese-only, big shame. Especially when you also realise that the main protagonist is a mischievous homeless orphan who roams the streets of London, bumps into a famous detective, and then get taken in by him to become his assistance. So it literally becomes a turn-based RPG where you are solving detective cases in Victorian London, how awesome is that?? The game looks to follow a standard turn-based RPG system, but with the specific detective cases allowing for different options, as well as spirits which are a main theme of the game. Now unfortunately as mentioned before, this game does not have a translation and to my knowledge, none is in development either. More unfortunately, the game seems to be very unknown, so I hope I was able to bring this game to more people their attention because this sounds like one of those really neat games that have been lost to time.
 
 ***
 
