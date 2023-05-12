@@ -148,7 +148,7 @@ Which brings me to yet another text-heavy game without a translation. But hey, t
 |---|---|
 |**Release dates**|JP: May 01, 1999|
 
-_London Seirei Tantei-dan_ is an RPG set in Victorian London. A really underrepresented setting in video games, and when I finally discover one, it's Japanese-only, big shame. Especially when you also realise that the main protagonist is a mischievous homeless orphan who roams the streets of London, bumps into a famous detective, and then get taken in by him to become his assistance. So it literally becomes a turn-based RPG where you are solving detective cases in Victorian London, how awesome is that?? The game looks to follow a standard turn-based RPG system, but with the specific detective cases allowing for different options, as well as spirits which are a main theme of the game. Now unfortunately as mentioned before, this game does not have a translation and to my knowledge, none is in development either. More unfortunately, the game seems to be very unknown, so I hope I was able to bring this game to more people their attention because this sounds like one of those really neat games that have been lost to time.
+Text
 
 ***
 
