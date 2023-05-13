@@ -148,7 +148,9 @@ Which brings me to yet another text-heavy game without a translation. But hey, t
 |---|---|
 |**Release dates**|JP: May 01, 1999|
 
-Text
+_Culdcept_ is a long-running franchise of games that questions the idea of "What if we combine Monopoly with Magic the Gathering, and made it a turn-based strategy video game". You're on a virtual board where you roll a dice, and win the game by forcing opponents to land on the squares in your possession. Two of these games actually did make it to the west, namely _Culdcept Second Expansion_ for the PlayStation 2 and _Culdcept Saga_ for the Xbox 360. _Culdcept_ on the Sega Saturn is where it all started, with the game we are talking about today being the expanded port to the PlayStation 1. The very first game already embodies the formula mentioned earlier well, with the _Magic the Gathering_ aspect being that the squares players can land on are defended by creatures summoned by a card. Advance through the game to get more cards, and place them on specific coloured squares to give them bonuses. 
+
+If this does interest you then good news! While this game does not have a fan translation nor a set, the localized PlayStation 2 game does have an [achievement set](https://retroachievements.org/game/19934). If you want to learn more about this franchise, this is absolutely a good place to start!
 
 ***
 
