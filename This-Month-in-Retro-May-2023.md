@@ -154,9 +154,25 @@ If this does interest you then good news! While this game does not have a fan tr
 
 ***
 
+A lot of the Japanese side was on the PlayStation 1 today, and for the last game we will also be remaining on this system. Not too surprising when it has one of the biggest game libraries ever, but it's always fun to discover some games most people are unlikely to know about. And hey, for this one a translation may not be necessary!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/000001.png) [70's Robot Anime: Geppy-X - The Super Boosted Armor (PlayStation)]( https://retroachievements.org/game/16320)|
+
+| | |
+|---|---|
+|**Release dates**|JP: May 27, 1999|
+
+Now this is the perfect game to finish of with because while the title says anime, it actually isn't based on an existing IP. Rather, it was designed as an affectionate parody to 70s Mecha anime popular at the time--specifically those of Go Nagai, such as _Mazinger-Z_ and _Getter Robo_. Still, you probably wouldn't tell it's not an anime as the game is full with video clips and Japanese songs to give you the illusion it truly is based on an existing IP. For example, every level starts with an opening, commercial breaks/eye catches, and an ending with episode tease. But the question remains... what is this game actually? _70's Robot Anime: Geppy-X_ is a horizontal Shoot 'em Up, with the robot Geppy-X being able to take on three different models also inspired by 70's anime. While I can't speak for the quality due to the few fan opinions there are to find, it looks like a solid game for Shmup enjoyers. As it is a Shmup game, I don't think a translation is a necessity to enjoy this game--especially when most of the dialogue is spoken. But it may be worthwhile to wait a little bit longer, as a translation is in progress as we speak!
+
+***
+
 # Conclusion
 
-Text
+We had a solid month to look at today, with several big hits and overlooked gems. Of course, we cannot ignore that one game leaving its very ugly mark on this month, but ignoring it we sure had some interesting titles. I already showed my bias with _Bomberman Quest_, but both _Lunar: Silver Star Story Complete_ and _Star Ocean: The Second Story_ are excellent titles for RPG fans. Not to ignore the titles I've listed in the interesting section as well, of which _Super Mario Bros. Deluxe_ is most likely the one with the most financial success this month. I just... really hate that game for its screen crunch, sorry. The Japanese side didn't have any massive hits this month, but I'm still glad I got to discover some of these. I need the Victorian London RPG and I need it now.
+
+Heads up, there is no This Month in Retro coming next month! I will be on a vacation for most of the month and preparing for it in advance, so I will see you again in July. As for what year... I haven't decided yet. I want to give the far future another try and cover some Nintendo DS/PSP games while I'm at it, but that's something we'll have to wait and see. See you guys next time!
 
 ***
 
