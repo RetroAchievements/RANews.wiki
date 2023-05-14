@@ -102,9 +102,9 @@ But I know you, you little sadist. If it has a set, it must be played. You proba
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/000001.png) [Next Tetris, The (PlayStation)]( https://retroachievements.org/game/16991)|
-|![](https://retroachievements.org/Images/000001.png) [Warzone 2100 (PlayStation)]( https://retroachievements.org/game/16645)|
-|![](https://retroachievements.org/Images/000001.png) [Fighter Maker (PlayStation)]( https://retroachievements.org/game/5890)|
+|![](https://retroachievements.org/Images/073106.png) [Next Tetris, The (PlayStation)]( https://retroachievements.org/game/16991)|
+|![](https://retroachievements.org/Images/073107.png) [Warzone 2100 (PlayStation)]( https://retroachievements.org/game/16645)|
+|![](https://retroachievements.org/Images/073108.png) [Fighter Maker (PlayStation)]( https://retroachievements.org/game/5890)|
 
 ***
 
@@ -114,7 +114,7 @@ Unfortunately for the Japanese side, we don't have the most exciting month. A lo
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/000001.png) [Last Legion UX (Nintendo 64)]( https://retroachievements.org/game/11431)|
+|![](https://retroachievements.org/Images/073109.png) [Last Legion UX (Nintendo 64)]( https://retroachievements.org/game/11431)|
 
 | | |
 |---|---|
@@ -158,7 +158,7 @@ A lot of the Japanese side was on the PlayStation 1 today, and for the last game
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/000001.png) [70's Robot Anime: Geppy-X - The Super Boosted Armor (PlayStation)]( https://retroachievements.org/game/16320)|
+|![](https://retroachievements.org/Images/073110.png) [70's Robot Anime: Geppy-X - The Super Boosted Armor (PlayStation)]( https://retroachievements.org/game/16320)|
 
 | | |
 |---|---|
