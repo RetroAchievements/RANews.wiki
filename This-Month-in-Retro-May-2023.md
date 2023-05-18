@@ -128,7 +128,7 @@ The next game unfortunately doesn't have a translation yet. And that is a shame,
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/000001.png) [London Seirei Tantei-dan (PlayStation)]( https://retroachievements.org/game/11431)|
+|![](https://retroachievements.org/Images/073413.png) [London Seirei Tantei-dan (PlayStation)]( https://retroachievements.org/game/24368)|
 
 | | |
 |---|---|
