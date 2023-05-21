@@ -1,5 +1,3 @@
-WORK IN PROGRESS, DO NOT PUBLISH
-
 Wish This Set is a showcase for our passionate community members to write about the games they love that aren't yet represented on the site. Is there a game you'd like to see receive an achievement set? Let us know by sending a private message to {% rauserpic RANews %}. We encourage you to explain what makes the game so special to you, and you may be featured in a future issue of RANews!
 
 ## Assault Suit Leynos 2 (Saturn)
@@ -149,102 +147,73 @@ Despite having just one scenario to play, there is a ton of potential in a set f
 
 <br clear="left"/>
 
-WORK IN PROGRESS, DO NOT PUBLISH
-
-## Mortal Kombat: Deception (PlayStation 2)
+## Rumble Racing (PlayStation 2)
 
 | Game                                                                                                                                                                                                                                                 | Console                     | Genre     |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
-| <a class="gameicon-link" href="https://retroachievements.org/game/19358" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/067250.png" alt="Mortal Kombat: Deception"> <span>Mortal Kombat: Deception</span></a> | PlayStation 2 | [3D Fighting](https://retroachievements.org/game/8359) |
+| <a class="gameicon-link" href="https://retroachievements.org/game/3107" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/000001.png" alt="Rumble Racing"> <span>Rumble Racing</span></a> | PlayStation 2 | Racing |
 
-* Writeup by: {% rauserpic Enagonius %}
+* Writeup by: {% rauserpic ViceroyOfMonteCristo %}
 
 <figure style="text-align:center;float:right;width:50%;height:50%">
-<img src="https://cdn.mobygames.com/screenshots/11514765-mortal-kombat-deception-xbox-zombie-liu-kang-is-an-unlockable-fi.jpg">
+<img src="https://cdn.mobygames.com/screenshots/261320-rumble-racing-playstation-2-this-is-a-gameplay-shot-you-can-see-.jpg">
 <figcaption></figcaption>
 </figure>
 
-Looking back at my childhood, playing alone at home or hosting gaming sessions with friends, visiting cousins and colleagues, sharing cartridges (later CDs and then DVDs)... having fun. All of that brings back sweet memories of easier times of undisputed leisure and that sense of wonder while discovering new games; that doesn't mean we were exempt from frustration even in the hobby as an early gamer, as there are genres, styles or specific titles where we are simply not good at. Fighting games were my Achilles' heel when it came to being plainly straight bad at. I was stubborn, and spent entire afternoons in videogame renting places trying a bunch of SNES fighters, only to be utterly destroyed by both the AI and all my friends – it always felt weird because I liked to think of myself as a "complete" (or simply eclectic) gamer, savouring and mastering skill-based stuff just as much as I engaged and evolved in more strategy-centered things. Then why couldn't I do infinite combos in [Mortal Kombat](https://retroachievements.org/game/3420) or skip-break those frames in [Street Fighter](https://retroachievements.org/game/8823)?
+In the late 1990s and early 2000s, EVERYONE wanted to hop onto the combat racing genre that was popularized by Mario Kart 64. Naturally you had other franchises hop on with direct Kart Racing clones, such as Crash Bandicoot in the form of [Crash Team Racing](https://retroachievements.org/game/10438), or Sonic in the form of [Sonic Drift](https://retroachievements.org/game/12648), but there was a small group of companies that put out combat racing games that weren't based off one of their own IPs. [NASCAR Rumble](https://retroachievements.org/game/15934) was an example of that on the PS1, with EA choosing to use actual NASCAR vehicles in place of go-karts. What resulted was a surprisingly competent racing game, and naturally EA wanted to bring that success to the PS2 era.
 
-My first positively progressive experience with fighting games was [Tekken 3](https://retroachievements.org/game/11259) on PS1... A 3D fighting game. Even though I had already played titles like [Bloody Roar](https://retroachievements.org/game/11386) and the like, it was that more tactical-oriented maneuvering and the satisfaction of seeing limbs dodge really close to the polygons of an adversary in tridimensional fashion (specifically while playing wiith Hwoarang) of Tekken that allowed me introduce myself to combos and the like; not that I was oblivious to all that before, but in some cases I couldn't wrap my head into the mindset a game required ([King of Fighters](https://retroachievements.org/game/9472) felt like a chore to learn as a kid) or simply couldn't make myself care to learn (robotically memorizing combos for [Killer Instinct](https://retroachievements.org/game/279) was so boring to my younger self). Today I appreciate all that and I know it was just not the right time for me to enter that world of punches, kicks and grapples, but it was that spinning and twirling stravaganzza from Tekken 3 that made my eyes open wide and shine in front of the screen because of what I saw, did and accomplished in it.
+In a very uncommon move, EA decided to follow up the success of NASCAR Rumble by not renewing their license with NASCAR and instead making a sequel with entirely original content. If you enjoyed the first game, Rumble Racing builds on it well with better item pools (only human players can get tornadoes, and only when in the bottom of the pack), better AI balancing (the other racers no longer spam tornadoes and freeze balls at you every 5 seconds), and overall better vehicle handling than before. In addition to all this, they've also added a stunt system which rewards you with boost for each one you successfully perform while airborne.
 
-I had a lot of fun in [Mortal Kombat II](https://retroachievements.org/game/647) on my old SNES with my friends and cousins. I felt accomplished to finally beat Shao Kahn by myself in [Ultimate Mortal Kombat 3](https://retroachievements.org/game/582). But when I bought Mortal Kombat: Deception – and I hear it was more popular here in Brazil than other titles that were huge breakthroughs in the foreign market – it created some kind of reverse psychology in me. I remembered how I liked Tekken (from 3 to 5) because of the tridimensional movement, the cadence that followed blows when they landed onto the adversary, the sparse use of grapples and throws amidst hits etc., while it also made me appreciate more the classic 2D fighting games, probably out of nostalgia and remembrance (and I attribute all those feelings to the interest I gained years later to more deliberately frenzied battles, such as [Guilty Gear](https://retroachievements.org/game/14481)... but that's a story for another time).
+While it may have a smaller track pool than the original (with 2 tracks in this game being remasters of tracks from the first game), each one is much more distinguishable in its style and layout than before. Additionally, the game's specialty cars (unlocked by finding and destroying a literal Easter Egg in each track) are less generic and more absurd than the first game, such as a pickup truck with a missile strapped to its bed, a car whose entire chassis is a jet engine, and a fighter jet body on wheels.
 
-So yeah, my love for this game wouldn't be this huge if it wasn't for such a trajectory I faced in the whole genre until I came to use Deception as the divisive point being a complete layman and then becoming a fan of a multitude of fighting games. But I can't leave this text without a brief review of what makes me appreciate the game for itself...
-
-The interaction with the stages made the tridimensional movement even more strategic, since now positioning meant a lot, since traps that dealt more damage while changing arena (which was possible in earlier 2D MK games in a much more vague and generic way in each level) or even insta-killing places that caused pure dread to both participants when the fight was moving near it. The stage was also sometimes filled with weapons that you could grab and use against your foe, and this kind of beat-em-up mentality was full of risk-and-reward when it meant sacrifice mobility, damage or reach for another of these attributes. Speaking of weapons, almost all characters have one sort of weapon among their fighting styles, which you could change at any moment during the fight, and it was much more than simply entering or leaving a stance, but it is almost like playing a different character entirely (yet it fits the overall theme and personality for each of them). Since I already touched upon the subject of characters, I find it impressive what they did with all of them here – new and old – reimagining classic entries of the franchise with a fresh makeover and making an impressively good presentation to unknown additions; that together with a fun story full of lore and plot twists makes for an unforgettable experience. An experience I hope we all can live with achievements.
+Rumble Racing is much more of its own game than its predecessor, given that EA no longer had to rely on an existing licensed IP to draw in players, and it certainly shows it in regards to both visual style and gameplay. It's not the most difficult or lengthy game, but it's also because of those things that I have a tendency to replay it once a year or so. I'd highly recommend this game to both new and experienced arcade racing fans alike.
 
 <br clear="right"/>
 
-## Road Rash (3DO Interactive Multiplayer)
+## Contra: Shattered Soldier (PlayStation 2)
 
 | Game                                                                                                                                                                                                                                                 | Console                     | Genre     |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
-| <a class="gameicon-link" href="https://retroachievements.org/game/1007" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/000001.png" alt="Road Rash"> <span>Road Rash</span></a> | 3DO Interactive Multiplayer | Racing |
+| <a class="gameicon-link" href="https://retroachievements.org/game/5669" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/000001.png" alt="Contra: Shattered Soldier"> <span>Contra: Shattered Soldier</span></a> | PlayStation 2 | Action |
 
-* Writeup by: {% rauserpic amine456 %}
+* Writeup by: {% rauserpic guiltchip %}
 
 <figure style="text-align:center;float:left;width:50%;height:50%">
-<img src="https://cdn.mobygames.com/screenshots/11632845-road-rash-3do-fighting-on-the-pacific-highway-track.jpg">
+<img src="https://gamefaqs.gamespot.com/a/screen/full/9/5/8/492958.jpg">
 <figcaption></figcaption>
 </figure>
 
-Road Rash is a 1994 racing and vehicular combat video game originally published by Electronic Arts (EA) for the 3DO Interactive Multiplayer.
+Konami's Contra: Shattered Soldier, originally released as Shin Contra (真魂斗羅, Shin Kontora) in Japan, is a game that deserves an achievement set. Developed by Team Kijirushi, a group of staff members within Konami Computer Entertainment Tokyo, the game marks a return to the two-dimensional gameplay style employed by the series prior to Contra: Legacy of War.
 
-This version of road rash is the pinnacle of the series, not only better than the rest of the 32-bit ports ([Sega CD](https://retroachievements.org/game/15564), [PS1](https://retroachievements.org/game/4534), Saturn and Windows) but this is, in my opinion, the best Road Rash game ever, bar none. Racing and beating up your opponents is super fun. The game also makes great use of FMVs and has a fantastic licensed grunge soundtrack. This is most likely the best game on the 3DO, and one of the few games that made owning a 3DO at the time worthwhile.
+The game is played entirely in 2D from a side-view perspective, with fully polygonal graphics. The controls and abilities are similar to the ones featured in [Contra III: The Alien Wars](https://retroachievements.org/game/344). One major departure in Shattered Soldier is the omission of power-up items. Instead, the player is equipped with one of three permanent weapons that can be switched at any point, each with a standard automatic shot and an alternate charge shot, for a total of six types of shots.
 
-The goal of the game is to advance through five levels set in California by finishing in third place or higher in five races on each level. During a race, you can attack your opponents as they can attack you back. The racer uses punches and kicks by default, but weapons are available by stealing them from the opponents. The opponents become faster and harder to beat after each race; to make your life easier, you start with a certain amount of money and you get cash prizes for each successful race, which you can then use to buy better bikes.
+The game introduces a "hit rate" system which gauges the number of enemies destroyed as a form of performance metric. Every unique target that is destroyed in each stage, whether it be an actual enemy or an object in the area, increases this ratio. A high hit-ratio, along with the minimization of lives lost and continues used, is essential to receive the better endings, and consequently unlock additional extra features.
 
-In the main mode of the game called "Big Game Mode", you choose one of a selection of characters, each with different statistics and different amounts of starting money. Some characters are for example faster but weaker, while others are slower but have stronger attacks. All of this adds depth to the game.
+Like [Contra: Hard Corps](https://retroachievements.org/game/120), Shattered Soldier has multiple endings, but the ending received now depends on player performance, rather than the path taken during the course of a game. The player can replay previously completed stages to achieve better grades before proceeding to the fifth stage. After that point, the player must play through the remaining set of stages continuously.
 
-This is a great game that was released on a dead on arrival console. I hope it gets a RetroAchievements set someday.
+Despite its impressive gameplay mechanics and performance metrics, Contra: Shattered Soldier currently does not have an achievement set. However, this game certainly deserves one. The hit rate system, coupled with the need for a high hit-ratio and the minimization of lives lost and continues used, makes for a challenging and rewarding experience for hardcore gamers. The addition of achievements would not only add to the game's replay value, but also provide an additional layer of challenge and satisfaction for players who aim to obtain 100% completion.
+
+In conclusion, Contra: Shattered Soldier is a game that not only delivers a fun and exciting experience but also challenges players to improve their performance. Its unique gameplay mechanics and performance metrics make it a perfect candidate for an achievement set. For hardcore gamers who are looking for a game that rewards skill and perseverance, this game should not be missed.
 
 <br clear="left"/>
 
-## \~Hack~ SMB Extended (NES)
+## Tokyo Xtreme Racer: Drift 2 (PlayStation 2)
 
 | Game                                                                                                                                                                                                                                                 | Console                     | Genre     |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
-| <a class="gameicon-link" href="https://retroachievements.org/game/24044" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/000001.png" alt="\~Hack~ SMB Extended"> <span>\~Hack~ SMB Extended</span></a> | NES | 2D Platforming |
+| <a class="gameicon-link" href="https://retroachievements.org/game/20775" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/000001.png" alt="Tokyo Xtreme Racer: Drift 2"> <span>Tokyo Xtreme Racer: Drift 2</span></a> | PlayStation 2 | Racing |
 
-* Write-up by: {% rauserpic diablo666 %}
+* Write-up by: {% rauserpic WeerDough %}
 
 <figure style="text-align:center;float:right;width:50%;height:50%">
-<img src="https://media.retroachievements.org/Images/071293.png">
+<img src="https://i.ibb.co/3SbRXq9/image.png">
 <figcaption></figcaption>
 </figure>
 
-Why would I like to see this get a set?
+Tokyo Xtreme Racer: Drift 2 is a bit of an odd duck, a late entry in Genki's [niche series](https://retroachievements.org/game/9556) of racers, normally about highway racing, though Drift 2 drops all of that and opts for mountain battles à la [Initial D](https://retroachievements.org/game/19623). It was released in 2007 on the PS2, two years after the Japanese release as "Kaido Battle 3" (Yes, 3. They skipped Kaido Battle 2 in the US). It was also one of those games that was universally panned by critics, but beloved by fans. It certainly falls into the category where you have to already love racing games to enjoy it, as it's a far cry from any [Need for Speed](https://retroachievements.org/game/6650) or [Midnight Club](https://retroachievements.org/game/8791) of the era. In fact, many compare it to [Gran Turismo](https://retroachievements.org/game/8804) in how it drives, as well as the wide variety of vehicles and depth of tuning for your machine. While it probably isn't quite on that level, it's still impressively close and perfectly hits that niche of "console realistic" where it can still be played with a controller, but you need to know what you're doing or else you'll be eating guardrail again and again and again.
 
-1. Although I have tried it for a long time, replaying it now, I understand that this is an underestimated hack that exists among the community (not only romhackers, but players).
+The gameplay is split up into two segments, daytime racing and nighttime racing. During the day you're mostly doing sanctioned racing, such as time trials or drift challenges, in order to impress sponsors, make money, and upgrade your machine. However, it's during the night where you find the real meat of the game. It's here you engage in duels with hundreds of rival racers, each with their own name, their own biography, and their own profile. You can even befriend other drivers through winning and gain access to borrow their car. Befriend all racers subset, anyone?
 
-2. It's a full-fledged experience to feel new, but also similar to [Mario 1](https://retroachievements.org/game/1446).
+All of this leads to you getting caught up in a power struggle between rival racing teams which plays out both on the mountains, and on an in-game message board that's used to present most of the story. It's very brief, and completely ignorable if you couldn't care less about the story of a racing game, but adds just enough mystery into the mix to keep you hooked without being overbearing.
 
-3. There are three patches - one main and two additional ones. A full-fledged experience for this creation can be made by combining: "original hack" + "graphic and music changes" + "introduction of character selection (i.e. of two brothers)".
-
-4. I just want to test myself once again, but in a serious way to earn the mastery and give others the same experience.
-
-<br clear="right"/>
-
-## Vanguard Bandits (PlayStation)
-
-| Game                                                                                                                                                                                                                                                 | Console                     | Genre     |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
-| <a class="gameicon-link" href="https://retroachievements.org/game/9007" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/049793.png" alt="Vanguard Bandits"> <span>Vanguard Bandits</span></a> | PlayStation | [Strategy](https://retroachievements.org/game/3074) |
-
-* Write-up by: {% rauserpic Alarju %}
-
-<figure style="text-align:center;float:left;width:50%;height:50%">
-<img src="https://shrines.rpgclassics.com/psx/vanguard/battlescreen.jpg">
-<figcaption></figcaption>
-</figure>
-
-Vanguard Bandits (originally called Epica Stella in Japan) is a Tactical RPG developed by Human Entertainment and released in 1998 for PlayStation 1. Its story takes place on the continent of Eptina, in a middle ages themed era, where the war between the Junaris Empire and Pharastia Kingdom is currently happening. For a war in medieval times most people would probably imagine knights with sword and shield and armies fighting in melee combat. and they would probably be right, except for the fact that in Vanguard Bandits the swords and armor are not held nor worn by soldiers, but rather piloted by them.
-
-The main aesthetic difference is probably the contrast of presenting a story in a medieval world at war, however, with soldiers piloting giant mechanic robots in combat, how could it even be possible? It’s not left without explanation (I’ll not spoil for you), and there’s no intuitive one. There’s no modern setting, Eptina really is a piece of land quite inspired in medieval Europe, and the characters live the same way intended, with no overlapping fantasy nor steampunk features, so the contradiction ends up making the identity of the game. The ATACs (as the giant mechas are called in game) feature a so important role in the aesthetic that, for a mostly 2D game, all of their attacks receive a 3D animation which is the only moment 3D animation happens in this game, showing off the ATAC with visual details and fluid movements.
-
-The battle system, which is the main mechanic of the game, really extracts the most of the Tactical RPG sub-genre; it DEMANDS the use of strategy and tactical positioning in order to win, which makes battles no walk in the park. For comparison purposes, the style is similar to [Final Fantasy Tactics](https://retroachievements.org/game/11246), so battles are played on an isometric grid where each character is positioned in one square, taking actions like moving or attacking. The comparison ends right there, though - Vanguard Bandits measures how much you can move and attack by the AP bar (Action Points), and each type of attack or even terrain where your ATAC moves consumes a different amount of AP. Added to this there is still the FP bar (Fatigue Points), which increases more or less depending on which attack your character performs OR receives. If the FP bar is filled, your ATAC freezes, not only losing one turn but leaving you completely open to enemy attacks. Of course, the same rules apply for enemies as well, which can be exploited by the player.
-
-Finally, a set for Vanguard Bandits would certainly have plenty of content for completionists. The story is linear to some extent, making it perfectly possible to build progression achievements, but it splits into 3 branches at some specific moment, leading to completely different story paths, companions in your party, and game endings, with one of these branches being a bonus, unlocked only after closing the game in the other two, with a total SARCASTIC and non-serious content. There’s still lists of ATACs met to fill, unique abilities characters can learn, missions to complete, and more. Being a strategy game, I still think there's plenty of room for challenge for any creative dev. Vaguard Bandits is not the most innovative game in the Tactical RPG genre, but not always the innovative can be positive, sometimes working with what is known delivering a quality product has the same or better result, and this game can pretty much be an example of that.
-
-<br clear="left"/>
+As I said before, TXR Drift 2 is a niche game. It was built on a budget but by a team dedicated to the genre and car culture in general. A LOT of love and passion went into the game and it shows. Even by today's standards, Drift 2 is an incredible and underrated gem of a game that deserves every bit of appreciation it can get.
