@@ -217,3 +217,22 @@ The gameplay is split up into two segments, daytime racing and nighttime racing.
 All of this leads to you getting caught up in a power struggle between rival racing teams which plays out both on the mountains, and on an in-game message board that's used to present most of the story. It's very brief, and completely ignorable if you couldn't care less about the story of a racing game, but adds just enough mystery into the mix to keep you hooked without being overbearing.
 
 As I said before, TXR Drift 2 is a niche game. It was built on a budget but by a team dedicated to the genre and car culture in general. A LOT of love and passion went into the game and it shows. Even by today's standards, Drift 2 is an incredible and underrated gem of a game that deserves every bit of appreciation it can get.
+
+## Tales of Innocence (Nintendo DS)
+
+| Game                                                                                                                                                                                                                                                 | Console                     | Genre     |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
+| <a class="gameicon-link" href="https://retroachievements.org/game/5056" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/032192.png" alt="Tales of Innocence"> <span>Tales of Innocence</span></a> | Nintendo DS | Action RPG |
+
+* Writeup by: {% rauserpic Nepiki %}
+
+<figure style="text-align:center;float:left;width:50%;height:50%">
+<img src="https://media.retroachievements.org/Images/032193.png">
+<figcaption></figcaption>
+</figure>
+
+Tales of Innocence is one of the few remaining mainline [Tales](https://retroachievements.org/game/9482) games that had the unfortunate fate of never seeing the light of day in the west. Even when it got a remake on the PlayStation Vita like Tales of Hearts R did, they decided not to bring it over. And that is a shame since Tales of Innocence is an interesting release in this series. The story focuses on a group of characters who, despite living a normal life, are actually reincarnations of divine beings who tried merging their world with the human world many years ago but succeeded only partially due to not everyone being in agreement. Our main protagonists are conveniently the reincarnations of avatars who had an important role in this event, and when their powers start to slowly awaken, the actions of their past life starts having an impact on who they are now. Who may have been a friend otherwise may now end up on the enemy side, and vice versa. Not to mention that the entire world of this game is at war with each other, partially fueled by the awakening of these reincarnations. It's an interesting tale for sure, but the character relationships is arguably what caught me the most. Both Ruca Milda and Spada Belforma are some of my absolute favourite Tales of characters, and Illia Animi completes the group triangle of loveable friends who may or may not want to bully Ruca a bit too often, but with good intentions.
+
+But most impressively, Tales of Innocence follows up after Tales of the Abyss, one of the most acclaimed 3D titles in the franchise. And instead of going the route of 2D that Tales of Hearts went, they continued making this a 3D Tales of games on the Nintendo DS. Free movement, Mystic arts; everything is here. The game still looks good and the story is mostly voiced, making this a seriously impressive game on the system. Of course it is still a Nintendo DS game at heart, so don't expect the gameplay to be as expansive as most 3D titles, but it still works well for what it is and really encourages the player to combo artes together. The only real downside, if my memory serves me right, is that the dungeons were a bit lame to go through, feeling more like afterthoughts and having a bit of an uninteresting, unrewarding maze-like design. Still, this is a highly underappreciated title in the franchise that I certainly recommend giving a look. Fortunately, the Nintendo DS version comes with an excellent fan translation, so we can all enjoy it!
+
+<br clear="left"/>
