@@ -2,6 +2,9 @@
 
 * [Current Events](Current-Events)
 
+## June 2023
+* [RAnniversary](RAnniversary-June-2023)
+
 ## May 2023
 * [Play This Set](Play-This-Set-May-2023)
 * [RAnniversary](RAnniversary-May-2023)
