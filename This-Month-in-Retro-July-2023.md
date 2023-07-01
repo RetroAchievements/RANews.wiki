@@ -6,19 +6,20 @@ Fear not though, I still have a selection of games to talk about for you! The we
 
 # Western Releases
 
-Text
+As mentioned in the intro, there is a smaller selection of games to talk about. Granted, that could mean we have a quality over quantity case right? If the first game is anything to go by, absolutely!
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/051742.png) [Bomberman Quest (Game Boy Color)]( https://retroachievements.org/game/5108)|
+|![](https://retroachievements.org/Images/071911.png) [Wild Guns (SNES)]( https://retroachievements.org/game/340)|
 
 | | |
 |---|---|
-|**Release dates**|JP: December 24, 1998|
-| |NA: May ??, 1999|
-| |PAL: November ??, 1999|
+|**Release dates**|JP: August 12, 1994|
+| |NA: July ??, 1995|
+| |PAL: October 30, 1996|
 |**Sales**|N/A|
-|**Average score**|79% (MobyGames, 6 reviews)|
+|**Average score**|79% (GameRankings, 4 reviews)|
+| |81% (MobyGames, 21 reviews)|
 
 Text
 
