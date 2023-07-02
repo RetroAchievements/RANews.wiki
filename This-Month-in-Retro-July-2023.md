@@ -59,7 +59,7 @@ Back to the SNES we go after that short diversion. This month would see only one
 |**Average score**|45% (GameRankings, 5 reviews)|
 | |53% (MobyGames, 9 reviews)|
 
-_Secret of the Stars_, more commonly referred to as _Tecmo Secret of the Stars_ because they loved putting their name in big letters before all of their games released during this era, is a turn-based JRPG released exclusively for the SNES. The game follow a young boy named Ray, in a classic "save the world from an ancient evil force" scenario. Ray is the leader of the Aqutallion warriors, a clan consisting of four other friends who travel the world and undergo trials to prove they have what it takes to prevent world destruction. Along the way, they also meet a dozen other characters to assist them in battle, which is also the most important aspect of the game as the bond between companions results in new special techniques that can be utilized in battle. While aspects such as having two separate parties to control and switch between sounds cool, critics were not very kind to _Secret of the Stars_. It was very grindy and just not very impressive from a graphical- and gameplay standpoint when many classics already came out before this one. Players on the other hand tend to go to either extremes, calling it one of the worst RPGs they've ever played, or a solid enough underrated gem. Most of the comments on RetroAchievements are fairly positive however, citing it as a neat simple RPG. Do beware that the translation is also a bit on the simpler side however. Perhaps unsurprisingly do its negative reception, _Secret of the Stars_ was never seen again beyond the initial rerun, and never re-releases either.
+_Secret of the Stars_, more commonly referred to as _Tecmo Secret of the Stars_ because they loved putting their name in big letters before all of their games released during this era, is a turn-based JRPG released exclusively for the SNES. The game follow a young boy named Ray, in a classic "save the world from an ancient evil force" scenario. Ray is the leader of the Aqutallion warriors, a clan consisting of four other friends who travel the world and undergo trials to prove they have what it takes to prevent world destruction. Along the way, they also meet a dozen other characters to assist them in battle, which is also the most important aspect of the game as the bond between companions results in new special techniques that can be utilized in battle. While aspects such as having two separate parties to control and switch between sounds cool, critics were not very kind to _Secret of the Stars_. It was very grindy and just not very impressive from a graphical- and gameplay standpoint when many classics already came out before this one. Players on the other hand tend to go to either extremes, calling it one of the worst RPGs they've ever played, or a solid enough underrated gem. Most of the comments on RetroAchievements are fairly positive however, citing it as a neat simple RPG. Do beware that the translation is also a bit on the simpler side however. Perhaps unsurprisingly do its negative reception, _Secret of the Stars_ was never seen again beyond the initial run, and never re-released either.
 
 The game comes with a pretty cozy set of achievements, mostly focusing on progression as well as obtaining every item. Not much more to say about it as you know exactly what needs to be done, but that is certainly good enough for a game like this. Do beware that there are missable achievements, so preparation is advised!
 
@@ -82,19 +82,47 @@ I love the tales of King Arthur to death, but then I learned this game is actual
 
 # Japanese-exclusive Releases
 
-Text
+While the Western side was lacking, the Japanese side had a lot more games to choose from--too many even. RPG fans especially were eating well this month, but there were also a few Platforming and Racing games released. I also found this really cool dungeon crawler called [Dun Quest: Majin Fuuin no Densetsu](https://retroachievements.org/game/23103), but it has no translation so I didn't include it in today's coverage. All the games I will be talking about today either have an English translation patch, or are playable perfectly without knowledge of moonrunes. Several of these also have achievement sets, including:
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/073109.png) [Last Legion UX (Nintendo 64)]( https://retroachievements.org/game/11431)|
+|![](https://retroachievements.org/Images/069599.png) [Emerald Dragon (SNES)]( https://retroachievements.org/game/2840)|
 
 | | |
 |---|---|
-|**Release dates**|JP: May 28, 1999|
+|**Release dates**|JP: July 28, 1995|
 
-Text
+For the first time in ages, we have an RPG that does not have either SquareSoft or Enix attached to it somewhere. In comes _Emerald Dragon_, a role-playing video game initially developed for Japanese home computers by fairly unknown developer Glodia, and later developed for the PC Engine and Super Famicom by Alfa System. What's especially interesting about this game is how distinct it feels on the Super Famicom when compared to other games in the genre, specifically in the story- and gameplay department. The first part especially, as it has some influences from Zoroastrian mythology in its characters and locations, which is something very rarely explored in the world of video games. The game follows the story of Atrushan, a young warrior possessing the power a dragon to venture out in the world and uncover the truth of the ancient conflict between humans and dragons who used to live together in peace. Given its PC roots, the combat system is also fairly original, having a top-down perspective where the player can move around and attack as long as their action bar allows it. The player does only have control over the main character however which does make it a bit automated, but the unique approach does make up for it. There are not a lot of player opinions I could find, but they generally come down to really enjoying the game barring the slight flaw in battle I mentioned earlier. The English fan-translation has been completed since 2014, and is also used for the achievement set.
+
+Given that I have plans to play the game myself in the future, I didn't look at the achievement set in too much detail. Regardless, it has what you would expect: progression, getting all items, and a bunch op extra sidequests. Developer suspect15 made sure to also cover all of the missable content with achievements, so you will be exploring all this game has to offer. Do beware that you need to download a patch from the forum before playing to prevent the debug cheat from removing all challenge!
 
 ***
+
+A fairly well-known mascot from the 90s also got a sequel this month, though surprisingly it never saw an English release while the game before did. Good thing this is still perfectly playable, with- or without patch!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/000001.png) [Super Bonk 2 \| Super Genjin 2 (SNES)]( https://retroachievements.org/game/3755)|
+
+| | |
+|---|---|
+|**Release dates**|JP: July 28, 1995|
+
+_Super Bonk 2_ released one year after _Super Bonk_, and is the fifth and final mainline game in the _Bonk_ series. Readers of This Month in Retro might remember we talked about the bald caveman before, but in short, this character was designed to be the mascot for the TurboGrafx-16 but ended up seeing more adventures beyond that console, including the SNES. _Super Bonk_ was the first game released on the SNES and remained pretty faithful to what came before, having Bonk use his head to "bonk" into enemies, and transform into a variety of creatures. The sequel emphasizes the transformations even more, making this a worthy sequel to the bizarre world of this caveman. Due to releasing a bit later in the system's lifetime, they went all out with vibrant and detailed graphics, making this game a treat for the eyes--especially in some of the themed stages, like a haunted level where Bonk dies and turns into a zombie while his spirit self keeps him alive throughout. Opinions range from good to great, some even calling it the best game in the series! Unfortunately the translation patch is not fully complete, though it does cover most of the important dialogues that you need to understand how to play the game, including the tutorial. The game does not have an achievement set yet, making it one of the few mainline _Bonk_ games without achievements. Maybe this write-up makes that subject to change?
+
+***
+
+For the Racing game fans, we also have an interesting release this month that focuses on... small Japanese passenger cars? Okay then.
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/000001.png) [Kat's Run - Zennihon K Car Senshuken (SNES)]( https://retroachievements.org/game/3120)|
+
+| | |
+|---|---|
+|**Release dates**|JP: July 14, 1995|
+
+_Kat's Run - Zennihon K Car Senshuken_ is a blend between an Arcade Racing game, as well as a Kart Racer, featuring small Japanese passenger cars that have been very popular in the country due to them having cheaper tax and insurance costs. So much so that one-third of domestic new-car sales turned out to be Kei cars. Not that that's too important for the game we're looking at today, but I figured it would be a cute detail to share as all the cars are directly based on car brands such as Honda and Suzuki. It plays very similarly to other Kart Racers like _Super Mario Kart_ when it comes to steering and drifting, with the items also functioning similarly to noticeable ones such as the Green Shell. But in terms of structure, it also takes some aspects from _OutRun_ surprisingly, having a seamless location transfer often determined by choosing either the left- or right path when in first place. This makes the races engaging as you don't know what new track is coming up when it happens, with the game having a nice variety of them. The only downside is that aside from the campaign mode, there isn't really much to do. It's good for what it is, just not very long. It also has never seen a translation patch, though that doesn't really matter for this game. If you are a fan of discovering unknown racing games, then this is certainly a game worth putting your set request to!
 
 # Conclusion
 
