@@ -31,7 +31,7 @@ Though I did say we would mostly stick to the SNES today since, well, everything
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/000001.png) [Super Burnout (Atari Jaguar)]( https://retroachievements.org/game/16910)|
+|![](https://retroachievements.org/Images/076284.png) [Super Burnout (Atari Jaguar)]( https://retroachievements.org/game/16910)|
 
 | | |
 |---|---|
@@ -104,7 +104,7 @@ A fairly well-known mascot from the 90s also got a sequel this month, though sur
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/000001.png) [Super Bonk 2 \| Super Genjin 2 (SNES)]( https://retroachievements.org/game/3755)|
+|![](https://retroachievements.org/Images/076285.png) [Super Bonk 2 \| Super Genjin 2 (SNES)]( https://retroachievements.org/game/3755)|
 
 | | |
 |---|---|
@@ -118,7 +118,7 @@ For the Racing game fans, we also have an interesting release this month that fo
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/000001.png) [Kat's Run - Zennihon K Car Senshuken (SNES)]( https://retroachievements.org/game/3120)|
+|![](https://retroachievements.org/Images/076287.png) [Kat's Run - Zennihon K Car Senshuken (SNES)]( https://retroachievements.org/game/3120)|
 
 | | |
 |---|---|
