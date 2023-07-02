@@ -59,7 +59,26 @@ Back to the SNES we go after that short diversion. This month would see only one
 |**Average score**|45% (GameRankings, 5 reviews)|
 | |53% (MobyGames, 9 reviews)|
 
-_Secret of the Stars_, more commonly referred to as _Tecmo Secret of the Stars_ because they loved putting their name in big letters before all of their games released during this era, is a turn-based JRPG released exclusively for the SNES. 
+_Secret of the Stars_, more commonly referred to as _Tecmo Secret of the Stars_ because they loved putting their name in big letters before all of their games released during this era, is a turn-based JRPG released exclusively for the SNES. The game follow a young boy named Ray, in a classic "save the world from an ancient evil force" scenario. Ray is the leader of the Aqutallion warriors, a clan consisting of four other friends who travel the world and undergo trials to prove they have what it takes to prevent world destruction. Along the way, they also meet a dozen other characters to assist them in battle, which is also the most important aspect of the game as the bond between companions results in new special techniques that can be utilized in battle. While aspects such as having two separate parties to control and switch between sounds cool, critics were not very kind to _Secret of the Stars_. It was very grindy and just not very impressive from a graphical- and gameplay standpoint when many classics already came out before this one. Players on the other hand tend to go to either extremes, calling it one of the worst RPGs they've ever played, or a solid enough underrated gem. Most of the comments on RetroAchievements are fairly positive however, citing it as a neat simple RPG. Do beware that the translation is also a bit on the simpler side however. Perhaps unsurprisingly do its negative reception, _Secret of the Stars_ was never seen again beyond the initial rerun, and never re-releases either.
+
+The game comes with a pretty cozy set of achievements, mostly focusing on progression as well as obtaining every item. Not much more to say about it as you know exactly what needs to be done, but that is certainly good enough for a game like this. Do beware that there are missable achievements, so preparation is advised!
+
+***
+
+Time for the final Western release. You know, maybe it wasn't quality over quantity after all. July 1995 just wasn't a kind month to the world of video games, as proven by the next game we're going to talk about.
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/035781.png) [King Arthur and the Knights of Justice (SNES)]( https://retroachievements.org/game/980)|
+
+| | |
+|---|---|
+|**Release dates**|NA: July ??, 1995|
+|**Sales**|N/A|
+|**Average score**|55% (GameRankings, 2 reviews)|
+| |56% (MobyGames, 1 review)|
+
+I love the tales of King Arthur to death, but then I learned this game is actually about an American football team being transported to Medieval England to take on the roles of King Arthur and his knights, so now I hate it. Based on the cartoon by the same name, _King Arthur and the Knights of Justice_ is a top-down action-adventure game that is cited to have been inspired in-part by _The Legend of Zelda_. The mission of this football team is to save the true King Arthur and defeat Morgan le Fay, by going through the lands of Britain as Arthur and two out of twelve knights to accompany him, each coming with their own stats and effectiveness against bosses. This does all sound not too bad... except that the game is extremely cryptic in that regard. It is impossible to know what character is effective before going deep into a dungeon and facing a boss, which is made even worse by slow gameplay that also requires every enemy on screen to be beaten before being able to proceed. While the score may not reflect it, the game had a very poor reception, with some mediocre reviews at best. Player opinions are hard to find, but the ones that I did find were also on the negative end. Just like the cartoon it is based on, _King Arthur and the Knights of Justice_ ended up being forgotten, and probably for the better. But hey, I'm not going to stop you from requesting an achievement set!
 
 # Japanese-exclusive Releases
 
