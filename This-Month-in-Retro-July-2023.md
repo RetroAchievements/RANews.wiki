@@ -124,6 +124,32 @@ For the Racing game fans, we also have an interesting release this month that fo
 
 _Kat's Run - Zennihon K Car Senshuken_ is a blend between an Arcade Racing game, as well as a Kart Racer, featuring small Japanese passenger cars that have been very popular in the country due to them having cheaper tax and insurance costs. So much so that one-third of domestic new-car sales turned out to be Kei cars. Not that that's too important for the game we're looking at today, but I figured it would be a cute detail to share as all the cars are directly based on car brands such as Honda and Suzuki. It plays very similarly to other Kart Racers like _Super Mario Kart_ when it comes to steering and drifting, with the items also functioning similarly to noticeable ones such as the Green Shell. But in terms of structure, it also takes some aspects from _OutRun_ surprisingly, having a seamless location transfer often determined by choosing either the left- or right path when in first place. This makes the races engaging as you don't know what new track is coming up when it happens, with the game having a nice variety of them. The only downside is that aside from the campaign mode, there isn't really much to do. It's good for what it is, just not very long. It also has never seen a translation patch, though that doesn't really matter for this game. If you are a fan of discovering unknown racing games, then this is certainly a game worth putting your set request to!
 
+***
+
+Because the Western side was so poor today, I'm treating you all to two more RPGs released this month! I couldn't choose which to talk about, so I figured I would do both instead!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/068550.png) [Mystic Ark (SNES)]( https://retroachievements.org/game/2599)|
+
+| | |
+|---|---|
+|**Release dates**|JP: July 14, 1995|
+
+Often seen as the unofficial sequel to _The 7th Saga_ due to sharing the same developer and similar graphical style, _Mystic Ark_ is an RPG developed exclusively for the Super Famicom. It was even going to be localized under the name _7th Saga II_, but that never came to fruition. The game takes place across various worlds, with the group of heroes finding themselves aboard a mysterious ship called the Mystic Ark. With this vessel, they can travel through space and time to find different arks and uncover the true purpose behind this mysterious vessel. Each of these worlds has their own storyline, characters, and more to make them stand out from each other. Players of _The 7th Saga_ will be very familiar with the combat system as well, with a behind-the-party camera and three characters on screen that can select from a variety of abilities and spells. It may be a bit _too_ similar to _The 7th Saga_ at times which is a fair complaint players have, especially when this is meant to be a stand-alone game that also should improve on some of the shortcomings that game has. That's also why in the end the opinions of players is positive, but not outstandingly so; it's a solid RPG, and that's about it.
+
+Yet again a set I am planning to play eventually so to avoid spoiling myself, I'm going to say that the usual progression- and collecting achievements are here, but there also are a bunch of boss-specific challenges you may want to watch out for. The game has 3 save slots available, so it is recommended to use them all when proceeding through the game, especially when doing a blind playthrough. Developer Alena also posted some other advice in the forum post, so be sure to check them out!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/064384.png) [Laplace no Ma \| Demon of Laplace (SNES)]( https://retroachievements.org/game/13067)|
+
+| | |
+|---|---|
+|**Release dates**|JP: July 14, 1995|
+
+_Laplace's demon_ is a study about causal determinism, that when someone knows the precise location and momentum of every atom in the universe, their past and future values for any given time are entailed. I directly copied that from the Wikipedia as that is far too much to handle for my little hamster brain, and I have no shame in admitting that. I also have no idea what it has to do with this game, so uh... why did I write that again? Anyhow, what we have on our hands here is a Lovecraftian Survival Horror RPG, not unlike the precursor to _Resident Evil_, _Sweet Home_. It takes place in a town called Newcam, modeled after the fictional city Arkham created by our favourite eldritch abomination writer H.P. Lovecraft.
+
 # Conclusion
 
 Text
