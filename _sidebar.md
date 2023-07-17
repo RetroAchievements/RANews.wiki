@@ -3,6 +3,7 @@
 * [Current Events](Current-Events)
 
 ## July 2023
+* [RAnniversary](RAnniversary-July-2023)
 * [Milestones](Milestones-June-2023)
 
 ## June 2023
