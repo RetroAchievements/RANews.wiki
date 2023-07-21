@@ -59,7 +59,7 @@ It goes without saying that Rayman 2 is not only the best game in the [Rayman](h
 
 | Game                                                                                                                                                                                                                                                 | Console                     | Genre     |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
-| <a class="gameicon-link" href="https://retroachievements.org/game/2232" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/021354.png" alt="Captain Tsubasa \| Tecmo Cup Soccer Game \| Tecmo Cup Football Game"> <span>Captain Tsubasa \| Tecmo Cup Soccer Game \| Tecmo Cup Football Game</span></a> | NES | \[Sports - Football \| Soccer](https://retroachievements.org/game/9075) |
+| <a class="gameicon-link" href="https://retroachievements.org/game/2232" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/021354.png" alt="Captain Tsubasa \| Tecmo Cup Soccer Game \| Tecmo Cup Football Game"> <span>Captain Tsubasa \| Tecmo Cup Soccer Game \| Tecmo Cup Football Game</span></a> | NES | [Sports - Football \| Soccer](https://retroachievements.org/game/9075) |
 
 * Write-up by: {% rauserpic danyelalejandro1980 %}
 
