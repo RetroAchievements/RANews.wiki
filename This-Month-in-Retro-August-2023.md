@@ -98,23 +98,28 @@ I love games with badass vampire main characters that remind me of _Van Helsing_
 |Game|
 |---|
 |![](https://retroachievements.org/Images/064216.png) [187 Ride or Die (PlayStation 2)]( https://retroachievements.org/game/21553)|
+|![](https://retroachievements.org/Images/000001.png) [Animaniacs: Lights, Camera, Action! (Game Boy Advance)]( https://retroachievements.org/game/8856)|
+|![](https://retroachievements.org/Images/000001.png) [Big Mutha Truckers 2 (PlayStation 2)]( https://retroachievements.org/game/23937)|
 |![](https://retroachievements.org/Images/079239.png) [Dynasty Warriors: Advance (Game Boy Advance)]( https://retroachievements.org/game/5763)|
+|![](https://retroachievements.org/Images/000001.png) [Fossil League: Dino Tournament Championship (Nintendo DS)]( https://retroachievements.org/game/16741)|
 
 ***
 
 # Japanese-exclusive Releases
 
-Text
+As with the last time we went into the middle 2000s, when games were exclusive to Japan around this time, there was usually a reason: they were visual novels or anime games. No hate against either by the way, but that's just how it is. Of course there are a few exceptions, but this does make my job a bit tougher as the former games usually don't get fan-translations quickly unless they are the top of the crop. Still, I did manage to find a collection of games to talk about! One of them has an achievement set, so let's talk about that one first.
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/073109.png) [Last Legion UX (Nintendo 64)]( https://retroachievements.org/game/11431)|
+|![](https://retroachievements.org/Images/077230.png) [Bleach: Erabareshi Tamashii (PlayStation 2)]( https://retroachievements.org/game/5754)|
 
 | | |
 |---|---|
-|**Release dates**|JP: May 28, 1999|
+|**Release dates**|JP: August 4, 2005|
 
-Text
+I have practically zero knowledge of _Bleach_ so excuse me in advance if I butcher some things. _Bleach: Erabareshi Tamashii_ is a Hack & Slash game, based on the manga by the same name but with a storyline that is unrelated to it. The goal of the game is to make it through various missions with a party of two characters out of a total of ten, going through maps and fighting enemies with the powers each character is known for. That's umm... all I have really. Little information can be found on the internet, where even my final resort of asking our AI overlords to summarize the game barely helped. Even the GameFAQs board is just some random dudes declaring themselves king over an empty board. So if you like _Bleach_ and want to play a game based on the Manga, there you go!
+
+The other reason I wasn't able to find information is because the game has never been fan-translated. I'm sure it can be played perfectly fine without a translation though, as we do have a set! This set will task you to beat each mission under certain conditions, be it on hard mode, with a specific rank and score, or finding all collectable butterflies. Also, be sure to check out the forum for tips before playing!
 
 ***
 
