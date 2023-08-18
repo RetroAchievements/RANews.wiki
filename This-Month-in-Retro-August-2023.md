@@ -45,24 +45,60 @@ Of course, this is just what the general opinions that I found on the internet s
 
 ***
 
+But the Nintendo handhelds weren't the only dominating force during this generation. Sony also took a shot of the market, with this month showcasing the first publicly-shown PlayStation Portable game!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/049472.png) [Death Jr. (PlayStation Portable)]( https://retroachievements.org/game/3467)|
+
+| | |
+|---|---|
+|**Release dates**|NA: August 16, 2005|
+| |PAL: February 10, 2006|
+|**Sales**|190,000|
+|**Average score**|61% (Metacritic, 40 reviews)|
+
+Advertised as one of the killer apps for the PSP, _Death Jr._ is a 3D platformer with hack-and-slash elements featuring a Tim Burton-esque style, both in themes and quirky characters. As his name may indicate, Death Jr. is the scythe-wielding teenage son of the famed Grim Reaper, who is disappointed in his son for constantly creating chaos. While his dad warned him for the last time, he yet again manages to unleash chaos, with the game involving him fixing his mess without Death Dad finding out. This is done through platforming, puzzle solving, and combat--the latter involving not just the scythes, but also a bunch of guns that are laying around. In that sense, it is very often compared to other platforming franchises at the time such as _Ratchet & Clank_--which makes sense with it using an engine originally developer for a spin-off game of _Spyro the Dragon_. However, the gameplay itself does tend to be hit or miss with both critics and players, with the camera and sometimes sloppy platforming being a deal-breaker for many. After all, it's a third-person game on a console with only one analog stick. But if you can get used to it, this may end up being a hidden gem to check out. The style as mentioned before has seen a good amount of praise, and this carries over in the levels as well. While not the best reviewed game, it still did well enough to receive one more sequel on the PSP, as well as one on the Nintendo DS. A comic book adaptation was also made for the game, which was also received fairly well.
+
+The set embraces its hack-and-slash nature and tasks you with getting various combos for each that Death Jr. learns. These combos are also further extended to leaderboards, so be sure to master them! Furthermore, get the highest rank in each level, after which the mastery will be yours!
+
+***
+
+For the final game of the month, I obviously had to talk about a PlayStation 2 title. I didn't go all the way into the future just to talk about handhelds. It didn't have the most high quality set of releases to be honest with you, though the game I wanted to talk about for today was one I surprisingly had not heard about despite being something I would definitely enjoy.
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/061650.png) [Darkwatch (PlayStation 2)]( https://retroachievements.org/game/19111)|
+
+| | |
+|---|---|
+|**Release dates**|NA: August 16, 2005|
+| |PAL: October 7, 2005|
+|**Sales**|320,000|
+|**Average score**|74% (Metacritic, 37 reviews)|
+
+I love games with badass vampire main characters that remind me of _Van Helsing_, and _Darkwatch_ looks to be exactly that. In this first-person shooter developed both for the Xbox and PlayStation 2, follow the story of outlaw Jericho Cross, who wasn't a vampire at first but got cursed into becoming a half-vampire half-human hybrid after crossing paths with a powerful one. Now having a variety of new vampiric abilities as well as a thirst for blood, he gets recruited in the Darkwatch organization that maintains the balance between good and evil by hunting supernatural threats. In a setting that combines multiple genres such as Western, Horror, and Steampunk, Jericho fight as a normal human during day, having weapons such as a handgun and crossbow to do his bidding. But of course, the main meat of the game is when nighttime arrives, putting his bloody vampiric abilities on full display. Depending on the morality choices you go with, he can learn an additional set of abilities as well as change the outcome of the story. At the time it was received fairly well, although pretty much every reviewer called it pretty standard for a first-person shooter. Retrospectively, players look back a lot more fondly on the title, often calling it one of the better underappreciated titles from this generation. The setting is undeniably its strongest asset, as everyone who has played it agrees on it being the selling point of the game. Unfortunately, while all the set pieces were in place, _Darkwatch_ was doomed to become a standalone game. Plans were present for there to be an entire franchise focusing on the Darkwatch organisation as a whole, with various eras in our history being the setting, but it never came to fruition in favour of the developers having a bigger focus of licensed titles. Even a film adaptation was in the works, but the last update we got from that was in 2011. Suffice to say, this was one of the hidden gems of the era that didn't get its full potential unleashed. It doesn't even have a RetroAchievements set! But there are already a good amount of requests, so we can hopefully change that soon!
+
+***
+
 # Other interesting western releases this month
 
 ## Games with achievement sets
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/040185.png) [Hot Wheels: Turbo Racing (Nintendo 64)]( https://retroachievements.org/game/10912)|
-|![](https://retroachievements.org/Images/025641.png) [Star Wars - Episode I: Racer (Nintendo 64)]( https://retroachievements.org/game/10161)|
-|![](https://retroachievements.org/Images/037093.png) [Shadowgate 64: Trials of the Four Towers (Nintendo 64)]( https://retroachievements.org/game/10614)|
-|![](https://retroachievements.org/Images/002060.png) [Super Mario Bros. Deluxe (Game Boy Color)]( https://retroachievements.org/game/732)|
+|![](https://retroachievements.org/Images/033351.png) [Advance Wars: Dual Strike (Nintendo DS)]( https://retroachievements.org/game/5626)|
+|![](https://retroachievements.org/Images/028332.png) [Dragon Ball GT: Transformation (Game Boy Advance)]( https://retroachievements.org/game/753)|
+|![](https://retroachievements.org/Images/066864.png) [Inuyasha: Feudal Combat (PlayStation 2)]( https://retroachievements.org/game/22114)|
+|![](https://retroachievements.org/Images/038915.png) [Pac 'n Roll (Nintendo DS)]( https://retroachievements.org/game/14804)|
+|![](https://retroachievements.org/Images/045357.png) [Shaman King: Master of Spirits 2 (Game Boy Advance)]( https://retroachievements.org/game/4092)|
 
 ## Games without achievement sets
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/073106.png) [Next Tetris, The (PlayStation)]( https://retroachievements.org/game/16991)|
-|![](https://retroachievements.org/Images/073107.png) [Warzone 2100 (PlayStation)]( https://retroachievements.org/game/16645)|
-|![](https://retroachievements.org/Images/073108.png) [Fighter Maker (PlayStation)]( https://retroachievements.org/game/5890)|
+|![](https://retroachievements.org/Images/064216.png) [187 Ride or Die (PlayStation 2)]( https://retroachievements.org/game/21553)|
+|![](https://retroachievements.org/Images/079239.png) [Dynasty Warriors: Advance (Game Boy Advance)]( https://retroachievements.org/game/5763)|
 
 ***
 
