@@ -98,10 +98,10 @@ I love games with badass vampire main characters that remind me of _Van Helsing_
 |Game|
 |---|
 |![](https://retroachievements.org/Images/064216.png) [187 Ride or Die (PlayStation 2)]( https://retroachievements.org/game/21553)|
-|![](https://retroachievements.org/Images/000001.png) [Animaniacs: Lights, Camera, Action! (Game Boy Advance)]( https://retroachievements.org/game/8856)|
-|![](https://retroachievements.org/Images/000001.png) [Big Mutha Truckers 2 (PlayStation 2)]( https://retroachievements.org/game/23937)|
+|![](https://retroachievements.org/Images/081249.png) [Animaniacs: Lights, Camera, Action! (Game Boy Advance)]( https://retroachievements.org/game/8856)|
+|![](https://retroachievements.org/Images/081250.png) [Big Mutha Truckers 2 (PlayStation 2)]( https://retroachievements.org/game/23937)|
 |![](https://retroachievements.org/Images/079239.png) [Dynasty Warriors: Advance (Game Boy Advance)]( https://retroachievements.org/game/5763)|
-|![](https://retroachievements.org/Images/000001.png) [Fossil League: Dino Tournament Championship (Nintendo DS)]( https://retroachievements.org/game/16741)|
+|![](https://retroachievements.org/Images/081251.png) [Fossil League: Dino Tournament Championship (Nintendo DS)]( https://retroachievements.org/game/16741)|
 
 ***
 
@@ -155,7 +155,7 @@ For the final game of the month, I am again breaking my own rules and talking ab
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/000001.png) [Summon Night EX-These: Yoake no Tsubasa (PlayStation 2)]( https://retroachievements.org/game/24978)|
+|![](https://retroachievements.org/Images/081252.png) [Summon Night EX-These: Yoake no Tsubasa (PlayStation 2)]( https://retroachievements.org/game/24978)|
 
 | | |
 |---|---|
