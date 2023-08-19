@@ -123,6 +123,20 @@ The other reason I wasn't able to find information is because the game has never
 
 ***
 
+That sure wasn't my most informative piece I've written. Unfortunately as mentioned before, most of these games have never been translated and therefore also suffer from having little information available. Fortunately for the following games, they are pretty straightforward and require little knowledge of the Japanese language!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/078533.png) [Bomberman Land 3 (PlayStation 2)]( https://retroachievements.org/game/25247)|
+
+| | |
+|---|---|
+|**Release dates**|JP: August 4, 2005|
+
+_Bomberman Land_ is a series of games that Hudson looked at for a long while, thought "nah the westerns won't like this", and only started localizing some games when the series was about to end. I actually have experience with one of them, being _Bomberman Land_ for the PSP. Solid enough minigame collection, but I will never forgive it for insulting me for completing the game with a message saying it was all for nothing. Anyway, where was I... oh yes, _Bomberman Land 3_! As already hinted at before, this game also features minigame collection gameplay; imagine something like _Mario Party_, but single-player oriented and with a few more game references. Games like _Buster Bros._ are very literally adopted into a minigame, but there's also more silly stuff like emptying a paper roll or parking a car. All of this is accompanied by a campaign mode, collecting pieces from theme park attractions (the minigames) to save your friends. Due to its minigame structure and the story honestly being irrelevant, it's an easy game to pick up without the necessity of knowing Japanese. As the title indicates, it was the third game in the franchise and also the last Japanese-exclusive title. All of the sequels released on PSP, Nintendo DS, and Nintendo Wii have seen localizations with the games themselves taking advantage of each system's gimmicks while keeping the minigame structure. None of them have a set yet, so if any of these games sounds interesting to you, be sure to leave a request on their respective page!
+
+***
+
 # Conclusion
 
 Text
