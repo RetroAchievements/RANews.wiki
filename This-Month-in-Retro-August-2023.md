@@ -137,9 +137,41 @@ _Bomberman Land_ is a series of games that Hudson looked at for a long while, th
 
 ***
 
+Certain genres just play very well without the need of a translation. Minigame collections, platformers, and racing games are just a few, but there is one more that is arguably the easiest of them all: rhythm games!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/056783.png) [Taiko no Tatsujin: Portable (PlayStation Portable)]( https://retroachievements.org/game/17047)|
+
+| | |
+|---|---|
+|**Release dates**|JP: August 4, 2005|
+
+_Taiko no Tatsujin: Portable_ is a rhythm game in the series by the same name, as well as the first of three on the PlayStation Portable. You might have seen this series before, as it is known for having a drum peripheral with most entries that they can optionally be played with. With the PSP obviously not having anything that allows peripherals, this version is unable to take advantage of it. To compensate, this version comes with a wide variety of tracks, ranging from popular Japanese songs as well as some Namco originals from games like _Soul Calibur II_. Players could also download extra songs online, which lasted for a while until the sequel came out. Heck, it has the fourth opening of _Fullmetal Alchemist_ which makes this game a certified classic in my book. It even has some English songs like We Will Rock You from Queen! Of course, I don't think I really have to talk about how popular this franchise is and how well each game is received, since it follows a timeless format. This game, alongside it's two PSP sequels, have all been very well received because the games are perfectly playable without drums. So are the PlayStation 2 games, but the PCSX2 emulator does support drums so the option for either are there. Conveniently, another game in this franchise was released this month called _Taiko no Tatsujin Tobikkiri! Anime Special_ which, shocker, has a bigger focus on anime songs. No _Fullmetal Alchemist_ though, so the superior game of this month is _Taiko no Tatsujin: Portable_.
+
+***
+
+For the final game of the month, I am again breaking my own rules and talking about a game that does need a bit of Japanese knowledge. After all, the next game is an RPG. I just really felt the need to talk about this one as it comes from a franchise I feel is severely underrated... but also understandably so with most of the games being Japanese-exclusive.
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/000001.png) [Summon Night EX-These: Yoake no Tsubasa (PlayStation 2)]( https://retroachievements.org/game/24978)|
+
+| | |
+|---|---|
+|**Release dates**|JP: August 4, 2005|
+
+_Summon Night EX-These: Yoake no Tsubasa_ is an action RPG spin-off in the _Summon Night_ franchise, a series of RPGs that have been active since the PlayStation 1. Of the series with eleven games, only five crossed the ocean. The mainline series follows a more traditional tactical RPG formula, while all of the spin-offs take on a different aspect of the genre. You may be familiar with the two Swordcraft Story sets on the GBA that follow a gameplay loosely based on 2D Tales games. The game we are talking about today plays more similar to games like _Ys_ and _Seiken Densetsu_ while still taking advantage of its tactical roots. You take control of two characters, one focusing more on slow vertical attacks while the other has more mobility and slashes horizontally, which is a key feature of the original game to strategize the maximum potential a move can do. Summons are also still present, though this time also being used more to solve puzzles. The two characters can be switched between at any time, with the character you select at the start really only having impact on the story. The two characters have amnesia and share one body, and their objective is to find out more about their past. I can't say too much else about the story however, as the game does not have a translation yet. This is unfortunate for RPGs, but with the combat being more action-oriented, there are workarounds to still play the game and have a good time. 
+
+***
+
 # Conclusion
 
-Text
+While not the most high-quality month, I am happy with the diversion I've been able to talk about today. Of all the eight games, none share the same main genre, making this an edition where almost everybody should be able to find a game in their favoured style. Of course, this month does have a clear winner with _Nintendogs_, like, no questions asked. It towered over every other game, not only from a review standpoint, but financially. But there were also no real stinkers so that's always good news.
+
+I was also happy to talk about the Japanese side as most games don't really require a translation to be played. It was a shame that some of them had little to no information like _Bleach: Erabareshi Tamashii_, but I'm sure fans of the franchise know exactly what the game will be about. Writing about _Taiko no Tatsujin: Portable_ and its PlayStation 2 counterparts actually got me very interested in buying the Switch version with the drum soo... RIP wallet! And of course, any time I can showcase _Summon Night_ is a good time. Just... release the games over here officially already, please and thanks.
+
+Not sure yet what year we'll end up doing next time! I got two years lined up for the coming two months and both of them have absolute bangers in each of the months. May throw a dice, or may have my favouritism show a bit. We'll see! And with that, Nepiki out, see you all next month!
 
 ***
 
