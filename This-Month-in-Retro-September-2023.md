@@ -6,7 +6,7 @@ As usual, I will be taking you through both the games released this month in the
 
 # Western Releases
 
-Wait... can you hear that? There, in the distance! It's... the Nepiki Bias Alarm, NBA™ for short! Of course when I saw this game pop up on the list of releases, there was no doubt in my mind it would be the first game to talk about today.
+Wait... can you hear that? There, in the distance! It's... the Nepiki Bias Alarm, or NBA™ for short! Of course when I saw this game pop up on the list of releases, there was no doubt in my mind it would be the first game to talk about today.
 
 |Game|
 |---|
@@ -19,7 +19,9 @@ Wait... can you hear that? There, in the distance! It's... the Nepiki Bias Alarm
 |**Sales**|Unknown|
 |**Average score**|85% (MobyGames, 23 reviews)|
 
-text
+_Wonder Boy III: The Dragon's Trap_ is the third game in Sega's _Wonder Boy_ franchise... kinda. This series is somewhat of a confusing mess that I definitely won't go into today to preserve my sanity, but it is a series full of wonderful games (pun 100% intended). This game is no exception, often seen as one of, if not the best entry in this series of non-linear platforming that is not too much different from the Metroidvania genre. This is because our hero Wonder Boy is cursed by the first dragon he fights, transforming him into a Lizard-man. Over the course of the game, our hero is able to transform into a multitude of other animals, such as a mouse and a hawk, that all give him vastly different traversal options that in turn have their uses in previously-visited areas. All of this is accompanied by a fun action 2D platformer, where the hero either fight as an animal or slays his enemies with his trusty sword that he can upgrade over the course of the game alongside his armour, sometimes as a reward for exploration and at other time bought from the shops with currency that the enemies drop. As hinted at before, the game received critical acclaim across the board, not only at the time but retrospectively as well. It's not too surprised then that the game would see a lot of re-releases such as on the Game Gear and TurboGrafx-16 (under the name _Dragon's Curse_), as well as an excellent remake on all modern platforms called _Wonder Boy: The Dragon's Trap_. And if you are from Brazil, you might also know this game as _Turma da Mônica em o Resgate_, where the game's characters are replaced with characters from the Brazilian comic book series _Monica's Gang_. I don't know why either but hey, it's the same game at its core and that's what matters most.
+
+You can also use this version to play the achievement set! This set by developer _MGNS8M_ will cruise you through everything the game has to offer, from the bosses to every upgrade you can do to your arsenal. Add to that a bunch of secrets to be found and some boss challenges, and you'll have a set that will keep you entertained through its fun runtime!
 
 ***
 
