@@ -25,6 +25,62 @@ You can also use this version to play the achievement set! This set by developer
 
 ***
 
+From one great game to the other, the NES also saw a good amount of interesting releases this month. One of these is one of the more popular licenses games from around this time--and for good reason!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/071850.png) [DuckTales (NES)]( https://retroachievements.org/game/1472)|
+
+| | |
+|---|---|
+|**Release dates**|NA: September ??, 1989|
+| |JP: January 26, 1990
+| |PAL: December 14, 1990|
+|**Sales**|1,670,000|
+|**Average score**|83% (MobyGames, 26 reviews)|
+
+_DuckTales_ is a popular animated show that started airing in 1987. Like many, I have watched this show many times and have the intro song (or at least, the Dutch variation) stuck in my head whenever I hear the name. This show became very popular and paved the way for many Disney cartoons to follow under the "Disney Afternoon" block, such as _TaleSpin_ and _Chip 'n Dale: Rescue Rangers_. It's unsurprising a video game adaptation would follow, and what a good one it was. Developed by key personnel behind the _Mega Man_ series, _DuckTales_ features our favourite money-loving Scrooge McDuck doing what he does best: traveling around the world to find lots of treasure before his rival Flintheart Glomgold does. This will bring him to places such as Africa, the Himalayas, and even the Moon which has one of the catchiest 8-bit tunes out there. And though he may be an old duck, that will not stop him from pogo-sticking through the stages in a smooth platformer. Given that some of the _Mega Man_ developers were involved, it's unsurprising that the platforming saw a lot of praise from critics and players, with the non-linear stages being the cherry on top. With it being featured on a lot of lists of best NES games near the top, as well as becoming Capcom's best-selling video game on the console, _DuckTales_ is definitely a must-play even if you are unfamiliar with the source. It was followed up by a well-received sequel that unfortunately launched a bit too late in the system's lifespan. Both games are also available on the Game Boy, as well as ported in the _Disney Afternoon_ collection on modern platforms together with games based on the before-mentioned cartoons. Finally, there is the excellent remake by WayForward which I can definitely recommend.
+
+Due to being a shorter game, the achievement developers were able to go all-out with the challenges. Aside from progression and finding secrets in all the levels, there are separate challenges for not picking up any treasure, avoiding all enemies, not ever pogoing, and not losing a life. And of course, the multiple endings are covered depending on how much treasure Scrooge has picked up over the course of his journey. RA users think highly of this set with the challenges being just the right difficulty, so just like the game itself, it is certainly worth checking out!
+
+***
+
+Squaresoft would also show their nose again this month... but probably not with the genre you are thinking of!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/079437.png) [King's Knight (NES)]( https://retroachievements.org/game/1781)|
+
+| | |
+|---|---|
+|**Release dates**|JP: September 18, 1986|
+| |NA: September ??, 1989|
+|**Sales**|Unknown|
+|**Average score**|50% (MobyGames, 6 reviews)|
+
+If you look at the title and at the badge and still think this is an RPG then I am sorry to disappoint. Just like you when I first saw this, it screamed RPG to me--which would be logical with Squaresoft being the developers. But nope! _King's Knight_ is actually a shoot 'em up of all genres! It follows a basic "Rescue the princess!!!@" storyline, where four completely different characters set out to rescue her. You need to make it through a level as each and make sure they survive, because they are all essential to beating the game where they join forces in the final level. The screen scrolls automatically, with the characters avoiding damage while dishing them out, picking up power-ups or power-downs, and finding secret entrances to caves that also have something essential for the final level. As you might have guessed, the game is somewhat challenging due to how little room it leaves for failure, even if the controls are smooth and the gameplay itself not necessarily being that difficult. This led to the game already not being the most well-received at release, but being even more panned retrospectively. There are almost no positive reviews to be found by players online, making this a mostly ignored game... but not forgotten. After all, it is one of Squaresoft's earlier titles and did have an interesting idea going for it by combining shooting gameplay with RPG- and platforming elements. Square-Enix did acknowledge its existence by remaking it on iOS as a promotion for _Final Fantasy XV_, but that unsurprisingly didn't last long.
+
+The set does take advantage of it being both a shoot 'em up and an RPG. You need to not only clear all levels but do so without taking damage, while also bringing every character to the maximum level of 20. There are also some additional challenges like beating the final boss without weapon- and shield upgrades. The game doesn't have a lot of masters yet... but realistically speaking I don't think that will change anytime soon either. But please do prove me wrong!
+
+***
+
+While thinking of the final game to talk about for today on the western side, I came across one that I didn't think much of by just looking at the name. Watching footage of each game ultimately gave my opinion an 180, because this? This is my jam.
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/011535.png) [Air Fortress (NES)]( https://retroachievements.org/game/1535)|
+
+| | |
+|---|---|
+|**Release dates**|JP: August 17, 1987|
+| |NA: September ??, 1989|
+|**Sales**|Unknown|
+|**Average score**|60% (MobyGames, 11 reviews)|
+
+That's right, the final game we are talking about today is _Air Fortress_. Once I realized it's another one of those hybrid-genre games, I knew everything I needed to know. In this game, a herd of monstrous "Air Fortresses" invaded the galaxy, consuming everything in their path, and now it's up to our main character to infiltrate them and put an end to their conquest. He approaches them in horizontal shoot 'em up stages, shooting their way through and avoiding damage to reach the air lock, as even just one hit destroys the ship and consumes another chance. Along the way, the player finds ammunition that can be used when inside the fortresses, which converts the game into a 2D action-adventure/run-and-gun game. With his trusty jetpack, he can freely move around through these mazes to destroy enemies and security systems with his gun, find the core, and then get out as quickly as possible before being consumed by the explosion. Rinse and repeat this for more fortresses that progressively get more difficult, and you have a neat little game on your hands. At least, I think so? On release it got mixed reception, though most of the negative points were directed at the presentation side. However, the other common complaint regarding the challenge ramping up real quick, as well as neither of the gameplay styles being particularly interesting may hold a bit more weight. The fans are somewhat more positive on the game retrospectively, but do note these specific complaints as well so do keep that in mind.
+
+***
+
 # Other interesting western releases this month
 
 ## Games with achievement sets
