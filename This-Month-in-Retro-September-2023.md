@@ -79,6 +79,8 @@ While thinking of the final game to talk about for today on the western side, I 
 
 That's right, the final game we are talking about today is _Air Fortress_. Once I realized it's another one of those hybrid-genre games, I knew everything I needed to know. In this game, a herd of monstrous "Air Fortresses" invaded the galaxy, consuming everything in their path, and now it's up to our main character to infiltrate them and put an end to their conquest. He approaches them in horizontal shoot 'em up stages, shooting their way through and avoiding damage to reach the air lock, as even just one hit destroys the ship and consumes another chance. Along the way, the player finds ammunition that can be used when inside the fortresses, which converts the game into a 2D action-adventure/run-and-gun game. With his trusty jetpack, he can freely move around through these mazes to destroy enemies and security systems with his gun, find the core, and then get out as quickly as possible before being consumed by the explosion. Rinse and repeat this for more fortresses that progressively get more difficult, and you have a neat little game on your hands. At least, I think so? On release it got mixed reception, though most of the negative points were directed at the presentation side. However, the other common complaint regarding the challenge ramping up real quick, as well as neither of the gameplay styles being particularly interesting may hold a bit more weight. The fans are somewhat more positive on the game retrospectively, but do note these specific complaints as well so do keep that in mind.
 
+The achievement set tasks you with destroying every fortress... and then realizing there is a second quest! Take care of that as well, and make sure to enter every fortress in both modes without crashing during the shoot 'em up section. A straightforward set that will certainly test your skill!
+
 ***
 
 # Other interesting western releases this month
@@ -87,37 +89,39 @@ That's right, the final game we are talking about today is _Air Fortress_. Once 
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/033351.png) [Advance Wars: Dual Strike (Nintendo DS)]( https://retroachievements.org/game/5626)|
-|![](https://retroachievements.org/Images/028332.png) [Dragon Ball GT: Transformation (Game Boy Advance)]( https://retroachievements.org/game/753)|
-|![](https://retroachievements.org/Images/066864.png) [Inuyasha: Feudal Combat (PlayStation 2)]( https://retroachievements.org/game/22114)|
-|![](https://retroachievements.org/Images/038915.png) [Pac 'n Roll (Nintendo DS)]( https://retroachievements.org/game/14804)|
-|![](https://retroachievements.org/Images/045357.png) [Shaman King: Master of Spirits 2 (Game Boy Advance)]( https://retroachievements.org/game/4092)|
+|![](https://retroachievements.org/Images/045494.png) [Adventures of Dino Riki, The (NES)]( https://retroachievements.org/game/1529)|
+|![](https://retroachievements.org/Images/044096.png) [Back to the Future (NES)]( https://retroachievements.org/game/1552)|
+|![](https://retroachievements.org/Images/071672.png) [Fester's Quest (NES)]( https://retroachievements.org/game/1685)|
+|![](https://retroachievements.org/Images/057865.png) [P.O.W.: Prisoners of War (NES)]( https://retroachievements.org/game/1868)|
+|![](https://retroachievements.org/Images/005625.png) [Who Framed Roger Rabbit (NES)]( https://retroachievements.org/game/2074)|
 
 ## Games without achievement sets
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/064216.png) [187 Ride or Die (PlayStation 2)]( https://retroachievements.org/game/21553)|
-|![](https://retroachievements.org/Images/081249.png) [Animaniacs: Lights, Camera, Action! (Game Boy Advance)]( https://retroachievements.org/game/8856)|
-|![](https://retroachievements.org/Images/081250.png) [Big Mutha Truckers 2 (PlayStation 2)]( https://retroachievements.org/game/23937)|
-|![](https://retroachievements.org/Images/079239.png) [Dynasty Warriors: Advance (Game Boy Advance)]( https://retroachievements.org/game/5763)|
-|![](https://retroachievements.org/Images/081251.png) [Fossil League: Dino Tournament Championship (Nintendo DS)]( https://retroachievements.org/game/16741)|
+|![](https://retroachievements.org/Images/011688.png) [Black Bass (NES)]( https://retroachievements.org/game/1581)|
+|![](https://retroachievements.org/Images/011787.png) [Castlequest (NES)]( https://retroachievements.org/game/1611)|
+|![](https://retroachievements.org/Images/012250.png) [Hollywood Squares (NES)]( https://retroachievements.org/game/1735)|
+|![](https://retroachievements.org/Images/000001.png) [Battle OutRun (Master System)]( https://retroachievements.org/game/12403)|
+|![](https://retroachievements.org/Images/061076.png) [SpellCaster (Master System)]( https://retroachievements.org/game/13233)|
 
 ***
 
 # Japanese-exclusive Releases
 
-text
+There weren't a lot of Japanese-exclusive games released this month so I thought I wouldn't have much to talk about today... but it turns out there are exactly four games that either got translated or are perfectly playable without translation! What are the odds? Only one of them has a set right now however, so let's talk about that one first!
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/077230.png) [Bleach: Erabareshi Tamashii (PlayStation 2)]( https://retroachievements.org/game/5754)|
+|![](https://retroachievements.org/Images/014136.png) [TwinBee 3: Poko Poko Dai Maou (NES)]( https://retroachievements.org/game/6746)|
 
 | | |
 |---|---|
-|**Release dates**|JP: August 4, 2005|
+|**Release dates**|JP: September 29, 1989|
 
-text
+_TwinBee_ is a long-running series of mostly shoot 'em up games, of which only a few made it to the west, such as the second game which got localized to _Stinger_ and is also available on RetroAchievements. The first game eventually got localized as well on the Nintendo 3DS, but the third game so far remains Japanese exclusive. Like its predecessors, _TwinBee 3: Poko Poko Dai Maou_ has a verical-scrolling orientation for its shoot-em-up gameplay, although it does ditch the side-scrolling stages from the game prior. Unlike that game, you can also only play with two players this time, but that's good enough for me as I don't think I'd quickly find two other people to play this game with, let alone one. That said, what might make this game more appealing than the previous games is its considerably easier difficulty by given the player more settings to play with, as well as a new system called the "soul reviving system" that allows the player to recover their power-ups after losing a ship--which, if you are a schmup player, you know how much of a lifesaver that can be as a death usually means it's back to scratch. I couldn't find much opinions from players however, but the ones I did find did mention that the game is really short. Depending on who you ask, that can be either a curse- or a blessing, but that's something we'll have to find out ourselves!
+
+After all, we do have an achievement set for the game! And thanks to achievement developer _Falcus_, what is considered a short game now has substantially more meat on its bone with playthroughs on multiple difficulties, as well as a second loop to go through. Of course, you need to get a specific amount of points as well, and check out all the upgrades to TwinBee's arsenal. If you are looking to get more into cute 'em ups, this looks to be a good set to start with!
 
 ***
 
