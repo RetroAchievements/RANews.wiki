@@ -5,14 +5,13 @@
 ## September 2023
 * [Milestones](Milestones-September-2023)
 * [RAnniversary](RAnniversary-September-2023)
+* [Play This Set](Play-This-Set-September-2023)
+* [Wish This Set](Wish-this-Set-September-2023)
+* [This Month In Retro](This-Month-In-Retro-September-2023)
+* [It's a Long Way to the Top](Long-Way-to-the-Top-September-2023)
 
 ## August 2023
-* [RAnniversary](RAnniversary-August-2023)
-* [Milestones](Milestones-August-2023)
-* [Play This Set](Play-This-Set-August-2023)
-* [Wish This Set](Wish-this-Set-August-2023)
-* [This Month In Retro](This-Month-In-Retro-August-2023)
-* [It's a Long Way to the Top](Long-Way-to-the-Top-August-2023)
+[RAnniversary](RAnniversary-August-2023) - [Milestones](Milestones-August-2023) - [Play This Set](Play-This-Set-August-2023) - [Wish This Set](Wish-this-Set-August-2023) - [This Month In Retro](This-Month-In-Retro-August-2023) - [It's a Long Way to the Top](Long-Way-to-the-Top-August-2023)
 
 ## July 2023
 [RAnniversary](RAnniversary-July-2023) - [Milestones](Milestones-July-2023) - [Play This Set](Play-This-Set-July-2023) - [Wish This Set](Wish-this-Set-July-2023) - [This Month In Retro](This-Month-In-Retro-July-2023) - [It's a Long Way to the Top](Long-Way-to-the-Top-July-2023)
