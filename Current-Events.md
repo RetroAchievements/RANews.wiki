@@ -5,65 +5,49 @@ For more info, check the [Current Competitions and Hall of Fame of RA](https://r
 
 These events are open to any community member who wants to participate.
 
-## Retro Olympics 2022
-
-- Forum topic: <https://retroachievements.org/viewtopic.php?t=18115>
-- Period: Event Complete
-- Host: {% rauserpic RetroOlympics %}
-- The winner is Team France:
-  - {% rauserpic amine456 %}
-  - {% rauserpic RaphMec %}
-  - {% rauserpic Pampa50 %}
-  - {% rauserpic Adenothe %}
-  - {% rauserpic Tayadaoc %}
-
-<a href="#top">:top:</a>
+<br clear="right">
 
 ## Achievement of the Week 2023
 
 - Forum topic: <https://retroachievements.org/viewtopic.php?t=19685>
 - Period: January 2023 - December 2023
 - Host: {% rauserpic RAEvents %}
-- Users tied in 1st with 9 points:
+- Users tied in 1st with 45 points:
 
-|{% rauserpic 8bitsmephisto %}|{% rauserpic AlexDD266 %}|{% rauserpic BahamutVoid %}|
-|{% rauserpic bigdud24 %}|{% rauserpic BizarroStormy %}|{% rauserpic Braek %}|
-|{% rauserpic BrothersGames %}|{% rauserpic CobaltZeroni %}|{% rauserpic desnate %}|
-|{% rauserpic DoctorV %}|{% rauserpic Doggy227 %}|{% rauserpic Erodion %}|
-|{% rauserpic fatyoshi %}|{% rauserpic Femtopi %}|{% rauserpic Fergdog %}|
-|{% rauserpic FlamingDoom %}|{% rauserpic GalacticSpear %}|{% rauserpic Halftail01 %}|
-|{% rauserpic IcePhoenix %}|{% rauserpic Jurbadis %}|{% rauserpic KlydeKadell %}|
-|{% rauserpic LogicalFallacy %}|{% rauserpic Lonoke31 %}|{% rauserpic MarioKness %}|
-|{% rauserpic nedescraft %}|{% rauserpic Nezperdian %}|{% rauserpic ParaParaKing %}|
-|{% rauserpic PenguGG %}|{% rauserpic perdiga %}|{% rauserpic Protoman07 %}|
-|{% rauserpic Pudpod %}|{% rauserpic roukanumachi %}|{% rauserpic RuAntoshkin %}|
-|{% rauserpic Sairotra %}|{% rauserpic Saschasushi %}|{% rauserpic SmallRoach %}|
-|{% rauserpic Tayadaoc %}|{% rauserpic TheJ5333 %}|{% rauserpic TheJohanx %}|
-|{% rauserpic TheLooseGroose %}|{% rauserpic TheRealBillHicks %}|{% rauserpic Whynot15 %}|
-|{% rauserpic Wimpyfox %}|{% rauserpic zahgurim %}||
+|{% rauserpic Agnam %}|{% rauserpic BahamutVoid %}|{% rauserpic Braek %}|
+|{% rauserpic DoctorV %}|{% rauserpic Erodion %}|{% rauserpic FlamingDoom %}|
+|{% rauserpic IcePhoenix %}|{% rauserpic Jurbadis %}|{% rauserpic LogicalFallacy %}|
+|{% rauserpic MarioKness %}|{% rauserpic NEOMAR %}|{% rauserpic Protoman07 %}|
+|{% rauserpic Saschasushi %}|{% rauserpic Tayadaoc %}|{% rauserpic TheLooseGroose %}|
+|{% rauserpic ToxicAntidote %}|{% rauserpic Whynot15 %}|{% rauserpic zahgurim %}|
 
-<a href="#top">:top:</a>
 
-## Simple Monthly Master
+## DevJam
+- Forum topic: <https://github.com/RetroAchievements/docs/wiki/DevJam>
+- Period: July 2023 - Current
+- Host: {% rauserpic televandalist %} and {% rauserpic AuburnRDM %}
+- Users tied in 1st with 6 points:
 
-- Forum topic: <https://retroachievements.org/viewtopic.php?t=10753>
-- Period: May 2020 - Current
-- Host: {% rauserpic JAM %}
-- Previous Winners:
-  - 2022:
-    - December: {% rauserpic CuddleBugs %}
-    - November: {% rauserpic SuperMeatBro %}
-    - October: {% rauserpic CuddleBugs %}
-    - September: {% rauserpic CuddleBugs %}
-    - July: {% rauserpic AuburnRDM %}
-    - June: {% rauserpic AuburnRDM %}
-    - May: {% rauserpic Bendyhuman %}
-    - April: {% rauserpic AuburnRDM %}
-    - March: {% rauserpic AuburnRDM %}
-    - February: {% rauserpic AuburnRDM %}
-    - January: {% rauserpic AuburnRDM %}
-  
-<a href="#top">:top:</a>
+|{% rauserpic Sines %}|{% rauserpic pinguupinguu %}|{% rauserpic ThatAmericanSlacker %}|
+|{% rauserpic AdeptTempest %}|{% rauserpic Released %}|{% rauserpic Bilalscape12 %}|
+|{% rauserpic DoctorV %}|{% rauserpic DarkyAndreas %}|{% rauserpic Amir96lx %}|
+|{% rauserpic ladynadiad %}|{% rauserpic LiveFastCyYoung %}|{% rauserpic kmpers %}|
+|{% rauserpic LordAndrew %}|{% rauserpic Sutarion %}|{% rauserpic AfroRyan %}|
+
+
+## Console Wars
+- Forum topic: <https://retroachievements.org/viewtopic.php?t=20706>
+- Period: March 2023 - August 2023
+- Host: {% rauserpic BahamutVoid %}
+- Current Leaders with 44 points:
+  - {% rauserpic 14ausher %}
+  - {% rauserpic Akai %}
+  - {% rauserpic BahamutVoid %}
+  - {% rauserpic NEOMAR %}
+  - {% rauserpic Nezperdian %}
+  - {% rauserpic PenguGG %}
+  - {% rauserpic ruuzilla %}
+
 
 ## The Unwanted
 
@@ -71,129 +55,146 @@ These events are open to any community member who wants to participate.
 - Period: July 2020 - Current
 - Host: {% rauserpic StingX2 %}, {% rauserpic televandalist %} and {% rauserpic AuburnRDM %}
 - Current Winners:
-  - Month 31: Best Gamer: {% rauserpic Amir96lx %}, Best Dev Fixer: {% rauserpic ladynadiad %}
+  - Month 38: Best Gamer: {% rauserpic alundra82 %}, Best Dev Fixer: {% rauserpic Hotscrock %}
 - Previous Winners:
+  - Month 37: Best Gamer: {% rauserpic Amir96lx %}, Best Dev Fixer: {% rauserpic Hotscrock %}
+  - Month 36: Best Gamer: {% rauserpic MelodyAsh %}, Best Dev Fixer: {% rauserpic kmpers %}
+  - Month 35: Best Gamer: {% rauserpic Amir96lx %}, Best Dev Fixer: {% rauserpic kmpers %}
+  - Month 34: Best Gamer: {% rauserpic Amir96lx %}, Best Dev Fixer: {% rauserpic kmpers %}
+  - Month 33: Best Gamer: {% rauserpic Amir96lx %}, Best Dev Fixer: {% rauserpic SlashTangent %}
+  - Month 32: Best Gamer: {% rauserpic genesislover %}
+  - Month 31: Best Gamer: {% rauserpic Amir96lx %}, Best Dev Fixer: {% rauserpic ladynadiad %}
   - Month 30: Best Gamer: {% rauserpic genesislover %}, Best Dev Fixer: {% rauserpic ladynadiad %}
   - Month 29: Best Gamer: {% rauserpic genesislover %}, Best Dev Fixer: {% rauserpic ladynadiad %}
   - Month 28: Best Gamer: {% rauserpic genesislover %}, Best Dev Fixer: {% rauserpic ladynadiad %}
   - Month 27: Best Gamer: {% rauserpic NEOMAR %}, Best Dev Fixer: {% rauserpic Falcus %}
-  - Month 26: Best Gamer: {% rauserpic NEOMAR %} and {% rauserpic Lonoke31 %}, Best Dev Fixer: {% rauserpic ladynadiad %}
-  - Month 25: Best Gamer: {% rauserpic Cerlayjux %}, Best Dev Fixer: {% rauserpic Falcus %}
-  - Month 24: Best Gamer: {% rauserpic Sairotra %}, Best Dev Fixer: {% rauserpic Etron %}
-  - Month 23: Best Gamer: {% rauserpic multonic %}, Best Dev Fixer: {% rauserpic kmpers %}
-  - Month 22: Best Gamer: {% rauserpic freezestar %}, Best Dev Fixer: {% rauserpic Hotscrock %}
-  - Month 21: Best Gamer: {% rauserpic AuburnRDM %}
-  - Month 20: Best Gamer: {% rauserpic AuburnRDM %}, Best Dev Fixer: {% rauserpic televandalist %}
-  - Month 19: Best Gamer: {% rauserpic AuburnRDM %}, Best Dev Fixer: {% rauserpic SlashTangent %}
-  - Month 18: {% rauserpic freezestar %} and {% rauserpic televandalist %}
-  - Month 17: {% rauserpic YahwehTzVaoth %} and {% rauserpic Etron %}
-  - Month 16: {% rauserpic Sairotra %} and {% rauserpic SlashTangent %}
-  - Month 15: {% rauserpic Xymjak %} and {% rauserpic SlashTangent %}
-  - Month 14: {% rauserpic Tayadaoc %} and {% rauserpic SlashTangent %}
-  - Month 13: {% rauserpic Tayadaoc %} and {% rauserpic wilhitewarrior %}
-  - Month 12: {% rauserpic freezestar %} and {% rauserpic televandalist %}
-  - Month 11: {% rauserpic Xymjak %} and {% rauserpic SlashTangent %}
-  - Month 10: {% rauserpic ISmileyzI %} and {% rauserpic SlashTangent %}
-  - Month 9: {% rauserpic Gamechamp %} and {% rauserpic SlashTangent %}
-  - Month 8: {% rauserpic HolyShinx %} and {% rauserpic SlashTangent %}
-  - Month 7: {% rauserpic multonic %}, {% rauserpic Whynot15 %} and {% rauserpic SlashTangent %}
-  - Month 6: {% rauserpic deng %}
-  - Month 5: {% rauserpic Kisumebuckets %}
-  - Month 4: {% rauserpic freezestar %}
-  - Month 3: {% rauserpic multonic %}
-  - Month 2: {% rauserpic guineu %}
-  - Month 1: {% rauserpic guineu %}
 
-<a href="#top">:top:</a>
 
 ## RA Roulette 2023
 
 - Forum topic: <https://retroachievements.org/viewtopic.php?t=20193>
 - Period: January 2023 - Current
 - Host: {% rauserpic RAEvents %}
-- Current Standings:  
-  1: {% rauserpic malasdair %} - 8 Points  
-  1: {% rauserpic Tayadaoc %} - 8 Points  
-  3: {% rauserpic Akai %} - 6 Points  
-  3: {% rauserpic amine456 %} - 6 Points  
-  3: {% rauserpic genesislover %} - 6 Points  
-  3: {% rauserpic Sutarion %} - 6 Points  
-  3: {% rauserpic WanderingHeiho %} - 6 Points  
-  8: {% rauserpic Alarju %} - 5 Points  
-  8: {% rauserpic AuburnRDM %} - 5 Points  
-  8: {% rauserpic Erodion %} - 5 Points  
-  8: {% rauserpic FlamingDoom %} - 5 Points  
-  8: {% rauserpic heintsi %} - 5 Points  
-  8: {% rauserpic Lonoke31 %} - 5 Points
+- Current Winners: 15
+- Top 10 without Winners:  
+  1: {% rauserpic Whynot15 %} - 49 Points  
+  2: {% rauserpic Amir96lx %} - 48 Points  
+  3: {% rauserpic FlamingDoom %} - 47 Points  
+  3: {% rauserpic Olafur %} - 47 Points  
+  5: {% rauserpic Xymjak %} - 45 Points  
+  6: {% rauserpic Sef %} - 44 Points  
+  7: {% rauserpic Xionx %} - 43 Points  
+  8: {% rauserpic bigdud24 %} - 42 Points  
+  8: {% rauserpic Lonoke31 %} - 42 Points  
+  10: {% rauserpic Bendyhuman %} - 38 Points  
+  10: {% rauserpic Enagonius %} - 38 Points  
 
-<a href="#top">:top:</a>
 
 ## Challenge League Top 100
 
 - Forum topic: <https://retroachievements.org/viewtopic.php?t=19615>
 - Period: January 2023 - Current
 - Host: {% rauserpic RAEvents %}
-- Current Standings:  
-  1: {% rauserpic Kaizard %} - 19 Points  
-  1: {% rauserpic WanderingHeiho %} - 19 Points  
-  1: {% rauserpic wolfman2000 %} - 19 Points  
-  4: {% rauserpic pitapocket17 %} - 18 Points  
-  5: {% rauserpic FlamingDoom %} - 15 Points  
-  6: {% rauserpic Searo %} - 14 Points  
-  7: {% rauserpic ShadwSonic %} - 13 Points  
-  7: {% rauserpic thundere %} - 13 Points  
-  9: {% rauserpic DaniloZlatan %} - 12 Points  
-  9: {% rauserpic donutweegee %} - 12 Points  
-  9: {% rauserpic Sines %} - 12 Points
+- Current top 10:  
+  1: {% rauserpic WanderingHeiho %} - 90 Points  
+  1: {% rauserpic wolfman2000 %} - 90 Points  
+  3: {% rauserpic pitapocket17 %} - 83 Points  
+  4: {% rauserpic ShadwSonic %} - 80 Points  
+  5: {% rauserpic FlamingDoom %} - 79 Points  
+  5: {% rauserpic PenguGG %} - 79 Points  
+  7: {% rauserpic KlydeKadell %} - 73 Points  
+  8: {% rauserpic Sutarion %} - 68 Points  
+  9: {% rauserpic NoName40404 %} - 60 Points  
+  9: {% rauserpic s0uth %} - 60 Points  
 
-<a href="#top">:top:</a>
 
 ## Peak Streak
 
 - Forum topic: <http://retroachievements.org/viewtopic.php?t=12108>
 - Period: January 2021 - Current
 - Host: {% rauserpic Bendyhuman %}
-- Current standings (* active streak):
-  - {% rauserpic NEOMAR %}* - 409 Points
-  - {% rauserpic Lonoke31 %}* - 326 Points
-  - {% rauserpic NickGoat1990 %} - 266 Points
-  - {% rauserpic ShadwSonic %} - 245 Points
-  - {% rauserpic YahwehTzVaoth %} - 223 Points
+- Current top 5 (* active streak):
+  - {% rauserpic NEOMAR %}* - 622 Points
+  - {% rauserpic Lonoke31 %}* - 539 Points
+  - {% rauserpic Advent %}* - 376 Points
+  - {% rauserpic Sutarion %}* - 330 Points
+  - {% rauserpic Timmay %}* - 320 Points
 
-<a href="#top">:top:</a>
+
+## Mario Party RA
+
+- Forum topic: <https://retroachievements.org/viewtopic.php?t=22460>
+- Period: July 2023 - Current
+- Host: {% rauserpic freezestar %}
+
+
+## Four Job Fiesta
+
+- Forum topic: <https://retroachievements.org/viewtopic.php?t=21992>
+- Period: June 2023 - Current
+- Host: {% rauserpic Sutarion %}
+- Badge Results
+
+| Badge Requirement | User Count |
+| ----------------- | ---------- |
+| ExDeath Badge     | 46         |
+| Superboss Badge   | 133        |
+
 
 ## Leaderboards of the Month
 
 - Forum topic: <https://retroachievements.org/viewtopic.php?t=19693>
 - Period: July 2021 - Current
 - Host: {% rauserpic FBernkastelKues %}
-- Top 3 Players:
-  - {% rauserpic AuburnRDM %} (303)
-  - {% rauserpic kmpers %} (203)
-  - {% rauserpic Emoon %} (151)
+- Current Top 5:  
+  1: {% rauserpic AuburnRDM %} - 309 Points  
+  2: {% rauserpic MarioKness %} - 264 Points  
+  3: {% rauserpic Etron %} - 224 Points  
+  4: {% rauserpic kmpers %} - 206 Points  
+  5: {% rauserpic Amir96lx %} - 197 Points  
 
-<a href="#top">:top:</a>
 
 ## Spot the Difference
 
-The RANews Spot the difference minigame was posted in a previous [Fun](fun) section of RANews.
+The RANews Spot the difference minigame was posted in a previous [Spot The Difference](spot-the-difference) section of RANews.
 The goal was to find all 10 differences between different parallel universes.
 
-- Winners of Spotting the Difference:
-  - 2023:
-    - January: {% rauserpic Jungon %}, {% rauserpic roli300 %}, {% rauserpic Tayadaoc %}, {% rauserpic Advent %} & {% rauserpic TheFetishMachine %}
-  - 2022:
-    - December: {% rauserpic Jungon %}, {% rauserpic TheFetishMachine %}, {% rauserpic LordKingGundam %} & {% rauserpic roli300 %}
-    - November: {% rauserpic roli300 %}
-    - October: {% rauserpic Olafur %}
-    - September: {% rauserpic Olafur %}
-    - August: {% rauserpic Jungon %}
-    - July: {% rauserpic Ryudo %}
-    - June: {% rauserpic Ryudo %}
-    - May: {% rauserpic TheFetishMachine %}
-    - April: {% rauserpic TheFetishMachine %}
-    - March: {% rauserpic TheFetishMachine %}
-    - February: {% rauserpic Tayadaoc %}
-    - January: {% rauserpic Tayadaoc %}
+August:
 
-<a href="#top">:top:</a>
+|{% rauserpic Agnam %}|{% rauserpic LordKingGundam %}|{% rauserpic AdeptTempest %}|
+|{% rauserpic Prota %}|{% rauserpic EvilSaturn %}|{% rauserpic mayamcdougall %}|
+|{% rauserpic Whoops %}|{% rauserpic Tayadaoc %}|{% rauserpic JAM %}|
+|{% rauserpic Grawl %}|{% rauserpic f3rns %}|{% rauserpic crrool %}|
+|{% rauserpic NijiMarii %}|{% rauserpic Jungon %}|{% rauserpic Yeriko %}|
+|{% rauserpic abdalin %}|||
+
+
+July:
+
+|{% rauserpic AmazingBaha %}|{% rauserpic Fruitpop %}|{% rauserpic LordKingGundam %}|
+|{% rauserpic mayamcdougall %}|{% rauserpic Jungon %}|{% rauserpic ItzOpu %}|
+|{% rauserpic JAM %}|{% rauserpic Tayadaoc %}|{% rauserpic f3rns %}|
+
+June:
+
+|{% rauserpic Gemyma %}|{% rauserpic Aerachmor %}|{% rauserpic MrBird %}|
+|{% rauserpic Advent %}|{% rauserpic JAM %}|{% rauserpic LordKingGundam %}|
+|{% rauserpic Agnam %}|{% rauserpic MonkeyBug %}|{% rauserpic Tayadaoc %}|
+|{% rauserpic ItzOpu %}|{% rauserpic Jungon %}||
+
+May:
+
+|{% rauserpic LordKingGundam %}|{% rauserpic LordAndrew %}|{% rauserpic AfroRyan %}|
+|{% rauserpic Gemyma %}|{% rauserpic Tayadaoc %}||
+
+April:
+
+|{% rauserpic Amir96lx %}|{% rauserpic Gemyma %}|{% rauserpic CassetteCobra %}|
+|{% rauserpic LordKingGundam %}|{% rauserpic Tayadaoc %}|{% rauserpic VenHur %}|
+|{% rauserpic TheRoadkill %}|{% rauserpic Guininhas %}||
+
+March:
+
+|{% rauserpic Gemyma %}|{% rauserpic Advent %}|{% rauserpic Piccolo %}|
+|{% rauserpic LordKingGundam %}|{% rauserpic Tayadaoc %}|{% rauserpic Jungon %}|
+|{% rauserpic Kyleboy21 %}|{% rauserpic TheRoadkill %}||
