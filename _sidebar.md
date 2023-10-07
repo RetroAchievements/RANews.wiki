@@ -9,6 +9,7 @@
 * [Wish This Set](Wish-this-Set-October-2023)
 * [This Month In Retro](This-Month-In-Retro-October-2023)
 * [It's a Long Way to the Top](Long-Way-to-the-Top-October-2023)
+* [Console Wars: The Tactical Debrief](https://github.com/RetroAchievements/RANews/wiki/Console-Wars:-The-Tactical-Debrief)
 
 ## September 2023
 [Milestones](Milestones-September-2023) - [RAnniversary](RAnniversary-September-2023) - [Play This Set](Play-This-Set-September-2023) - [Wish This Set](Wish-this-Set-September-2023) - [This Month In Retro](This-Month-In-Retro-September-2023) - [It's a Long Way to the Top](Long-Way-to-the-Top-September-2023)
