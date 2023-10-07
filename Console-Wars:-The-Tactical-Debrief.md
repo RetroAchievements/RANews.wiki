@@ -4,7 +4,7 @@ It is to answer those and more that we went directly to the Director of this ope
 
 ***
 
-_**First of all, Hi ! Thanks for being there to answer our questions ! To start with the obvious: What was the origin for this idea?**_
+_**> First of all, Hi ! Thanks for being there to answer our questions ! To start with the obvious: What was the origin for this idea?**_
 
 When I was working on [Challenge League 2022](https://retroachievements.org/viewtopic.php?t=15128) I really liked the premise of my Grand Tour challenge (beat a game from every supported console) but I was also aware that it was a huge ask for many players as only 13 of 53 participants cleared that task. I liked the idea of encouraging people to experience consoles they'd never touched before though and so was thinking of ways to make it more accessible to the wider community.
 
@@ -14,7 +14,7 @@ The two ideas merged, and [Console Wars](https://retroachievements.org/viewtopic
 
 ![The first edition Console Wars ](https://media.retroachievements.org/Badge/403066.png)
 
-_**Looking at the results do you like how it ended up and as well in terms of format ?**_
+_**> Looking at the results do you like how it ended up and as well in terms of format ?**_
 
 Overall I can only call the event a success, so yes I'm definitely happy with how things ended up.
 I had been hoping for a more balanced podium than the Nintendomination we got (GBA, GBC/NES, NDS/N64), but it's hardly surprising that it happened given how many consoles they had in the running.
@@ -25,7 +25,7 @@ There were a few format issues, like favorite consoles returning and knocking ou
 
 The initial participation absolutely blew me away. I'd been hoping that I'd manage to pull in as many players as I'd had for CL2022 (53) but that was more than doubled in the first week alone. I was a little concerned that the numbers would sharply drop off at the midway point once people started reaching the badge requirements, but the combination of those going for high scores, late joiners and those simply enjoying the event kept it to a steadier tapering off as things drew to a close. I ended up with a total of 155 players and I cannot emphasise enough how pleased I am with that result - I was trying to make a more accessible event than my last one and this absolutely confirms that I pulled it off.
 
-_**Any plan for a new version in the future, and if so what could be some variant?**_
+_**> Any plan for a new version in the future, and if so what could be some variant?**_
 
 Yeah, I'm definitely planning to come back for a second season, just got a bunch of details to finalize before it's ready. 
 
@@ -37,20 +37,20 @@ I'm also reconsidering the no alt accounts rule - it needs a little fine-tuning,
 
 Finally, the bonus badge requirements are going to be changed - I was initially worried that the Underdog mechanic wouldn't catch on but I ended up over-incentivizing it. Instead, I'm thinking of using the bonus badge to highlight the event's origins, but no hard details yet.
 
-_**Ooh, we could get less of an no-holds barred War and more of a proper Tournament Arc ! From having watched the entire event from behind the scenes, which console surprised you the most?**_
+_**> Ooh, we could get less of an no-holds barred War and more of a proper Tournament Arc ! From having watched the entire event from behind the scenes, which console surprised you the most?**_
 
 Right from when the event was first announced, people had concerns about the PSP's notably higher point threshold - the only platform to break 300. Although it was calculated the same way as everything else, I shared these concerns and was worried that it would deter people from playing it when its turn came around. It's got a varied library of games and as the weeks went by with no sign of it in the rolls, the tension only increased. Admittedly, when it finally came up in week 20, it didn't manage to fend off the NES or the SNES, but it did put up a sporting fight with a range of only 6 points from winner to Underdog rather than the landslide loss I had feared.
 
-_**Inversely, which are the one that made you sad?**_
+_**> Inversely, which are those that made you sad?**_
 
 I was looking forward to the classical console wars match-up of Mega Drive vs SNES but before we got that far, MD was knocked out by the NES, not even managing to beat the WASM-4 as it died. Look how they massacred my boy!
 
 _**(If anyone's curious mines are from Week 1: both the Wonderswan and Arcade deserved better but got pitted against SNES right at the starting line !)**_
-_**About the final rankings, was it close to what you expected initially ?**_
+_**> About the final rankings, was it close to what you expected initially ?**_
 
 In retrospect, GBA was such an obvious contender. That final result makes a lot of sense for this community, and yet somehow, I never saw it coming. Personally, I was hoping neither Nintendo nor SEGA would win, subverting the classic war and instead Sony would clinch it despite only having three contenders.
 
-_**What's the origin for using Ammy as a mascot for the event?**_
+_**> What's the origin for using Ammy as a mascot for the event?**_
 
 I already had the idea of the Underdog system, so I was looking for a video game dog to represent it. Duck Hunt dog's iconic chuckle is already known as a jokey react in the community and other options like Wolf Link or Dogmeat were well known, but didn't stand out enough design-wise to shine as icons. Amaterasu is visually distinctive, but also less-known enough to evoke the spirit of the underdog.
 
