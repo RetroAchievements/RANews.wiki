@@ -1,0 +1,107 @@
+Hello all and welcome to This Month in Retro! Today, I'll be taking you back to October of 1997, where history could have changed forever if a particular merger went through. As seen more often in history, when one- or two big companies are facing financial issues, they merge with each other to continue on living--Square-enix perhaps being the most recognized one. Announced in January 1997, Sega planned to acquire Bandai which would be finalized during this month... but it ended up being called off by Bandai in May of the same year due to cultural differences. We all know what happened to Bandai afterwards, but it is interesting to think how different the gaming landscape would look if the merger did go through.
+
+That was most of what happened this month in terms of events, but don't worry: we have an absolutely amazing line-up to cover this month. This may very well be one of the best months This Month in Retro has seen thus far, and an October 1997 v2.0 could very easily happen. Ask me again in 20 years when I tackled all other years and I'll consider it. Not really much horror to be seen this month though, but I remember that being the case last year as well so I'm not too surprised by that.
+
+So let's talk about them games! As usual, I will be covering the game releases of this month in 1997, looking at games that saw the light of day in the west for the first time, as well as games that never crossed the ocean. I will talk about the sales numbers if applicable, the reception by both critics and players, as well as the achievement set if there is one. I'm sticking exclusively to MobyGames for reviews now before the sixth generation of video games simply because GameRankings is too unreliable to use, but that shouldn't make too much of a difference.
+
+***
+
+# Western Releases
+
+We don't have any horror games to talk about, but we at least got a gothic-themed game! And wouldn't you know it, we have another Nepiki Bias Alarm™ here! Although when you see what game I'm going to be talking about, you'll notice quickly that I am far from the only one looking through rose-tinted glasses on this one.
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/042618.png) [Castlevania: Symphony of the Night (PlayStation)]( https://retroachievements.org/game/11240)|
+
+| | |
+|---|---|
+|**Release dates**|JP: March 20, 1997|
+| |NA: October 3, 1997|
+| |PAL: November 1, 1997|
+|**Sales**|1,270,000|
+|**Average score**|91% (Mobygames, 40 reviews)|
+
+I love this game so much. While certainly not the first of its kind, _Castlevania: Symphony of the Night_ is one of the most influential games ever created, leading to what is now known as the Metroidvania genre, a sub-genre of (mostly) platformers that have a bigger focus on exploration-based action-adventure gameplay. It's an unnecessarily confusing name for a genre that nowadays gets applied to every platformer that isn't just left-to-right, and I've certainly had some heated discussions about that, but that's because this sub-genre is so special to me. And while I love myself some good _Metroids_, this game is where my love for the sub-genre truly started. In this game, you play as Alucard, the son of Dracula, who ventures through Dracula's Castle after its sudden reappearance. It is a direct sequel to _Castlevania: Rondo of Blood_, where Richter Belmont should have put Dracula to sleep for another 100 years but that obviously didn't happen. The entire game takes place in the castle, which can be freely explored given that Alucard has the means to do so, with a lot of secret rooms, paths, and treasures to be found. Where this game mostly differs from its famous counterpart _Super Metroid_ is that it has some more RPG elements, like gear to equip and levels to gain, adding a completely different approach to boss battles given how many alternative weapons there are. They may be slightly unbalanced at times but I don't really care about that; it's a great reward for exploration for me. It had a tough time near release though, selling way less copies than anticipated. But due to an overwhelmingly positive reception by both the critics- and players, it became the success we know about today. It has been re-released multiple times, although I would say Konami could probably re-release it a few times more. Multiple games in the same sub-genre would follow from _Castlevania_ on the Game Boy Advance and Nintendo DS, with _Bloodstained: Ritual of the Night_ being the spiritual successor by the original creator because Konami nowadays is poopoo. Suffice to say, this is one of the games that has changed the gaming landscape forever, and I'm all the more happy for it.
+
+The achievement set has a really solid basis for the base game, tasking you with exploring every crook and nanny of the castle, collecting as many items as you can, and getting those sweet RPG levels for both you and your familiars. Every boss also has unique challenges that limit you in what level you can be and what gear to use, so multiple playthroughs are definitely recommended!
+
+***
+
+Meanwhile on Nintendo 64, we would see a game by one of the 90s most prolific developers, Treasure. What treasure (heh) do you they waiting for us this time?
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/010649.png) [Mischief Makers (Nintendo 64)]( https://retroachievements.org/game/10083)|
+
+| | |
+|---|---|
+|**Release dates**|JP: June 27, 1997|
+| |NA: October 1, 1997|
+| |PAL: December 12, 1997|
+|**Sales**|430,000|
+|**Average score**|78% (Mobygames, 27 reviews)|
+
+Despite us being in the generation where 3D games were all the rage, _Mischief Makers_ shows us that there is certainly still a place of 2D (or technically 2.5D) Platformers--in fact, it was the first 2D Platformer on the Nintendo 64. The player takes control of a robotic maid called Marina on a quest to save her creator from the emperor of Planet Clancer. To do this, she must make it through five worlds, having twelve levels each with the goal being to make it to the end. And she does so with the power of... grabbing! Yeah I know, doesn't really sound that enticing but trust me, it's better than it sounds. Almost everything in a level can be grabbed and then shaked, leading to each having different functions such as solving a puzzle or becoming a weapon of mass destruction. The levels themselves offer a good amount of variety to make this shaking gameplay shine, with solid platforming to boot. At release though, that was not enough to convince critics. The harsh introductory learning curve was not appreciated by them, and neither were the short length and low difficulty. Then again, 90s critics (or arguably critics as a whole) didn't really know what they were talking about as they kept comparing the game to _Super Mario 64_ for literally no reason. Players fortunately had less of an issue with the game, and have caused its reputation to grow over time as one of the more unique games for the system, filled with personality and fun. Unfortunately for Marina however, aside from a cameo in another Treasure game called _Rakugaki Showtime_, this would be the only- and last game we would see her in, also never having a re-release.
+
+Fortunately, RetroAchievements has us covered. Aside from regular progression, _Mischief Makers_ has a bunch of unique challenges, like getting A of S ranks in levels, collecting every gem or avoiding them altogether, and of course the classic no-damage bosses. A complete set that will ensure you will be spending a bit more time on what critics called a "short game".
+
+***
+
+# Other interesting western releases this month
+
+## Games with achievement sets
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/033351.png) [Advance Wars: Dual Strike (Nintendo DS)]( https://retroachievements.org/game/5626)|
+|![](https://retroachievements.org/Images/028332.png) [Dragon Ball GT: Transformation (Game Boy Advance)]( https://retroachievements.org/game/753)|
+|![](https://retroachievements.org/Images/066864.png) [Inuyasha: Feudal Combat (PlayStation 2)]( https://retroachievements.org/game/22114)|
+|![](https://retroachievements.org/Images/038915.png) [Pac 'n Roll (Nintendo DS)]( https://retroachievements.org/game/14804)|
+|![](https://retroachievements.org/Images/045357.png) [Shaman King: Master of Spirits 2 (Game Boy Advance)]( https://retroachievements.org/game/4092)|
+
+## Games without achievement sets
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/064216.png) [187 Ride or Die (PlayStation 2)]( https://retroachievements.org/game/21553)|
+|![](https://retroachievements.org/Images/081249.png) [Animaniacs: Lights, Camera, Action! (Game Boy Advance)]( https://retroachievements.org/game/8856)|
+|![](https://retroachievements.org/Images/081250.png) [Big Mutha Truckers 2 (PlayStation 2)]( https://retroachievements.org/game/23937)|
+|![](https://retroachievements.org/Images/079239.png) [Dynasty Warriors: Advance (Game Boy Advance)]( https://retroachievements.org/game/5763)|
+|![](https://retroachievements.org/Images/081251.png) [Fossil League: Dino Tournament Championship (Nintendo DS)]( https://retroachievements.org/game/16741)|
+
+***
+
+# Japanese-exclusive Releases
+
+Text
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/077230.png) [Bleach: Erabareshi Tamashii (PlayStation 2)]( https://retroachievements.org/game/5754)|
+
+| | |
+|---|---|
+|**Release dates**|JP: August 4, 2005|
+
+Text
+
+***
+
+# Conclusion
+
+Text
+
+***
+
+# Sources
+
+Unless stated otherwise, the following sites have been used to create this article:
+
+* [Wikipedia](https://en.wikipedia.org/)
+* [Giantbomb (for games that didn't have Wikipedia pages)](https://www.giantbomb.com/)
+* [Sales](https://www.vgchartz.com/)
+* [Critic Reviews (Mobygames)](https://www.mobygames.com)
+* [Critic Reviews (Metacritic)](https://www.metacritic.com)
+* [Critic Reviews (GameRankings)](https://web.archive.org/web/20180118033422/http://www.gamerankings.com/)
+* [Fan opinions (GameFAQs)](https://gamefaqs.gamespot.com/)
