@@ -1,4 +1,4 @@
-22 Weeks. Twenty-two weeks that went by in a flash while everyone was fighting to get their favorite console to the top. Running from Early Mars up to the end of September, this new event can only be described as a success when looking at the participation numbers and overall positive feedback it got. But now that it is over and that we've been sent packing back home you want to know more ? Why was fighting needed in any case, who put this conflict framework in place and more importantly will we know peace in our time ?
+22 Weeks. Twenty-two weeks that went by in a flash while everyone was fighting to get their favorite console to the top. Running from Early March up to the end of September, this new event can only be described as a success when looking at the participation numbers and overall positive feedback it got. But now that it is over and that we've been sent packing back home you want to know more ? Why was fighting needed in any case, who put this conflict framework in place and more importantly will we know peace in our time ?
 
 It is to answer those and more that we went directly to the Director of this operation, well-known thorough our community, {% rauserpic BahamutVoid%}.
 
@@ -45,7 +45,8 @@ _**> Inversely, which are those that made you sad?**_
 
 I was looking forward to the classical console wars match-up of Mega Drive vs SNES but before we got that far, MD was knocked out by the NES, not even managing to beat the WASM-4 as it died. Look how they massacred my boy!
 
-_**(If anyone's curious mines are from Week 1: both the Wonderswan and Arcade deserved better but got pitted against SNES right at the starting line !)**_
+_**(If anyone's curious mine are from Week 1: both the Wonderswan and Arcade deserved better but got pitted against SNES right at the starting line !)**_
+
 _**> About the final rankings, was it close to what you expected initially ?**_
 
 In retrospect, GBA was such an obvious contender. That final result makes a lot of sense for this community, and yet somehow, I never saw it coming. Personally, I was hoping neither Nintendo nor SEGA would win, subverting the classic war and instead Sony would clinch it despite only having three contenders.
@@ -55,7 +56,7 @@ _**> What's the origin for using Ammy as a mascot for the event?**_
 I already had the idea of the Underdog system, so I was looking for a video game dog to represent it. Duck Hunt dog's iconic chuckle is already known as a jokey react in the community and other options like Wolf Link or Dogmeat were well known, but didn't stand out enough design-wise to shine as icons. Amaterasu is visually distinctive, but also less-known enough to evoke the spirit of the underdog.
 
 ***
-And that was all from BahamutVoid ! Thanks again to him for not only organizing all of this and taking the time to answer those few questions. As for me I participated almost every weeks, missing a few due to a busy schedule. Even with those miss I managed to get all the badges for the event, proof if needed be that there really was no need to be a God Gamer to win ! 
+And that was all from BahamutVoid ! Thanks again to him for not only organizing all of this and taking the time to answer those few questions. As for me I participated almost every week, missing a few due to a busy schedule. Even with those missed I managed to get all the badges for the event, proof that there really was no need to be a God Gamer to win ! 
 
 After all, maybe the real war was the friends we made along the way...
 
