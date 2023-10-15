@@ -2,6 +2,8 @@ Hello all and welcome to This Month in Retro! Today, I'll be taking you back to 
 
 That was most of what happened this month in terms of events, but don't worry: we have an absolutely amazing line-up to cover this month. This may very well be one of the best months This Month in Retro has seen thus far, and an October 1997 v2.0 could very easily happen. Ask me again in 20 years when I tackled all other years and I'll consider it. Not really much horror to be seen this month though, but I remember that being the case last year as well so I'm not too surprised by that.
 
+(Hi, Nepiki from the future here! I wrote the above paragraph assuming that _Nightmare Creatures_ and _Crash Bandicoot 2: Cortex Strikes Back_ also released this month, but Wikipedia lied to me. Still a fantastic month though, just not _as_ amazing as I made it out to be.)
+
 So let's talk about them games! As usual, I will be covering the game releases of this month in 1997, looking at games that saw the light of day in the west for the first time, as well as games that never crossed the ocean. I will talk about the sales numbers if applicable, the reception by both critics and players, as well as the achievement set if there is one. I'm sticking exclusively to MobyGames for reviews now before the sixth generation of video games simply because GameRankings is too unreliable to use, but that shouldn't make too much of a difference.
 
 ***
@@ -48,27 +50,64 @@ Fortunately, RetroAchievements has us covered. Aside from regular progression, _
 
 ***
 
+This month would also see the birth of a new franchise (at least, in the west) by a very popular developer that got a new game only a few months ago!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/060034.png) [Armored Core (PlayStation)]( https://retroachievements.org/game/11348)|
+
+| | |
+|---|---|
+|**Release dates**|JP: July 10, 1997|
+| |NA: October 22, 1997|
+| |PAL: June 1, 1998|
+|**Sales**|410,000|
+|**Average score**|78% (Mobygames, 11 reviews)|
+
+text
+
+***
+
+Text
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/071208.png) [Turbo Prop Racing \| Rapid Racer (PlayStation)]( https://retroachievements.org/game/17210)|
+
+| | |
+|---|---|
+|**Release dates**|PAL: October ??, 1997|
+| |NA: July 15, 1998|
+|**Sales**|150,000|
+|**Average score**|70% (Mobygames, 11 reviews)|
+
+text
+
+***
+
 # Other interesting western releases this month
 
 ## Games with achievement sets
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/033351.png) [Advance Wars: Dual Strike (Nintendo DS)]( https://retroachievements.org/game/5626)|
-|![](https://retroachievements.org/Images/028332.png) [Dragon Ball GT: Transformation (Game Boy Advance)]( https://retroachievements.org/game/753)|
-|![](https://retroachievements.org/Images/066864.png) [Inuyasha: Feudal Combat (PlayStation 2)]( https://retroachievements.org/game/22114)|
-|![](https://retroachievements.org/Images/038915.png) [Pac 'n Roll (Nintendo DS)]( https://retroachievements.org/game/14804)|
-|![](https://retroachievements.org/Images/045357.png) [Shaman King: Master of Spirits 2 (Game Boy Advance)]( https://retroachievements.org/game/4092)|
+|![](https://retroachievements.org/Images/074615.png) [Bushido Blade (PlayStation)]( https://retroachievements.org/game/11394)|
+|![](https://retroachievements.org/Images/048352.png) [Command & Conquer: Red Alert (PlayStation)]( https://retroachievements.org/game/8712)|
+|![](https://retroachievements.org/Images/035183.png) [Donkey Kong Land III (Game Boy)]( https://retroachievements.org/game/695)|
+|![](https://retroachievements.org/Images/036517.png) [Mortal Kombat Mythologies: Sub-Zero (PlayStation)]( https://retroachievements.org/game/16544)|
+|![](https://retroachievements.org/Images/023228.png) [Moto Racer (PlayStation)]( https://retroachievements.org/game/13959)|
 
 ## Games without achievement sets
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/064216.png) [187 Ride or Die (PlayStation 2)]( https://retroachievements.org/game/21553)|
-|![](https://retroachievements.org/Images/081249.png) [Animaniacs: Lights, Camera, Action! (Game Boy Advance)]( https://retroachievements.org/game/8856)|
-|![](https://retroachievements.org/Images/081250.png) [Big Mutha Truckers 2 (PlayStation 2)]( https://retroachievements.org/game/23937)|
-|![](https://retroachievements.org/Images/079239.png) [Dynasty Warriors: Advance (Game Boy Advance)]( https://retroachievements.org/game/5763)|
-|![](https://retroachievements.org/Images/081251.png) [Fossil League: Dino Tournament Championship (Nintendo DS)]( https://retroachievements.org/game/16741)|
+|![](https://retroachievements.org/Images/000001.png) [Hard Boiled (PlayStation)]( https://retroachievements.org/game/18054)|
+|![](https://retroachievements.org/Images/054713.png) [Jet Moto 2: Championship Edition (PlayStation)]( https://retroachievements.org/game/804)|
+|![](https://retroachievements.org/Images/000001.png) [Note, The (PlayStation)]( https://retroachievements.org/game/19276)|
+|![](https://retroachievements.org/Images/000001.png) [Pandemonium 2 (PlayStation)]( https://retroachievements.org/game/16309)|
+|![](https://retroachievements.org/Images/027368.png) [Shipwreckers! \| Overboard! (PlayStation)*]( https://retroachievements.org/game/4496)|
+
+\* Set is claimed
 
 ***
 
@@ -78,11 +117,25 @@ Text
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/077230.png) [Bleach: Erabareshi Tamashii (PlayStation 2)]( https://retroachievements.org/game/5754)|
+|![](https://retroachievements.org/Images/064180.png) [Community Pom (PlayStation)]( https://retroachievements.org/game/18219)|
 
 | | |
 |---|---|
-|**Release dates**|JP: August 4, 2005|
+|**Release dates**|JP: October 30, 1997|
+
+Text
+
+***
+
+Text
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/056033.png) [Puyo Puyo Sun 64 (PlayStation)]( https://retroachievements.org/game/13113)|
+
+| | |
+|---|---|
+|**Release dates**|JP: October 31, 1997|
 
 Text
 
