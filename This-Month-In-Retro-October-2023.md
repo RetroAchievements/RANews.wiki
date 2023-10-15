@@ -1,6 +1,6 @@
 Hello all and welcome to This Month in Retro! Today, I'll be taking you back to October of 1997, where history could have changed forever if a particular merger went through. As seen more often in history, when one- or two big companies are facing financial issues, they merge with each other to continue on living--Square-enix perhaps being the most recognized one. Announced in January 1997, Sega planned to acquire Bandai which would be finalized during this month... but it ended up being called off by Bandai in May of the same year due to cultural differences. We all know what happened to Bandai afterwards, but it is interesting to think how different the gaming landscape would look if the merger did go through.
 
-That was most of what happened this month in terms of events, but don't worry: we have an absolutely amazing line-up to cover this month. This may very well be one of the best months This Month in Retro has seen thus far, and an October 1997 v2.0 could very easily happen. Ask me again in 20 years when I tackled all other years and I'll consider it. Not really much horror to be seen this month though, but I remember that being the case last year as well so I'm not too surprised by that.
+That was most of what happened this month in terms of events, but don't worry: we have an absolutely amazing line-up to cover this month. This may very well be one of the best months This Month in Retro has seen thus far, and an October 1997 v2.0 could very easily happen. Ask me again in 20 years when I've tackled all other years and I'll consider it. Not really much horror to be seen this month though, but I remember that being the case last year as well so I'm not too surprised by that.
 
 (Hi, Nepiki from the future here! I wrote the above paragraph assuming that _Nightmare Creatures_ and _Crash Bandicoot 2: Cortex Strikes Back_ also released this month, but Wikipedia lied to me. Still a fantastic month though, just not _as_ amazing as I made it out to be.)
 
@@ -64,11 +64,13 @@ This month would also see the birth of a new franchise (at least, in the west) b
 |**Sales**|410,000|
 |**Average score**|78% (Mobygames, 11 reviews)|
 
-text
+The first game in FromSoftware's _Armored Core_ series would be released in Japan a few months earlier, with an official western debut happening in this month. The player controls the titular Armored Cores in a third-person shooter game, taking place in the distant future where earth has been wiped out by a cataclysmic war that forced the remainder of humanity underground. Of course you would think the surviving humans would work together to make the Earth an inhabitable place again but noo, humans seek power and therefore there are two opposing corporations duking it out with each other through these big mecha. The game taken a mission-based structure with branching paths, where the player navigates open levels on the hunt for enemies. Clearing a mission rewards the player with credits that can be used for the extensive customization options for your mecha. Some of these options are the variety of weapon types, both for long distance and close combat. This high amount of customization is also what received the most praise from critics, which has persisted with players over time if not more positive than ever given how popular FromSoftware games have become over time. After all, it was their flagship series for a while with a total of 16 games under its hood, with the latest one, _Armored Core VI: Fires of Rubicon_, coming out only a few months ago in August. Releases started slowing down after a particular other popular series started taking of, but the latest release proves this series isn't going anywhere.
+
+Given its short length yet satisfying loop of the branching paths for missions, set developer Falcus made sure to embrace that part of the game and hasn't only included the clearing of missions, but also additional challenges for most of them such as destroying a particular amount of enemies or finding secret parts for the mecha. The set has been well received by fans of the franchise looking at the wall and forum, and fortunately for them, the other two _Armored Core_ games on PlayStation 1 also come with a set!
 
 ***
 
-Text
+Let's move on to the final game. I was very, extremely, highly tempted to talk about _Moto Racer_ for the final game since I like that game a lot... but I did already write a Play This Set for it a few months back so I would just be repeating myself. We were definitely not short on racing games this month though, so I've decided to instead choose what may be considered a hidden gem!
 
 |Game|
 |---|
@@ -81,7 +83,9 @@ Text
 |**Sales**|150,000|
 |**Average score**|70% (Mobygames, 11 reviews)|
 
-text
+If there's one side of the racing genre I would like to see more of, it's the racing-on-water games, be it through jetski or speedboats. The fifth generation actually has a surprisingly good amount, with one that may have gone under the radar of many being _Rapid Racer_, known in North America as _Turbo Prop Racing_. Developed by one of Sony's own development teams in London, this game lets players take control over a motorboat to race around six different tracks. These tracks all have collectables on them like turbo symbols for a boost to get you ahead, and yellow icons that unlock a bonus round. Win the championships and more modes for the tracks get unlocked such as mirrored mode, as well as the ability to upgrade to a higher-powered boat. Given that is was developer by a subsidiary of Sony themselves, the game was able to take full advantage of the new DualShock controller, having full support for the analog sticks and the vibration of the controller depending on the intensity of the waves. It was a game that received above average reviews, but most critics saw it more as a technological showcase with an average game underneath, criticizing the controls and unoriginal gameplay. As a whole, the game was definitely received well but has not managed to make much of an impact, leaving it as a pretty overlooked game.
+
+The same somewhat applies to RetroAchievements, with the set not having a lot of players yet at the time of writing. You can easily still make it in top top 10 in fact, with a set that covers each track and championship on every difficulty and setting. There's not much to say here as it's a "what you see is what you get" set but hey, what works works!
 
 ***
 
