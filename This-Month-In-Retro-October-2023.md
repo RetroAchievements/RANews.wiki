@@ -117,7 +117,7 @@ The same somewhat applies to RetroAchievements, with the set not having a lot of
 
 # Japanese-exclusive Releases
 
-Text
+And just like the western releases having a stellar line-up, the Japanese-exclusive side also did not take it easy this month. Two of them even have a set! Unfortunately they are also pretty much the only ones with a translation but that's fine, I like gushing about yet unknown games in the hopes that they catch the eye of someone interested. There are some cool games I couldn't talk about today like _Lagnacure_ and _Zill O'll_ for the PlayStation 1, but there's enough left to talk about. Anyway, let's move on to the first game!
 
 |Game|
 |---|
@@ -127,27 +127,61 @@ Text
 |---|---|
 |**Release dates**|JP: October 30, 1997|
 
-Text
+Do not misread that title, because I can assure you everyone else already does that. Trust me, just check the wall for this game... and the GameFAQs board... and everywhere else probably. Anyway, I'm getting distracted. _Community Pom_! Grab an action RPG like the _Mana_ series or the gameplay of the 2D _Zelda_ games, turn up the cuteness by a million, and you'll have this game! I mean, the game literally starts with a farmer entering the village who says he got attacked by a large watermelon and he gets laughed at for it, you know what you are getting into. Still, that doesn't stop our main heroine Luru from being the only person in the entire world to save the world from imminent destruction and stuff because of course. She explores a whole bunch of dungeons, solves puzzles, and get the treasures inside, all while leveling up just like you would in an RPG. Our main protagonist attacks with a yo-yo, and wants to be friends with everyone including these small charming elemental creatures called Poms, who will fight at her side and become stronger depending on how deep their bond is. It's also where the "Community" part of the title comes in, as there is also a simulation aspect where a community is built for these Poms that will lead to all sorts of benefits. It's a charming game that comes with a good translation as well. Unfortunately it still went somewhat under people their radar, but there is a fix for that issue!
+
+Introducing the RetroAchievements set with a whopping 207 (!) achievements! As someone who wants to play this set really badly himself (and then ends up not playing anything), I haven't done a thorough look of the set to prevent me from spoiling myself, but it's safe to say this set covers everything there is to see. Do be sure to check out the forum page for a list of missables!
 
 ***
 
-Text
+Somewhat cheating with the next entry though, as the game technically released on Arcade and Saturn first and also _technically_ released in the west as a downgraded port on the Sega Genesis Mini 2. It's just really farfetched so I'll give this a pass, and it has 64 in the name so that means that specific version never got officially translated!
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/056033.png) [Puyo Puyo Sun 64 (PlayStation)]( https://retroachievements.org/game/13113)|
+|![](https://retroachievements.org/Images/056033.png) [Puyo Puyo Sun 64 (Nintendo 64)]( https://retroachievements.org/game/13113)|
 
 | | |
 |---|---|
 |**Release dates**|JP: October 31, 1997|
 
-Text
+_Puyo Puyo Sun_ is the third installment in the franchise by the same name, with sun not being based on the actual sun but a pun on the word san, which means... three. Wow, it's all coming together! Don't worry, the game definitely still involves the sun in some way, as Satan wants to have a tan and grows the sun, while Arle hates the heat so wants him to cut that out. She's just like me! The sun itself also transformed into a Puyo, introducing a new mechanic where it falls down a random column to potentially create more Nuisance Puyo to bother the opponent. The game has three campaigns to go through on separate difficulties, with Draco taking the easy mode as she actually doesn't care for the heat and wants to take this time to get a tan too. Aside from that well, it's _Puyo Puyo_ alright! The regular competitive mode is here, with the console ports also having a tournament move and competitive Nazo Puyo mode. Not many opinions are to be found about this specific port, but _Puyo Puyo Sun_ in general is well appreciated, so if you are a fan of the series it's certainly worth giving a shot!
+
+Which is convenient since we have another fan-translated Japanese game available as a set on RetroAchievements. The set has achievement for playing the campaign as all three characters under various conditions, be it within a specified amount of time, with a good score, and doing it without continuing. Puzzle Puyo and Mission Puyo modes also have their dedicated achievements, so more than enough content to dive into!
+
+***
+
+You know, we haven't really talked about that other console that was relevant during this era. It's time to fix that right away with a game that... I don't have that much to say about because it's pretty unknown. Regardless, footage always does the job for this genre!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/000001.png) [G-Vector (Saturn)]( https://retroachievements.org/game/3603)|
+
+| | |
+|---|---|
+|**Release dates**|JP: October 16, 1997|
+
+If any companies' consoles were known for their rail shooters, SEGA is almost always the king. The Sega Saturn had a ton of them as well, with one of the more unknown ones probably being _G-Vector_. This one in theme is closer to another prolific franchise in the genre, _Star Fox_, using a battleship to destroy all enemies in sights with a lock-on feature. It looks really fast paced and full of action at all time. That said, it is relatively short so as you might expect, it can be fairly punishing, with only one life that can take three hits with no recovery items in sight, as well as three continues. Fortunately, score attack can be used to practice each stage as you are invincible there. There is not much more to be found about the game so relatively short paragraph but hey, with such a short game it's at least worth checking out if you are a fan of the genre!
+
+***
+
+For the final game, we are sticking to the Saturn. Specifically because this is actually an entry in a well-beloved RPG series! ...But I don't know if this one is as beloved as most games.
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/060186.png) [Ronde (Saturn)]( https://retroachievements.org/game/14540)|
+
+| | |
+|---|---|
+|**Release dates**|JP: October 30, 1997|
+
+So what series is _Ronde_ part of? Well, it's part of the _Majin Tensei_ series which, as you can imagine, is a spin-off of _Megami Tensei_. This series consists of three games and two further spin-offs, with the first two games being Japanese-exclusive on the Super Famicom. The game follows protagonist Asuka in the near future Japan, where his little brother is captures by a demon statue when they are visiting the demon museum. I don't really know why anyone would think it's a good idea to set up a demon museum in this series of all things but hey, you do you. What makes this series separate from the main series is that the gameplay takes a turn to the SRPG subgenre. This game doesn't have the series' name in the title for whatever reason though, with it stricly being _Ronde_, which refers to the theme of reincarnation the series does follow. It could also be that they excluded the title because _Ronde_ is the only game in the series that was heavily criticized by the critics that would even go as far as to call it Kusoge, especially for the visuals. It practically ended the series, with the two spin-off games that came after being mobile games during the 2000s. Is it really that bad though? I would like to say yes, but some people unironically say the story is good so... either they are genuine or I'm being set up by trolls. Please don't tell me I'm set up by trolls. Aaaanyway, it does not have a translation but a full translated script is available in case you do want to give it a try!
 
 ***
 
 # Conclusion
 
-Text
+What a great month! Even though I took some opportunities to show hidden gems or well... something downright bad apparently, there were a ton of games this month that are absolutely worth playing as shown by the other releases this month. The same goes for the Japanese side as well. I do think it's fair to say that _Castlevania: Symphony of the Night_ is undoubtedly the winner of this month though. I mean, it created one of those super confusing subgenres, that means you're special! I would like to say _Community Pom_ wins the Japanese side, but I am heavily biased towards cuteness so... yay!
+
+Almost every genre was covered too, aside from horror unfortunately. One month I'll find a complete horror month for Halloween, trust me. But as for what we'll be seeing in November... good question! I have no idea either! No hint this time, but I hope to see you again next month for another edition of This Month in Retro!
 
 ***
 
