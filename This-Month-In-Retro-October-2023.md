@@ -105,10 +105,10 @@ The same somewhat applies to RetroAchievements, with the set not having a lot of
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/000001.png) [Hard Boiled (PlayStation)]( https://retroachievements.org/game/18054)|
+|![](https://retroachievements.org/Images/084562.png) [Hard Boiled (PlayStation)]( https://retroachievements.org/game/18054)|
 |![](https://retroachievements.org/Images/054713.png) [Jet Moto 2: Championship Edition (PlayStation)]( https://retroachievements.org/game/804)|
-|![](https://retroachievements.org/Images/000001.png) [Note, The (PlayStation)]( https://retroachievements.org/game/19276)|
-|![](https://retroachievements.org/Images/000001.png) [Pandemonium 2 (PlayStation)]( https://retroachievements.org/game/16309)|
+|![](https://retroachievements.org/Images/084563.png) [Note, The (PlayStation)]( https://retroachievements.org/game/19276)|
+|![](https://retroachievements.org/Images/084564.png) [Pandemonium 2 (PlayStation)]( https://retroachievements.org/game/16309)|
 |![](https://retroachievements.org/Images/027368.png) [Shipwreckers! \| Overboard! (PlayStation)*]( https://retroachievements.org/game/4496)|
 
 \* Set is claimed
@@ -153,7 +153,7 @@ You know, we haven't really talked about that other console that was relevant du
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/000001.png) [G-Vector (Saturn)]( https://retroachievements.org/game/3603)|
+|![](https://retroachievements.org/Images/084561.png) [G-Vector (Saturn)]( https://retroachievements.org/game/3603)|
 
 | | |
 |---|---|
