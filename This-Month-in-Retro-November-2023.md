@@ -46,27 +46,87 @@ Admittedly... I haven't actually played this game yet! I really should as I love
 
 ***
 
+You know what? This is such a fun month in terms of coincidental releases and such, let's mix it up today! Introducing a short intersection where I talk about weird multi-releases, be it in the same franchise or, well, a "rip-off". First up:
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/021037.png) [Harry Potter and the Chamber of Secrets (Game Boy Color)]( https://retroachievements.org/game/2818)|
+|![](https://retroachievements.org/Images/045946.png) [Harry Potter and the Chamber of Secrets (Game Boy Advance)]( https://retroachievements.org/game/4197)|
+|![](https://retroachievements.org/Images/067463.png) [Harry Potter and the Chamber of Secrets (PlayStation)]( https://retroachievements.org/game/17309)|
+|![](https://retroachievements.org/Images/076242.png) [Harry Potter and the Chamber of Secrets (PlayStation 2)]( https://retroachievements.org/game/20721)|
+
+| | |
+|---|---|
+|**Release dates**|WW: November 15, 2002|
+|**Sales**|9,000,000 across all platforms|
+|**Average score**|-|
+
+The _Harry Potter_ franchise is no stranger to releasing on every platform, but the interesting thing about these games is that they are all completely different from each other! The Game Boy Color version is the most different from them, being a full-blown RPG of all things. The PlayStation version follows up the prequel well by retaining most of its elements, remaining an action-adventure title with a bunch of minigames. I'm sure it also has our favourite PS1 Hagrid hidden in there somewhere. The PlayStation 2 title also follows the action-adventure genre, just more expanded since it's on more advanced hardware after all. Finally, there is the Game Boy Advance version which is mostly based on the PlayStation 2 version, just isometric. For _Harry Potter_ fans, these all seem like worthwhile entries with each of course following the plot of the movie. I must admit that I only ever watched the first _Harry Potter_ movie so I'm a bit behind, but the series and games have admittedly always interested me. Best of all, every single entry has a set! I'm not really going to go in-depth about every set, but they look to be much beloved by fans given their high play count.
+
+***
+
+If you think four completely different releases of a single IP in a single month is interesting, then you haven't seen this yet!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/049284.png) [Disney Sports: Basketball (Game Boy Advance)]( https://retroachievements.org/game/18025)|
+|![](https://retroachievements.org/Images/082209.png) [Disney Sports: Soccer (Game Boy Advance)]( https://retroachievements.org/game/24174)|
+|![]() [Disney Sports: Football (Game Boy Advance)]( )|
+|![]() [Disney Sports: Skateboarding (Game Boy Advance)]( )|
+
+| | |
+|---|---|
+|**Release dates**|Too many|
+|**Sales**|All ranging within 20,000-70,000|
+|**Average score**|-|
+
+That's an easy way for me to knock out sports titles; I don't even have to go in-depth about them! Score for Nepiki! But yeah, I'm not sure exactly what happened, but someone at Konami decided it was a brilliant idea to launch four separate games in the same month, at least in North America. I don't think it did as well for them as they had hoped given that most people can't really afford four separate full-priced games in one month, but it sure is ambitious. Heck, there are even two more games in the "Disney Sports" series that released only a few months later. As for what we are talking about today however... well, it's each sport with Disney characters closely related to either Mickey Mouse or Donald Duck, with a few others like the Big Bad Wolf also being present. Play the sports in a slightly more cartoonish variation to appeal to the kids, and that's these games in a nutshell. The reviews for them were pretty mediocre but hey, if you like these sports and you like Disney, it may be worth it to check out. As of writing, only _Disney Sports: Basketball_ has a set with a surprisingly low player count and no masteries yet. This is your chance!
+
+***
+
+All right, let's do one more. Remember the "rip-off" I mentioned earlier?
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/060280.png) [Frogger's Adventures 2: The Lost Wand (Game Boy Advance)]( https://retroachievements.org/game/2524)|
+|![](https://retroachievements.org/Images/000001.png) [Zapper: One Wicked Cricket! (Game Boy Advance)]( https://retroachievements.org/game/14258)|
+|![](https://retroachievements.org/Images/081932.png) [Zapper: One Wicked Cricket! (PlayStation 2)]( https://retroachievements.org/game/25651)|
+
+|Frogger's Adventures 2 | |
+|---|---|
+|**Release dates**|NA: November 05, 2002|
+| |EU: February 28, 2003|
+| |JP: June 06, 2003|
+|**Sales**|190,000|
+|**Average score**|75%|
+
+|Zapper | |
+|---|---|
+|**Release dates**|NA: November 03, 2002 (PS2) and November 05, 2002 (GBA)|
+| |EU: March 14, 2003|
+|**Sales**|160,000 (PS2) and 140,000 (GBA)|
+|**Average score**|56% (PS2) and 58% (GBA)|
+
+Okay so these technically are unrelated... but come on, we all know what _Zapper_ is inspired by. And I just find it extremely funny that they released both _Frogger's Adventures 2: The Lost Wand_ and the Game Boy Advance version of _Zapper: One Wicked Cricket!_ on the same day, literally how could you even time that out of 365 days. And I'm not saying rip-off to be mean necessarily, but that's is really what the game is. It follows the gameplay almost toe-for-toe, meaning that by describing one game you pretty much get an idea of what the other does, gimmicks and structure aside. So yeah, pretty much everyone is familiar with _Frogger_ so let's use that as a base. After the original arcade games where you play as a frog crossing the road, the developers decided to make them into more grand adventures featuring multiple levels where Frogger hops through one square at a time. The differences in gimmicks really is that Frogger has a tongue, and Zapper can zap. The original did get the better end of the stick in both the reception- and sales department at least, with it also being the only one currently having a set on RetroAchievements.
+
+***
+
 # Other interesting western releases this month
 
 ## Games with achievement sets
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/074615.png) [Bushido Blade (PlayStation)]( https://retroachievements.org/game/11394)|
-|![](https://retroachievements.org/Images/048352.png) [Command & Conquer: Red Alert (PlayStation)]( https://retroachievements.org/game/8712)|
-|![](https://retroachievements.org/Images/035183.png) [Donkey Kong Land III (Game Boy)]( https://retroachievements.org/game/695)|
-|![](https://retroachievements.org/Images/036517.png) [Mortal Kombat Mythologies: Sub-Zero (PlayStation)]( https://retroachievements.org/game/16544)|
-|![](https://retroachievements.org/Images/023228.png) [Moto Racer (PlayStation)]( https://retroachievements.org/game/13959)|
+|![](https://retroachievements.org/Images/061850.png) [Dragon Ball Z: Budokai (PlayStation 2)]( https://retroachievements.org/game/20444)|
+|![](https://retroachievements.org/Images/069937.png) [Super Monkey Ball Jr. (Game Boy Advance)]( https://retroachievements.org/game/2587)|
 
 ## Games without achievement sets
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/084562.png) [Hard Boiled (PlayStation)]( https://retroachievements.org/game/18054)|
-|![](https://retroachievements.org/Images/054713.png) [Jet Moto 2: Championship Edition (PlayStation)]( https://retroachievements.org/game/804)|
-|![](https://retroachievements.org/Images/084563.png) [Note, The (PlayStation)]( https://retroachievements.org/game/19276)|
-|![](https://retroachievements.org/Images/084564.png) [Pandemonium 2 (PlayStation)]( https://retroachievements.org/game/16309)|
-|![](https://retroachievements.org/Images/027368.png) [Shipwreckers! \| Overboard! (PlayStation)*]( https://retroachievements.org/game/4496)|
+|![](https://retroachievements.org/Images/079163.png) [Gauntlet: Dark Legacy (Game Boy Advance)]( https://retroachievements.org/game/6194)|
+|![](https://retroachievements.org/Images/077167.png) [Rygar: The Legendary Adventure (PlayStation 2)]( https://retroachievements.org/game/3309)|
+|![](https://retroachievements.org/Images/071918.png) [SpongeBob SquarePants: Revenge of the Flying Dutchman (PlayStation 2)*]( https://retroachievements.org/game/20553)|
 
 \* Set is claimed
 
