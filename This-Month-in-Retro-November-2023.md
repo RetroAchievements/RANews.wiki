@@ -111,6 +111,44 @@ Okay so these technically are unrelated... but come on, we all know what _Zapper
 
 ***
 
+Alright, back to our regular agenda. This month would also see a few retro revivals, such as _Rygar: The Legendary Adventure_ and _Mortal Kombat: Deadly Alliance_. I really wanted to talk about both since they are positive evolutions of the IP, but there are only so many games I can talk about today. I figured I would go with what can be argued as the most interesting revival, which is...
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/057725.png) [Shinobi (PlayStation 2)]( https://retroachievements.org/game/19118)|
+
+| | |
+|---|---|
+|**Release dates**|NA: November 12, 2002|
+| |JP: December 05, 2002|
+| |PAL: May 15, 2003|
+|**Sales**|960,000|
+|**Average score**|71%, 33 critic reviews|
+
+Could have arguably thrown another coincidental release in here as _The Revenge of Shinobi_ for Game Boy Advance also released this month, but I want to talk in-depth about _Shinobi_, not that game. Originally planned for the Dreamcast, this 3D fast-paced hack-and-slash tasks master ninja Hotsuma to defeat the powerful sorcerer Hiruko, the cause of his clan's death and an evil world destroyer dude man. Fortunately he's well-equipped for the job, as he can use ninja magic, shurikens, and a powerful sword that feeds on souls. He needs to be quick though, as this sword is a literal double-edged sword; if he doesn't kill enemies fast enough, the sword desires his soul instead. That also means that instead of the stealth-based gameplay that was common during this time, this game takes on more of an action-adventure style. Hotsuma goes through a total of eight levels, each ending with a boss battle. The fast-paced non-stop gameplay was very much appreciated by critics and players alike, with the game overall receiving a positive reception. The critics specifically were more critical on the high difficulty, which is funny because it's always the critics that mention it. The only negative that does come up frequently is the presentation of the levels themselves, which is a shame because it otherwise is a very stylish game with the long blood-red scarf that keeps following our protagonist. If that doesn't matter to you though, you'll be in for a fun arcadey experience! The game did well enough to receive a sequel called _Nightshade_, which also has a set on RetroAchievements. The series itself is... well, it's one of Sega's retro IPs alright; not dead but also certainly not used anymore.
+
+The game's set is packed with challenges! Developer timenoe went all out to make sure every section of a level is approached in every way imaginable, like killing every enemy, killing the boss in one hit, without taking damage, and on all difficulties. You will be playing these levels over, and over, and over again until you are the true ninja master yourself. And if you feel you are as good as Hotsuma himself, there is also a subset to consider which raises the difficulty even higher!
+
+***
+
+It's time for the final two games, and it's such a nice way to close up this month considering how fluent it has been so far, with releases that are closely related to another. So what are we waiting for? It's time for...
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/060995.png) [Metroid Fusion (Game Boy Advance)]( https://retroachievements.org/game/785)|
+
+| | |
+|---|---|
+|**Release dates**|NA: November 17, 2002|
+| |PAL: November 22, 2002|
+| |JP: February 14, 2003|
+|**Sales**|1,600,000|
+|**Average score**|92%, 44 critic reviews|
+
+Text
+
+***
+
 # Other interesting western releases this month
 
 ## Games with achievement sets
