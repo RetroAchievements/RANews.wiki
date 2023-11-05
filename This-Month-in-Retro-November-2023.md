@@ -1,6 +1,6 @@
 Hello all and welcome to This Month in Retro! Today, I'll be taking you back to November of 2002, which is a fairly normal month in terms of happenings and game releases, but in some ways also quite an impactful one! Probably not so much in terms of acquisitions and closings, as it took me some time to realize what these companies were about. Take-Two Interactive acquired Angel Studios and was renamed to Rockstar San Diego, which were mostly popular for the _Midnight Club_ series. _Crawfish Interactive Ltd._ closed their doors, who were mostly working on handheld ports of console games such as _Cruis'n Exotica_ and _Ballistic: Ecks vs. Sever_, while a new company under the name _Nude Maker Co._ was born. I uh, don't really want to go into detail as to what they make as you can probably assume it by their name, but they were credited on both _Infinite Space_ for the Nintendo DS and _Ghostwire: Tokyo_ so... good for them!
 
-This would also be the month where the third generation of Pokémon was born! ...Albeit only in Japan. Japan-only games this month were also very scarce, hence why this edition of This Month in Retro will only cover the western side. I mean, aside from some random garbage, the only real title of interest this month was _Tales of Destiny 2_, which would be tough to talk about in the first place because to my knowledge, no finished fan translation exists yet. But as a treat... I will be talking about a Nintendo Gamecube game today. I normally would ignore systems we do not support yet, but a title released this month is a bit too big to just ignore. You'll have to continue reading to find out which title!
+This would also be the month where the third generation of Pokémon was born! ...Albeit only in Japan. Japan-only games this month were also very scarce, hence why this edition of This Month in Retro will only cover the western side. I mean, aside from some random garbage, the only real title of interest this month was _Tales of Destiny 2_, which would be tough to talk about in the first place because to my knowledge, no finished fan translation exists yet. But as a treat... I will be talking about a Nintendo GameCube game today. I normally would ignore systems we do not support yet, but a title released this month is a bit too big to just ignore. You'll have to continue reading to find out which title!
 
 Aside from that, you know how it goes! I've searched the internet for all sorts of releases this month, compiled their sales figures and reception (Metacritic for critic review scores), and finally talk about an achievement set if applicable. So without further ado, let's get to it!
 
@@ -71,8 +71,8 @@ If you think four completely different releases of a single IP in a single month
 |---|
 |![](https://retroachievements.org/Images/049284.png) [Disney Sports: Basketball (Game Boy Advance)]( https://retroachievements.org/game/18025)|
 |![](https://retroachievements.org/Images/082209.png) [Disney Sports: Soccer (Game Boy Advance)]( https://retroachievements.org/game/24174)|
-|![]() [Disney Sports: Football (Game Boy Advance)]( )|
-|![]() [Disney Sports: Skateboarding (Game Boy Advance)]( )|
+|![](https://retroachievements.org/Images/085247.png) [Disney Sports: Football (Game Boy Advance)]( https://retroachievements.org/game/27230)|
+|![](https://retroachievements.org/Images/085246.png) [Disney Sports: Skateboarding (Game Boy Advance)]( https://retroachievements.org/game/27229)|
 
 | | |
 |---|---|
@@ -89,7 +89,7 @@ All right, let's do one more. Remember the "rip-off" I mentioned earlier?
 |Game|
 |---|
 |![](https://retroachievements.org/Images/060280.png) [Frogger's Adventures 2: The Lost Wand (Game Boy Advance)]( https://retroachievements.org/game/2524)|
-|![](https://retroachievements.org/Images/000001.png) [Zapper: One Wicked Cricket! (Game Boy Advance)]( https://retroachievements.org/game/14258)|
+|![](https://retroachievements.org/Images/081932.png) [Zapper: One Wicked Cricket! (Game Boy Advance)]( https://retroachievements.org/game/14258)|
 |![](https://retroachievements.org/Images/081932.png) [Zapper: One Wicked Cricket! (PlayStation 2)]( https://retroachievements.org/game/25651)|
 
 |Frogger's Adventures 2 | |
@@ -145,7 +145,27 @@ It's time for the final two games, and it's such a nice way to close up this mon
 |**Sales**|1,600,000|
 |**Average score**|92%, 44 critic reviews|
 
-Text
+_Metroid Fusion_ is the fourth mainline entry in the series, taking place after _Super Metroid. At the time, it was easily the most different game in the series we've seen so far, as this one delved deeper into the somewhat horror aspect of the series. It certainly still has an open-ended world to explore, but it's slightly more linear due to its emphasis on the story. Our protagonist Samus Aran is exploring the surface of planet SR388, where she is attacked by parasitic organisms that caused her to lose consciousness and crash. Her central nervous system was infected, which she somewhat recovers from thanks to a Metroid vaccine... but that's only the beginning. The parasites called X are able to take on the physical appearance of their host, with one now resembling a dead husk in Samus' armour. That's where the horror aspect comes in, as Samus has to explore this open-ended world while at occassions being chased by the indestructible parasite. Aside from the slightly more linear gameplay and the ability to use X parasites to Samus' advantage, the core gameplay is exactly what you expect; find upgrades and secrets, use those to explore more of the densely-packed world with multiple regions. And unsurprisingly from this franchise, critics and players loved it. It received universal acclaim and has won multiple awards in 2002, marking it as one of the best games from the year, on the handheld, and in the series. In classic Nintendo fashion it took until 2021 for an actual follow-up that was not a remake but hey, it sure delivered!
+
+Interesting for this game is that there are actually two achievement sets! There is the default set which focuses on everything the western release has to offer, from progression to no-damage bosses and other challenges that affect the ending. The subset focuses on the Japanese version, which has additional difficulty modes that also each come with their own endings. This set also covers the entire game, so it's up to your which version you prefer to play. The subset does have some juicy RetroPoints though if you are into that!
+
+***
+
+But you know what's better than Metroid? Metroid. Remember when I teased that I would talk about a GameCube game earlier?
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/068589.png) [Metroid Prime (GameCube)]( https://retroachievements.org/game/3154)|
+
+| | |
+|---|---|
+|**Release dates**|NA: November 18, 2002|
+| |JP: February 28, 2003|
+| |JP: March 21, 2003|
+|**Sales**|2,840,000|
+|**Average score**|97%, 44 critic reviews|
+
+Normally I would avoid talking about systems we don't support. And please do not take this as a sign that GameCube is coming soon, because neither I nor others will give you that answer. But come on, this is the literal perfect way to end off this month's edition! How could I not talk about one of the most critically acclaimed games... ever? _Metroid Prime_ is the series' first endeavor into the 3D realms, transitioning the action-adventure gameplay well into a new perspective. Despite being in first person and having a slightly higher emphasis on the shooting gameplay, there is still puzzle solving to be done for secrets, as well as platform jumping. As usual, finding new power-ups will let her access new areas on the world of Tallon IV, where she is on the hunt for twelve Chozo Artifacts to open the path to the Phazon meteor impact crater. So yeah, it's quite literally a 3D Metroidvania. As mentioned before, it is one of the most critically acclaimed games period, with it being the most nominated game of the 6th Annual Interactive Achievement Awards as well as winning a ton of Game of the Year awards from other publications. Even years after release it still appears on multiple lists of best games, with it gaining a remaster at the beginning of this year that, unsurprisingly, was also very well received. It would be followed up by two sequels and multiple spin-offs, with a fourth game being in production. It isn't exactly going too well though, with the entire development starting over from scratch due to it not meeting the standards Nintendo was hoping for. Hopefully that means whatever they are cooking is going to blow us all away!
 
 ***
 
@@ -156,13 +176,18 @@ Text
 |Game|
 |---|
 |![](https://retroachievements.org/Images/061850.png) [Dragon Ball Z: Budokai (PlayStation 2)]( https://retroachievements.org/game/20444)|
+|![](https://retroachievements.org/Images/084114.png) [Lord of the Rings, The: The Two Towers (Game Boy Advance)]( https://retroachievements.org/game/7202)|
+|![](https://retroachievements.org/Images/047768.png) [Monster Rancher Advance 2 (Game Boy Advance)]( https://retroachievements.org/game/7181)|
+|![](https://retroachievements.org/Images/064938.png) [Mortal Kombat: Deadly Alliance (PlayStation 2)]( https://retroachievements.org/game/19020)|
 |![](https://retroachievements.org/Images/069937.png) [Super Monkey Ball Jr. (Game Boy Advance)]( https://retroachievements.org/game/2587)|
 
 ## Games without achievement sets
 
 |Game|
 |---|
+|![](https://retroachievements.org/Images/065708.png) [ATV Offroad Fury 2 (PlayStation 2)]( https://retroachievements.org/game/20577)|
 |![](https://retroachievements.org/Images/079163.png) [Gauntlet: Dark Legacy (Game Boy Advance)]( https://retroachievements.org/game/6194)|
+|![](https://retroachievements.org/Images/073113.png) [Haven: Call of the King (PlayStation 2)]( https://retroachievements.org/game/19053)|
 |![](https://retroachievements.org/Images/077167.png) [Rygar: The Legendary Adventure (PlayStation 2)]( https://retroachievements.org/game/3309)|
 |![](https://retroachievements.org/Images/071918.png) [SpongeBob SquarePants: Revenge of the Flying Dutchman (PlayStation 2)*]( https://retroachievements.org/game/20553)|
 
@@ -172,7 +197,11 @@ Text
 
 # Conclusion
 
-Text
+Man I absolutely loved writing for this month. It was such an interesting one in terms of multiple releases within the same franchise or genre, that I hope I'm able to do something like this more often. Who knows, maybe I can shift up the articles a bit by putting multiple genres together! But that's something future Nepiki has to worry about.
+
+Unfortunately no Japanese side this month, but the western side has us more than pleased. Even the games I didn't talk about, including games I didn't even list above, has a ton of interesting experiences. Such a packed month that I couldn't even talk about Rygar, and that kind of hurts. Obviously it's no surprise what game did the best this month, as I had to make an exception to talk about it in the first place. Probably won't be a common occurrence but hey, you never know. _Spyro: Enter the Dragonfly_ is probably one of the worst games I've talked about today, but there were some other contenders on the list of games I didn't talk about so I'm hesitant to call it the worst of the month. Definitely the one that hurts the most as a Spyro fan though.
+
+We'll go back in time for the next edition again, though I am yet unsure as to what year. The one I had in mind looks kind of lame so I need to think on it a bit more. But that's something you'll find out... next time! See you then!
 
 ***
 
