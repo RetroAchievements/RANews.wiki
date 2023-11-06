@@ -2,6 +2,9 @@
 
 * [Current Events](Current-Events)
 
+## November 2023
+* [Milestones](Milestones-November-2023)
+
 ## October 2023
 * [Milestones](Milestones-October-2023)
 * [RAnniversary](RAnniversary-October-2023)
