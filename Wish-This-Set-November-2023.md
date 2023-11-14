@@ -70,7 +70,7 @@ If you're one of the many people who's never played Sky Odyssey, give it a shot.
 * Write-up by: {% rauserpic AmazingBaha %}
 
 <figure style="text-align:center;float:left;width:50%;height:50%">
-<img src="https://cdn.discordapp.com/attachments/222580876792430592/1153852464563490836/Unlimited_SaGa_SLUS-20678_20230919203024.png">
+<img src="https://i.imgur.com/dZfBbNt.jpg">
 <figcaption></figcaption>
 </figure>
 
