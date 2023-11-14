@@ -1,5 +1,3 @@
-WORK IN PROGRESS, DO NOT PUBLISH
-
 Wish This Set is a showcase for our passionate community members to write about the games they love that aren't yet represented on the site. Is there a game you'd like to see receive an achievement set? Let us know by sending a private message to {% rauserpic RANews %}. We encourage you to explain what makes the game so special to you, and you may be featured in a future issue of RANews!
 
 ## Phantasy Star Portable 2 Infinity (PlayStation Portable)
@@ -124,84 +122,88 @@ This title in the [Ape Escape](https://retroachievements.org/game/3028) series s
 
 <br clear="left"/>
 
-## Petz: Catz 2 \| Petz: Dogz 2 (PlayStation 2)
+## One Piece: Big Secret Treasure of the Seven Phantom Islands (Game Boy Advance)
 
 | Game                                                                                                                                                                                                                                                 | Console                     | Genre     |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
-| <a class="gameicon-link" href="https://retroachievements.org/game/21954" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/000001.png" alt="Petz: Catz 2 \| Petz: Dogz 2"> <span>Petz: Catz 2 \| Petz: Dogz 2</span></a> | PlayStation 2 | [Adventure](https://retroachievements.org/game/2700) |
+| <a class="gameicon-link" href="https://retroachievements.org/game/2174" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/000001.png" alt="One Piece: Big Secret Treasure of the Seven Phantom Islands"> <span>One Piece: Big Secret Treasure of the Seven Phantom Islands</span></a> | Game Boy Advance | Role=Playing Game |
 
-* Writeup by: {% rauserpic Guinea %}
+* Writeup by: {% rauserpic CassetteCobra %}
 
 <figure style="text-align:center;float:right;width:50%;height:50%">
-<img src="https://m.media-amazon.com/images/I/51F5RQdYUtL._SX425_.jpg">
+<img src="https://media.retroachievements.org/Images/022606.png">
 <figcaption></figcaption>
 </figure>
 
-Petz: Catz 2/Dogz 2 are two games that are very different when it comes to the Catz/Dogz series. Instead of the usual pet management style game, you take control of one of 40 breeds of cat/dog and go on an adventure around South Pawville. The primary objective of the game is to stop an evil wolf named Ivlet from wreaking havoc on the island and potentially destroying the world.
+Ahh One Piece, the most popular and well-selling Manga in the world. The series has captured many people's hearts and it was no surprise One Piece would get [video games](https://retroachievements.org/game/13056) associated with it in a short period of time. Due to the sheer demand for such games, however, a lot of the Japan-only titles were made with haste, resulting in many of these titles being of questionable quality. This game, however, was made with love and care for a GBA title.
 
-Throughout the adventure you meet and interact with different characters across different locations such as Dolphin Coast, Lappy Lake, and Whisker Woods. There are lots of tasks & minigames to complete which unlock the areas and various items which help you progress along the way. You can also catch butterflies, insects, and fishes which can be sold for gold which allows to buy different clothing and accessories to really make your dog/cat look epic!
+Released on November 15th, 2002 as the 10th One Piece video game, The Nanastu Islands is a traditional RPG where you explore the world around you with the Straw Hats utilizing their abilities to continue on their journey or do optional side-quests. The battle system takes place on a grid based arena where you move characters into position to attack enemies or interact with objects. The graphics are bright and colorful as it should be in the One Piece world, the sprite work is well made, and the music is well versed. It's these qualities that make me disappointed that there's no translation patch for it, which is odd because you'd think there would be programmers who are fans of the franchise who would make such a patch.
 
-The game offers a mix of exploration, combat against hostile creatures, and puzzle-solving elements which overall makes it a really fun game and deserving of achievements.
+What distinctively sets this game apart from almost all the games in the series is that this game has a completely original story with no recycled story arcs or characters from canon appearing besides the Straw Hats. This is a breath of fresh air as playing through abridged versions of arcs like Arabasta or Enies Lobby over and over gets repetitive and stale. The game takes place on an archipelago, that fittingly has seven islands going by the name "Nanatsu", that has quite a mysterious history surrounding it as rumors of a legendary treasure residing within it lures many-a-crew to its location. The Straw Hats however, in typical hijinks, unintentionally crashes onto the island; the crew is split up and Luffy has to find and reunite his crew while also learning about the history of the island and combat the villainous group, the Simon Pirates. Along the way, they befriend the various natives of the island to guide them on their quest and also meet up with some characters from filler arcs and movies such as Eric, The Bear King and Honey Queen, and Eldoraggo who despite being enemies of the Straw Hats help them out in return from doing their quests. This is a game that was made with heart and care that a franchise like One Piece deserves.
 
 <br clear="right"/>
 
-## Puyo Puyo 7 (Nintendo DS)
+## Sheep (PlayStation)
 
 | Game                                                                                                                                                                                                                                                 | Console                     | Genre     |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
-| <a class="gameicon-link" href="https://retroachievements.org/game/14821" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/000001.png" alt="Puyo Puyo 7"> <span>Puyo Puyo 7</span></a> | Nintendo DS | Puzzle |
+| <a class="gameicon-link" href="https://retroachievements.org/game/22740" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/078603.png" alt="Sheep"> <span>Sheep</span></a> | PlayStation | Action, Puzzle |
 
-* Writeup by: {% rauserpic Lilpaulo3232 %}
+* Writeup by: {% rauserpic ShadwSonic %}
 
 <figure style="text-align:center;float:left;width:50%;height:50%">
-<img src="https://media.retroachievements.org/Images/076625.png">
+<img src="https://media.retroachievements.org/Images/078601.png">
 <figcaption></figcaption>
 </figure>
 
-Puyo Puyo 7, as the name implies, is the seventh mainline entry in the [Puyo Puyo](https://retroachievements.org/game/5880) series, AKA one of my favorite video game franchises ever. Rather than taking place in a fantasy setting like in the previous six games, it takes place in a world similar to the real world. The main story follows a school girl named Ringo and her mission to try and stop Puyo from flooding her world. Five new characters and a new game mode called "Transformation" which serves as the main focus of the game were all introduced into the series. In Transformation mode, you can transform into either an adult or a childlike form and your board will change size and behavior according to the form you have transformed to for a limited amount of time before returning back to normal.
+The rumors are true! Aliens _do_ want to abduct our livestock! But it's not our cows they're after, it's our sheep! Why sheep, you may ask? Well, funny thing...See, those aliens _are_ sheep. Confused?
 
-I would very much like to see another Puyo Puyo game on this site, regardless of which one it is. As I have mentioned it is one of my favorite video game franchises ever and it holds a rather special place in my heart right next to a certain Japanese bullet hell series. I look forward to seeing a decently challenging, but not ridiculously difficult set for this mainline series game.
+Turns out, when they first arrived, the sheep that landed here were given a mission: observe this planet by posing as simple, stupid creatures. Suffice it to say, they "became the mask" as it were, forgetting everything about their mission, their ancestry, and even their sapience in favor of being domesticated by us. So then, why don't we just defeat these aliens? Because they aren't the villains, they just want to bring their lost relatives back home, codenamed "Blue Hawaii". No, the _real_ villain is "Mr. Pear", a descriptively named despot who seeks to infect us with the complacency in sheep genetics. Such would guarantee his world takeover, and we can't give him the opportunity! Besides, we've... kind of had a desire to round up all sheep subliminally planted into us by the alien flock. Can't really go against that.
+
+It's not going to be easy though! These goofy grass-guzzlers come in four varieties, and each will need to be taken through their own levels safely before we can move on! We can choose which herds will go where, but that just means more ways things can go wrong. They could get run over by cars! Or eaten by wheat sharks! Or filled with arrows! And who knows what else!
+
+So are we going to save the world by shipping our sheep off our sphere successfully? Or will Mr. Pear pervert us with those peaceful plushes' primary gene patterns?
 
 <br clear="left"/>
 
-## Madou Monogatari I (Mega Drive)
+## X-Men Legends II: Rise of Apocalypse (PlayStation 2)
 
 | Game                                                                                                                                                                                                                                                 | Console                     | Genre     |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
-| <a class="gameicon-link" href="https://retroachievements.org/game/2392" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/068517.png" alt="Madou Monogatari I"> <span>Madou Monogatari I</span></a> | Mega Drive | [Dungeon Crawl](https://retroachievements.org/game/5976) |
+| <a class="gameicon-link" href="https://retroachievements.org/game/19145" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/070706.png" alt="X-Men Legends II: Rise of Apocalypse"> <span>X-Men Legends II: Rise of Apocalypse</span></a> | PlayStation 2 | Action |
 
-* Write-up by: {% rauserpic PlugMeister %}
+* Write-up by: {% rauserpic ManyHours %}
 
 <figure style="text-align:center;float:right;width:50%;height:50%">
-<img src="https://media.retroachievements.org/Images/071492.png">
+<img src="https://upload.wikimedia.org/wikipedia/en/e/ee/X-Men_Legends_II.jpg">
 <figcaption></figcaption>
 </figure>
 
-I'm sure that many of you are familiar with Compile's long-running [Puyo Puyo](https://retroachievements.org/game/5880) franchise of puzzle games, but how many of you are aware that it's actually a spin-off? Enter [Madou Monogatari](https://retroachievements.org/game/8855) (commonly translated as "Sorcery Saga"), a series of dungeon crawlers that began on Japanese home computers, starring none other than Arle Nadja herself as she makes her way through magic school and beyond. The main draw of these games is that they're RPGs without the numbers - your health, magic, and level are all purposefully hidden from you, forcing you to rely solely on visuals, sound, and text to determine the status of both yourself and the many foes you'll cross paths with. (The status of your wallet, however, is an exception!) While this may sound extremely daunting at first, the same colorful, whimsical cast of characters that would later appear in the Puyo Puyo games are still present to keep things varied, upbeat, and fun, such as Carbuncle, Drago, Suketodara, and many more!
+Growing up in my household with two older half-brothers, an older sister, and a younger brother, I found it hard to ever really connect with my sister. It was easy with my brothers, they taught me how to skateboard, though badly, and my younger brother was perfect to play co-op games, if a little annoying at times. There just wasn't a thing we could share with each other, she was into illegally downloading music, i was into playing outside and breaking windows, we just rarely connected besides a few TV shows we watched together.
 
-I chose the Mega Drive version of the first game for this write-up for a variety of reasons, the most important being that it received a wonderful fan translation by LIPEMCO! Translations in 2020, a group known for doing excellent work on translations for both Madou Monogatari and other games. The second is that this version of the game has many things that make it unique from all other versions, such as digitized voice clips for every(!) character, and even some completely new characters. The most significant change, however, is the combat: although the games in this series are primarily turn-based, the Mega Drive version ditches this entirely in favor of much more action-oriented real-time battles from a side perspective, and plays almost like a fighting game in certain aspects - you'll often find yourself jumping to avoid attacks, blocking to reduce damage, and using directional inputs to cast spells. Last but not least, this game holds the important distinction of being the very last official release for the Mega Drive in Japan - the Saturn had already been out for well over a year, and the Nintendo 64 would hit store shelves just three months later!
+Then my two older brothers gifted me a PS2 for Christmas one year, my first ever home console I ever owned, and I played A LOT. From [Dragon Ball](https://retroachievements.org/game/6007), to [Dynasty Warriors](https://retroachievements.org/game/6047), to even [Guitar Hero](https://retroachievements.org/game/8432), I took a stab at so many genres. Yet, besides a song or two on Guitar Hero, my sister and I never played co-op or even against each other in a fighting game.
 
-Will this 16-bit obscurity finally get the recognition it deserves by getting a set? Will Arle be able to make it through the Magic Tower in one piece - but more importantly, will she be able to pass, or even ace, her final exam at magic school? Should a kindergartner really be drinking something called "Wizard Wine"? The answers to these questions are in your hands, RA community! Gao - er, go for it!
+Until one day, we were at a Best Buy, and PS2 games were on sale for some low price (I honestly think it was 2 for $20, but I don't remember), and both of us were allowed to pick-up one game. We both found X-Men games, specifically [X-Men Legends](https://retroachievements.org/game/19144) and X-Men Legends II. X-Men was a cartoon we watched together, and even if the animation was rough, we loved it anyways. So the choice was easy. Picking up those two games changed how we interacted, after school, it wasn't me going outside, and her hiding in her room. We both played through the first one, and adored it.
 
-## It's Mr. Pants (Game Boy Advance)
+Then we played X-Men Legends II, we loved it. Yes it was simpler then the first, or even repetitive at times, but we loved playing our favorite hero/villain up against Apocalypse, enough to have four fully completed saves on three separate memory cards. From the 18 different characters we messed with, to the challenge run we did with only a single power per character, we put in a lot of hours. It was a game we connected through, and while we aren't as close, we appreciate those times a lot, and it still comes up in conversation to this day.
+
+New Game Plus, challenge runs, min/maxing, collectibles, and some enjoyable beat 'em up moments captured my attention, along with my sister's attention almost two decades ago. I think it deserves a little bit of attention from others as well.
+
+## RPG Maker 3 \| RPG Tsukuru (PlayStation 2)
 
 | Game                                                                                                                                                                                                                                                 | Console                     | Genre     |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
-| <a class="gameicon-link" href="https://retroachievements.org/game/2520" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/075238.png" alt="It's Mr. Pants"> <span>It's Mr. Pants</span></a> | Game Boy Advance | Puzzle |
+| <a class="gameicon-link" href="https://retroachievements.org/game/19135" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/057470.png" alt="RPG Maker 3 \| RPG Tsukuru"> <span>RPG Maker 3 \| RPG Tsukuru</span></a> | PlayStation 2 | [Role-Playing Game](https://retroachievements.org/game/902), [Turn-based RPG](https://retroachievements.org/game/5663) |
 
-* Writeup by: {% rauserpic WarioFan63 %}
+* Writeup by: {% rauserpic Bearfax62 %}
 
 <figure style="text-align:center;float:left;width:50%;height:50%">
-<img src="https://media.retroachievements.org/Images/075237.png">
+<img src="https://cdn.mobygames.com/promos/2167724-rpg-maker-3-screenshot.jpg">
 <figcaption></figcaption>
 </figure>
 
-If you were an avid follower of [Rare](https://retroachievements.org/game/8410)'s internet presence in the late 90's and early 2000s, you might recall they had a mascot character of sorts in Mr. Pants, a stick figure-esque character parading around in nothing but a bowler hat and red underwear. If you weren't logging on every month or so to see the latest in their Scribes, you might be familiar with this delightful fellow making cameos in [Jet Force Gemini](https://retroachievements.org/game/30) and [Banjo-Tooie](https://retroachievements.org/game/10211). Though the fans would send their love of Mr. Pants to Rare in the form of fan art and even the occasional fan game, this inside joke would eventually become an outside joke with his own GBA game in 2004.
+RPG Maker 3 is one of several console adaptations of [RPG Maker](https://retroachievements.org/game/19609), a series of development tools typically used for creating Japanese-style turn based RPGs. While I'd love for all of them to receive sets at some point, I have a good amount of nostalgia for this one, so it's what I'll be talking about today. Typically, console RPG Makers are more limited than their PC counterparts, and 3 is no exception. But what it lacks in the ability to import your own assets, it makes up for in the quality of the assets it provides. RPG Maker 3 is one of the only games in the series to use fully 3D environments and character models, which gives it an extremely unique feel in comparison to its contemporaries. There's just a lot of charm in the way it looks, it makes anything made with it feel like some kind of long lost PS2 game from another dimension. And for those with creative minds, there's a lot you can accomplish with the magic that is event scripting, as users of any RPG Maker engine can attest to.
 
-What was once intended to be a Donkey Kong puzzle game eventually got repurposed to star Mr. Pants a couple years after Rare was sold to Microsoft. The purpose of the game is to create squares and rectangles that are composed of at least six blocks. The blocks don't fall, so you can slap these squares anywhere on the board where you've got space. The shapes all need to be one matching color, but if your shape is looking like it's not going to become a smooth square anytime soon, you can overlay a block of another color on top of the problematic parts to help round things out.
-
-In Marathon mode, you'll need to keep making squares until the time runs out before a purple crayon snake spirals through your entire board. Making squares will push back the snake to help you survive until the end. Wipeout mode has various uncompleted blocks scattered over the screen with the goal being to pull from what the game gives you to build them into a proper square and clear the board. And naturally for a game like this is a puzzle mode, where you use a predetermined queue of blocks to solve the various shapes that Mr. Pants throws your way.
-
-The game has a basic enough framework to kickstart achievements from, with trophies handed out when you beat each mode on each difficulty with harder difficulties waiting in the wings. Puzzle mode also throws some new artwork that gets unlocked in a gallery for every 5 stages you complete. If you need someone to host a puzzle game while singing along to the music and chatting away at you the entire time, then the answer is clear: It's Mr. Pants!
+I'm sure a solid main set could be made out of adapting the sample game it comes with, or perhaps testing players' ability to use the customization tools by asking them to recreate certain mechanics or scenarios, but what I really want to see out of this game, and RPG Maker as a whole, are user-generated content subsets. Seeing people from around the RA community exercise their creativity within the limitations of different engines and be able to earn achievements playing all of their games would be a dream come true for me. I'd love to contribute my own work to it, as well. I'm sure this is no easy ask, but if anyone ever managed to pull it off, I think it could be one of the coolest events RA has ever seen.
 
 <br clear="left"/>
