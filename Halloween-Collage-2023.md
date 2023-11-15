@@ -58,7 +58,7 @@ Ah spooks, here we go again. [Lokomelo](https://retroachievements.org/user/Lokom
 
 ### [austin8259](https://retroachievements.org/user/austin8259)
 
-~Homebrew~[Slender's 8 Pages (Game Boy Color)](https://retroachievements.org/game/24124) continue to make their creepy way into the world as [austin8259](https://retroachievements.org/user/austin8259) has found in his [Denial](https://retroachievements.org/achievement/310839) fan-art:
+The pages from [Slender's 8 Pages](https://retroachievements.org/game/24124) continue to make their creepy way into the world as [austin8259](https://retroachievements.org/user/austin8259) has found in his [Denial](https://retroachievements.org/achievement/310839) fan-art:
 
 ![austin8259](https://github.com/RetroAchievements/RANews/assets/36479414/105e84e5-f910-4153-819e-874d6612116e)
 
