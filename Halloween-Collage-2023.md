@@ -112,3 +112,9 @@ After tackling the frustrating [Texas Chainsaw Massacre, The (Atari 2600)](https
 ![O9S2Dh0](https://github.com/RetroAchievements/RANews/assets/36479414/8bf12f75-75ad-4de4-b29c-05b7617a4a8b)
 
 
+### [Pikacshu](https://retroachievements.org/user/Pikacshu)
+
+[Pikacshu](https://retroachievements.org/user/Pikacshu) captures a (beautifully drawn) fairly horrifying moment of realisation... [Slenderman has tentacles?!?](https://en.wikipedia.org/wiki/Slender_Man#:~:text=He%20is%20most%20commonly%20described,to%20anyone%20who%20sees%20it.)
+
+![Pikacshu](https://github.com/RetroAchievements/RANews/assets/36479414/315c25f4-c58f-4fd4-98fb-ae36a1c0118f)
+
