@@ -175,3 +175,4 @@ Zoinks! After mastering 2 Scooby-Doo titles for the event, [Thigos](https://retr
 ![Thigos](https://github.com/RetroAchievements/RANews/assets/36479414/9f12ea62-fee9-4162-8b3f-784dc06e3547)
 
 
+We love all the submissions we've been fortunate enough to receive for this Halloween's event, thank-you to everyone who has gotten involved in helping run the event and to everyone who participated! Can't wait for the next one ❤🎃🦴👻❤
