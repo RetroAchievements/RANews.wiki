@@ -34,3 +34,81 @@ Ah spooks, here we go again. [Lokomelo](https://retroachievements.org/user/Lokom
 
 ![Lokomelo](https://github.com/RetroAchievements/RANews/assets/36479414/53461e91-d667-4bbf-b01e-e9631b33e752)
 
+
+### [Justeri55](https://retroachievements.org/user/Justeri55)
+
+[Justeri55](https://retroachievements.org/user/Justeri55) shares a particular feeling through this unique [Haunted House (Atari 2600)](https://retroachievements.org/game/16348) art:
+
+![Justeri55](https://github.com/RetroAchievements/RANews/assets/36479414/a8baea6b-a8cf-4a2c-bee5-f96c3940b7c4)
+
+
+### [Made1nAbyss](https://retroachievements.org/user/Made1nAbyss)
+
+[Made1nAbyss](https://retroachievements.org/user/Made1nAbyss) has submitted a serene moment simply titled "On the way to the event"
+
+![Made1nAbyss](https://github.com/RetroAchievements/RANews/assets/36479414/53dc51f4-01d4-4c0f-927a-d966682b1107)
+
+
+### [MatheusBrazuca85](https://retroachievements.org/user/MatheusBrazuca85)
+
+[MatheusBrazuca85](https://retroachievements.org/user/MatheusBrazuca85) draws on [William Afton](https://fivenightsatfreddys.fandom.com/wiki/William_Afton) for inspiration after spending 5 nights at Freddy's, I'd never be brave enough for that!
+
+![MatheusBrazuca85](https://github.com/RetroAchievements/RANews/assets/36479414/4daa2bf5-aefc-4f33-84fd-4d21405022ad)
+
+
+### [austin8259](https://retroachievements.org/user/austin8259)
+
+~Homebrew~[Slender's 8 Pages (Game Boy Color)](https://retroachievements.org/game/24124) continue to make their creepy way into the world as [austin8259](https://retroachievements.org/user/austin8259) has found in his [Denial](https://retroachievements.org/achievement/310839) fan-art:
+
+![austin8259](https://github.com/RetroAchievements/RANews/assets/36479414/105e84e5-f910-4153-819e-874d6612116e)
+
+
+### [GreninjaMan](https://retroachievements.org/user/GreninjaMan)
+
+We love crossovers here at RA and [GreninjaMan](https://retroachievements.org/user/GreninjaMan)'s crossover of Slenderman in FNAF2 paints a picture of a world filled with genuinely horrifying pizzerias. We love it
+
+![New_Canvas](https://github.com/RetroAchievements/RANews/assets/36479414/8c7e3443-c4c6-4278-b6b0-ab4fe48f2378)
+
+
+### [StingX2](https://retroachievements.org/user/StingX2)
+
+One of our longest serving veterans of RA [StingX2](https://retroachievements.org/user/StingX2) has provided this very relatable fan-art of Slenderman in dire need of a satnav:
+
+![StingX2](https://github.com/RetroAchievements/RANews/assets/36479414/48875b05-8e8d-48b1-bc75-04906dc1670d)
+
+
+### [Triforce](https://retroachievements.org/user/Triforce)
+
+[Triforce](https://retroachievements.org/user/Triforce) shares a very familiar moment playing [Texas Chainsaw Massacre, The (Atari 2600)](https://retroachievements.org/game/13093), being spine-chillingly judged by a feline friend:
+
+![Triforce](https://github.com/RetroAchievements/RANews/assets/36479414/edc842e7-2f26-4626-ba03-af78c16bf99f)
+
+
+### [Shroomer](https://retroachievements.org/user/Shroomer)
+
+[Shroomer](https://retroachievements.org/user/Shroomer) brings us a real nightmare before Christmas in this high-quality chilling rendition of Oogie Boogie getting his just desserts:
+
+![Shroomer](https://github.com/RetroAchievements/RANews/assets/36479414/82324a3e-e896-4cb5-b433-3eb0601fd620)
+
+
+### [VenHur](https://retroachievements.org/user/VenHur)
+
+[VenHur](https://retroachievements.org/user/VenHur) has produced the ultimate mash-up of all the games they mastered! This one is my favourite as they look like they're having a Halloween party 🎃🎉
+
+![VenHur](https://github.com/RetroAchievements/RANews/assets/36479414/9224065d-09fa-4009-8697-b33a49679beb)
+
+
+### [Akai](https://retroachievements.org/user/Akai)
+
+After tackling the frustrating [Texas Chainsaw Massacre, The (Atari 2600)](https://retroachievements.org/game/13093), [Akai](https://retroachievements.org/user/Akai) produced a brilliant interpretation inspired by the game-over screen:
+
+![Akai](https://github.com/RetroAchievements/RANews/assets/36479414/fc9e60ec-4d5f-47e0-8d9a-99ebae601202)
+
+
+### [Mendil](https://retroachievements.org/user/Mendil)
+
+[Mendil](https://retroachievements.org/user/Mendil) provides Jack Skellington's lament, masterfully underscored by Oogie Boogie's outline: So much games, So much to achieve, So little time...
+
+![O9S2Dh0](https://github.com/RetroAchievements/RANews/assets/36479414/8bf12f75-75ad-4de4-b29c-05b7617a4a8b)
+
+
