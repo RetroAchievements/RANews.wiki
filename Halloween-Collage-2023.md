@@ -118,3 +118,60 @@ After tackling the frustrating [Texas Chainsaw Massacre, The (Atari 2600)](https
 
 ![Pikacshu](https://github.com/RetroAchievements/RANews/assets/36479414/315c25f4-c58f-4fd4-98fb-ae36a1c0118f)
 
+
+### [TheJediSonic](https://retroachievements.org/user/TheJediSonic)
+
+Another of my favourites, [TheJediSonic](https://retroachievements.org/user/TheJediSonic) has carefully and masterfully put together a huge gathering of all the Halloween characters at the spooky afterparty. Wish I could be there
+
+![TheJediSonic](https://github.com/RetroAchievements/RANews/assets/36479414/1ff33fcf-4a2e-456a-b5cd-191ebed066bf)
+
+
+### [WarioFan63](https://retroachievements.org/user/WarioFan63)
+
+[WarioFan63](https://retroachievements.org/user/WarioFan63) shares another very relatable moment of that final few seconds before mastering [Texas Chainsaw Massacre, The (Atari 2600)](https://retroachievements.org/game/13093) - the final victim chase for that 30000 points:
+
+![WarioFan63](https://github.com/RetroAchievements/RANews/assets/36479414/0c477c4b-a142-451e-aced-c8103b27ee4f)
+
+
+### [Zyndeyqualarrin](https://retroachievements.org/user/Zyndeyqualarrin)
+
+[Zyndeyqualarrin](https://retroachievements.org/user/Zyndeyqualarrin)'s stunning ink render of Slenderman evokes a unique terror really making my blood run cold... 
+
+![Zyndeyqualarrin](https://github.com/RetroAchievements/RANews/assets/36479414/da534eee-9018-4db0-9053-ec9978c008ec)
+
+
+### [DeviMetric](https://retroachievements.org/user/DeviMetric)
+
+I love this [Super Mario 64: Halloween Mayhem](https://retroachievements.org/game/11437) fan-art, it's so well-drawn and perfectly captures Mario's dread, I want to see more of [DeviMetric](https://retroachievements.org/user/DeviMetric)'s skills!
+
+![SM64_Halloween_Mayhem_Fanart](https://github.com/RetroAchievements/RANews/assets/36479414/fa61aca6-1654-4f29-ba0b-c30a459e20ae)
+
+
+### [ChveuluTheReal](https://retroachievements.org/user/ChveuluTheReal)
+
+Incorporating the skull motif 💀 [ChveuluTheReal](https://retroachievements.org/user/ChveuluTheReal) shares with us each of their completions in a terrifying victim line-up. I especially love Scooby and how you've actually brought some of these (Atari 2600 games) forward into 16-bit. Very high quality:
+
+![image](https://github.com/RetroAchievements/RANews/assets/36479414/31804286-b087-4453-bef5-0d723f430a66)
+
+
+### [abdalin](https://retroachievements.org/user/abdalin)
+
+[abdalin](https://retroachievements.org/user/abdalin) brings us a really clever fan-art showing Pumpkin King/Jack Skellington's alter-ego. I love the shading, clearly shows off care and attention that's gone into it:
+
+![abdalin](https://github.com/RetroAchievements/RANews/assets/36479414/25626b17-1033-4d3d-b971-3c91d836b857)
+
+
+### [Poefred](https://retroachievements.org/user/Poefred)
+
+[Poefred](https://retroachievements.org/user/Poefred) shares a touch of Halloweenish expressionism with a disguised/hidden Slenderman creeping on the side. Love it:
+
+![Poefred](https://github.com/RetroAchievements/RANews/assets/36479414/0d047a4b-2626-455d-afb5-e7b0ff9cba91)
+
+
+### [Thigos](https://retroachievements.org/user/Thigos)
+
+Zoinks! After mastering 2 Scooby-Doo titles for the event, [Thigos](https://retroachievements.org/user/Thigos) has created a high-quality visage of Shaggy, I can almost hear him saying "Uh, Scoobs?!"
+
+![Thigos](https://github.com/RetroAchievements/RANews/assets/36479414/9f12ea62-fee9-4162-8b3f-784dc06e3547)
+
+
