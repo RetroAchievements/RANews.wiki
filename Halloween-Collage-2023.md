@@ -37,7 +37,7 @@ Ah spooks, here we go again. [Lokomelo](https://retroachievements.org/user/Lokom
 
 ### [Justeri55](https://retroachievements.org/user/Justeri55)
 
-[Justeri55](https://retroachievements.org/user/Justeri55) shares a particular feeling through this unique [Haunted House (Atari 2600)](https://retroachievements.org/game/16348) art:
+[Justeri55](https://retroachievements.org/user/Justeri55) shares a bat-like moment through this unique [Haunted House (Atari 2600)](https://retroachievements.org/game/16348) art:
 
 ![Justeri55](https://github.com/RetroAchievements/RANews/assets/36479414/a8baea6b-a8cf-4a2c-bee5-f96c3940b7c4)
 
