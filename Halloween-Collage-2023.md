@@ -13,5 +13,24 @@ Did you all have a great Halloween? For RetroAchievements this year, [ZeeRA](htt
 
 [Chauckles](https://retroachievements.org/user/Chauckles) may have lost their mind with the Mario hack, it was worth it because they have produced this masterpiece:
 
-![GbcQmQW_d](https://github.com/RetroAchievements/RANews/assets/36479414/7ba50aac-8f97-4dd3-992c-8a989ff2d7f3)
+![Chauckles](https://github.com/RetroAchievements/RANews/assets/36479414/7ba50aac-8f97-4dd3-992c-8a989ff2d7f3)
+
+
+### [MysticCoffee](https://retroachievements.org/user/MysticCoffee)
+
+Somehow, something happened to [MysticCoffee](https://retroachievements.org/user/MysticCoffee)'s version of [Scooby-Doo! Classic Creep Capers (Game Boy Color)](https://retroachievements.org/game/1351), horrifyingly causing Velma to turn evil?! They provide this chilling evidence:
+
+![MysticCoffee](https://github.com/RetroAchievements/RANews/assets/36479414/c84ca538-a3bf-4d8d-a688-fb3daea57beb)
+
+### [JustAnotherPoppet](https://retroachievements.org/user/JustAnotherPoppet)
+
+[JustAnotherPoppet](https://retroachievements.org/user/JustAnotherPoppet) has been searching Atari's [Haunted House (Atari 2600)](https://retroachievements.org/game/16348) and has been inspired to share the following:
+
+![JustAnotherPoppet](https://github.com/RetroAchievements/RANews/assets/36479414/78926428-7f7f-491d-8446-280ec18b90e9)
+
+### [Lokomelo](https://retroachievements.org/user/Lokomelo)
+
+Ah spooks, here we go again. [Lokomelo](https://retroachievements.org/user/Lokomelo) mastered the PS2 hack [Grand Theft Auto: Misterix](https://retroachievements.org/game/22090) and shares a slender, tender moment:
+
+![Lokomelo](https://github.com/RetroAchievements/RANews/assets/36479414/53461e91-d667-4bbf-b01e-e9631b33e752)
 
