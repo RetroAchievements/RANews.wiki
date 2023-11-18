@@ -4,7 +4,7 @@ Did you all have a great Halloween? For RetroAchievements this year, [ZeeRA](htt
 
 ### [justyellow](https://retroachievements.org/user/justyellow)
 
-[justyellow](https://retroachievements.org/user/justyellow) shares with us a brilliant Atari crossover, aptly retconning Freddy and Slenderman and more into Atari's Haunted House:
+[justyellow](https://retroachievements.org/user/justyellow) shares with us a brilliant Atari crossover, aptly retconning Freddy and Slenderman and more into Atari's Halloween:
 
 ![justyellow](https://github.com/RetroAchievements/RANews/assets/36479414/93243bc6-ac08-4c97-b31c-c64c79013389)
 
