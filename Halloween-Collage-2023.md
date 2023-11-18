@@ -42,13 +42,6 @@ Ah spooks, here we go again. [Lokomelo](https://retroachievements.org/user/Lokom
 ![Justeri55](https://github.com/RetroAchievements/RANews/assets/36479414/a8baea6b-a8cf-4a2c-bee5-f96c3940b7c4)
 
 
-### [Made1nAbyss](https://retroachievements.org/user/Made1nAbyss)
-
-[Made1nAbyss](https://retroachievements.org/user/Made1nAbyss) has submitted a serene moment simply titled "On the way to the event"
-
-![Made1nAbyss](https://github.com/RetroAchievements/RANews/assets/36479414/53dc51f4-01d4-4c0f-927a-d966682b1107)
-
-
 ### [MatheusBrazuca85](https://retroachievements.org/user/MatheusBrazuca85)
 
 [MatheusBrazuca85](https://retroachievements.org/user/MatheusBrazuca85) draws on [William Afton](https://fivenightsatfreddys.fandom.com/wiki/William_Afton) for inspiration after spending 5 nights at Freddy's, I'd never be brave enough for that!
@@ -173,6 +166,14 @@ Incorporating the skull motif 💀 [ChveuluTheReal](https://retroachievements.or
 Zoinks! After mastering 2 Scooby-Doo titles for the event, [Thigos](https://retroachievements.org/user/Thigos) has created a high-quality visage of Shaggy, I can almost hear him saying "Uh, Scoobs?!"
 
 ![Thigos](https://github.com/RetroAchievements/RANews/assets/36479414/9f12ea62-fee9-4162-8b3f-784dc06e3547)
+
+
+### [shingo3](https://retroachievements.org/user/shingo3)
+
+[shingo3](https://retroachievements.org/user/shingo3) shingo3 brings us a gruesome 11th hour entry showing off some real genuine artistic flair:
+
+![5a9b0456e5c58732c13056cf00f570d9](https://github.com/RetroAchievements/RANews/assets/36479414/7fd7c4da-2e5d-4e9a-b6f7-f9afe2d5ed1e)
+
 
 
 We love all the submissions we've been fortunate enough to receive for this Halloween's event, thank-you to everyone who has gotten involved in helping run the event and to everyone who participated! Can't wait for the next one ❤🎃🦴👻❤
