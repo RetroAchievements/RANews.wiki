@@ -122,7 +122,7 @@ The following developers graduated this month:
 
 This month we would see another system supported thanks to Bizhawk! And what else could it be than the prestigious, highly-requested system, the **Atari Jaguar CD**??? Our favourite toilet console now has a total of 15 games, wow! This was indeed what we needed the most after the PlayStation 2! ...All joking aside though, thank you to the Bizhawk- and rollout team for bringing the supported platform count up to 46 with this release!
 
-But even cooler might be the new event that launched this month: [Final Fantasy V Four Job Fiesta](https://retroachievements.org/viewtopic.php?t=21992). Players may be familiar with this event from other places, as it's commonly associated with streaming and charity. The same applies here, as both Sutarion and MaxMilyin have pledged one dollar for every successful completion of the subset, which would go to The Trevor Project. So not only can you have fun going through the game with randomly-assigned jobs for each crystal, but by doing so you also help out charity! Without a doubt this is a perfect representation of how our lovely community can work together to not only have fun, but to help out the world in the process. What an awesome event this was.
+But even cooler might be the new event that launched this month: [Final Fantasy V Four Job Fiesta](https://retroachievements.org/viewtopic.php?t=21992). Players may be familiar with this event from other places, as it's commonly associated with streaming and charity. The same applies here, as Sutarion, MaxMilyin, and Ganymede have pledged one dollar for every successful completion of the subset, which would go to The Trevor Project. So not only can you have fun going through the game with randomly-assigned jobs for each crystal, but by doing so you also help out charity! Without a doubt this is a perfect representation of how our lovely community can work together to not only have fun, but to help out the world in the process. What an awesome event this was.
 
 Unfortunately for the Web Team however, this month would mark the start of the many performance problems that came with the site. The API was identified as one of the main causes and would be disabled for months to come, unfortunately limiting what third-party trackers and streaming tools can retrieve from RetroAchievements. It was clear that more than anything, the site has grown too much and was in need of an upgraded database. This started the long process for the team, who have been hard at work non-stop to make sure the performance issues would be a thing of the past. Suffice to say, they succeeded!
 
@@ -169,8 +169,106 @@ The following developer graduated this month:
 
 The upgrades to the site were successful, but unfortunately August became a month many of us would probably want to forget happened, at least the first half. The site issues have gone from bad to even worse, which resulted in a hard decision by the Web Team: the site needed to be taken offline for multiple days. The emulators could fortunately still function for the most part, but those were eventually met with issues too. A server move happened during the downtime, which resulted in the site being able to be brought up again a week later. Eventually the API could be partially re-enabled as well, so third-party trackers could work to some degree.
 
-And the cause of the site issues? Why, what else but the 50th system release, the [Uzebox](https://retroachievements.org/viewtopic.php?t=22887&c=179229#179229)! This was a joke by the way, don't take it seriously. For the 50th release, we have a hobbyist console from 2008 that plays 8-bit games, and can be played on both RetroArch and Bizhawk. This supported console comes with a total of 33 games at the time of writing, and would also be the final console supported in 2023.
+And the cause of the site issues? Why, what else but the 50th system release, the [Uzebox](https://retroachievements.org/viewtopic.php?t=22887&c=179229#179229)! This was a joke by the way, don't take it seriously. For the 50th release, we have a hobbyist console from 2008 that plays 8-bit games, and can be played on both RetroArch and Bizhawk. This supported console comes with a total of 33 games at the time of writing!
 
-The Web Team has also included more changes this month after the server upgrades were finished. Most noticeably would be the much improved tooltips, now showing more information when hovering over a player or game, such as more emphasis on (retro) points, as well as showing if a game is in development and who is currently working on it. 
+The Web Team has also included more changes this month after the server upgrades were finished. Most noticeably would be the much improved tooltips, now showing more information when hovering over a player or game, such as more emphasis on (retro) points, as well as showing if a game is in development and who is currently working on it. Most other changes are either related to site performance, preparation for another feature we'll talk about soonish, or related to the forum, such as now being able to preview a forum post which is a simple yet effective feature.
 
-Game Boy Advance Console Wars
+The other news is the expansion of more teams. The Events Team is now supported by five more members, whereas the DevQuest Team also received six new members. And of course, we cannot forget about WCopeland joining the Admin team, who together with the other Web Team members have poured their soul out this year for all the amazing changes we got, and are getting in the future. It's safe to say all members of the community are looking forward to what these teams will bring us!
+
+Finally, we got the winner of the Console Wars! It was sad to see the first run of this event end, but hopefully we will see it again in the future. For the first edition, we have the ever popular Game Boy Advance as winner! The little handheld has won four times throughout the 22 week event.
+
+The achievement set awards would go to:
+* Uzebox launch set: [Donkey Kong](https://retroachievements.org/game/24733) by WanderingHeiho.
+* Set of the Month: [Dark Cloud 2 \| Dark Chronicle](https://retroachievements.org/game/1308) by lordpsycho.
+* Subset of the Month: [Tekken 5 [Subset - Tekken Lord]](https://retroachievements.org/game/25414) by NeonPug.
+* Revision of the Month: [Alex Kidd in the Enchanted Castle](https://retroachievements.org/game/20) by DarknessZedzi. 
+
+The following developers graduated this month:
+
+|Developer|Graduation set|
+|---|---|
+|{% rauserpic TwosomesUp %}|![](https://retroachievements.org/Images/075952.png) [Zen: Intergalactic Ninja (Game Boy)](https://retroachievements.org/game/4213)|
+|{% rauserpic QuietXOF %}|![](https://retroachievements.org/Images/071602.png) [Fire Emblem: Shadow Dragon (Nintendo DS)](https://retroachievements.org/game/8572)|
+|{% rauserpic Amir96lx %}|![](https://retroachievements.org/Images/076857.png) [Point Blank (PlayStation)](https://retroachievements.org/game/5199)|
+|{% rauserpic NeonPug %}|![](https://retroachievements.org/Images/075409.png) [Persona 2: Innocent Sin (PlayStation Portable)](https://retroachievements.org/game/3737)|
+|{% rauserpic Schengo %}|![](https://retroachievements.org/Images/076917.png) [Eternal Eyes (PlayStation)](https://retroachievements.org/game/9039)|
+
+# September
+
+One of the most important teams we have on RetroAchievements is the Code Reviewer team. Since the launch of PlayStation 2 support, our userbase has been growing and growing, and more players want to check out what it's like to be a developer. Of course, all this need to be moderated, and that's what this team exists for! Earlier this year they added four members to the team, and this month another five have joined to deal with the growing queue. Best of luck to all of you!
+
+Meanwhile for the active developers, three new DevQuests have launched! This time around, all DevQuests revolve around genres, such as [DevQuest 019 - Wheel of Genres](https://retroachievements.org/game/22565) where a random genre is rolled for the developer to make a set for, [DevQuest 020 - Genre Conqueror](https://retroachievements.org/game/25672) for making a set for a game of each genre, and finally a subset for DQ20, [DevQuest 020 - Genre Conqueror [Subset - Subgenre Conqueror]](https://retroachievements.org/game/25673) for a subgenres of each genre!
+
+And if that wasn't enough, televandalist and AuburnRDM have been hosting a new developer-specific event called the [DevJam](https://retroachievements.org/viewtopic.php?t=23694)! This is a new quarterly event where systems that have never gotten a rollout in the past now get one, with the first subject being the SG-1000. It was a fairly underrepresented system, only having give-or-take 20 sets before this event happened. With the combined forces of the development team, that number has now skyrocketed to a whopping 89! At the same time, a new event has started for players called the [PlayJam](https://retroachievements.org/viewtopic.php?t=23695), where people who beat or master a set created during this DevJam earn points towards a badge together as a community!
+
+While the site was unfortunately still experiencing issues, the Web Team kept blessing us with new features and designs, such as giving the website a wider layout and adding a new navigation bar at the top. The first phase of the progression feature would also start this month, with your progress in a game now placed on the sidebar and progression statistic being available on the home page. Most of the progression work has already been done at this point, but disabled until the site issues were resolved. The developers have been working hard on marking sets with progression types this month and after, revising sets that didn't have good progression achievements that fortunately were auto-unlocked for players who already mastered the game! The amount of work done in such a short time-span is incredible, with a huge amount of the sets now being covered by this feature.
+
+But that's not all! Introduced during September are the highly appreciated "Want to Play" page for all users, and the "Want to Develop" page for set developers. Now it is super easy to manage on RetroAchievements what you are interesting in playing in the future, or what games you eventually want to develop. Just click a simple button on the game page and voila, you're done and it's added to the list. This will also open up room for set requests, which softcore players now also have more of due to the removal of the initial point cap.
+
+The achievement set awards would go to:
+* Set of the Month: [Kingdom Hears II: Final Mix](https://retroachievements.org/game/2781) by AlmightyXor.
+* Subset of the Month: [Earthbound [Subset - Camera Shy]](https://retroachievements.org/game/25631) by televandalist.
+* Revision of the Month: [Final Fantasy V: Advance](https://retroachievements.org/game/764) by televandalist. 
+
+The following developer graduated this month:
+
+|Developer|Graduation set|
+|---|---|
+|{% rauserpic UnsolidSnake %}|![](https://retroachievements.org/Images/072982.png) [Rockman 2: Dr. Wily no Nazo (PlayStation)](https://retroachievements.org/game/5103)|
+
+# October
+
+October was a bit of a "calm before the storm" month, with everything being done this month being in preparation for what November would bring us. The site received further performance fixes, and the developers have been hard at work on the progression feature as well as the next DevJam. Therefore, the only real happening this month visible to the players was the new [Retro Achievements Halloween Challenge](https://retroachievements.org/viewtopic.php?t=24016), hosted by Scott and ZeeRA. The objective is simple: master a game out of 13 selected ones for a point each, or participate in a bonus challenge to work towards a bronze, silver, or gold badge on your profile. Straight to the point and a perfect fit for the spooky season!
+
+The achievement set awards would go to:
+* Set of the Month: [Final Fantasy II](https://retroachievements.org/game/3822) by TheMysticalOne.
+* Subset of the Month: [Super Mario 64 [Subset - Speedrun Showcase]](https://retroachievements.org/game/25863) by Gollawiz.
+* Revision of the Month: [Castlevania](https://retroachievements.org/game/1462) by suspect15. 
+
+The following developer graduated this month:
+
+|Developer|Graduation set|
+|---|---|
+|{% rauserpic ArchWCR96 %}|![](https://retroachievements.org/Images/081874.png) [Virtua Tennis 2 \| Tennis 2K2 (Dreamcast)](https://retroachievements.org/game/406)|
+
+# November
+
+Arguably the most important month this year is November, where the Web Team has succeeded in their objective to stabilize the performance of the site with another upgrade. Me and many others were completely flabbergasted by how much quicker the site was, and this has persisted since then. Even the API, what was one of the main causes behind the performance issues, was able to be re-activated again in full in December, allowing streamers and third-party trackers to use it again for their own purposes.
+
+But that is only the start. The much-anticipated [progression feature](https://retroachievements.org/viewtopic.php?t=24464) was finally rolled out this month, with the progression box on the sidebar of a game page now correctly showing the player's status. The profile has now seen a make-over as well with how achievements are displayed, and there is an entirely new separate completion page where you can easily check your progression for any system and any game. And with this new progression feature also came new leaderboards, giving the people the ability to compete for most beaten games on a system, as well as filter between multiple game types to give people a chance to specialize in a specific aspect of a system. And finally, added to the home page is an additional widget beneath the "Last game mastered" for "Last game beaten". The home page now also has a neat widget that shows the current trending games within the community.
+
+And of course, in the same month we would also see a new rollout for the final system of the year: the [Neo Geo CD](https://retroachievements.org/viewtopic.php?t=24443). The advantage this system has is that it brought arcade games to the home console market, therefore also making it easier to emulate compared to actual Arcade boards. A total of 25 games are currently available to be played on RetroAchievements!
+
+The yearly [Devember](https://retroachievements.org/viewtopic.php?t=24475) event has returned this month as well, where developers and players alike band together to bring the open ticket count for inactive developers to as low as possible. Just like the House Cleaning event from earlier this year, developers fix open tickets and players provide save states for them to reduce the time necessary, both earning points and working towards a beautiful badge! The Retro Olympics sign-ups also started this month, and we'll see more of that in the coming months.
+
+Finally, the Playtester team has been restructured. This team works together with both developers- and junior developers to playtest their set before review or before release, finding bugs and reporting them back to the developers can work on fixing them in advance. If you are working on sets, definitely check this team out as they are invaluable to the development process.
+
+The achievement set awards would go to:
+* Set of the Month: [TBA](link) by TBA.
+* Subset of the Month: [TBA](link) by TBA.
+* Revision of the Month: [TBA](link) by TBA.
+
+The following developers graduated this month:
+
+|Developer|Graduation set|
+|---|---|
+|{% rauserpic pickledyamsman %}|![](https://retroachievements.org/Images/083827.png) [Ian Livingstone's Deathtrap Dungeon (PlayStation)](https://retroachievements.org/game/17521)|
+|{% rauserpic tsyque %}|![](https://retroachievements.org/Images/084579.png) [Grandia: Parallel Trippers (Game Boy Color)](https://retroachievements.org/game/3649)|
+
+# December
+
+For the final month of the year, the Web Team has finally been able to end the discussion regarding the missable tag by adding it as a type, similar to how progression is now marked. The additional benefit to this is that it shows the amount of missable achievements at the top of a game page, as well as that you can decide to filter on just them. The progress bar has now also seen a slight adjustment, changing the softcore colour from blue to gray. And as mentioned before, the API is back up completely and able to be used by everyone. 
+
+For events, there is the new [Rack it up](https://retroachievements.org/viewtopic.php?t=24535) event, which will last an entire year. This event is dedicated to the good ol' classic magazines, where you are assigned a task pased on what page of a magazine that you roll. Depending on which page you roll, your task will be different, which could be simply beating a level or boss, or even drawing or creating a fan-fiction! And of course, there will be both a gamer and developer challenge if applicable.
+
+The following developer graduated this month:
+
+|Developer|Graduation set|
+|---|---|
+|{% rauserpic manakoDE %}|![](https://retroachievements.org/Images/085737.png) [Danger Girl (PlayStation)](https://retroachievements.org/game/16988)|
+
+# Conclusion
+
+Looking back on 2023, it has been a rough year for the website but also one we've been able to push through well and come up top. The Web Team has finally been able to suppress the site issues, and has introduced many amazing features that will be used for many years to come. The teams have been getting bigger and better, with more events happening each year and all processes on the site becoming more streamlined. Every team has been doing their absolute best this year, bringing older sets up to standards through revisions, better writing, art updates and so much more. And not just the teams either, but also the players have done tons contributing to the health of this community. Thank you all for making this community what it is!
+
+And while I am certainly in no position to make predictions, I'm willing to say that 2024 will be even better. We'll be looking forward to it but in the meantime, I wish you all a great and healthy end of the year!
