@@ -149,7 +149,7 @@ Snow has started working on getting the official [RA Youtube channel](https://ww
 
 On the event side, the new event of this month would be [Mario Party RA](https://retroachievements.org/viewtopic.php?t=22460). This very creative event will put you on a Mario Party board, where the event team will have challenges ready for you that will determine the amount of places you move on the board depending on the last number of the achievement- or game ID. Collect stars and coins, and avoid landing on the Bowser square unless you are prepared for imminent doom! This event is currently in its last month, so be sure to check back soon to see the winners of awesome custom-made badges!
 
-The Web Team has been hard at work and made the first of several upgrades to the servers this month. This would be combined with the 3.0 release of RAWeb, which had several features including a new news widget on the front page, and a completely overhauled forum UI. Of course most of the changes were on the back-end and not immediately noticeable by the player, such as preparation for a future feature regarding achievement types that we will be talking about very soon. Later in the month there were also a few more updates, such as the overhauled Achievement of the Week widget on the front page, improved tooltips when hovering over games which contain more details now compared to before, and improving how links to game pages show on search engines and Discord. This change now shows within the embed whether a game has achievements or not, and how many if applicable!
+The Web Team has been hard at work and made the first of several upgrades to the servers this month. This would be combined with the 3.0 release of RAWeb, which had several features including a new news widget on the front page, and a completely overhauled forum UI. Of course most of the changes were on the back-end and not immediately noticeable by the player, such as preparation for a future feature regarding achievement types that we will be talking about very soon. Later in the month there were also a few more updates, such as the overhauled Achievement of the Week widget on the front page and improving how links to game pages show on search engines and Discord. This change now shows within the embed whether a game has achievements or not, and how many if applicable!
 
 The achievement set awards would go to:
 * Arcadia 2001 launch set: [\~Homebrew\~ Tetris (Austria)](https://retroachievements.org/game/24691) by DarkyAndreas.
@@ -164,3 +164,13 @@ The following developer graduated this month:
 |Developer|Graduation set|
 |---|---|
 |{% rauserpic BoomEX %}|![](https://retroachievements.org/Images/073831.png) [Killer Instinct Gold (Nintendo 64)](https://retroachievements.org/game/10473)|
+
+# August
+
+The upgrades to the site were successful, but unfortunately August became a month many of us would probably want to forget happened, at least the first half. The site issues have gone from bad to even worse, which resulted in a hard decision by the Web Team: the site needed to be taken offline for multiple days. The emulators could fortunately still function for the most part, but those were eventually met with issues too. A server move happened during the downtime, which resulted in the site being able to be brought up again a week later. Eventually the API could be partially re-enabled as well, so third-party trackers could work to some degree.
+
+And the cause of the site issues? Why, what else but the 50th system release, the [Uzebox](https://retroachievements.org/viewtopic.php?t=22887&c=179229#179229)! This was a joke by the way, don't take it seriously. For the 50th release, we have a hobbyist console from 2008 that plays 8-bit games, and can be played on both RetroArch and Bizhawk. This supported console comes with a total of 33 games at the time of writing, and would also be the final console supported in 2023.
+
+The Web Team has also included more changes this month after the server upgrades were finished. Most noticeably would be the much improved tooltips, now showing more information when hovering over a player or game, such as more emphasis on (retro) points, as well as showing if a game is in development and who is currently working on it. 
+
+Game Boy Advance Console Wars
