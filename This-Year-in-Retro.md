@@ -231,5 +231,32 @@ Nintendo would release some more Pokémon games, namely _Pokémon Trading Card G
 |![](https://retroachievements.org/Images/000001.png) [Pursuit Force: Extreme Justice (PlayStation Portable)](https://retroachievements.org/game/26900)|No|
 |![](https://retroachievements.org/Images/070401.png) [Ape Escape: On the Loose (PlayStation Portable)](https://retroachievements.org/game/3514)|Yes|
 
+\* Set is in development
+
 # September
+
+It finally happened gamers. After years of begging, we finally got a new _F-Zero_ game! ...And it's a battle royale based on the SNES version! While some people were surely met with disappointment, I actually had this idea many years ago when I was thinking of games that could get the 99 treatment, so I'll take this as an absolute win for myself. Doesn't mean I've played it since my Switch has been catching dust for years but hey, it turned out pretty popular so job well done! Now give us a new game already cowards.
+
+In the most baffling news of probably anything this issue, the first _Gothic_ was re-released on Switch. I'm not going to talk about it much since it was a PC game, but it's Eurojank and I need to talk about my Eurojank every now and then otherwise I'll lose my sanity. Just uh... I'm so confused, but I'll definitely 100% take it. Anyway, back to retro.
+
+Remember how I talked about _The Legend of Heroes: Trails to Azure_ ealier? The same happened later this year with a spin-off title, _The Legend of Nayuta: Boundless Trails_. This title would also never be officially localized until now, and it is great. This was one hell of an impressive game for the PlayStation Portable, so more people getting the chance to play this is fantastic. I even have the imported limited edition of this game! It feels in gameplay closer to Nihon Falcom's other franchise, _Ys_, while having the story telling of _The Legend of Heroes_ series. It is pretty much completely stand-alone though, so no need to worry about the need to play other games for this one.
+
+Since we're talking about RPGs, let's talk about a few more. This month also marked the release of _Rune Factory 3 Special_, a remaster of the Nintendo DS simulation role-playing hybrid by the same name that is now available on Nintendo Switch and PC. Aside from the usual remastering done to a game, there is a new difficulty mode as well as the Newlywed Mode, which has standalone adventures unlocked after marriage to each of the game's bachelorettes. The collection of _Baten Kaitos I & II HD Remaster_ also released this month, and I hope I'm wrong but... I feel like this went completely under the radar again. I remember the hype when it was announced, but I literally heard no one talk about it at release. Even when looking it up now I barely see anything. Welp, here is your reminder!
+
+As for Nintendo Switch Online, this time they would heavily focus on Japanese titles. First up was _Kirby Star Stacker_ for the SNES, followed by _Downtown Nekketsu March: Super-Awesome Field Day_ and _Joy Mech Fight_ for the NES. None of these were translated, and fortunately that's also not necessary... but they could have put in the effort, let's be real. Oh, and there was _Quest for Camelot_ for the Game Boy Color, perhaps the most unique release of this month's package. Now Sony on the other hand, they pulled an absolute win here by now re-releasing one, not two, but three _Star Ocean_ games! Technically two of them should not fall under "classics" as the first- and fourth game are the remastered games on modern hardward, but _Star Ocean: The Last Hope_ is an amazing game so I'll forgive them.
+
+|Game|Has a set?|
+|---|---|
+|![](https://retroachievements.org/Images/057745.png) [Nayuta no Kiseki (PlayStation Portable)](https://retroachievements.org/game/3999)|Yes|
+|![](https://retroachievements.org/Images/071248.png) [Rune Factory 3: A Fantasy Harvest Moon (Nintendo DS)](https://retroachievements.org/game/12700)|No*|
+|![](https://retroachievements.org/Images/064717.png) [Kirby no Kirakira Kids \| Kirby's Super Star Stacker (SNES)](https://retroachievements.org/game/3146)|Yes|
+|![](https://retroachievements.org/Images/079266.png) [Downtown Nekketsu March Super-Awesome Field Day! (NES)](https://retroachievements.org/game/5409)|No|
+|![](https://retroachievements.org/Images/082263.png) [Joy Mech Fight (NES)](https://retroachievements.org/game/4030)|Yes|
+|![](https://retroachievements.org/Images/071322.png) [Quest for Camelot (Game Boy Color)](https://retroachievements.org/game/6269)|No|
+|![](https://retroachievements.org/Images/061833.png) [Star Ocean: First Departure (PlayStation Portable)](https://retroachievements.org/game/3908)|No|
+|![](https://retroachievements.org/Images/074616.png) [Star Ocean: Till the End of Time (PlayStation 2)](https://retroachievements.org/game/19070)|No*|
+
+\* Set is in development
+
+# October
 
