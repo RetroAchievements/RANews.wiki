@@ -44,13 +44,84 @@ PlayStation Plus Premium would see digital re-releases of _The Legend of Dragoon
 |Game|Has a set?|
 |---|---|
 |![](https://retroachievements.org/Images/015701.png) [Zero Wing (Mega Drive)](https://retroachievements.org/game/587)|Yes|
-|![](https://retroachievements.org/Images/032927.png) []()|Yes|
-|![]() []()|Yes|
-|![]() []()|Yes|
-|![]() []()|Yes|
-|![]() []()|Yes|
-|![]() []()|Yes|
-|![]() []()|Yes|
-|![]() []()|Yes|
-|![]() []()|Yes|
-|![]() []()|Yes|
+|![](https://retroachievements.org/Images/000001.png) [Puzzle Bobble 2X \| Puzzle Bobble 2 \| Bust-A-Move Again [Taito F3] (Arcade)](https://retroachievements.org/game/13580)|No|
+|![](https://retroachievements.org/Images/046196.png) [Puzzle Bobble 3 (Arcade)](https://retroachievements.org/game/12249)|Yes|
+|![](https://retroachievements.org/Images/085184.png) [Gargoyle's Quest: Ghosts 'n Goblins (Game Boy)](https://retroachievements.org/game/2411)|Yes|
+|![](https://retroachievements.org/Images/051343.png) [Kirby's Dream Land (Game Boy)](https://retroachievements.org/game/706)|Yes|
+|![](https://retroachievements.org/Images/041972.png) [Metroid II: Return of Samus (Game Boy)](https://retroachievements.org/game/521)|Yes|
+|![](https://retroachievements.org/Images/057183.png) [Super Mario Land 2: 6 Golden Coins (Game Boy)](https://retroachievements.org/game/540)|Yes|
+|![](https://retroachievements.org/Images/035651.png) [Tetris (Game Boy)](https://retroachievements.org/game/508)|Yes|
+|![](https://retroachievements.org/Images/046977.png) [Legend of Zelda, The: Link's Awakening DX (Game Boy Color)](https://retroachievements.org/game/5371)|Yes|
+|![](https://retroachievements.org/Images/061012.png) [Wario Land 3 (Game Boy Color)](https://retroachievements.org/game/741)|Yes|
+|![](https://retroachievements.org/Images/024183.png) [Kuru Kuru Kururin (Game Boy Advance)](https://retroachievements.org/game/5377)|Yes|
+|![](https://retroachievements.org/Images/041644.png) [Legend of Zelda, The: The Minish Cap (Game Boy Advance)](https://retroachievements.org/game/559)|Yes|
+|![](https://retroachievements.org/Images/067287.png) [Mario & Luigi: Superstar Saga (Game Boy Advance)](https://retroachievements.org/game/771)|Yes|
+|![](https://retroachievements.org/Images/066821.png) [Mario Kart: Super Circuit (Game Boy Advance)](https://retroachievements.org/game/533)|Yes|
+|![](https://retroachievements.org/Images/060733.png) [Super Mario Advance 4: Super Mario Bros. 3 (Game Boy Advance)](https://retroachievements.org/game/20277)|Yes|
+|![](https://retroachievements.org/Images/034678.png) [WarioWare, Inc.: Mega Microgames! \| WarioWare, Inc.: Minigame Mania (Game Boy Advance)](https://retroachievements.org/game/802)|Yes|
+|![](https://retroachievements.org/Images/035804.png) [Legend of Dragoon, The (PlayStation)](https://retroachievements.org/game/11264)|Yes|
+|![](https://retroachievements.org/Images/033495.png) [Wild Arms 2 (PlayStation)](https://retroachievements.org/game/11313)|Yes|
+|![](https://retroachievements.org/Images/059687.png) [Harvest Moon: Back to Nature (PlayStation)](https://retroachievements.org/game/11250)|Yes|
+
+# March
+
+This month took it a bit quieter on the retro releases, but we still have two titles that our userbase will surely love a lot. The first one is the obvious remake of _Resident Evil 4_. It followed up on the previous remakes for the second and third game, which all were extremely successful remakes of the source material. For _Resident Evil 4_, it's no different, with it being nominated for multiple awards including Game of the Year at the Golden Joystick and The Game Awards. It scored 9s and 10s everywhere, making this a game fans of the original absolutely must check out.
+
+The other, perhaps less obvious, is the first official localized release of _The Legend of Heroes: Trails to Azure_. The Crossbell series were unfortunately skipped over by both XSEED and NIS America for the longest of times, until fans took it upon themselves and made fan localizations that were up to par, if not surpassing what the official publishers would bring us as they would also include a bunch of quality of life features. These fan localizations were so good in fact, that NIS America collaborated with the team and used the localization as the base for the official re-releases for Nintendo Switch, PlayStation 4/5, and PC. _The Legend of Heroes: Trails to Zero_ was released last year, and now fans finally have access to what is, in my opinion, one of the best RPGs ever made.
+
+The Nintendo Switch Online service would see a variety of games for different consoles, such as _Xevious_ for the NES and _Side Pocket_ for the SNES, as well as bringing some more games to the newly-supported systems with _BurgerTime Deluxe_ and _Kirby's Dream Land 2_ for the Game Boy, and the best release of this line-up, _Metroid Fusion_ for the Game Boy Advance.
+
+Meanwhile Sony finally realised that they had more than just the PlayStation 1 to pick games from, and would re-release _Ridge Racer Type 4_ from the PlayStation 1, _Ape Escape 2_ from the PlayStation 2, and finally _Syphon Filter: Dark Mirror_ from the PlayStation Portable.
+
+|Game|Has a set?|
+|---|---|
+|![](https://retroachievements.org/Images/053369.png) [Resident Evil 4 (PlayStation 2)](https://retroachievements.org/game/2606)|Yes|
+|![](https://retroachievements.org/Images/038836.png) [Legend of Heroes, The: Trails to Azure \| Eiyuu Densetsu: Ao no Kiseki (PlayStation Portable)](https://retroachievements.org/game/10513)|No|
+|![](https://retroachievements.org/Images/067752.png) [Xevious: The Avenger (NES)](https://retroachievements.org/game/2097)|Yes|
+|![](https://retroachievements.org/Images/075843.png) [Side Pocket (SNES)](https://retroachievements.org/game/1153)|Yes|
+|![](https://retroachievements.org/Images/058709.png) [BurgerTime Deluxe (Game Boy)](https://retroachievements.org/game/6446)|Yes|
+|![](https://retroachievements.org/Images/046585.png) [Kirby's Dream Land 2 (Game Boy)](https://retroachievements.org/game/707)|Yes|
+|![](https://retroachievements.org/Images/060995.png) [Metroid Fusion (Game Boy Advance)](https://retroachievements.org/game/785)|Yes|
+|![](https://retroachievements.org/Images/059562.png) [R4: Ridge Racer Type 4 (PlayStation)](https://retroachievements.org/game/11305)|Yes|
+|![](https://retroachievements.org/Images/069063.png) [Ape Escape 2 (PlayStation 2)](https://retroachievements.org/game/2688)|Yes|
+|![](https://retroachievements.org/Images/000001.png) [Syphon Filter: Dark Mirror (PlayStation Portable)](https://retroachievements.org/game/3510)|No|
+
+# April
+
+The revival of this month goes to the _Magical Drop_ series with the release of _Magical Drop VI_. Not that the series was really that dead but hey, it's always nice to see a new entry in a beloved franchise that has been around for a really long while! It unfortunately looks to have gone a bit under the radar for many people, but re-assuredly it looks to be a solid entry in the series.
+
+But yeah, if you want yet another very interesting twist of a game release I totally didn't see coming... _Shepherd's Crossing_ got remastered. Yep, that _Shepherd's Crossing_, the franchise occasionally associated with the _Harvest Moon_ series that released in a low quantity, making them extremely rare. Despite being compared to _Harvest Moon_ often, what makes this series different is that it focuses more on the trading, hunting, and managing your farm side of the simulation aspect. Unfortunately this remaster also went heavily under the radar, not even having a single review on Metacritic. So yeah, if you are a fan of this franchise, be sure to check it out on Nintendo Switch and PC!
+
+The other remaster of this month is _GrimGrimoire OnceMore_, another game originating on the PlayStation 2. Made by the beloved Vanillaware, this 2D real-time strategy game was made by a desire to have their own version of the famous game _StarCraft_. It was their first release actually, just before _Odin Sphere_. It generally was well-received by critics for having a unique implementation of the RTS genre on console, but ended up becoming a commercial failure. The remaster, which includes better graphics, additional content, and changes to the difficulty fortunately did a lot better thanks to heavy advertising done by NIS America. This version is available on PlayStation 4/5 and Nintendo Switch.
+
+As for collections, we did get console ports of the _Final Fantasy Pixel Remasters_ but I'm not really going to talk about that with it already being available prior. Instead, let's talk about the _Mega Man Battle Network Legacy Collections_! This beloved sub-series starting on the Game Boy Advance has finally been re-released to all modern systems, with all 6 mainline games and their alternative versions being available. And of course, in classic Legacy Collection fashion, there are a bunch of extras to enjoy, such as emulation features to make the games play even better, a 3D Megaman.EXE leading you through the menus with artwork and the soundtrack, and even online functionality to battle other people! It's great to see the series back into action again, with almost all Mega Man games being readily available now for everyone.
+
+Nintendo Switch Online gained _Pokémon Stadium_ this month as free game, but most other releases involved Sega games. _Flicky_, _Kid Chameleon_, _PulseMan_, and the Mega Drive version of _Street Fighter II: Special Champion Edition_ all released this month on the service. Sony also had a strong month, but it's basically just all _Doom_ games. It's literally a meme that _Doom_ is available everywhere so I'm not going to cover that now.
+
+|Game|Has a set?|
+|---|---|
+|![](https://retroachievements.org/Images/000001.png) [Shepherd's Crossing (PlayStation 2)](https://retroachievements.org/game/26610)|No|
+|![](https://retroachievements.org/Images/065375.png) [GrimGrimoire (PlayStation 2](https://retroachievements.org/game/1282)|Yes|
+|![](https://retroachievements.org/Images/042088.png) [Mega Man Battle Network (Game Boy Advance)](https://retroachievements.org/game/575)|Yes|
+|![](https://retroachievements.org/Images/086570.png) [Mega Man Battle Network 2 (Game Boy Advance)](https://retroachievements.org/game/773)|Yes|
+|![](https://retroachievements.org/Images/038241.png) [Mega Man Battle Network 3: Blue Version (Game Boy Advance)](https://retroachievements.org/game/774)|Yes|
+|![](https://retroachievements.org/Images/079658.png) [Mega Man Battle Network 3: White Version (Game Boy Advance)](https://retroachievements.org/game/775)|No*|
+|![](https://retroachievements.org/Images/045639.png) [Mega Man Battle Network 4: Blue Moon (Game Boy Advance)](https://retroachievements.org/game/776)|Yes|
+|![](https://retroachievements.org/Images/000001.png) [Mega Man Battle Network 4: Red Sun (Game Boy Advance)](https://retroachievements.org/game/777)|No|
+|![](https://retroachievements.org/Images/080695.png) [Mega Man Battle Network 5: Team Colonel (Game Boy Advance)](https://retroachievements.org/game/778)|No|
+|![](https://retroachievements.org/Images/080694.png) [Mega Man Battle Network 5: Team Protoman (Game Boy Advance)](https://retroachievements.org/game/779)|Yes|
+|![](https://retroachievements.org/Images/080787.png) [Mega Man Battle Network 6: Cybeast Falzar (Game Boy Advance)](https://retroachievements.org/game/780)|Yes|
+|![](https://retroachievements.org/Images/080788.png) [Mega Man Battle Network 6: Cybeast Gregar (Game Boy Advance)](https://retroachievements.org/game/781)|No|
+|![](https://retroachievements.org/Images/026595.png) [Pokemon Stadium (Nintendo 64)](https://retroachievements.org/game/10181)|Yes|
+|![](https://retroachievements.org/Images/083494.png) [Flicky (Mega Drive)](https://retroachievements.org/game/59)|Yes|
+|![](https://retroachievements.org/Images/006315.png) [Kid Chameleon (Mega Drive)](https://retroachievements.org/game/68)|Yes|
+|![](https://retroachievements.org/Images/076395.png) [PulseMan (Mega Drive)](https://retroachievements.org/game/650)|Yes|
+|![](https://retroachievements.org/Images/064494.png) [Street Fighter II: Special Champion Edition (Mega Drive)](https://retroachievements.org/game/10229)|Yes|
+
+# May
+
+Not a lot to talk about this month (at least, on the retro side), but it did have the _System Shock_ remaster finally coming out! We don't support PC yet on RetroAchievements so we cannot experience this yet in any form but hey, it's a pretty significant game from the 90s so of course I couldn't miss out on at least mentioning it!
+
+The only remake this month is the remake of _Dokapon Kingdom_, which originated on the PlayStation 2, then got a port to the Nintendo Wii, and is now available both on Nintendo Switch and PC. Although calling it a remake is probably giving it a bit too much credit, as it mostly polished up the visuals but now also has online connectivity. For the unaware, _Dokapon Kingdom_ is what you would get if you threw together a board party game (such as _Mario Party_) with RPG gameplay that has a lot of RNG. If your friendship has survived that franchise, maybe accept this challenge to see if it can truly last!
+
+Nintendo this month realized that it triggered me heavily that they released _Super Mario Bros. 3: Super Mario Advance 4_ on their online service but not the three games prior, so they fixed that this month. Thank you Nintendo, you have redeemed yourself. And if that wasn't enough, _Kirby 64: The Crystal Shards_ is now also available on there! Sony would also see some neat hidden gems... and seeing _Syphon Filter_ for the third time this year. They really love promoting that series huh. All three games came from the PlayStation Portable this time around, with _Syphon Filter: Logan's Shadow_, _Blade Dancer_ Lineage of Light_, and _Pursuit Force_ all getting released for premium members of the subscription!
