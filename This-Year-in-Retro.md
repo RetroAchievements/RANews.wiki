@@ -2,7 +2,7 @@ Hello all and welcome to... This Year in Retro? Nepiki, what's up?
 
 Well, I wanted to change it up a bit from our regular monthly articles. Don't worry, we will be resuming the regular schedule soon enough. But I wanted to try out something new, and that is to look at what 2023 offered in terms of re-release, remakes, and remasters, and link them back to what we have for them on RetroAchievements. I will also include a few continuations of old franchises here and there just to spice it up. Just a nice article to see how their legacy still lives on in the current age!
 
-Unlike our regular schedule however, I'm not going to talk about the individual achievement set of each release, as I would be sitting here for the coming months writing about that. I'll mostly just talk shortly about the games themselves, the reputation they had, and the reputation they have now. But obviously, I will let it be known if a game does- or doesn't have an achievement set since we are still talking about RetroAchievements. Of course as usual, do keep in mind that I may miss a game here and there. Documentation in 2023 is much better than the years I usually talk about, but it's my no means perfect; especially with how many games get released nowadays. But instead of babbling on, let's get to it with the first month!
+Unlike our regular schedule however, I'm not going to talk about the individual achievement set of each release, as I would be sitting here for the coming months writing about that. I'll mostly just talk shortly about the games themselves, the reputation they had, and the reputation they have now. But obviously, I will let it be known if a game does- or doesn't have an achievement set since we are still talking about RetroAchievements. Of course as usual, do keep in mind that I may miss a game here and there. Documentation in 2023 is much better than the years I usually talk about, but it's my no means perfect; especially with how many games get released nowadays. I'm also not really going to focus too much on Evercade and massive compilations because I don't want to be here all day. But instead of babbling on, let's get to it with the first month!
 
 # January
 
@@ -184,6 +184,8 @@ Meanwhile, Nintendo (and Sega) was also not holding back. The NES would see _Mys
 |![](https://retroachievements.org/Images/027084.png) [Worms (PlayStation)](https://retroachievements.org/game/14503)|No|
 |![](https://retroachievements.org/Images/071475.png) [Killzone: Liberation (PlayStation Portable)](https://retroachievements.org/game/3553)|No|
 
+\* Set is in development
+
 # July
 
 The _Double Dragon_ series would see a return this month with a new game called _Double Dragon Gaiden: Rise of the Dragons_, focusing on the origins of our favourite beat 'em up brothers. It was the first title in a very long while that was actually received well, so maybe there is a future for the franchise after all!
@@ -194,7 +196,40 @@ Nintendo Switch Online would only see two games this month, but they did choose 
 
 |Game|Has a set?|
 |---|---|
-|![]() []()|Yes|
-|![]() []()|Yes|
-|![]() []()|Yes|
-|![]() []()|Yes|
+|![](https://retroachievements.org/Images/061856.png) [Mr. Gimmick (NES)](https://retroachievements.org/game/2139)|Yes|
+|![](https://retroachievements.org/Images/039068.png) [Might & Magic: Clash of Heroes (Nintendo DS)](https://retroachievements.org/game/9788)|No*|
+|![](https://retroachievements.org/Images/077681.png) [Yggdra Union (Game Boy Advance)](https://retroachievements.org/game/7568)|No|
+|![](https://retroachievements.org/Images/043419.png) [Legend of Zelda, The: Oracle of Ages (Game Boy Color)](https://retroachievements.org/game/710)|Yes|
+|![](https://retroachievements.org/Images/043418.png) [Legend of Zelda, The: Oracle of Seasons (Game Boy Color)](https://retroachievements.org/game/676)|Yes|
+|![](https://retroachievements.org/Images/059514.png) [Twisted Metal (PlayStation)](https://retroachievements.org/game/11383)|Yes|
+|![](https://retroachievements.org/Images/059515.png) [Twisted Metal 2 (PlayStation)](https://retroachievements.org/game/11298)|Yes|
+|![](https://retroachievements.org/Images/000001.png) [Gravity Crash (PlayStation Portable)](https://retroachievements.org/game/16422)|No|
+
+\* Set is in development
+
+# August
+
+August is the best month of them all. Why? Because BALDUR'S GATE 3 RELEASED THIS MONTH, GAME OF THE YEAR BABEYYY!!
+
+Anyway uh, retro stuff. We have another retro franchise revival this month with _Samba de Amigo: Party Central_, exclusively for the Nintendo Switch. Ignoring ports, this was the first time we've seen a new game from the dancing monkey since all the way back in 1999, so a surprise revival for sure! Reviews on it were mixed due to inconsistent motion controls, but overall most people were still positive on the release.
+
+_Red Dead Redemption_ was "remastered" this month but uh, we don't talk about that. Instead, _Quake II_ would also be remastered this month, receiving an enhanced edition that compiles all the expansions and multiplayer maps with the full single-player campaign on all modern platforms. They are also highly upscaled, even supporting 4K 120FPS on the latest consoles, with PC and Xbox Series X/S having additional support for 8 players. Furthermore, there's a new expansion and the Nintendo 64 version is included for free, making this a very worthwhile package to check out!
+
+Now something I'm very much a fan of is _Rhapsody: Marl Kingdom Chronicles_, which is a compilation _Rhapsody II: Ballad of the Little Princess_ and _Rhapsody III: Memories of Marl Kingdom_. These PlayStation and PlayStation 2 RPGs have never before been localized, and NIS America blessed up this month with the both of them for Nintendo Switch, PlayStation 5, and PC. To my knowledge the games themselves are mostly untouched but hey, they have aged well and them being officially localized in 2023 is a blessing on its own.
+
+Nintendo would release some more Pokémon games, namely _Pokémon Trading Card Game_ for the Game Boy Color and _Pokémon Stadium 2_ for the Nintendo 64. As an additional bonus, _Excitebike 64_ would also be released later this month. Sony would be focusing on the PlayStation Portable again, with _MediEvil: Resurrection_, _Pursuit Force: Extreme Justice_ and... _Ape Escape: On The Loose_. I uh, think it would have made more sense to just release the original, but you do you Sony. The other two games are definitely welcome though!
+
+|Game|Has a set?|
+|---|---|
+|![](https://retroachievements.org/Images/011043.png) [Quake II (Nintendo 64)](https://retroachievements.org/game/10128)|Yes|
+|![](https://retroachievements.org/Images/000001.png) [Little Princess: Marl Oukoku no Ningyou Hime 2 (PlayStation)](https://retroachievements.org/game/26619)|No|
+|![](https://retroachievements.org/Images/000001.png) [Tenshi no Present: Marl Oukoku Monogatari (PlayStation 2)](https://retroachievements.org/game/26620)|No|
+|![](https://retroachievements.org/Images/020292.png) [Pokemon Trading Card Game (Game Boy Color)](https://retroachievements.org/game/727)|Yes|
+|![](https://retroachievements.org/Images/046478.png) [Pokemon Stadium 2 (Nintendo 64)](https://retroachievements.org/game/10258)|Yes|
+|![](https://retroachievements.org/Images/054483.png) [Excitebike 64 (Nintendo 64)](https://retroachievements.org/game/10869)|No|
+|![](https://retroachievements.org/Images/075441.png) [MediEvil: Resurrection (PlayStation Portable)](https://retroachievements.org/game/3572)|No*|
+|![](https://retroachievements.org/Images/000001.png) [Pursuit Force: Extreme Justice (PlayStation Portable)](https://retroachievements.org/game/26900)|No|
+|![](https://retroachievements.org/Images/070401.png) [Ape Escape: On the Loose (PlayStation Portable)](https://retroachievements.org/game/3514)|Yes|
+
+# September
+
