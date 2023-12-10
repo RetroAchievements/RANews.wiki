@@ -118,6 +118,8 @@ Nintendo Switch Online gained _Pokémon Stadium_ this month as free game, but mo
 |![](https://retroachievements.org/Images/076395.png) [PulseMan (Mega Drive)](https://retroachievements.org/game/650)|Yes|
 |![](https://retroachievements.org/Images/064494.png) [Street Fighter II: Special Champion Edition (Mega Drive)](https://retroachievements.org/game/10229)|Yes|
 
+\* Set is in development
+
 # May
 
 Not a lot to talk about this month (at least, on the retro side), but it did have the _System Shock_ remaster finally coming out! We don't support PC yet on RetroAchievements so we cannot experience this yet in any form but hey, it's a pretty significant game from the 90s so of course I couldn't miss out on at least mentioning it!
@@ -125,3 +127,59 @@ Not a lot to talk about this month (at least, on the retro side), but it did hav
 The only remake this month is the remake of _Dokapon Kingdom_, which originated on the PlayStation 2, then got a port to the Nintendo Wii, and is now available both on Nintendo Switch and PC. Although calling it a remake is probably giving it a bit too much credit, as it mostly polished up the visuals but now also has online connectivity. For the unaware, _Dokapon Kingdom_ is what you would get if you threw together a board party game (such as _Mario Party_) with RPG gameplay that has a lot of RNG. If your friendship has survived that franchise, maybe accept this challenge to see if it can truly last!
 
 Nintendo this month realized that it triggered me heavily that they released _Super Mario Bros. 3: Super Mario Advance 4_ on their online service but not the three games prior, so they fixed that this month. Thank you Nintendo, you have redeemed yourself. And if that wasn't enough, _Kirby 64: The Crystal Shards_ is now also available on there! Sony would also see some neat hidden gems... and seeing _Syphon Filter_ for the third time this year. They really love promoting that series huh. All three games came from the PlayStation Portable this time around, with _Syphon Filter: Logan's Shadow_, _Blade Dancer_ Lineage of Light_, and _Pursuit Force_ all getting released for premium members of the subscription!
+
+|Game|Has a set?|
+|---|---|
+|![](https://retroachievements.org/Images/086551.png) [Dokapon Kingdom (PlayStation 2)](https://retroachievements.org/game/24498)|No|
+|![](https://retroachievements.org/Images/035249.png) [Super Mario Advance (Game Boy Advance)](https://retroachievements.org/game/505)|Yes|
+|![](https://retroachievements.org/Images/039083.png) [Super Mario World: Super Mario Advance 2 (Game Boy Advance)](https://retroachievements.org/game/4969)|Yes|
+|![](https://retroachievements.org/Images/028136.png) [Yoshi's Island: Super Mario Advance 3 (Game Boy Advance](https://retroachievements.org/game/5234)|Yes|
+|![](https://retroachievements.org/Images/073571.png) [Kirby 64: The Crystal Shards (Nintendo 64)](https://retroachievements.org/game/10246)|Yes|
+|![](https://retroachievements.org/Images/000001.png) [Syphon Filter: Logan's Shadow (PlayStation Portable)](https://retroachievements.org/game/11839)|No|
+|![](https://retroachievements.org/Images/000001.png) [Blade Dancer - Lineage of Light (PlayStation Portable)](https://retroachievements.org/game/3104)|No|
+|![](https://retroachievements.org/Images/082693.png) [Pursuit Force (PlayStation Portable)](https://retroachievements.org/game/18538)|No|
+
+# June
+
+Now June on the other hand, that was a month filled with retro goodness. The month started off with a remaster of the second game in the _Katamari_ series, _We Love Katamari Reroll+ Royal Reverie_, bringing it to all modern platforms. This remaster mostly updates the graphics and adds quality of life improvements, but there is also the addition of the titular Royal Reverie, where the player controls the young King of the Cosmos in some additional challenges. The _Front Mission 1st: Remake_ would also leave the Nintendo Switch jail this month to be released everywhere else.
+
+This month was mostly dominated by collections. There were the smaller ones, like _Beat 'Em Up Archives: QUByte Classics_ that has both _Legend_ and _Iron Commando_ from the SNES, as well as _Ray'z Arcade Chronology_ that has _RayForce_, _RayStorm_, and _RayCrisis_ alongside remasters of the latter two. But then, there were the other two: _Etrian Odyssey Origins Collection_ and _Sonic Origins Plus_.
+
+When I said Atlus fans were eating good, I truly meant it. For the first time in ever, the very first three _Etrian Odyssey_ games were not just re-released, but also remastered. Since they were originally Nintendo DS games, they took the opportunity to overhaul the graphics and include a ton of quality of life improvements that take advantage of modern hardware. Depending on where it's played, you also still have access to touchscreen functionality or mouse support to keep the map drawing in place. Just uh, in classic Atlus fashion, they decide to overprice it like all tomorrow. Can never have good things with this company I swear. With _Sonic Origins Plus_ it's a bit easier as it's just... the twelve Game Gear games. That's it.
+
+Meanwhile, Nintendo (and Sega) was also not holding back. The NES would see _Mystery Tower_, while the Game Boy Color received _Blaster Master: Enemy Below_ and _Kirby Tilt 'n' Tumble_ (with gyroscope functionality!), and the Game Boy Advance got _Fire Emblem: The Blazing Blade_. Good list all around, but then I read that Japan also got _Fire Emblem: The Binding Blade_ and now that's kinda mean. But yeah, they were only half of the line-up this month, as Sega re-released some absolute bangers. I mean, _Crusader of Centy_ is one of them, they automatically won this month for me. But _Ghouls 'n Ghosts_, _Landstalker_, and _The Revenge of Shinobi_ were definitely good highlights as well. Nintendo Switch Online users were eating great this month! So what did Sony do for their subscription? They uh, they tried. Two PlayStation 1 titles with _Worms_ and _Herc's Adventure_, and _Killzone: Liberation_ from the PlayStation portable. It's alright.
+
+|Game|Has a set?|
+|---|---|
+|![](https://retroachievements.org/Images/057479.png) [We Love Katamari (PlayStation 2)](https://retroachievements.org/game/2672)|Yes|
+|![](https://retroachievements.org/Images/029522.png) [Legend (SNES)](https://retroachievements.org/game/991)|Yes|
+|![](https://retroachievements.org/Images/059755.png) [Iron Commando: Koutetsu no Senshi (SNES)](https://retroachievements.org/game/3052)|Yes|
+|![](https://retroachievements.org/Images/031329.png) [RayStorm (PlayStation 1)](https://retroachievements.org/game/8422)|Yes|
+|![](https://retroachievements.org/Images/000001.png) [RayForce \| Gunlock (Arcade)](https://retroachievements.org/game/13588)|No|
+|![](https://retroachievements.org/Images/000001.png) [RayCrisis \| RayCrisis: Series Termination](https://retroachievements.org/game/22732)|No|
+|![](https://retroachievements.org/Images/086308.png) [Etrian Odyssey (Nintendo DS)](https://retroachievements.org/game/9914)|Yes|
+|![](https://retroachievements.org/Images/086309.png) [Etrian Odyssey II: Heroes of Lagaard (Nintendo DS)](https://retroachievements.org/game/10412)|Yes|
+|![](https://retroachievements.org/Images/086306.png) [Etrian Odyssey III: The Drowned City (Nintendo DS)](https://retroachievements.org/game/6979)|No*|
+|![](https://retroachievements.org/Images/076355.png) [Dr. Robotnik's Mean Bean Machine (Game Gear)](https://retroachievements.org/game/19575)|Yes|
+|![](https://retroachievements.org/Images/059403.png) [Sonic Blast (Game Gear)](https://retroachievements.org/game/12644)|Yes|
+|![](https://retroachievements.org/Images/041168.png) [Sonic Drift (Game Gear)](https://retroachievements.org/game/12648)|Yes|
+|![](https://retroachievements.org/Images/085854.png) [Sonic Drift 2 \| Sonic Drift Racing (Game Gear)](https://retroachievements.org/game/12649)|Yes|
+|![](https://retroachievements.org/Images/059690.png) [Sonic Labyrinth (Game Gear)](https://retroachievements.org/game/12647)|Yes|
+|![](https://retroachievements.org/Images/059665.png) [Sonic the Hedgehog (Game Gear)](https://retroachievements.org/game/12651)|Yes|
+|![](https://retroachievements.org/Images/017253.png) [Sonic the Hedgehog 2 (Game Gear)](https://retroachievements.org/game/12652)|Yes|
+|![](https://retroachievements.org/Images/061852.png) [Sonic the Hedgehog Chaos \| Sonic & Tails (Game Gear)](https://retroachievements.org/game/12645)|Yes|
+|![](https://retroachievements.org/Images/016501.png) [Sonic the Hedgehog: Triple Trouble \| Sonic & Tails 2 (Game Gear)](https://retroachievements.org/game/12646)|Yes|
+|![](https://retroachievements.org/Images/025340.png) [Sonic the Hedgehog Spinball (Game Gear)](https://retroachievements.org/game/12650)|No|
+|![](https://retroachievements.org/Images/078303.png) [Tails Adventure \| Tails Adventures (Game Gear)](https://retroachievements.org/game/11743)|Yes|
+|![](https://retroachievements.org/Images/033269.png) [Tails' Skypatrol (Game Gear)](https://retroachievements.org/game/12763)|Yes|
+|![](https://retroachievements.org/Images/013689.png) [Babel no Tou \| Mystery Tower (NES)](https://retroachievements.org/game/4825)|No|
+|![](https://retroachievements.org/Images/000001.png) [Blaster Master: Enemy Below (Game Boy Color)](https://retroachievements.org/game/5895)|No|
+|![](https://retroachievements.org/Images/059860.png) [Kirby Tilt 'n' Tumble (Game Boy Color)](https://retroachievements.org/game/709)|Yes|
+|![](https://retroachievements.org/Images/042758.png) [Fire Emblem: The Blazing Blade (Game Boy Advance)](https://retroachievements.org/game/554)|Yes|
+|![](https://retroachievements.org/Images/064348.png) [Crusader of Centy \| Soleil (Mega Drive)](https://retroachievements.org/game/1438)|Yes|
+|![](https://retroachievements.org/Images/072975.png) [Ghouls 'n Ghosts (Mega Drive)](https://retroachievements.org/game/212)|Yes|
+|![](https://retroachievements.org/Images/079386.png) [Landstalker (Mega Drive)](https://retroachievements.org/game/561)|Yes|
+|![](https://retroachievements.org/Images/072086.png) [Revenge of Shinobi, The (Mega Drive)](https://retroachievements.org/game/94)|Yes|
+|![](https://retroachievements.org/Images/052544.png) [Herc's Adventures (PlayStation)](https://retroachievements.org/game/16237)|Yes|
+|![](https://retroachievements.org/Images/027084.png) [Worms (PlayStation)](https://retroachievements.org/game/14503)|No|
+|![](https://retroachievements.org/Images/071475.png) [Killzone: Liberation (PlayStation Portable)](https://retroachievements.org/game/3553)|No|
