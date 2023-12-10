@@ -183,3 +183,18 @@ Meanwhile, Nintendo (and Sega) was also not holding back. The NES would see _Mys
 |![](https://retroachievements.org/Images/052544.png) [Herc's Adventures (PlayStation)](https://retroachievements.org/game/16237)|Yes|
 |![](https://retroachievements.org/Images/027084.png) [Worms (PlayStation)](https://retroachievements.org/game/14503)|No|
 |![](https://retroachievements.org/Images/071475.png) [Killzone: Liberation (PlayStation Portable)](https://retroachievements.org/game/3553)|No|
+
+# July
+
+The _Double Dragon_ series would see a return this month with a new game called _Double Dragon Gaiden: Rise of the Dragons_, focusing on the origins of our favourite beat 'em up brothers. It was the first title in a very long while that was actually received well, so maybe there is a future for the franchise after all!
+
+Aside from that, this month would see mostly ports and remasters. All of them are very welcome surprises however! Sunsoft has been doing well last year bringing their titles back to modern platforms, and one of them is _Gimmick! Special Edition_. This NES game was Japanese-exclusive for the most part, with a limited release in Scandinavia during the 90s as well, but is now readily available on all modern platforms with all sorts of modern enhancements including a time attack mode with online leaderboards! _Might & Magic: Clash of Heroes_ would see a definitive edition that contains all the DLC released on the console versions of the game, as well as your usual quality of life improvements as well as a reworked online multiplayer system. Finally, _Yggdra Union_ was in early access on Steam for a while, and saw a full release this month together with a Switch port. This one is closer to a port than a remaster, but greatly appreciated regardless!
+
+Nintendo Switch Online would only see two games this month, but they did choose two fantastic games: _The Legend of Zelda: Oracle of Ages_ and _The Legend of Zelda: Oracle of Seasons_. This would mark their first re-release since the Nintendo 3DS eShop, so definitely great to have them readily accessible now as well. Sony would also see some nice games, with the first two _Twisted Metal_ games from the PlayStation 1 and _Gravity Crash Portable_ from the PlayStation Portable.
+
+|Game|Has a set?|
+|---|---|
+|![]() []()|Yes|
+|![]() []()|Yes|
+|![]() []()|Yes|
+|![]() []()|Yes|
