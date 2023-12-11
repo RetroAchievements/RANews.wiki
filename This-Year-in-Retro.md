@@ -190,12 +190,15 @@ Meanwhile, Nintendo (and Sega) was also not holding back. The NES would see _Mys
 
 The _Double Dragon_ series would see a return this month with a new game called _Double Dragon Gaiden: Rise of the Dragons_, focusing on the origins of our favourite beat 'em up brothers. It was the first title in a very long while that was actually received well, so maybe there is a future for the franchise after all!
 
+This month would also see a remake of the very first game in the Atelier series, _Atelier Marie: The Alchemist of Salburg_. This remake would mark the first time ever that it would be localized in the west, with all previous ports to various systems remaining Japanese only--although the PlayStation 2 version does have a fan-made translation. This high-definition remake preserves that basic gameplay structure and the time limit the (early) series is known for, while also featuring multiple other changes to make it more modern, like enemies being on the map rather than as a random encounter. More quests have been added, and there is an alternative mode that turns off the time limit for people who just want to enjoy their time without the pressure behind it. The remake was overall well received, now giving many players on all modern platforms except Xbox the ability to experience the origin of the series.
+
 Aside from that, this month would see mostly ports and remasters. All of them are very welcome surprises however! Sunsoft has been doing well last year bringing their titles back to modern platforms, and one of them is _Gimmick! Special Edition_. This NES game was Japanese-exclusive for the most part, with a limited release in Scandinavia during the 90s as well, but is now readily available on all modern platforms with all sorts of modern enhancements including a time attack mode with online leaderboards! _Might & Magic: Clash of Heroes_ would see a definitive edition that contains all the DLC released on the console versions of the game, as well as your usual quality of life improvements as well as a reworked online multiplayer system. Finally, _Yggdra Union_ was in early access on Steam for a while, and saw a full release this month together with a Switch port. This one is closer to a port than a remaster, but greatly appreciated regardless!
 
 Nintendo Switch Online would only see two games this month, but they did choose two fantastic games: _The Legend of Zelda: Oracle of Ages_ and _The Legend of Zelda: Oracle of Seasons_. This would mark their first re-release since the Nintendo 3DS eShop, so definitely great to have them readily accessible now as well. Sony would also see some nice games, with the first two _Twisted Metal_ games from the PlayStation 1 and _Gravity Crash Portable_ from the PlayStation Portable.
 
 |Game|Has a set?|
 |---|---|
+|![](https://retroachievements.org/Images/055825.png) [Atelier Marie: The Alchemist of Salburg (PlayStation)](https://retroachievements.org/game/18572)|No|
 |![](https://retroachievements.org/Images/061856.png) [Mr. Gimmick (NES)](https://retroachievements.org/game/2139)|Yes|
 |![](https://retroachievements.org/Images/039068.png) [Might & Magic: Clash of Heroes (Nintendo DS)](https://retroachievements.org/game/9788)|No*|
 |![](https://retroachievements.org/Images/077681.png) [Yggdra Union (Game Boy Advance)](https://retroachievements.org/game/7568)|No|
@@ -266,3 +269,73 @@ Apparently in the past few years, the _Gargoyles_ IP has been resurrected with n
 
 There were two noteworthy collections to talk about this month (aside from the Visco arcade collection, which is great but really tough to find information about), with the first being _A Boy and His Blob: Retro Collection_. It's a fairly simple collection that has both the NES and Game Boy versions in Japanese- and English, but it's been a while since we've seen those games. With the Wii re-imagining getting re-released two years ago, all games in the franchise are now readily playable for the modern audience.
 
+Finally, there is the _Metal Gear Solid Master Collection Vol. 1_, that comes with the very first two _Metal Gear_ games as well as the first three _Metal Gear Solid_ games, making them too available on all modern platforms. Just uh, in classic Konami fashion they did the absolute minimum and just ported the games with pretty much no changes, at their original resolution and lazily upscaled. Performance was also pretty bad, to the point that PC users were told how to fix the problems they had themselves rather than Konami actually fixing them. I should say I'm surprised but y'know... Just stick to RetroAchievements for these games, you'll have a better time.
+
+On Nintendo Switch Online we got some very interesting release this month! It started off with _Mario Party 3_ which is always a nice bonus, but was followed by _Devil World_ and _The Mysterious Murasame Castle_ for NES, and finally _Castlevania Legends_ for the Game Boy. Given that the latter game has been removed from the timeline and pretty much left forgotten by everyone, seeing it back again in 2023 is a pretty big surprise. _Devil World_ would see its first release in North America specifically, with _The Mysterious Murasame Castle_ being available in the west for the second time so both very welcome. Sony this month did an oopsie and decided to increase the regional pricing for the subscription in September, which gave people hope that there would now be more to compensate but... nah, not really. The games for this month were the PlayStation 3 release of _Tekken 6_, the PlayStation Portable releases of _SoulCalibur: Broken Destiny_ and _Ape Escape Academy_, and the PlayStation release of _IQ Final_.
+
+|Game|Has a set?|
+|---|---|
+|![](https://retroachievements.org/Images/000001.png) [Front Mission 2 (PlayStation)](https://retroachievements.org/game/14047)|No|
+|![](https://retroachievements.org/Images/049829.png) [Gargoyles (Mega Drive)](https://retroachievements.org/game/2364)|Yes|
+|![](https://retroachievements.org/Images/053942.png) [Boy and His Blob, A: Trouble on Blobolonia (NES)](https://retroachievements.org/game/1590)|Yes|
+|![](https://retroachievements.org/Images/079290.png) [David Crane's The Rescue of Princess Blobette (Game Boy)](https://retroachievements.org/game/6444)|No|
+|![](https://retroachievements.org/Images/043815.png) [Metal Gear (MSX)](https://retroachievements.org/game/10501)|Yes|
+|![](https://retroachievements.org/Images/034744.png) [Metal Gear 2: Solid Snake (MSX)](https://retroachievements.org/game/10504)|Yes|
+|![](https://retroachievements.org/Images/046663.png) [Metal Gear Solid (PlayStation)](https://retroachievements.org/game/11244)|Yes|
+|![](https://retroachievements.org/Images/059908.png) [Metal Gear Solid 2: Substance (PlayStation 2)](https://retroachievements.org/game/2787)|Yes|
+|![](https://retroachievements.org/Images/085626.png) [Metal Gear Solid 3: Subsistence (PlayStation 2)](https://retroachievements.org/game/2831)|Yes|
+|![](https://retroachievements.org/Images/040226.png) [Mario Party 3 (Nintendo 64)](https://retroachievements.org/game/10108)|Yes|
+|![](https://retroachievements.org/Images/065919.png) [Devil World (NES)](https://retroachievements.org/game/4759)|Yes|
+|![](https://retroachievements.org/Images/026022.png) [Mysterious Murasame Castle, The (FDS) (NES)](https://retroachievements.org/game/12855)|Yes|
+|![](https://retroachievements.org/Images/071507.png) [Castlevania Legends (Game Boy)](https://retroachievements.org/game/5137)|Yes|
+|![](https://retroachievements.org/Images/022772.png) [I.Q. Final \| Kurushi Final: Mental Blocks (PlayStation)](https://retroachievements.org/game/13917)|No|
+|![](https://retroachievements.org/Images/062787.png) [Soul Calibur: Broken Destiny (PlayStation Portable)](https://retroachievements.org/game/3476)|Yes|
+|![](https://retroachievements.org/Images/000001.png) [Ape Escape Academy (PlayStation Portable)](https://retroachievements.org/game/3512)|No|
+
+# November
+
+This year would see a sequel to the 90s game _Flashback_ in _Flashback 2_, or rather a prequel due to its setting. It was a very popular game during the 90s, being a commercial and critical success that re-released pretty much on anything. It was remade in 2013 to mixed reception, after which nothing happened for a while until this game... that got an even more negative reception. It holds a very low score that is averaged between 30 and 40% on various platforms, making it seem like the original was a one-and-done wonder.
+
+But putting that side, this month also had two amazing RPG remakes in _Super Mario RPG: Legend of the Seven Stars Remake_ for Nintendo Switch, and _Star Ocean: The Second Story R_ for Nintendo Switch, the PlayStation systems, and PC. These games are true remakes in every sense of the word, having seen many upgrades to make them completely new experiences. _Super Mario RPG_ for example now features additional post-game content, there's an easy mode, and the player can fast-travel from anywhere. Battles have received a new attack that is very similar to _Chrono Trigger's_ triple techs, and party members can be switched at any time. Similarly, _Star Ocean: The Second Story R_ features a beautiful new 2.5D aesthetic and, funnily enough, features similar upgrades to both fast-traveling as well as changes to the battle system. Both have received excellent reception from critics- and players alike, making them not just some of the best remakes this year, but some of the best releases this year period.
+
+There was also the remaster of _Turok 3: Shadows of Oblivion_ this month. This Nintendo 64 classic received a similar treatment as _Quake II_ earlier this year, being enhanced in the same engine to now run at 4K resolution at 120 fps. With this release, the entire mainline trilogy is now available for everyone to check out on modern platforms!
+
+And if that wasn't enough, there were a total of three separate series collections this month! Though the _IREM Collection Vol. 1_ yet again has little information to offer, which I've noticed is not really anything new with those companies like Limited Run Games and the rest. Could rant about that for a while but let's keep that for another time. Instead, we have two interesting collections, namely the _Double Dragon Collection_ and the _Jurassic Park Classic Games Collection_. Both of these are very welcome collections, as they have re-releases of games that have never been ported before, like _Super Double Dragon_ and _Double Dragon Advance_, as well as most of the _Jurassic Park_ games. 6 games in the former and 7 in the latter makes it a great amount of games now available on all modern platforms.
+
+Nintendo Switch Online didn't see any new games for the first time this year, leaving only Sony to carry the burden this month. And hey, if you ask me, they delivered. _Grandia_ and _Jet Moto_ from the PlayStation, and _Up_ from the PlayStation Portable. Not too experienced with the latter but hey, the former two are great games and very welcome.
+
+|Game|Has a set?|
+|---|---|
+|![](https://retroachievements.org/Images/085860.png) [Super Mario RPG: Legend of the Seven Stars (SNES)](https://retroachievements.org/game/471)|Yes|
+|![](https://retroachievements.org/Images/072212.png) [Star Ocean: The Second Story (PlayStation)](https://retroachievements.org/game/11253)|Yes|
+|![](https://retroachievements.org/Images/020128.png) [Turok 3: Shadow's of Oblivion (Nintendo 64)](https://retroachievements.org/game/10615)|Yes|
+|![](https://retroachievements.org/Images/012363.png) [Jurassic Park (NES)](https://retroachievements.org/game/1771)|Yes|
+|![](https://retroachievements.org/Images/040082.png) [Jurassic Park (Game Boy)](https://retroachievements.org/game/5378)|Yes|
+|![](https://retroachievements.org/Images/020322.png) [Jurassic Park (SNES)](https://retroachievements.org/game/971)|Yes|
+|![](https://retroachievements.org/Images/045406.png) [Jurassic Park (Mega Drive)](https://retroachievements.org/game/105)|Yes|
+|![](https://retroachievements.org/Images/081395.png) [Jurassic Park 2: The Chaos Continues (SNES)](https://retroachievements.org/game/970)|Yes|
+|![](https://retroachievements.org/Images/015006.png) [Jurassic Park 2: The Chaos Continues (Game Boy)](https://retroachievements.org/game/8361)|Yes|
+|![](https://retroachievements.org/Images/022748.png) [Jurassic Park: Rampage Edition (Mega Drive)](https://retroachievements.org/game/807)|Yes|
+|![](https://retroachievements.org/Images/055631.png) [Double Dragon (NES)](https://retroachievements.org/game/1467)|Yes|
+|![](https://retroachievements.org/Images/077320.png) [Double Dragon II: The Revenge (NES)](https://retroachievements.org/game/1661)|Yes|
+|![](https://retroachievements.org/Images/035269.png) [Double Dragon III: The Sacred Stones (NES)](https://retroachievements.org/game/1662)|Yes|
+|![](https://retroachievements.org/Images/004120.png) [Super Double Dragon (SNES)](https://retroachievements.org/game/399)|Yes|
+|![](https://retroachievements.org/Images/064413.png) [Double Dragon Advance (Game Boy Advance)](https://retroachievements.org/game/2138)|Yes|
+|![](https://retroachievements.org/Images/019062.png) [Grandia (PlayStation)](https://retroachievements.org/game/11281)|Yes|
+|![](https://retroachievements.org/Images/000001.png) [Jet Moto (PlayStation)](https://retroachievements.org/game/803)|No|
+
+# December
+
+As usual for December, there isn't really too much to talk about this month. That said, we got a new _Dragon Quest Monsters_ game which has been a few years! Released at the start of this month was _Dragon Quest Monsters: The Dark Prince_, which is the seventh title in this spin-off series. The player takes control of Psaro, the titular half-human, half-monster prince who has been laid a curse upon him to become unable to attack monsters. But Psaro is big brained and now uses monsters to fight for him instead! With the classic monster-taming gameplay of the series, fans are sure to have a fun time with this new release.
+
+But yeah, that's about it. Fortunately we still have Nintendo Switch Online to talk about, which would bring us three new Nintendo 64 titles: _Harvest Moon 64_, _1080º Snowboarding_, and _Jet Force Gemini_. All three of them are very beloved games of the system, and will surely be appreciated by many. Sony's line-up is not yet announced, and may or may not be updated if this article goes live before then.
+
+|Game|Has a set?|
+|---|---|
+|![](https://retroachievements.org/Images/011233.png) [1080° TenEighty: Snowboarding (Nintendo 64)](https://retroachievements.org/game/10136)|Yes|
+|![](https://retroachievements.org/Images/039082.png) [Harvest Moon 64 (Nintendo 64)](https://retroachievements.org/game/10157)|Yes|
+|![](https://retroachievements.org/Images/019875.png) [Jet Force Gemini (Nintendo 64)](https://retroachievements.org/game/30)|Yes|
+
+# Conclusion
+
+This was a very exciting year for retro games in the current age. Especially RPG fans were having it good, with having 
