@@ -338,4 +338,8 @@ But yeah, that's about it. Fortunately we still have Nintendo Switch Online to t
 
 # Conclusion
 
-This was a very exciting year for retro games in the current age. Especially RPG fans were having it good, with having 
+This was a very exciting year for retro games in the current age. Especially RPG fans were having it good, with having 6 games released this year that have never seen official localizations. There were also a bunch of collections with games that have never been ported before, making them much more readily available to the public without needing to shove over a month's salary. _Persona 3 Portable_, _Shepherd's Crossing_, and _Castlevania Legends_ in particular come to mind.
+
+Nintendo has made more systems available, which I feel will also be the final systems but hey, there are more than enough games to go through still. Sony, aside from increasing the price for their premium membership even further, did re-release some interesting games that many people might not have ever heard of, like _Blade Dancer - Lineage of Light_. They could always do better but hey, to give credit where it's due, their line-up was not half bad.
+
+Will next year be even better? Well, there will be the highly anticipated second part of the _Final Fantasy VII_ remake, as well as _Paper Mario: The Thousand Year Door_. The _Suikoden I_ and _Suikoden II_ remasters will most likely also release this year, and I pray to god Konami will actually not pull a Konami for once. But for more, we'll have to see next year. See you then!
