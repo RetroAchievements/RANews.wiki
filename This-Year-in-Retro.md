@@ -25,7 +25,7 @@ PlayStation Plus Premium would see digital re-releases of _Syphon Filter 3_, _St
 |![](https://retroachievements.org/Images/068564.png) [House of the Dead, The (Saturn)](https://retroachievements.org/game/14507)|No*|
 |![](https://retroachievements.org/Images/032482.png) [Syphon Filter 3 (PlayStation](https://retroachievements.org/game/11321)|Yes|
 |![](https://retroachievements.org/Images/069078.png) [Star Wars: Demolition (PlayStation)](https://retroachievements.org/game/17161)|No|
-|![](https://retroachievements.org/Images/000001.png) [Hot Shots Golf 2 \| Everybody's Golf 2 \| Minna no Golf 2 (PlayStation)](https://retroachievements.org/game/5977)|No|
+|![](https://retroachievements.org/Images/086776.png) [Hot Shots Golf 2 \| Everybody's Golf 2 \| Minna no Golf 2 (PlayStation)](https://retroachievements.org/game/5977)|No|
 
 \* Set is in development
 
@@ -44,7 +44,7 @@ PlayStation Plus Premium would see digital re-releases of _The Legend of Dragoon
 |Game|Has a set?|
 |---|---|
 |![](https://retroachievements.org/Images/015701.png) [Zero Wing (Mega Drive)](https://retroachievements.org/game/587)|Yes|
-|![](https://retroachievements.org/Images/000001.png) [Puzzle Bobble 2X \| Puzzle Bobble 2 \| Bust-A-Move Again [Taito F3] (Arcade)](https://retroachievements.org/game/13580)|No|
+|![](https://retroachievements.org/Images/086777.png) [Puzzle Bobble 2X \| Puzzle Bobble 2 \| Bust-A-Move Again [Taito F3] (Arcade)](https://retroachievements.org/game/13580)|No|
 |![](https://retroachievements.org/Images/046196.png) [Puzzle Bobble 3 (Arcade)](https://retroachievements.org/game/12249)|Yes|
 |![](https://retroachievements.org/Images/085184.png) [Gargoyle's Quest: Ghosts 'n Goblins (Game Boy)](https://retroachievements.org/game/2411)|Yes|
 |![](https://retroachievements.org/Images/051343.png) [Kirby's Dream Land (Game Boy)](https://retroachievements.org/game/706)|Yes|
@@ -84,7 +84,7 @@ Meanwhile Sony finally realised that they had more than just the PlayStation 1 t
 |![](https://retroachievements.org/Images/060995.png) [Metroid Fusion (Game Boy Advance)](https://retroachievements.org/game/785)|Yes|
 |![](https://retroachievements.org/Images/059562.png) [R4: Ridge Racer Type 4 (PlayStation)](https://retroachievements.org/game/11305)|Yes|
 |![](https://retroachievements.org/Images/069063.png) [Ape Escape 2 (PlayStation 2)](https://retroachievements.org/game/2688)|Yes|
-|![](https://retroachievements.org/Images/000001.png) [Syphon Filter: Dark Mirror (PlayStation Portable)](https://retroachievements.org/game/3510)|No|
+|![](https://retroachievements.org/Images/086778.png) [Syphon Filter: Dark Mirror (PlayStation Portable)](https://retroachievements.org/game/3510)|No|
 
 # April
 
@@ -100,14 +100,14 @@ Nintendo Switch Online gained _Pokémon Stadium_ this month as free game, but mo
 
 |Game|Has a set?|
 |---|---|
-|![](https://retroachievements.org/Images/000001.png) [Shepherd's Crossing (PlayStation 2)](https://retroachievements.org/game/26610)|No|
+|![](https://retroachievements.org/Images/086779.png) [Shepherd's Crossing (PlayStation 2)](https://retroachievements.org/game/26610)|No|
 |![](https://retroachievements.org/Images/065375.png) [GrimGrimoire (PlayStation 2](https://retroachievements.org/game/1282)|Yes|
 |![](https://retroachievements.org/Images/042088.png) [Mega Man Battle Network (Game Boy Advance)](https://retroachievements.org/game/575)|Yes|
 |![](https://retroachievements.org/Images/086570.png) [Mega Man Battle Network 2 (Game Boy Advance)](https://retroachievements.org/game/773)|Yes|
 |![](https://retroachievements.org/Images/038241.png) [Mega Man Battle Network 3: Blue Version (Game Boy Advance)](https://retroachievements.org/game/774)|Yes|
 |![](https://retroachievements.org/Images/079658.png) [Mega Man Battle Network 3: White Version (Game Boy Advance)](https://retroachievements.org/game/775)|No*|
 |![](https://retroachievements.org/Images/045639.png) [Mega Man Battle Network 4: Blue Moon (Game Boy Advance)](https://retroachievements.org/game/776)|Yes|
-|![](https://retroachievements.org/Images/000001.png) [Mega Man Battle Network 4: Red Sun (Game Boy Advance)](https://retroachievements.org/game/777)|No|
+|![](https://retroachievements.org/Images/086829.png) [Mega Man Battle Network 4: Red Sun (Game Boy Advance)](https://retroachievements.org/game/777)|No|
 |![](https://retroachievements.org/Images/080695.png) [Mega Man Battle Network 5: Team Colonel (Game Boy Advance)](https://retroachievements.org/game/778)|No|
 |![](https://retroachievements.org/Images/080694.png) [Mega Man Battle Network 5: Team Protoman (Game Boy Advance)](https://retroachievements.org/game/779)|Yes|
 |![](https://retroachievements.org/Images/080787.png) [Mega Man Battle Network 6: Cybeast Falzar (Game Boy Advance)](https://retroachievements.org/game/780)|Yes|
@@ -135,8 +135,8 @@ Nintendo this month realized that it triggered me heavily that they released _Su
 |![](https://retroachievements.org/Images/039083.png) [Super Mario World: Super Mario Advance 2 (Game Boy Advance)](https://retroachievements.org/game/4969)|Yes|
 |![](https://retroachievements.org/Images/028136.png) [Yoshi's Island: Super Mario Advance 3 (Game Boy Advance](https://retroachievements.org/game/5234)|Yes|
 |![](https://retroachievements.org/Images/073571.png) [Kirby 64: The Crystal Shards (Nintendo 64)](https://retroachievements.org/game/10246)|Yes|
-|![](https://retroachievements.org/Images/000001.png) [Syphon Filter: Logan's Shadow (PlayStation Portable)](https://retroachievements.org/game/11839)|No|
-|![](https://retroachievements.org/Images/000001.png) [Blade Dancer - Lineage of Light (PlayStation Portable)](https://retroachievements.org/game/3104)|No|
+|![](https://retroachievements.org/Images/086780.png) [Syphon Filter: Logan's Shadow (PlayStation Portable)](https://retroachievements.org/game/11839)|No|
+|![](https://retroachievements.org/Images/086781.png) [Blade Dancer - Lineage of Light (PlayStation Portable)](https://retroachievements.org/game/3104)|No|
 |![](https://retroachievements.org/Images/082693.png) [Pursuit Force (PlayStation Portable)](https://retroachievements.org/game/18538)|No|
 
 # June
@@ -155,8 +155,8 @@ Meanwhile, Nintendo (and Sega) was also not holding back. The NES would see _Mys
 |![](https://retroachievements.org/Images/029522.png) [Legend (SNES)](https://retroachievements.org/game/991)|Yes|
 |![](https://retroachievements.org/Images/059755.png) [Iron Commando: Koutetsu no Senshi (SNES)](https://retroachievements.org/game/3052)|Yes|
 |![](https://retroachievements.org/Images/031329.png) [RayStorm (PlayStation 1)](https://retroachievements.org/game/8422)|Yes|
-|![](https://retroachievements.org/Images/000001.png) [RayForce \| Gunlock (Arcade)](https://retroachievements.org/game/13588)|No|
-|![](https://retroachievements.org/Images/000001.png) [RayCrisis \| RayCrisis: Series Termination](https://retroachievements.org/game/22732)|No|
+|![](https://retroachievements.org/Images/086782.png) [RayForce \| Gunlock (Arcade)](https://retroachievements.org/game/13588)|No|
+|![](https://retroachievements.org/Images/086783.png) [RayCrisis \| RayCrisis: Series Termination](https://retroachievements.org/game/22732)|No|
 |![](https://retroachievements.org/Images/086308.png) [Etrian Odyssey (Nintendo DS)](https://retroachievements.org/game/9914)|Yes|
 |![](https://retroachievements.org/Images/086309.png) [Etrian Odyssey II: Heroes of Lagaard (Nintendo DS)](https://retroachievements.org/game/10412)|Yes|
 |![](https://retroachievements.org/Images/086306.png) [Etrian Odyssey III: The Drowned City (Nintendo DS)](https://retroachievements.org/game/6979)|No*|
@@ -173,7 +173,7 @@ Meanwhile, Nintendo (and Sega) was also not holding back. The NES would see _Mys
 |![](https://retroachievements.org/Images/078303.png) [Tails Adventure \| Tails Adventures (Game Gear)](https://retroachievements.org/game/11743)|Yes|
 |![](https://retroachievements.org/Images/033269.png) [Tails' Skypatrol (Game Gear)](https://retroachievements.org/game/12763)|Yes|
 |![](https://retroachievements.org/Images/013689.png) [Babel no Tou \| Mystery Tower (NES)](https://retroachievements.org/game/4825)|No|
-|![](https://retroachievements.org/Images/000001.png) [Blaster Master: Enemy Below (Game Boy Color)](https://retroachievements.org/game/5895)|No|
+|![](https://retroachievements.org/Images/086784.png) [Blaster Master: Enemy Below (Game Boy Color)](https://retroachievements.org/game/5895)|No|
 |![](https://retroachievements.org/Images/059860.png) [Kirby Tilt 'n' Tumble (Game Boy Color)](https://retroachievements.org/game/709)|Yes|
 |![](https://retroachievements.org/Images/042758.png) [Fire Emblem: The Blazing Blade (Game Boy Advance)](https://retroachievements.org/game/554)|Yes|
 |![](https://retroachievements.org/Images/064348.png) [Crusader of Centy \| Soleil (Mega Drive)](https://retroachievements.org/game/1438)|Yes|
@@ -206,7 +206,7 @@ Nintendo Switch Online would only see two games this month, but they did choose 
 |![](https://retroachievements.org/Images/043418.png) [Legend of Zelda, The: Oracle of Seasons (Game Boy Color)](https://retroachievements.org/game/676)|Yes|
 |![](https://retroachievements.org/Images/059514.png) [Twisted Metal (PlayStation)](https://retroachievements.org/game/11383)|Yes|
 |![](https://retroachievements.org/Images/059515.png) [Twisted Metal 2 (PlayStation)](https://retroachievements.org/game/11298)|Yes|
-|![](https://retroachievements.org/Images/000001.png) [Gravity Crash (PlayStation Portable)](https://retroachievements.org/game/16422)|No|
+|![](https://retroachievements.org/Images/086785.png) [Gravity Crash (PlayStation Portable)](https://retroachievements.org/game/16422)|No|
 
 \* Set is in development
 
@@ -225,13 +225,13 @@ Nintendo would release some more Pokémon games, namely _Pokémon Trading Card G
 |Game|Has a set?|
 |---|---|
 |![](https://retroachievements.org/Images/011043.png) [Quake II (Nintendo 64)](https://retroachievements.org/game/10128)|Yes|
-|![](https://retroachievements.org/Images/000001.png) [Little Princess: Marl Oukoku no Ningyou Hime 2 (PlayStation)](https://retroachievements.org/game/26619)|No|
-|![](https://retroachievements.org/Images/000001.png) [Tenshi no Present: Marl Oukoku Monogatari (PlayStation 2)](https://retroachievements.org/game/26620)|No|
+|![](https://retroachievements.org/Images/086786.png) [Little Princess: Marl Oukoku no Ningyou Hime 2 (PlayStation)](https://retroachievements.org/game/26619)|No|
+|![](https://retroachievements.org/Images/086787.png) [Tenshi no Present: Marl Oukoku Monogatari (PlayStation 2)](https://retroachievements.org/game/26620)|No|
 |![](https://retroachievements.org/Images/020292.png) [Pokemon Trading Card Game (Game Boy Color)](https://retroachievements.org/game/727)|Yes|
 |![](https://retroachievements.org/Images/046478.png) [Pokemon Stadium 2 (Nintendo 64)](https://retroachievements.org/game/10258)|Yes|
 |![](https://retroachievements.org/Images/054483.png) [Excitebike 64 (Nintendo 64)](https://retroachievements.org/game/10869)|No|
 |![](https://retroachievements.org/Images/075441.png) [MediEvil: Resurrection (PlayStation Portable)](https://retroachievements.org/game/3572)|No*|
-|![](https://retroachievements.org/Images/000001.png) [Pursuit Force: Extreme Justice (PlayStation Portable)](https://retroachievements.org/game/26900)|No|
+|![](https://retroachievements.org/Images/086788.png) [Pursuit Force: Extreme Justice (PlayStation Portable)](https://retroachievements.org/game/26900)|No|
 |![](https://retroachievements.org/Images/070401.png) [Ape Escape: On the Loose (PlayStation Portable)](https://retroachievements.org/game/3514)|Yes|
 
 \* Set is in development
@@ -275,10 +275,10 @@ On Nintendo Switch Online we got some very interesting release this month! It st
 
 |Game|Has a set?|
 |---|---|
-|![](https://retroachievements.org/Images/000001.png) [Front Mission 2 (PlayStation)](https://retroachievements.org/game/14047)|No|
+|![](https://retroachievements.org/Images/086789.png) [Front Mission 2 (PlayStation)](https://retroachievements.org/game/14047)|No|
 |![](https://retroachievements.org/Images/049829.png) [Gargoyles (Mega Drive)](https://retroachievements.org/game/2364)|Yes|
 |![](https://retroachievements.org/Images/053942.png) [Boy and His Blob, A: Trouble on Blobolonia (NES)](https://retroachievements.org/game/1590)|Yes|
-|![](https://retroachievements.org/Images/079290.png) [David Crane's The Rescue of Princess Blobette (Game Boy)](https://retroachievements.org/game/6444)|No|
+|![](https://retroachievements.org/Images/086790.png) [David Crane's The Rescue of Princess Blobette (Game Boy)](https://retroachievements.org/game/6444)|No|
 |![](https://retroachievements.org/Images/043815.png) [Metal Gear (MSX)](https://retroachievements.org/game/10501)|Yes|
 |![](https://retroachievements.org/Images/034744.png) [Metal Gear 2: Solid Snake (MSX)](https://retroachievements.org/game/10504)|Yes|
 |![](https://retroachievements.org/Images/046663.png) [Metal Gear Solid (PlayStation)](https://retroachievements.org/game/11244)|Yes|
@@ -290,7 +290,7 @@ On Nintendo Switch Online we got some very interesting release this month! It st
 |![](https://retroachievements.org/Images/071507.png) [Castlevania Legends (Game Boy)](https://retroachievements.org/game/5137)|Yes|
 |![](https://retroachievements.org/Images/022772.png) [I.Q. Final \| Kurushi Final: Mental Blocks (PlayStation)](https://retroachievements.org/game/13917)|No|
 |![](https://retroachievements.org/Images/062787.png) [Soul Calibur: Broken Destiny (PlayStation Portable)](https://retroachievements.org/game/3476)|Yes|
-|![](https://retroachievements.org/Images/000001.png) [Ape Escape Academy (PlayStation Portable)](https://retroachievements.org/game/3512)|No|
+|![](https://retroachievements.org/Images/086791.png) [Ape Escape Academy (PlayStation Portable)](https://retroachievements.org/game/3512)|No|
 
 # November
 
@@ -322,7 +322,7 @@ Nintendo Switch Online didn't see any new games for the first time this year, le
 |![](https://retroachievements.org/Images/004120.png) [Super Double Dragon (SNES)](https://retroachievements.org/game/399)|Yes|
 |![](https://retroachievements.org/Images/064413.png) [Double Dragon Advance (Game Boy Advance)](https://retroachievements.org/game/2138)|Yes|
 |![](https://retroachievements.org/Images/019062.png) [Grandia (PlayStation)](https://retroachievements.org/game/11281)|Yes|
-|![](https://retroachievements.org/Images/000001.png) [Jet Moto (PlayStation)](https://retroachievements.org/game/803)|No|
+|![](https://retroachievements.org/Images/086792.png) [Jet Moto (PlayStation)](https://retroachievements.org/game/803)|No|
 
 # December
 
