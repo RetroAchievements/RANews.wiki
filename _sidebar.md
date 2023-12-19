@@ -1,21 +1,19 @@
 # [Home](Home)
-
 * [Current Events](Current-Events)
 
+## December 2023
+* [Milestones](Milestones-December-2023)
+* [RAnniversary](RAnniversary-December-2023)
+* [Play This Set](Play-This-Set-December-2023)
+* [Wish This Set](Wish-this-Set-December-2023)
+* [This Month In Retro](This-Month-In-Retro-December-2023)
+* [It's a Long Way to the Top](Long-Way-to-the-Top-December-2023)
+
 ## November 2023
-* [Milestones](Milestones-November-2023)
-* [RAnniversary](RAnniversary-November-2023)
-* [This Month In Retro](This-Month-In-Retro-November-2023)
-* [Halloween Collage 2023](Halloween-Collage-2023)
+[Milestones](Milestones-November-2023) - [RAnniversary](RAnniversary-November-2023) - [This Month In Retro](This-Month-In-Retro-November-2023) -  [Halloween Collage 2023](Halloween-Collage-2023)
 
 ## October 2023
-* [Milestones](Milestones-October-2023)
-* [RAnniversary](RAnniversary-October-2023)
-* [Play This Set](Play-This-Set-October-2023)
-* [Wish This Set](Wish-this-Set-October-2023)
-* [This Month In Retro](This-Month-In-Retro-October-2023)
-* [It's a Long Way to the Top](Long-Way-to-the-Top-October-2023)
-* [Console Wars: The Tactical Debrief](https://github.com/RetroAchievements/RANews/wiki/Console-Wars:-The-Tactical-Debrief)
+[Milestones](Milestones-October-2023) - [RAnniversary](RAnniversary-October-2023) - [Play This Set](Play-This-Set-October-2023) - [Wish This Set](Wish-this-Set-October-2023) - [This Month In Retro](This-Month-In-Retro-October-2023) - [It's a Long Way to the Top](Long-Way-to-the-Top-October-2023) - [Console Wars: The Tactical Debrief](https://github.com/RetroAchievements/RANews/wiki/Console-Wars:-The-Tactical-Debrief)
 
 ## September 2023
 [Milestones](Milestones-September-2023) - [RAnniversary](RAnniversary-September-2023) - [Play This Set](Play-This-Set-September-2023) - [Wish This Set](Wish-this-Set-September-2023) - [This Month In Retro](This-Month-In-Retro-September-2023) - [It's a Long Way to the Top](Long-Way-to-the-Top-September-2023)
