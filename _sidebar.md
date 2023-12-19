@@ -7,7 +7,7 @@
 * [RAnniversary](RAnniversary-December-2023)
 * [Play This Set](Play-This-Set-December-2023)
 * [Wish This Set](Wish-this-Set-December-2023)
-* [This Year In Retro](This-Year-In-Retro-December)
+* [This Year In Retro](This-Year-In-Retro)
 * [It's a Long Way to the Top](Long-Way-to-the-Top-December-2023)
 
 ## November 2023
