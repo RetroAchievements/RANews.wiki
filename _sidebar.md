@@ -2,6 +2,7 @@
 * [Current Events](Current-Events)
 
 ## December 2023
+* [2023 in Retroachievements](2023-in-Retroachievements)
 * [Milestones](Milestones-December-2023)
 * [RAnniversary](RAnniversary-December-2023)
 * [Play This Set](Play-This-Set-December-2023)
