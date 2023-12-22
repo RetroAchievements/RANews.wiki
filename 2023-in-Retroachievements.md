@@ -266,6 +266,11 @@ The following developer graduated this month:
 |Developer|Graduation set|
 |---|---|
 |{% rauserpic manakoDE %}|![](https://retroachievements.org/Images/085737.png) [Danger Girl (PlayStation)](https://retroachievements.org/game/16988)|
+|{% rauserpic Whithbrin %}|![](https://retroachievements.org/Images/083339.png) [Jackie Chan Adventures (PlayStation 2)](https://retroachievements.org/game/20734)|
+|{% rauserpic Kinglink %}|![](https://retroachievements.org/Images/063772.png) [Dynasty Warriors 3 (PlayStation 2)](https://retroachievements.org/game/20722)|
+|{% rauserpic Gorgar %}|![](https://retroachievements.org/Images/070694.png) [WWF War Zone (Nintendo 64)](https://retroachievements.org/game/10325)|
+|{% rauserpic s0uth %}|![](https://retroachievements.org/Images/083609.png) [Batman Beyond: Return of the Joker (PlayStation)](https://retroachievements.org/game/18515)|
+|{% rauserpic kiwibasket %}|![](https://retroachievements.org/Images/073905.png) [Super Nazo Puyo: Ruruu no Ruu (SNES)](https://retroachievements.org/game/3797)|
 
 # Conclusion
 
