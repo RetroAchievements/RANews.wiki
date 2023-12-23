@@ -117,7 +117,7 @@ Back in the day, when the PS3 started selling digital versions of their retro ti
 
 * Writeup by: {% rauserpic Chauckles %}
 
-https://i.imgur.com/Y8o0lxk.mp4
+[A static image really doesn't do this game justice!]( https://i.imgur.com/Y8o0lxk.mp4)
 
 Have you ever thought to yourself "Man, [Space Invaders](https://retroachievements.org/game/12526) sure is cool, but I really wish it was more of a rhythm game-esque experience"? Well, sorry to say but you're a bit late. 15 years ago, Taito and their team of genius masterminds were all over that. And boy oh BOY did they nail it (twice!).
 
