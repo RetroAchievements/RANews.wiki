@@ -1,15 +1,15 @@
 # [Home](Home)
 * [Current Events](Current-Events)
 
+## January 2024
+* [Milestones](Milestones-January-2024)
+* [RAnniversary](RAnniversary-January-2024)
+* [Play This Set](Play-This-Set-January-2024)
+* [Wish This Set](Wish-this-Set-January-2024)
+* [It's a Long Way to the Top](Long-Way-to-the-Top-January-2024)
+
 ## December 2023
-* [2023 in Retroachievements](2023-in-Retroachievements)
-* [GrampyBack Interview by jamesbuc](GrampyBack-interview-by-jamesbuc)
-* [Milestones](Milestones-December-2023)
-* [RAnniversary](RAnniversary-December-2023)
-* [Play This Set](Play-This-Set-December-2023)
-* [Wish This Set](Wish-this-Set-December-2023)
-* [This Year In Retro](This-Year-In-Retro-2023)
-* [It's a Long Way to the Top](Long-Way-to-the-Top-December-2023)
+[2023 in Retroachievements](2023-in-Retroachievements) - [GrampyBack Interview by jamesbuc](GrampyBack-interview-by-jamesbuc) - [Milestones](Milestones-December-2023) - [RAnniversary](RAnniversary-December-2023) - [Play This Set](Play-This-Set-December-2023) - [Wish This Set](Wish-this-Set-December-2023) - [This Year In Retro](This-Year-In-Retro-2023) - [It's a Long Way to the Top](Long-Way-to-the-Top-December-2023)
 
 ## November 2023
 [Milestones](Milestones-November-2023) - [RAnniversary](RAnniversary-November-2023) - [This Month In Retro](This-Month-In-Retro-November-2023) -  [Halloween Collage 2023](Halloween-Collage-2023)
