@@ -6,6 +6,7 @@
 * [RAnniversary](RAnniversary-January-2024)
 * [Play This Set](Play-This-Set-January-2024)
 * [Wish This Set](Wish-this-Set-January-2024)
+* [Top Mastery](Top Mastery-January-2024)
 * [It's a Long Way to the Top](Long-Way-to-the-Top-January-2024)
 * [crrool interview by sioneus](crrool-interview-by-sioneus)
 * [Rack It Up: Editorials](https://github.com/RetroAchievements/RANews/wiki/Rack-It-Up:-Editorials)
