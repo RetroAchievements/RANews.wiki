@@ -75,19 +75,42 @@ Special thanks to {% rauserpic Nydaxn %} for creating the ranking image template
 
 ## Notable Milestones
 
-### 400 Mastery Awards
+### 1300 Mastery Awards
+|{% rauserpic Infernum %}|||
 
-|{% rauserpic YahwehTzVaoth %}|{% rauserpic Timmay %}|{% rauserpic SuperMeatBro %}|
-|{% rauserpic sludgemastic %}|{% rauserpic metalbubble403 %}|{% rauserpic BlotchJBMR %}|
+### 800 Mastery Awards
+|{% rauserpic Lonoke31 %}|||
+
+### 700 Mastery Awards
+|{% rauserpic AllKindsOfJames %}|||
+
+### 600 Mastery Awards
+|{% rauserpic Whoops %}|{% rauserpic Pixelach %}||
+
+### 500 Mastery Awards
+|{% rauserpic Olafur %}|{% rauserpic MiningMario %}||
+
+### 400 Mastery Awards
+|{% rauserpic TheLooseGroose %}|||
 
 ### 300 Mastery Awards
-
+|{% rauserpic CobaltZeroni %}|{% rauserpic Dominick %}|{% rauserpic GregHouse007 %}|
+|{% rauserpic missiray %}|{% rauserpic VenHur %}|{% rauserpic XashTheStampede %}|
 
 ### 200 Mastery Awards
-
+|{% rauserpic 4lexGrey %}|{% rauserpic Dogmeatman %}|{% rauserpic LeakyComet %}|
+|{% rauserpic Tiagofsp %}|{% rauserpic Tymestalker %}|{% rauserpic vintageclassicgamer %}|
+|{% rauserpic xClawz %}|||
 
 ### 100 Mastery Awards
-
+|{% rauserpic Agnam%}|{% rauserpic CanadianLooni %}|{% rauserpic Cassievania %}|
+|{% rauserpic dokaikan %}|{% rauserpic dreamer72 %}|{% rauserpic flaviodnz1 %}|
+|{% rauserpic gaaradesert %}|{% rauserpic gnarblast %}|{% rauserpic Hexcreed %}|
+|{% rauserpic ManyHours %}|{% rauserpic midgetstrawdog %}|{% rauserpic NeuroVoid %}|
+|{% rauserpic nikola11 %}|{% rauserpic Poefred %}|{% rauserpic quinnlivin %}|
+|{% rauserpic RebatoZoppau %}|{% rauserpic Reeve42 %}|{% rauserpic Roberto86 %}|
+|{% rauserpic Swagneto %}|{% rauserpic vinegret %}|{% rauserpic vivibloom %}|
+|{% rauserpic Vlt0 %}|{% rauserpic Xionx %}||
 
 ## Category Rankings
 
