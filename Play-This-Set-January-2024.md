@@ -32,11 +32,11 @@ Do you like high-quality crossovers? This creation is a UNIQUE PHENOMENON that d
 
 The set offers many ways to pump up your skill level. I enjoyed evaluating what the author of the hack and the author of the achievements did, and the set came out quite interesting and high-quality. I recommend you familiarize yourself with it.
 
-## \~Hack~ Pokemon Regulation Red | Regulation Blue \[Subset - Solo Challenge] (Game Boy)
+## \~Hack~ Pokemon Regulation Red \| Regulation Blue \[Subset - Solo Challenge] (Game Boy)
 
 | Game                                                                                                                                                                                                                                                 | Console                     | Genre     |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
-| <a class="gameicon-link" href="https://retroachievements.org/game/21533" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/064237.png" alt="\~Hack~ Pokemon Regulation Red | Regulation Blue \[Subset - Solo Challenge]"> <span>\~Hack~ Pokemon Regulation Red | Regulation Blue \[Subset - Solo Challenge]</span></a> | Game Boy | [Role-Playing Game](https://retroachievements.org/game/902) |
+| <a class="gameicon-link" href="https://retroachievements.org/game/21533" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/064237.png" alt="\~Hack~ Pokemon Regulation Red \| Regulation Blue \[Subset - Solo Challenge]"> <span>\~Hack~ Pokemon Regulation Red \| Regulation Blue \[Subset - Solo Challenge]</span></a> | Game Boy | [Role-Playing Game](https://retroachievements.org/game/902) |
 
 * Set by: {% rauserpic Maximdraco %}
 * Write-up by: {% rauserpic Bendyhuman %}
@@ -153,19 +153,19 @@ A few days ago, memorable games from the year were brought up and some people ha
 
 The task should have been simple - hit the slot machine and roll 3 cherries. In the end it took several days of on and off playing, but it finally hit. And from my reaction it was clear I needed a lot of time and space before picking it up again:
 
-https://cdn.discordapp.com/attachments/222580876792430592/1197651099239329833/image.png?ex=65bc0a81&is=65a99581&hm=c41e2eb9cfada975d52feadd27bdf06a002b55cdb6d29f5e3e1f95dcccb8df34&
+![](https://cdn.discordapp.com/attachments/222580876792430592/1197651099239329833/image.png?ex=65bc0a81&is=65a99581&hm=c41e2eb9cfada975d52feadd27bdf06a002b55cdb6d29f5e3e1f95dcccb8df34&)
 
 But when I did, it was as cool as ever. Unlike a lot of pinball games that give you multiple tables, Rollerball has just the one, a sort of megatable representing everything awesome about New York City in four screens: the sky, the skyscraper itself, a surface level featuring what I guess is Manhattan and the Statue of Liberty, and finally the depths of the Hudson before sinking into the Empire State abyss.
 
-https://cdn.discordapp.com/attachments/222580876792430592/1197315605624274954/2024-01-17_175421.png?ex=65bad20d&is=65a85d0d&hm=d12c94c7f3abf430be3a558b6124932e467492b61abbca92d0049180d01339d9&
+![](https://cdn.discordapp.com/attachments/222580876792430592/1197315605624274954/2024-01-17_175421.png?ex=65bad20d&is=65a85d0d&hm=d12c94c7f3abf430be3a558b6124932e467492b61abbca92d0049180d01339d9&)
 
 Each round starts in silence until you pull and release the shooter. On the way up you pass over every screen except the sky as they dare you to “Challenge the Skyscraper”. The music finally starts as you leave the starting gate with a touch of attitude. It's a part of what keeps me coming back as well as the table design. The top two screens feel relatively safe, while the bottom it metaphorically starts to feel like you're drowning and face a struggle in order to get back to dry land (air?). The shots are trickier and more dangerous, but if you can swim and not sink, a lot of the best scoring opportunity can be found in the lower parts.
 
-https://cdn.discordapp.com/attachments/222580876792430592/1197315606274379827/2024-01-17_175713.png?ex=65bad20d&is=65a85d0d&hm=6f6ab2ad484c86b1588b79d031d358f07e3217baf334c7e1c4a4704a3ae16ed5&
+![](https://cdn.discordapp.com/attachments/222580876792430592/1197315606274379827/2024-01-17_175713.png?ex=65bad20d&is=65a85d0d&hm=6f6ab2ad484c86b1588b79d031d358f07e3217baf334c7e1c4a4704a3ae16ed5&)
 
 Just like the real streets of NYC, you'll need to balance high-score with survival if you want to succeed. I'm still a way from mastery, but I'm not even a big pinball fan and find Rollerball fun as hell. It's definitely worth checking out. One thing I noticed before writing this is that beside Skyscraper there is a secondary Match Play mode for VS style gameplay on a completely different table matching the blue elephant against the red donkey. Just like with NY, they get American politics. They being a pre-[Kirby](https://retroachievements.org/game/706) HAL, a pre-[Lolo](https://retroachievements.org/game/1533) HAL even. Actually, while doing research one thing I didn't realize was that HAL did make a [Ghostbusters](https://retroachievements.org/game/6215) game too and years later were directly involved in the construction of New Pork City. Gotta love it, and maybe I'm onto something. It's too late now but for next year's [Retro Olympics](https://retroolympics.com/) I'll need to remember this for the suggestions list.
 
-https://cdn.discordapp.com/attachments/222580876792430592/1197315604441469059/2024-01-17_175314.png?ex=65bad20d&is=65a85d0d&hm=b1f9869052b1c62ff1c0bc31cf716c521d4ce98acf5cb4355db69baf2954e011&
+![](https://cdn.discordapp.com/attachments/222580876792430592/1197315604441469059/2024-01-17_175314.png?ex=65bad20d&is=65a85d0d&hm=b1f9869052b1c62ff1c0bc31cf716c521d4ce98acf5cb4355db69baf2954e011&)
 
 Congrats to everyone who also reached their badges and I look forward to joining RAWR when the 2024 season kicks off in February - this time I won't be starting half a year late!
 
