@@ -1,15 +1,16 @@
 # [Home](Home)
 * [Current Events](Current-Events)
 
+## February 2024
+* [Milestones](Milestones-February-2024)
+* [RAnniversary](RAnniversary-February-2024)
+* [Play This Set](Play-This-Set-February-2024)
+* [Wish This Set](Wish-this-Set-February-2024)
+* [Top Masteries](Top-Masteries-February-2024)
+* [It's a Long Way to the Top](Long-Way-to-the-Top-February-2024)
+
 ## January 2024
-* [Milestones](Milestones-January-2024)
-* [RAnniversary](RAnniversary-January-2024)
-* [Play This Set](Play-This-Set-January-2024)
-* [Wish This Set](Wish-this-Set-January-2024)
-* [Top Masteries](Top-Masteries-January-2024)
-* [It's a Long Way to the Top](Long-Way-to-the-Top-January-2024)
-* [crrool interview by sioneus](crrool-interview-by-sioneus)
-* [Rack It Up: Editorials](https://github.com/RetroAchievements/RANews/wiki/Rack-It-Up:-Editorials)
+[Milestones](Milestones-January-2024) - [RAnniversary](RAnniversary-January-2024) - [Play This Set](Play-This-Set-January-2024) - [Wish This Set](Wish-this-Set-January-2024) - [Top Masteries](Top-Masteries-January-2024) - [It's a Long Way to the Top](Long-Way-to-the-Top-January-2024) - [crrool interview by sioneus](crrool-interview-by-sioneus) - [Rack It Up: Editorials](https://github.com/RetroAchievements/RANews/wiki/Rack-It-Up:-Editorials)
 
 ## December 2023
 [2023 in Retroachievements](2023-in-Retroachievements) - [GrampyBack Interview by jamesbuc](GrampyBack-interview-by-jamesbuc) - [Milestones](Milestones-December-2023) - [RAnniversary](RAnniversary-December-2023) - [Play This Set](Play-This-Set-December-2023) - [Wish This Set](Wish-this-Set-December-2023) - [This Year In Retro](This-Year-In-Retro-2023) - [It's a Long Way to the Top](Long-Way-to-the-Top-December-2023)
