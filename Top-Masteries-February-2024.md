@@ -75,42 +75,50 @@ Special thanks to {% rauserpic Nydaxn %} for creating the ranking image template
 
 ## Notable Milestones
 
-### 1300 Mastery Awards
-|{% rauserpic Infernum %}|||
+### 900 Mastery Awards
+
+|{% rauserpic Amir96lx %}|||
 
 ### 800 Mastery Awards
-|{% rauserpic Lonoke31 %}|||
 
-### 700 Mastery Awards
-|{% rauserpic AllKindsOfJames %}|||
-
-### 600 Mastery Awards
-|{% rauserpic Whoops %}|{% rauserpic Pixelach %}||
+|{% rauserpic NEOMAR %}|||
 
 ### 500 Mastery Awards
-|{% rauserpic Olafur %}|{% rauserpic MiningMario %}||
+
+|{% rauserpic Sutarion %}|{% rauserpic Retrokaiser %}|{% rauserpic BrothersGames %}|
+|{% rauserpic Advent %}|||
 
 ### 400 Mastery Awards
-|{% rauserpic TheLooseGroose %}|||
+
+|{% rauserpic Sylrifaide %}|{% rauserpic pitapocket17 %}|{% rauserpic Maximdraco %}|
+|{% rauserpic MarioKness %}|{% rauserpic FabricioPrie %}|{% rauserpic ChocoMilk %}|
+|{% rauserpic BahamutVoid %}|||
 
 ### 300 Mastery Awards
-|{% rauserpic CobaltZeroni %}|{% rauserpic Dominick %}|{% rauserpic GregHouse007 %}|
-|{% rauserpic missiray %}|{% rauserpic VenHur %}|{% rauserpic XashTheStampede %}|
+
+|{% rauserpic Griffin %}|{% rauserpic chocolatiel %}||
 
 ### 200 Mastery Awards
-|{% rauserpic 4lexGrey %}|{% rauserpic Dogmeatman %}|{% rauserpic LeakyComet %}|
-|{% rauserpic Tiagofsp %}|{% rauserpic Tymestalker %}|{% rauserpic vintageclassicgamer %}|
-|{% rauserpic xClawz %}|||
+
+|{% rauserpic Zouiguipopo %}|{% rauserpic TneraOgeid %}|{% rauserpic tmap %}|
+|{% rauserpic TheRoadkill %}|{% rauserpic theelkspeaks %}|{% rauserpic TheClassicOne88 %}|
+|{% rauserpic Tayadaoc %}|{% rauserpic SporyTike %}|{% rauserpic s0uth %}|
+|{% rauserpic Piccolo %}|{% rauserpic MonkeyBug %}|{% rauserpic Mindhral %}|
+|{% rauserpic MarceloSSR %}|{% rauserpic KnockerKrazy %}|{% rauserpic Hotscrock %}|
+|{% rauserpic Dododo %}|{% rauserpic Calsun %}|{% rauserpic AmericanNinja %}|
 
 ### 100 Mastery Awards
-|{% rauserpic Agnam%}|{% rauserpic CanadianLooni %}|{% rauserpic Cassievania %}|
-|{% rauserpic dokaikan %}|{% rauserpic dreamer72 %}|{% rauserpic flaviodnz1 %}|
-|{% rauserpic gaaradesert %}|{% rauserpic gnarblast %}|{% rauserpic Hexcreed %}|
-|{% rauserpic ManyHours %}|{% rauserpic midgetstrawdog %}|{% rauserpic NeuroVoid %}|
-|{% rauserpic nikola11 %}|{% rauserpic Poefred %}|{% rauserpic quinnlivin %}|
-|{% rauserpic RebatoZoppau %}|{% rauserpic Reeve42 %}|{% rauserpic Roberto86 %}|
-|{% rauserpic Swagneto %}|{% rauserpic vinegret %}|{% rauserpic vivibloom %}|
-|{% rauserpic Vlt0 %}|{% rauserpic Xionx %}||
+
+|{% rauserpic Wookash %}|{% rauserpic vascocaetano345 %}|{% rauserpic Tyiiop %}|
+|{% rauserpic TrashCity %}|{% rauserpic thundere %}|{% rauserpic TheGamingYoshi %}|
+|{% rauserpic TheAndySocialNetwork %}|{% rauserpic StarrlightSims %}|{% rauserpic soundogg %}|
+|{% rauserpic Sevenlovelywaifu %}|{% rauserpic scoru %}|{% rauserpic popoki %}|
+|{% rauserpic Nivek0402 %}|{% rauserpic MotoKong %}|{% rauserpic MasamuneNKX %}|
+|{% rauserpic LETSPLAYmarkus %}|{% rauserpic LeoMiguel %}|{% rauserpic L4stMinuteHero %}|
+|{% rauserpic KuMis %}|{% rauserpic HardcoreAchievements %}|{% rauserpic GUGA0x3 %}|
+|{% rauserpic Griller80 %}|{% rauserpic GaudySlayers %}|{% rauserpic evansfm428 %}|
+|{% rauserpic DustinRomero1268 %}|{% rauserpic Darkfang114 %}|{% rauserpic Biendeo %}|
+|{% rauserpic atvdriver %}|{% rauserpic Appotheozz %}||
 
 ## Category Rankings
 
