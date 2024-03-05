@@ -176,7 +176,7 @@ WIP text
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 9699, 081531, F-Zero GX %}|Racing|
+|{% ragamepic 3536, 090977, Soulcalibur II %}|3D Fighting|
 
 By: {% rauserpic Sines %}
 
