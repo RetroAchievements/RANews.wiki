@@ -118,7 +118,7 @@ WIP text
 
 By: {% rauserpic Sines %}
 
-WIP text
+In the far future, racing has changed: the F-Zero tournament is THE sport of choice for amateur of speed! From the studio that also gave you Super Monkey Ball and would two years later go on to develop this little indie series known as Yakuza comes the pinnacle of velocity on the GameCube. Boost your way across 5 Cups, 21 tracks and a tough-as-nails story mode full of whacky characters involving the fate of the world! And even after all of this only the truly dedicated will be able to take on the harshest challenges requiring to beat the game devs at their own game, literally. Don't know what Snaking is, think MTS is something you should ask your doctor about? Then it's time to put on your seatbelt and learn how to properly handle a vehicle going at thousands of km/h, only in F-Zero GX!
 
 |Game|Genre|
 |---|---|
@@ -151,6 +151,9 @@ WIP text
 |{% ragamepic 13727, 089809, Donkey Konga [USA] %}|Rhythm|
 
 European version By: {% rauserpic Sines %}
+
+Clap, clap, clap your hands! We have Taiko no Tatsujin at home: Bongos edition. There really are no surprise when you launch this game: you want a classical rhythm game and you've got it. Exception made of a few minigames that are a bit tacked-on the core gameplay loop is to play the songs, get points & money for it and then buy more songs. Once you've warmed-up enough try your skills on Gorilla difficulty and aim for that high-score, those gold medals and even the classic Full Combo. On the menu exclusively for this European release you'll find songs such as 99 Red Balloons, a bit of Supergrass, some Jamiroquai or the world famous Don't Stop Me Now from Queen. US release wish it could be half this cool! Don't have any bongos? No worries: you can also play the game perfectly fine with a regular GameCube controller!
+
 USA version By: {% rauserpic Searo %}
 
 WIP text
@@ -170,3 +173,11 @@ WIP text
 By: {% rauserpic Gollawiz %}
 
 WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 9699, 081531, F-Zero GX %}|Racing|
+
+By: {% rauserpic Sines %}
+
+Transcending history and the world, a tale of souls and swords, eternally retold. Yes, that's the one with Link in it! Our favorite green tunic swordsman is available exclusively in this Gamecube version of the classic fighting game. Fight your way through various modes ranging from the traditional Arcade run to a One-Hit One-Kill survival mode, without forgetting of course the extensive Weapon Master adventure. Whether you are already a veteran of the PS2 set or a brand new player wondering why that game got an HD release 10 years later, there is something for everyone to experience. 23 Characters, a ton of side-modes, hours of Weapon Master questing and hundreds of weapons to unlock await you in this glorious set!
