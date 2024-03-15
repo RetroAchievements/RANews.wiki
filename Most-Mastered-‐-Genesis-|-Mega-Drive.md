@@ -70,4 +70,20 @@ Of course, we cannot have a list of most mastered Genesis/Mega Drive games witho
 |**Sales**|3,640,000 if I have to believe a random comment on the internet|
 |**Average score**|87% based on 28 critics|
 
-Here is another veteran set of the site making its place on the list. _Streets of Rage 2_ follows up _Aladdin_ as being the third set on the site to have gotten an achievement set! 
+Here is another veteran set of the site making its place on the list. _Streets of Rage 2_ follows up _Aladdin_ as being the third set on the site to have gotten an achievement set! And given how popular of a game this is, it makes sense to be on this list as well. Following up one year after the events of the first game, returning protagonists Axel Stone and Blaze Fielding are joined by two new characters each with their own playstyle: the slow but powerful Max Thunder, and the quick skater Eddie Hunter. The latter is the brother of the previous game's protagonist Adam Hunter, who has been kidnapped by the previous game's antagonist Mr. X. So it's back to beat 'em up action in what may be the most popular game in the series--it's even seen as one of the best games on the system AND in its genre! And if that wasn't enough, the GOAT Yuzo Koshiro was involved in making the music and unsurprisingly, it's absolutely fantastic. And this popularity can be attributed as the main reason as to why this game has been mastered this much, at it's not an easy set at all. You need to defeat the final level on the hardest difficulty without using continues, and while it's only one level, it can still prove to be a very tough challenge. There is also a high score challenge that pretty much ensure you need to beat the whole game on one of the higher difficulties without using a continue, as well as defeating 200 enemies without losing a life once. It's not an easy set, but as our community has proven, that will absolutely not stop them.
+
+## 6: Teenage Mutant Ninja Turtles: The Hyperstone Heist - 423 Masteries
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/060233.png) [Teenage Mutant Ninja Turtles: The Hyperstone Heist  (Genesis/Mega Drive)]( https://retroachievements.org/game/282)|
+
+| | |
+|---|---|
+|**Release dates**|NA: December 11, 1992|
+| |JP: 22 December, 1992|
+| |PAL: 1993|
+|**Sales**|-|
+|**Average score**|77% based on 16 critics|
+
+From one beat 'em up to the next, and with a pretty significant jump in masteries as well. 
