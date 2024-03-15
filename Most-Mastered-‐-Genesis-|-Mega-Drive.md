@@ -81,9 +81,37 @@ Here is another veteran set of the site making its place on the list. _Streets o
 | | |
 |---|---|
 |**Release dates**|NA: December 11, 1992|
-| |JP: 22 December, 1992|
+| |JP: December 22, 1992|
 | |PAL: 1993|
 |**Sales**|-|
 |**Average score**|77% based on 16 critics|
 
-From one beat 'em up to the next, and with a pretty significant jump in masteries as well. 
+From one beat 'em up to the next, and with a pretty significant jump in masteries as well! The _Teenage Mutant Ninja Turtles_ were everywhere during the 90s and are popular games on every console, with this one being the most popular on the Genesis/Mega Drive. Not too surprising when it's heavily based on one of the most popular games the series has seen, _Turtles in Time_, with it playing very similarly to it. The controls and soundtrack are similar, while some of the levels are shared too but there are less in exchange for them being longer. That did become one of the game's criticisms however, as the amount of levels is pretty low with it also being pretty easy overall, especially for beat 'em up veterans. That might also explain the high number of masteries, as there are no real challenges besides just beating the game as all characters and beating it once on Hard difficulty. The other toughest achievements of the set are finishing the fourth level without dying or not using a continue during a playthrough once, but they can be done on any difficulty. This game being on the list is definitely a combination of popularity combined with the game being fairly easy but hey, what matters most is that it's fun!
+
+## 5: Show do Milhão - 454 Masteries
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/024734.png) [Show do Milhão (Genesis/Mega Drive)]( https://retroachievements.org/game/125)|
+
+| | |
+|---|---|
+|**Release dates**|Brazil: 2001|
+|**Sales**|-|
+|**Average score**|-|
+
+Look... we've already talked about volume 2, and I don't really have anything else to say. Can we just move on to number 4? Thank you.
+
+## 4: Golden Axe - 454 Masteries
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/016753.png) [Golden Axe (Genesis/Mega Drive)]( https://retroachievements.org/game/18)|
+
+| | |
+|---|---|
+|**Release dates**|NA: December 22, 1989|
+| |JP: December 23, 1989|
+| |PAL: November 30, 1990|
+|**Sales**|-|
+|**Average score**|81% based on 28 critics|
