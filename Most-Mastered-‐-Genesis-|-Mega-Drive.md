@@ -100,7 +100,7 @@ From one beat 'em up to the next, and with a pretty significant jump in masterie
 |**Sales**|-|
 |**Average score**|-|
 
-Look... we've already talked about volume 2, and I don't really have anything else to say. Can we just move on to number 4? Thank you.
+Look... we've already talked about volume 2, and I don't really have anything else to say aside from that this one also has every title and description in Portuguese. Can we just move on to number 4? Thank you.
 
 ## 4: Golden Axe - 454 Masteries
 
@@ -115,3 +115,49 @@ Look... we've already talked about volume 2, and I don't really have anything el
 | |PAL: November 30, 1990|
 |**Sales**|-|
 |**Average score**|81% based on 28 critics|
+
+Back to Sega's own IPs we go with the first title in another beat' em up/hack 'n slash series, _Golden Axe_! While this game originated in the Arcades, most people commonly associate it with the Genesis/Mega Drive due to accessibility, as well as the sequels (at least, two of them) ditching the Arcade altogether to remain exclusively on the Sega home system. In this game, the players have the option to choose between three different characters: the dwarf Gillius Thunderhead, the barbarian Ax Battler, and the Amazon named Tyris Flare. All of them have family members killed by the evil tyrant with a name that goes a bit too hard: Death Adder. That evil guy kidnapped the king and his daughter, and is also threatening to destroy the titular Golden Axe if he is not accepted as leader. So off the trio goes, fighting Death Adder's henchmen along the way with their own weapons and a variety of spells depending on what character you chose. More original to this game however are the steeds that can be found and ridden, which not only serve as a nice extra hit but also have their own attacks. It received good reception at the time, though retrospectively it has lost that fire just a bit. But as shown by the amount of masteries, _Golden Axe_'s initial popularity has ensured it to become a mainstay in the system's history. After all, don't expect to get a free mastery here as there is a 1CC achievement for beating Arcade mode. But if you are able to achieve that, the only other mode standing in your way is Duel Mode, where you are pit against one or multiple enemies on a single screen. But if you have managed to beat the game with no continues, Duel Mode won't be any trouble for you.
+
+## 3: Altered Beast - 486 Masteries
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/088907.png) [Altered Beast (Genesis/Mega Drive)]( https://retroachievements.org/game/24)|
+
+| | |
+|---|---|
+|**Release dates**|JP: June 14, 1988|
+| |NA: June ??, 1988|
+| |PAL: June ??, 1988|
+|**Sales**|2,720,000 if I have to believe a random comment on the internet|
+|**Average score**|63% based on 18 critics|
+
+RetroAchievements users really do be liking their beat 'em ups huh? Ignoring the quick interruption by Show do Milhão, I have been talking about four games in the genre back-to-back. And surprisingly the one at the top of them all is arguably the worst of the four. In this game set in Ancient Greece, the player character is tasked by Zeus to rescue his daughter Athena from the demonic ruler of the underworld... Neff. Ah yes, Neff, my favourite ruler of hell from mythology. The player character can transform into various magical beasts, which is also integrated into the gameplay where each one of them come with their own abilities. The weredragon can unleash electricity, while the werebear is able to turn enemies into... stone. Ah yes, the bear, my favourite petrifying enemy from mythology. The player punches and kicks their way through a total of five levels, with minimal jumping and only a single plane to work with. That's also why the reception was somewhat lukewarm, because even at the time you already had far superior- and more technologically advanced beat 'em ups. Still, that didn't stop it from becoming commonly associated with the Genesis, with it also not being forgotten thanks to the ironic quote "Rise from your grave" in that delicious crusty audio. As for why it's this high up on the list, aside from it being a well-known game, is that it's also really short and the set itself only really has progression to worry about. Beating the game on Hardest difficulty, as well as getting 500,000 points within this mode might still prove to be a challenge however, but once you got the hang of the mechanics and are able to beat it, you will be set for mastery.
+
+## 2: Barney's Hide and Seek Game - 516 Masteries
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/042059.png) [Barney's Hide and Seek Game (Genesis/Mega Drive)]( https://retroachievements.org/game/6718)|
+
+| | |
+|---|---|
+|**Release dates**|NA: June 1, 1993|
+|**Sales**|-|
+|**Average score**|36% based on 6 critics|
+
+What was really surprising to me researching this topic is that there was only really one game that can truly be seen as free points. Sure, the _Show do Milhão_ games are probably not too difficult if you can get past the language barrier and know what you are doing, and some of the beat 'em ups probably won't take much effort either, but none of them can really be considered free points. Also yes, this title was published by Sega of America and is therefore a first-party title. You are welcome for learning about this interesting fact. You control Barney through a total of four themed levels, each teaching the kids the way of education, like counting, matching, and problem solving. Barney needs to find give children and five presents in each level and get a special reward for doing so! It uh, didn't receive the most positive reviews, though it did succeed in its goal of being perfectly suited for children which causes one critic to give it a whopping 80%! Yeah, take that _Altered Beast_, its' barney tiem!! Anyway, I don't really have to tell you why this game is up here right? You can beat it in less than 5 minutes and for whatever cursed reason, there is even a self-playing feature so you can beat this game without actually doing anything yourself. Yeah, I'm not kidding, that exists. So yeah, if you're a fan of Barney... somehow, this is the game for you!
+
+ ## 1: Sonic the Hedgehog - 1052 Masteries
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/088907.png) [Altered Beast (Genesis/Mega Drive)]( https://retroachievements.org/game/24)|
+
+| | |
+|---|---|
+|**Release dates**|JP: June 14, 1988|
+| |NA: June ??, 1988|
+| |PAL: June ??, 1988|
+|**Sales**|2,720,000 if I have to believe a random comment on the internet|
+|**Average score**|63% based on 18 critics|
