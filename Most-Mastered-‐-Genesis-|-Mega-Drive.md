@@ -2,7 +2,7 @@ Hi, I'm Nepiki! You may remember me from This Month in Retro, that has been goin
 
 Have you ever wondered to yourself what the most mastered games are on a system? Well, I sure did, so I researched every game and have concluded a top 10 of games that have the most masteries. While such lists are obviously ever-changing, some of these titles will probably remain on this list for the long foreseeable future. Today's topic is no different, as we delve into the first system that has ever gotten support on RetroAchievements: The Sega Genesis/Mega Drive.
 
-For every game, I'll give them a short summary as to the reputation the game has, the reason as to why they are on the list, and much more. We are going in ascending order, so be sure to get your guesses in and see if you are right on guessing what the most mastered games are for the system!
+For every game, I'll give them a short summary as to the reputation the game has, the reason as to why they are on the list, and much more. We are going in ascending order, so be sure to get your guesses in and see if you are right on guessing what the most mastered games are for the system! Actually, let me know on Discord in the RA News channel how your guesses went, I'm curious!
 
 (Note: this article takes the masteries in account from March 1st, and may not accurately represent the count at the time of release)
 
@@ -152,12 +152,18 @@ What was really surprising to me researching this topic is that there was only r
 
 |Game|
 |---|
-|![](https://retroachievements.org/Images/088907.png) [Altered Beast (Genesis/Mega Drive)]( https://retroachievements.org/game/24)|
+|![](https://retroachievements.org/Images/085573.png) [Sonic the Hedgehog (Genesis/Mega Drive)]( https://retroachievements.org/game/1)|
 
 | | |
 |---|---|
-|**Release dates**|JP: June 14, 1988|
-| |NA: June ??, 1988|
-| |PAL: June ??, 1988|
-|**Sales**|2,720,000 if I have to believe a random comment on the internet|
-|**Average score**|63% based on 18 critics|
+|**Release dates**|NA: June 23, 1991|
+| |JP: July 26, 1991|
+| |PAL: June ??, 1991|
+|**Sales**|15,000,000|
+|**Average score**|90% based on 52 critics|
+
+What a satisfying game to end out on. We not only have one of the main competitors of the generation, but also the first game in a completely new series, AND the first game that has ever received a set on RetroAchievements. Of course, it could be none other than our favourite blue rat, _Sonic the Hedgehog_. Sonic entered the scene in 1991 and took the world by storm, as we finally had someone willing to stand up to the plumber himself. Featuring a fast anthropomorphic character who rolls through six levels hunting down the nefarious Dr. Robotnik, it was a game heavily praised at the time for putting this speed on full display. Add to that very good visuals during a time where the move to 16-bits was just happening on home systems, as well as the audio getting high compliments, and you got one of the most popular games of all times--So much so that it has inspired whole generations of anthropomorphic protagonists going fast. Of course nowadays, the first game does not receive as much praise nowadays due to there... well, being much better games on the same system, but its influence on the history of video games is undeniable. And as a beautiful end to this story, neither is the influence of the game on RetroAchievements undeniable. The first set to ever be created back in 2013, and now look at us 11 years later. As for why the set is the most mastered well, you already know the reason, and it's also one of the most-played games on RetroAchievements period. The hardest achievements for this set would be beating the game with all chaos emeralds, as well as doing a pacifist run in Green Hill Zone by getting a low as score as possible. But for any Sonic fan out there, that should not be a problem!
+
+***
+
+And there you go, the top 10 most mastered games on the Genesis/Mega Drive! Were you surprised by some entries, or did you see it coming? Let me know, and I will see you again next month with a surprising new topic!
