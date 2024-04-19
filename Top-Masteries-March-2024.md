@@ -6,7 +6,7 @@ Below we will take a look at which users rank among the best with the most maste
 
 Special thanks to {% rauserpic Nydaxn %} for creating the ranking image templates.
 
-\* Data as of March 1st 2023.
+\* Data as of March 1st 2024.
 
 <br clear="right"/>
 
