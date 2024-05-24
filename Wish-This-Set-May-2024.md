@@ -50,7 +50,7 @@ Either way, if you're a fan of Survival Horror titles like [Resident Evil](https
 
 | Game                                                                                                                                                                                                                                                 | Console                     | Genre     |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
-| <a class="gameicon-link" href="https://retroachievements.org/game/6420" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/053567.pngg" alt="Star Wars: Demolition"> <span>Star Wars: Demolition</span></a> | Dreamcast | [Vehicular Combat](https://retroachievements.org/game/7811) |
+| <a class="gameicon-link" href="https://retroachievements.org/game/6420" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/053567.png" alt="Star Wars: Demolition"> <span>Star Wars: Demolition</span></a> | Dreamcast | [Vehicular Combat](https://retroachievements.org/game/7811) |
 
 * Write-up by: {% rauserpic TheRoadkill %}
 
