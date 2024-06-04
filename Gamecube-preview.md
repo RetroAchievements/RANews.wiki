@@ -86,7 +86,14 @@ WIP text
 
 By: {% rauserpic QuinnWasTaken %}
 
-WIP text
+Ever feel like your time on RetroAchievements isn't serious enough? Well good news, because with Gamecube rollout, RA is about to get twice as serious. Serious Sam: Next Encounter is the boomer shooter your pop pop would've played back in the day and now it's on your local gamecube emulator! Shoot your way through 32 seriously badass missions and 10 unlockable stages. Each featuring an achievement for:
+
+- Beating the level. 
+- Reaching Par in kills, time and secrets found.
+- Reaching the Gold Medal with your score.
+- And freshly baked speciality challenges by QuinnWasTaken, each custom mixed specially for their levels.
+
+Travel through Rome, China, Greece, and Atlantis in an effort to stop the Sam's seriously evil clone! Are you serious enough to beat the game and get your levels scores on the leaderboards? Get it now while supplies last!
 
 |Game|Genre|
 |---|---|
@@ -124,7 +131,7 @@ In the far future, racing has changed: the F-Zero tournament is THE sport of cho
 |---|---|
 |{% ragamepic 3535, 088924, Metal Gear Solid: The Twin Snakes %}|Action-Adventure, Stealth|
 
-By: {% rauserpic WilHiteWarrior %} and {% rauserpic NeonPug %}
+By: {% rauserpic WilHiteWarrior %}
 
 WIP text
 
@@ -176,8 +183,290 @@ WIP text
 
 |Game|Genre|
 |---|---|
+|{% ragamepic 8489, 090476, Baten Kaitos: Eternal Wings and the Lost Ocean %}|Role-Playing Game, Collectible Card Game|
+
+By: {% rauserpic Kinglink %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 3783, 090639, Viewtiful Joe %}|Beat 'em Up|
+|{% ragamepic 28807, 091038, Viewtiful Joe [Subset - Rainbow V] %}|Beat 'em Up|
+
+By: {% rauserpic BoomEX %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 28598, 089680, GT Cube %}|Racing Simulation|
+
+By: {% rauserpic MGNS8M %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 28368, 089331, Scooby-Doo! Night of 100 Frights %}|3D Platforming|
+
+By: {% rauserpic BrunoKiko %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
 |{% ragamepic 3536, 090977, Soulcalibur II %}|3D Fighting|
 
 By: {% rauserpic Sines %}
 
 Transcending history and the world, a tale of souls and swords, eternally retold. Yes, that's the one with Link in it! Our favorite green tunic swordsman is available exclusively in this Gamecube version of the classic fighting game. Fight your way through various modes ranging from the traditional Arcade run to a One-Hit One-Kill survival mode, without forgetting of course the extensive Weapon Master adventure. Whether you are already a veteran of the PS2 set or a brand new player wondering why that game got an HD release 10 years later, there is something for everyone to experience. 23 Characters, a ton of side-modes, hours of Weapon Master questing and hundreds of weapons to unlock await you in this glorious set!
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 3885, 089284, Final Fantasy Crystal Chronicles %}|Action RPG|
+|{% ragamepic 28644, 089922, Final Fantasy Crystal Chronicles [Subset - Multi] %}|Action RPG|
+
+By: {% rauserpic blendedsea %}
+
+WIP text - Add one more subset later, still WIP
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 6151, 089625, Kirby Air Ride %}|Kart Racing|
+
+By: {% rauserpic WanderingHeiho %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 28426, 089564, 1080° Avalanche %}|Extreme Sports - Snowboarding|
+
+By: {% rauserpic Gudra %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 6049, 081263, Super Mario Sunshine %}|3D Platforming, Collect-a-thon|
+|{% ragamepic 28562, 089953, Super Mario Sunshine [Subset - Bonus] %}|3D Platforming, Collect-a-thon|
+|{% ragamepic 28657, 089950, Super Mario Sunshine [Subset - Coin Collector] %}|3D Platforming, Collect-a-thon|
+|{% ragamepic 28560, 089405, Super Mario Sunshine [Subset - Hoverless] %}|3D Platforming, Collect-a-thon|
+|{% ragamepic 28561, 089406, Super Mario Sunshine [Subset - Max% Pre-Peach] %}|3D Platforming, Collect-a-thon|
+
+By: {% rauserpic Gudra %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 8231, 036335, Fire Emblem: Path of Radiance %}|Tactical RPG|
+
+By: {% rauserpic voiceofautumn %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 28263, 088957, Radirgy GeneriC %}|Shoot 'em Up, Bullet Hell|
+
+By: {% rauserpic tomojin %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 1442, 091995, Bomberman Generation %}|3D Platformer|
+
+By: {% rauserpic RyudoSynbios %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 28854, 091609, \~Hack\~ Super Mario Sunshine Arcade 2 %}|3D Platformer, Collect-a-thon|
+
+By: {% rauserpic stfN1337 %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 3781, 081298, Pokemon Channel %}|Pet Simulation, Point-and-Click Adventure|
+
+By: {% rauserpic tsyque %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 6238, 075893, Donkey Kong Jungle Beat %}|2D Platforming|
+
+By: {% rauserpic MGNS8M %}
+
+WIP text
+
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 2708, 089937, Mario Golf: Toadstool Tour %}|Sports - Golf|
+|{% ragamepic 29039, 096896, Mario Golf: Toadstool Tour [Subset - Completionist] %}|Sports - Golf|
+
+By: {% rauserpic LiveFastCyYoung %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 6915, 088912, Spider-Man %}|Action-Adventure|
+
+By: {% rauserpic Whithbrin %}
+
+It may not be Spider-Man 2, but it's a game worth remembering. Play through the events of the movie (Plus a few bonus storylines!) in a gameplay style similar to the Neversoft PS1 game, featuring the voices of Tobey Maguire and Willem Dafoe. Movie Maguire not quipping enough for you? Look no further, as you'll find plenty of that here! The achievement set features individual achievements for the challenges provided by the game itself, including Measured and Challenge Indicators where appropriate. But don't let the difficulty of some of these challenges scare you! If you've unlocked Organic Webbing, you're allowed to use it. Also covered by the set are all the training minigames, if you just can't get enough Bruce Campbell.
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 3802, 093261, Metal Arms: Glitch in the System %}|Third-Person Shooter, Action-Adventure|
+
+By: {% rauserpic Cadaxar %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 3827, 092247, Star Wars Rogue Squadron II: Rogue Leader %}|Action, Space Flight Simulation|
+
+By: {% rauserpic Sutarion %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 25429, 093160, Bust-A-Move 3000 %}|Tile Matching|
+
+By: {% rauserpic Hexadigital %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 7777, 093417, Killer7 %}|Action-Adventure, Rail Shooter|
+
+By: {% rauserpic TwosomesUP %}
+
+With multiple personalities, navigating complex noir plotlines and political conspiracies all by your lonesome is a thing of the past! In SUDA51’s debut release outside of Japan, we follow the “killer7”, a symbiotic group of assassins tasked with doling out the US government's dirty work. All the while keeping it stylish and bizarre in the true SUDA51 fashion. Wrapped up in a nice little rail-shooter package, Killer7 will have you in action-adventure heaven as you solve puzzles, collect items, and dispatch a bevy of eccentric enemies with a cast of extraordinary characters - all with their own set of unique abilities. What more could you ask for? Achievements, that’s what, and this set aims to cover it all! Want to challenge yourself in Killer8 mode, or unlock Hopper7? We got that. But if you just want to collect all the things, max out your skills, or fight bosses in challenging ways, we got that covered too, and we’re sure this set will bring a smile to your face.
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 8577, 089049, Harvest Moon: Magical Melody %}|Simulation, Life Simulation|
+
+By: {% rauserpic SporyTike %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 15376, 059013, SpongeBob SquarePants Movie, The %}|3D Platforming, Collect-a-thon|
+
+By: {% rauserpic zxmega %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 2731, 088928, Ikaruga %}|Shoot 'em Up, Bullet Hell|
+
+By: {% rauserpic TheMysticalOne %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 2356, 089552, Resident Evil 4 %}|Survival Horror, Third-Person Shooter|
+
+By: {% rauserpic AlexGatao %}, {% rauserpic shnick1980 %}, and {% rauserpic NeonPug %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 25467, 095345, Choro Q! \| Road Trip: The Arcade Edition \| Gadget Racers %}|Arcade Racing, Kart Racing|
+
+By: {% rauserpic Blazekickn %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 3934, 093811, Legend of Zelda, The: Twilight Princess %}|Action-Adventure|
+|{% ragamepic 29801, 097026, Legend of Zelda, The: Twilight Princess [Subset - Bonus] %}|Action-Adventure|
+
+By: {% rauserpic pinguupinguu %}, {% rauserpic AlexGatao %}, {% rauserpic WilhiteWarrior %}, and {% rauserpic SporyTike %}
+
+WIP text - Add one more subset later, not made yet
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 6981, 092333, Tales of Symphonia %}|Role-Playing Game, Action RPG|
+|{% ragamepic 28798, 092334, Tales of Symphonia [Subset - Gung Ho Run] %}|Role-Playing Game, Action RPG|
+
+By: {% rauserpic Jenettebaghead %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 25450, 081241, Mario Party 4 %}|Party|
+
+By: {% rauserpic lordpsycho %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 25476, 089007, Super Mario Strikers %}|Sports - Football \| Soccer|
+
+By: {% rauserpic Gollawiz %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 25417, 090060, P.N.03 %}|Third-Person Shooter|
+
+By: {% rauserpic Sigma501 %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 7423, 068145, Pokemon Colosseum %}|Turn-based RPG|
+
+By: {% rauserpic Delmaru %}
+
+WIP text - Add subset later, currently missing icon
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 6605, 075446, WarioWare, Inc.: Mega Party Games! %}|Minigames|
+
+By: {% rauserpic Xalerzyx %}, {% rauserpic Butternnife %}, and {% rauserpic Gudra %}
+
+WIP text - Add subset later, still WIP, also check if Butternnife is still part of collab later
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 24974, 097533, Egg Mania: Eggstreme Madness %}|Falling Block Puzzle, Puzzle Platforming|
+
+By: {% rauserpic pinguupinguu %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 28384, 094798, Chronicles of Narnia, The: The Lion, the Witch and the Wardrobe %}|Action-Adventure|
+
+By: {% rauserpic Maximdraco %}
+
+WIP text
