@@ -70,7 +70,7 @@ WIP text
 
 By: {% rauserpic ThatAmericanSlacker %}
 
-WIP text
+It’s a me! Wario! Are you tired of games that stink? Are you tired of getting thrown in the wrong directions by chucksters? What about triforce fishing trips that take hours? And don’t get me started on Melee! The only reason I’m not in it is because Sakurai was jealous of my glorious rear! That’s why I got the people who made Sin & Punishment, Radiant Silvergun, and Ikaruga to make a 3D Platforming Beat ‘em up: just for ME! WAH HAH HAH! Go through four wacky worlds and beat up weird guys who get in my way to collect treasure and build golden statues of yours truly! Then beat up bigger guys to collect keys to fight the final boss! Sure it’s not a long game but that’s why I got ThatAmericanSlacker, who did the achievements for Sly Cooper, Sin & Punishment, and Wipeout Pure to make me an extensive set to make sure you get the most out of my game! WELCOME TO WARIO WORLD! Have a rotten day!
 
 |Game|Genre|
 |---|---|
@@ -237,7 +237,9 @@ WIP text - Add one more subset later, still WIP
 
 By: {% rauserpic WanderingHeiho %}
 
-WIP text
+If you can’t beat the racing competition, eat them. Who are you? That’s right, Kirby is coming right back at ya with his very own racing game! Speed along the ground, fly through the air, and outplay the competition through three special modes: Air Ride with its many unique vehicles, Top Ride's chaotic top-down racing, and City Trial to explore a large city to gain stat boosts before going head-to-head in one of many competitions to see who has the best vehicle.
+
+As you play, complete challenges to fill out the checklists and unlock new features, colors, and sometimes new items and vehicles, can you accomplish all 360 challenges? But the fun doesn’t end there, as many achievements have been made for new challenges, think of them like an expansion on what’s already there. Race using specific vehicles and with a handicap, eliminate the other players in a timed race, and prove your skill in the stadium matches. Whether you’ve played the game before, or if this is your first time, WanderingHeiho welcomes you to try this easy to learn and hard to master racer. Get ready to Air-Ride-in-Style!
 
 |Game|Genre|
 |---|---|
