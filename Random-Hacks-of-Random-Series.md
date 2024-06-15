@@ -65,3 +65,49 @@ I'm in the mood to talk about my other favourite game. Let's see what we have on
 This is one of the earliest hacks A Link to the Past has ever gotten, yet is still one of the most popular--and for good reason. It is one of the biggest overhauls this game has ever seen, with completely new graphics, musics, dungeons, and overworld. Aside from the gameplay, this is an entirely new experience for fans of the game. I should emphasize "for fans of the game", as there is one catch to this: the difficulty is through the roof. Absolutely still doable, but you'll notice very quickly that you need good knowledge of the game if you want to make it through, as you need to get to the first dungeon and beat it without being in possession of a sword. Other difficulty moments include bosses being far more frequent rather than just being at the end, also being in widely different arenas such as the Lanmolas being in a dark room with a laser statue present at all times. But if you are a fan of the game and don't mind a higher difficulty, then this is the perfect rom hack for you as it is one of, if not the most expansive experiences the game has ever seen from unofficial sources. It also comes with a very detailed set, having time limit challenges as well as damage, as well as unique challenges for not once revisiting a room in a dungeon, or finishing them without dying or being revived by fairies. There are several other hacks to check out if you don't like the higher difficulty, but if you don't mind, this cannot be missed out on.
 
 ***
+
+Another popular franchise for rom hacks is Castlevania, with both the old ones on NES, and the new Metroidvania titles on GBA and DS getting several hacks respectively. I wanted to take a look at the latter specifically today, mostly because of variation but also because they are my favoured half of the franchise. Bias shines through again!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/089913.png) [\~Hack\~ Castlevania: Aria of Sorrow Reprise (Game Boy Advance)]( https://retroachievements.org/game/22834)|
+
+| | |
+|---|---|
+|**Series**|Castlevania|
+|**Release date**|February 19, 2023|
+
+The two Sorrow games are the ones that get hacks most commonly, especially _Dawn of Sorrow_ that has a wide variety of different character hacks. I wanted to keep it simple for today's choice and look at a hack of _Aria of Sorrow_, which is very familiar yet at the same time completely different due to being a roguelike. I am a big fan of randomizers personally, having done close to a hundred runs of the _LTTP Randomizer_, but getting support for such games is far more difficult due to it being different modified roms for each playthrough. This roguelike hack is far more clever, using the filename as seed and generating six random areas each having unique rooms with randomized effects. Progression is randomized, and beating a boss will also cause the entire castle to randomize itself again with stronger enemies and items to keep it balanced throughout your entire playthrough. If that wasn't enough, there are four different difficulties with an additional hardcore mode that will delete your save on death. This rom hack will easily add countless hours onto an already amazing game, and endless replayability for fans of the game. And the best part of all is, of course, that this rom hack is supported on RetroAchievements! The set is clever in the way that it will only require bosses to be defeated on every difficulty as both Soma and Julius, eliminating randomness that can occur with each generated seed and ensuring that everything can be done in as little playthroughs as possible. So if you are a fan of _Aria of Sorrow_, you owe it to yourself to play this hack. And yes, that includes myself...
+
+***
+
+Like Castlevania, another franchise that receives a lot of hacks across all different generations is Mega Man, with the NES and SNES games receiving the most love. And I would even go as far as to say that Mega Man hackers are arguably one of, if not the most talented group of people in the space with how they can completely change up the game. The only downside is that they are also not the best at balancing a game sometimes... but at least you got a choice with the following two!
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/017412.png) [\~Hack\~ Rockman no Constancy (NES/Famicom)]( https://retroachievements.org/game/5678)|
+|![](https://retroachievements.org/Images/071557.png) [\~Hack\~ Mega Man 2: Rockman no Constancy: Hard Mode (NES/Famicom)]( https://retroachievements.org/game/24096)|
+
+| | |
+|---|---|
+|**Series**|Mega Man|
+|**Release date**|October 21, 2007 (default)|
+| |January 21, 2019 (hard mode)|
+
+Well I say you got a choice but rest assured, the default hack will still test your skill at the mega mans. _Rockman no Constancy_ is also one of the older hacks just like _Parallel Worlds_ we talked about earlier, but yet again it's hardly noticeable. Everything is changed from the base game _Mega Man 2_, with robot masters having different-coloured sprites to match a new element that also changes the mechanics of the weapon you get as a result, and the stages are completely different, both in layout but also definitely in unique graphics and 8-bit music remixed from much later games, like the opening of _Namco x Capcom_ for the PlayStation 2. While it does not introduce any new gimmicks, it is almost completely unrecognizable from the source. What I personally also find impressive (and definitely infuriating), is how random enemies and the bosses themselves have completely different patterns, making them almost completely new boss battles as a result. Later rom hacks would go ever further beyond... especially one that has a specific robot master called "Cheat Man", that definitely absolutely cheats, but it goes to show how impressive rom hacking was already this early on. As shown above, you have the option between either the default hack or hard mode, which highers the defense of enemies and makes you recover less health from pick-ups. Both sets are what you can expect from Mega Man sets, like no deaths during stages as well as doing them buster-only. Solid sets that will always work well for us Mega Man fans!
+
+
+***
+
+Let's check out one final franchise for today. If one series besides Mario is known for fan creations, it's easily Pokémon. The amount of rom hacks and fangames this series has is very comparably to Mario, if not surpassing it. After all, Pokémon is very beloved but fans want more, and they are not always given that by official sources. The choices I could go with here are yet again a very high amount, and they could very well get their own articles as well. For now, I just want to talk about one of my favourites that embodies well what fans want from rom hacks.
+
+|Game|
+|---|
+|![](https://retroachievements.org/Images/090471.png) [\~Hack\~ Pokemon Prism Version (Game Boy Color)]( https://retroachievements.org/game/9491)|
+
+| | |
+|---|---|
+|**Series**|Pokémon|
+|**Release date**|December 19, 2016|
+
+_Pokémon Prism_ is one of the best rom hacks ever made for the series, and I'll die on this hill to defend that opinion. While generation 3 is usually the most popular for rom hacks, the magic people have pulled off with generation 2 is nothing to sneeze at. 
