@@ -70,31 +70,31 @@ Form a party of up to 5 with 12 classes to choose from, each with 4 portraits! M
 
 Over the last month or two, thanks to the [PlayJam](https://retroachievements.org/viewtopic.php?t=26319) event, I have really been digging into the PC Engine CD library - mostly RPGs. It was a system I ignored mostly as a kid, and it wasn't until the Virtual Console hit that I got my paws on [Dungeon Explorer](https://retroachievements.org/game/2295) and was blown away. Native 5-player support was crazy – the N64 and GameCube didn't even go past four controller ports. And while it was similar in appearance to games you would see on maybe the Famicom, it also had a distinct sound chip and I loved it. Not long after that, [Ys I & II](https://retroachievements.org/game/6700) also hit Virtual Console and I was blown away again with the high-quality CD audio.
 
-![](https://cdn.discordapp.com/attachments/222580876792430592/1244832458537566218/retroarch_2024-05-27_213656.png?ex=667cc791&is=667b7611&hm=39ccc545c0fb579c0f67697d85928f05c4c7cb3a07a8ea93a81ba189d55edfa5&)
+https://cdn.discordapp.com/attachments/222580876792430592/1244832458537566218/retroarch_2024-05-27_213656.png?ex=667cc791&is=667b7611&hm=39ccc545c0fb579c0f67697d85928f05c4c7cb3a07a8ea93a81ba189d55edfa5&
 
 This was also the first of many times playing through the first two Ys games. To this day when I think of the dungeon that I would argue is the best in the series, Solomon Shrine, the PCECD iteration is the one I have in mind. Over time I found out that there was a translation for my first Ys game which was [3](https://retroachievements.org/game/8838), a version of the [fourth](https://retroachievements.org/game/8839) and a crapload of other RPGs with translations trickling in. You can imagine the feast I was ready for when seeing the PlayJam lineup.
 
 I came for the first-person dungeon crawling (and maybe the nudity) in [Lady Sword](https://retroachievements.org/game/9565), and went on to finish the incredible [Tengai Makyou: Ziria](https://retroachievements.org/game/27679). When I saw the mature tag on Startling Odyssey II my first thought was a perfect middle ground, a massive naughty sci-fi globe-trotting adventure. I was kind of right; that world, most of it shown on the title screen is large. The first thing they show you is that there's a lot of ground to cover.
 
-![](https://cdn.discordapp.com/attachments/222580876792430592/1244832461880557618/retroarch_2024-05-26_195734.png?ex=667cc792&is=667b7612&hm=1bac88e8bf1b1a248c8d084025727ca9c43745c2d558993a4f2bfb95c72954a1&)
+https://cdn.discordapp.com/attachments/222580876792430592/1244832461880557618/retroarch_2024-05-26_195734.png?ex=667cc792&is=667b7612&hm=1bac88e8bf1b1a248c8d084025727ca9c43745c2d558993a4f2bfb95c72954a1&
 
 I'll knock out the bad first. The encounter rate sucks. Thankfully you get warp magic so you don't have to backtrack after clearing many dungeons. The translation isn't great either, but that might be a silver lining - more on that later. There isn't as much NSFW stuff as I'd hoped. Also, expect to use a guide constantly unless you want a bad time; this set does have treasure collection achievements, but some of the dungeons are no longer available after finishing them so they're totally missable. With 181 chests in total, not counting key items and enemy chests, it's a scary run when you're hoping whoever did the one guide on GameFAQs didn't miss anything along the way.
 
 Thankfully they didn't, and using that guide and a very helpful post on the official forum topic you should be fine. Another annoying thing I noticed is the way gear stat changes are displayed. They use an 8-bit value, so eventually you'll get to a point where you start finding gear in chests and shops that are mechanically better but the increase stops showing at 255 so you're stuck looking at armor or weapon tables to figure out what the better gear is.
 
-![](https://cdn.discordapp.com/attachments/222580876792430592/1244832463318941716/retroarch_2024-05-25_195650.png?ex=667cc793&is=667b7613&hm=199d3104473e54e70172f06e37e43ed68bd49b3dae8df6abbb3fce59dd95baac&)
+https://cdn.discordapp.com/attachments/222580876792430592/1244832463318941716/retroarch_2024-05-25_195650.png?ex=667cc793&is=667b7613&hm=199d3104473e54e70172f06e37e43ed68bd49b3dae8df6abbb3fce59dd95baac&
 
 To be fair though, this is like Tengai Makyou: Ziria, in that it really seems to try pushing the amount of content that they could fit into the CD format at the time. Even though the encounter rate can get bad, dungeons are generally not too lengthy. There are a lot, so it's good being able to get in and out fairly quickly.
 
 The translation was something else, and I loved it. From what I was able to google, it was machine translated with a little bit of correction. The delivery of most lines is awkward, often hilariously so. Probably not intentional, but it was the most fun I had all game.
 
-![](https://cdn.discordapp.com/attachments/222580876792430592/1244832460034801725/retroarch_2024-05-26_201204.png?ex=667cc792&is=667b7612&hm=6ee57aa46097ce89618e95122e1e271953eafa6fd70cc5a980df82b9f7511039&)
+https://cdn.discordapp.com/attachments/222580876792430592/1244832460034801725/retroarch_2024-05-26_201204.png?ex=667cc792&is=667b7612&hm=6ee57aa46097ce89618e95122e1e271953eafa6fd70cc5a980df82b9f7511039&
 
 There's a bunch of CG cutscenes that look nice. The only thing that stinks is that they couldn't be translated like the text dialogue. But I get that injecting subs to vocal audio tracks is a lot harder than translating text when it already exists so I can live without it.
 
 Outside CG everything looks good too. Late in the game, you have access to an airship resembling a bee, and some of the environments and colors almost remind me of elements you could see in [Paladin's Quest](https://retroachievements.org/game/1090).
 
-![](https://cdn.discordapp.com/attachments/222580876792430592/1244832457036140624/retroarch_2024-05-27_185658.png?ex=667cc791&is=667b7611&hm=f21e6f2da66bd1118980ec728d3d439c24644acfdb2d665183a17909bc4a31c4&)
+https://cdn.discordapp.com/attachments/222580876792430592/1244832457036140624/retroarch_2024-05-27_185658.png?ex=667cc791&is=667b7611&hm=f21e6f2da66bd1118980ec728d3d439c24644acfdb2d665183a17909bc4a31c4&
 
 It's a shame a third in the series was cancelled. It was meant to be in a reverse chronology like how [Lufia II](https://retroachievements.org/game/1005) is a direct prequel to [1](https://retroachievements.org/game/1004). The good news is that we can play the sequel whenever [Startling Odyssey I](https://retroachievements.org/game/16984) gets its own translation, it's just a shame the story wasn't able to go further back because dialogue in this game points to a lot of interesting backstories that could have been.
 
