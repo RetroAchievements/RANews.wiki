@@ -111,24 +111,25 @@ I do think this game deserves a set with challenges covering shooting, puzzles, 
 
 * Write-up by: {% rauserpic AmazingBaha %}
 
-<figure style="text-align:center;float:left;width:50%;height:50%">
-<img src="https://media.retroachievements.org/Images/024549.png">
-<figcaption></figcaption>
-</figure>
-
 If there's something that I would love to see more of, it'd be more Famicom Disk System sets (and translations). It doesn't seem to get a lot of love. There isn't even its own console page despite having more games than the 32X, another console add-on, which does have its own. There's some cool looking stuff in there, and I hope to see a Dev/PlayJam come out of it sometime in the future. Right now there's at least 50 games with translations so far, and ports of other NES games or things like shooters that don't even need translating. Either way I see the potential.
+
+![](https://i.postimg.cc/gcx5nNk8/retroarch-2024-05-08-12-38-06.png)
 
 But anyway, I wanted to talk about Esper Dream, as I found it strange that its [sequel](https://retroachievements.org/game/12879) has a set but the first doesn't. My first time experiencing ED - that's an unfortunate acronym - was a long time ago, when collecting all the game music soundtracks and recordings I could didn't feel like an impossible task. I remember listening to tracks from random games to see if it would get me interested in playing through. This was before quality translations and cycle accurate emulation, so I had no way to actually play, but I remember one track that had me curious about playing through sometime. I remember nights relaxing in bed and wondering what this [relaxing dungeon music](https://youtu.be/WwGpBelSnx8?list=PLUId4I77URHT6HoXQHnTjNGyxjz8pf5e0) was all about.
 
 Looking back, the music isn't particularly complex and probably doesn't take advantage of the extra audio channels the FDS has available, but it struck my mysterious gland and that was all that mattered. I finally had the chance to play it, I think it was sometime around COVID, I don't remember. What I do recall is it being a good time. I'm not great with hardware, but one thing that struck me was how nice it looked walking around town. I'm not sure if the sprites and tiles have a higher resolution or if it's a better color depth – whatever it was I remember having a ball watching the little duck family swim around.
 
+![](https://i.postimg.cc/B6VxrTrG/retroarch-2024-05-08-12-03-04.png)
+
 The adventure isn't long, maybe 5 worlds, but it is tough. Encounters aren't entirely random; as you explore you come across moving paw prints on the ground, and the encounter only starts when you touch them. From there you're placed in a square arena surrounded by square boxes. Escape is possible by finding the right square wall segment and shooting it until it breaks, but you can also fight. Victory earns a chunk of exp and a random drop which could be either health or gold used to purchase various things. Upgrades are found while exploring, and as you level, new psychic powers are acquired to help with survival. Each world has a different theme, with optional areas to explore sprinkled in.
+
+![](https://i.postimg.cc/Z0k6RTY7/retroarch-2024-05-08-12-04-57.png)
 
 Toward the end it gets rough. I remember dying a lot and retrying the last boss sequence, but it wasn't anything a little grinding and practice couldn't fix. In a way I could kind of compare combat to Undertale or even the walking parts of [The Guardian Legend](https://retroachievements.org/game/1726) where each enemy has certain attacks that you have to learn how to maneuver around and avoid, but also while getting your shots in.
 
 Check it out - it's worth getting a set, and maybe it'll get the ball rolling on the FDS earning its identity and spot as its own console.
 
-<br clear="left"/>
+![](https://i.postimg.cc/Y0L1M47L/retroarch-2024-05-08-12-37-02.png)
 
 ## SaGa 3: Rulers of Time and Space - Shadow or Light (Nintendo DS)
 
