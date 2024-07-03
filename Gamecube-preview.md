@@ -62,7 +62,7 @@ WIP text
 
 By: {% rauserpic pickledyamsman %}
 
-WIP text
+Have you ever wanted a console exclusive, disney, point and click for the gamecube? Then do I have a treat for you! Magical Mirror Starring Mickey Mouse is all of those things and more. In this game you are repairing a broken magic mirror to get back home but you need to perform pranks along the way. The gameplay is fairly simple but just enough or a puzzle element to be a true point and click. So go help Mickey already!
 
 |Game|Genre|
 |---|---|
@@ -470,5 +470,253 @@ WIP text
 |{% ragamepic 28384, 094798, Chronicles of Narnia, The: The Lion, the Witch and the Wardrobe %}|Action-Adventure|
 
 By: {% rauserpic Maximdraco %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 6313, 089151, Sonic Heroes %}|3D Platforming, Action|
+
+By: {% rauserpic WanderingHeiho %} and {% rauserpic DarkyAndreas %}
+
+[Message received... Sender: Creator... Subject: Hints of a Heroic Invasion]
+Attention all units, I have received rumors that those troublesome animals are at it again in hopes of foiling my plans. They must think of my brilliance as that of a fool! Even if they can obtain all the emblems and A ranks, I have some new tricks up my sleeves. A new set of challenges to delay their advances. They will need to scour those fourteen levels to find the many secret items and alternate routes. Not only that, there’s a new set of challenges for those levels ranging from score attacks, solo characters, sneaking without that troublesome chameleon, along with many more for my fights against them or against each other.
+
+There’s some talk about that cat’s party finding different goal rings, but that’s complete nonsense if you ask me. And I’ve received some reports of those pests going into the Bonus Challenge Special Stages, what could they be doing there even when the Chaos Emeralds are not around?
+
+This fight won’t be the same as what came before, let’s see if their skills can even come close to trivializing this new plan of mine!
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 15540, 097988, Pikmin %}|Real-Time Strategy|
+|{% ragamepic 28800, 097989, Pikmin [Subset - 404 No Blues Found] %}|Real-Time Strategy|
+|{% ragamepic 28809, 098338, Pikmin [Subset - 6 Day Challenge] %}|Real-Time Strategy|
+
+By: {% rauserpic SlashTangent %} and {% rauserpic Dennis1543 %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 29173, 094823, Rogue Ops %}|Stealth|
+
+By: {% rauserpic Lilihierax %}
+
+Dive into the shadowy world of Rogue Ops, where stealth is your best weapon and revenge is the ultimate goal! You’ll step into the boots of Nikki Connors, a former Green Beret whose life is turned upside down when her family is tragically taken from her. Fueled by vengeance, Nikki joins the covert organization Phoenix and becomes a lethal operative on a mission to dismantle the terrorist group Omega 19.
+As Nikki, you’ll sneak through high-security environments using an arsenal of gadgets and your own cunning to avoid detection. Do you have what it takes to become the ultimate Phoenix assassin?
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 25484, 096422, Turok: Evolution %}|First-Person Shooter|
+
+By: {% rauserpic Bilalscape12 %}
+
+After four successful games on the N64, Acclaim decided it was time for a revamp of the Turok franchise with Turok: Evolution. With 62 levels, 15 weapons, and dynamic gore this game is sure to be a bloody good time for any FPS fan. A prequel to the series, the game follows Tal'Set's journey through the Lost Lands as he struggles to embrace his destiny to become Turok, Son of Stone. The Slegs, a race of reptilian-like creatures led by Lord Tyrannus, are attempting to conquer the Lost Lands. Travel through jungles, ancient ruins, fortresses, and fly through the sky on the back of a pterosaur as you push back the invading forces!
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 7693, 091536, Mario Kart: Double Dash %}|Kart Racing|
+
+By: {% rauserpic AdeptTempest %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 29177, 094007, Bloody Roar: Primal Fury %}|3D Fighting|
+
+By: {% rauserpic Raichi %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 25454, 093034, Mega Man Network Transmission %}|2D Platforming, Metroidvania|
+
+By: {% rauserpic Yurana %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 28381, 091268, Mario Party 6 %}|Party|
+
+By: {% rauserpic TeddyWestside %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 6850, 091288, Lost Kingdoms %}|Action-Adventure, Card Game|
+
+By: {% rauserpic Falcus %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 25431, 098056, Chibi-Robo! %}|3D Platforming, Adventure|
+
+By: {% rauserpic DoctorV %}
+
+Oh!
+
+Hello, hello!
+I'm Telly, and this here is Chibi-Robo. Don't worry, he doesn't talk much.
+We're here to make the Sanderson family happy! With your help, we'll be able to finish cleaning and picking up trash around the house in no time!
+That's strange... There's also a bunch of toys walking around the house. Oh well.
+
+Oh!
+
+The Sandersons might need help with other things too. Let's help them however we can!
+Spread the happiness!
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 8492, 092462, Eternal Darkness: Sanity's Requiem %}|Survival Horror|
+
+By: {% rauserpic WilHiteWarrior %} and {% rauserpic BoomEX %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 9602, 081455, Super Smash Bros. Melee %}|Platform Fighting|
+
+By: {% rauserpic TheJediSonic %}, {% rauserpic ThatAmericanSlacker %}, {% rauserpic lordpsycho %}, {% rauserpic Hexadigital %}, and {% rauserpic DarkyAndreas %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 25477, 089161, Swingerz Golf %}|Sports - Golf|
+
+By: {% rauserpic Snow %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 29803, 097995, Spawn: Armageddon %}|Action-Adventure|
+
+By: {% rauserpic WilHiteWarrior %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 4325, 089020, Luigi's Mansion %}|Action-Adventure, Horror|
+
+By: {% rauserpic Fridge %} and {% rauserpic DarkyAndreas %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 3178, 089381, Harvest Moon: A Wonderful Life %}|Life Simulation|
+
+By: {% rauserpic Layton %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 25473, 089001, Star Wars Jedi Knight II: Jedi Outcast %}|First-Person Shooter, Hack & Slash, Third-Person Shooter|
+
+By: {% rauserpic Mendil %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 30053, 098731, Charlie's Angels %}|Action, Beat-Em-Up|
+
+By: {% rauserpic WilHiteWarrior %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 25426, 097438, Billy Hatcher and the Giant Egg %}|3D Platforming, Collect-a-thon|
+
+By: {% rauserpic LiveFastCyYoung %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 25483, 094820, Tube Slider: The Championship of Future Formula %}|Racing|
+
+By: {% rauserpic snek2eater %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 25423, 098948, Aquaman: Battle of Atlantis %}|Action-Adventure|
+
+By: {% rauserpic WilHiteWarrior %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 25437, 093254, Darkened Skye %}|Action-Adventure|
+
+By: {% rauserpic authorblues %}
+
+Necroth's forces are threatening the Five Realms and robbing the world of Skittles®, and stealing the colors of the rainbow. I guess it's up to me, Skye, a kick-butt warrior hero adventurer goddess (okay, maybe I'm embellishing a bit), to figure out how to stop that weird loser. Oh yeah, and this demonic pipsqueak, Draak, came through a portal and is helping me on my journey, I guess.
+
+Necroth stole the power of the Skittles® and redirected the rainbow to his realm to increase his power. But there are still some Skittles® left, for those who know where to look. They are the source of my magic power. Necroth doesn't know what's coming for him! (Unless he read the back of the box-- in that case, he'll be adequately prepared)
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 30122, 099073, Metal Gear Solid: The Twin Snakes - Special Disc %}|Action, Stealth|
+
+By: {% rauserpic WilHiteWarrior %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 25451, 089984, Mario Party 5 %}|Party|
+
+By: {% rauserpic s0uth %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 1362, 099107, Baten Kaitos Origins %}|Turn-Based RPG, Collectible Card Game|
+
+By: {% rauserpic Schengo %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 25460, 082274, Odama %}|Pinball, Real-Time Strategy|
+
+By: {% rauserpic AfroRyan %}
+
+Wake up, Kagetora-sama! You were screaming commands in your sleep! Are you really that eager to get back to war? I can relate; I have been dreaming of great conquests and achievements. While full of sorrow and hardship, I can feel in my very bones that we will triumph. With our giant Odama and your masterful commands, our army is sure to crush any in our way. I also saw many paths in my dreams...paths of mercy and paths of destruction. I saw many horses and bountiful harvests. I even saw into the future, where we recruit our decendents and they told me of many amazing inventions, like "Pinball," "Gamecube," and "microphones." I'm not sure what it all meant, and yet I was filled with nostalgia. I know our journey will be difficult and filled with strife. Sometimes our army may even refuse to listen to your commands, but I believe in you! Please master the Way of Ninten-do!
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 25444, 098641, Godzilla: Destroy all Monsters Melee %}|3D Fighting|
+
+By: {% rauserpic Bilalscape12 %}
+
+Attention! Inhabitants of Earth,
+
+We, the Vortaak, have seized control of your planet's monsters and will use them to rule over your world! Select your champion from a pool of 11 ferocious monsters. Take the offensive by fighting your way to our Mothership; but be warned, this adventure will require you to face 8 opponents including our ultimate monster, Mechagodzilla. Or take the defensive and try your best to survive against an endless wave of monsters. How many monsters will you defeat before you crumble beneath our superior intellect?
+
+You may now return to reading about inferior Nintendo GameCube games... idiots.
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 30035, 098681, Beyblade: Super Tournament Battle %}|Action RPG, Arena Fighting|
+
+By: {% rauserpic xClawz %}
 
 WIP text
