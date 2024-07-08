@@ -133,7 +133,7 @@ In the far future, racing has changed: the F-Zero tournament is THE sport of cho
 
 By: {% rauserpic WilHiteWarrior %}
 
-WIP text
+Snake, this is Colonel Campbell. Can you read this? I'm contacting you through an advanced dossier medium known as the RetroAchievements Magazine. You're job is to investigate a terrorist attack on a nuclear waste disposal facility on the Alaskan archipelago. We're suspecting FoxHound is behind this. I understand, things may seem a bit... déjà vu. But it's different this time around, i've assigned you certain challenges as you find out how to solve this potential nuclear disaster. I've upgraded your visual modalities, but be careful. This is a highly specialized task force group. They've only gotten smarter with time. We need you to stop this impeding **N**uclear **G**iant **C**risis.
 
 |Game|Genre|
 |---|---|
@@ -226,10 +226,11 @@ Transcending history and the world, a tale of souls and swords, eternally retold
 |---|---|
 |{% ragamepic 3885, 089284, Final Fantasy Crystal Chronicles %}|Action RPG|
 |{% ragamepic 28644, 089922, Final Fantasy Crystal Chronicles [Subset - Multi] %}|Action RPG|
+|{% ragamepic 28855, 091496, Final Fantasy Crystal Chronicles [Subset - Rare Drops & Crafts] %}|Action RPG|
 
 By: {% rauserpic blendedsea %}
 
-WIP text - Add one more subset later, still WIP
+Final Fantasy. You've heard of it before, but Crystal Chronicles wants to let you know it's a little different. Set an in Unknown World, players up to four set out on a grand adventure to collect Myrrh, a droplet of water from Myrrh Trees that must be given to the Crystal in their village to protect it from Miasma for another year. With four different Races to play as: Clavats, Lilties, Yukes and Selkies, all with their own weapon and armour types, unique fighting styles and stats you'll have no shortage of how you want to tackle this world. Crystal Chronicles tasks players with entering dungeons, traversing the pathways, dodging traps, solving puzzles and slaying foes all while rewarding them with Gil, Magicite and Materials. Let's hope our new travellers can keep their village safe and purify the world of Miasma! For the Core Set, which covers majority of the content in the game, is done in Single-Player mode. You'll find some fun and unique boss challenges, exciting side quests, plenty of collectables and other miscellaneous secrets. Players will also have the option of two subsets - The first one being a Rare Drop & Crafting subset; designed for those players that want to grind materials and Gil to craft the legendary equipment the game has to offer. The second subset is a Multi set! You'll be able to partner up with a friend (or 3!) and tackle the dungeons within the game. It's always better to journey with company.
 
 |Game|Genre|
 |---|---|
@@ -609,7 +610,7 @@ WIP text
 
 By: {% rauserpic Fridge %} and {% rauserpic DarkyAndreas %}
 
-WIP text
+Where in the world is Mario? A really weird contest appeared and Luigi has just won a new mansion, but the flyer looks a whole lot different from this perpetual poltergeist party! Armed with a vacuum cleaner and a flashlight, Luigi has to come to his senses and capture all the ghastly residents to save Mario from the King of the Boos. Luigi's bravery is stronger than his fear, and he will overcome all sorts of challenges and puzzles to save his big bro. He'll also make sure to clean up all of the cold hard cash! 
 
 |Game|Genre|
 |---|---|
