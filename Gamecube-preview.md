@@ -343,7 +343,7 @@ WIP text
 
 By: {% rauserpic Sutarion %}
 
-WIP text
+Join Luke Skywalker and Wedge Antillies in their struggle against the Galactic Empire!  Rogue Squadron 2 is the sequel to the popular Rogue Squadron and Battle for Naboo games on the Nintendo 64.  Even though it is a GameCube launch title, the game features some of the best graphics on the system at an incredible 60 fps.  The story starts with the famous attack on the first Death Star and features other famous battles such as the Battle of Hoth and the Battle of Endor.  Other missions invent brand new scenarios during a time when Star Wars games were encouraged to extend the Expanded Universe, such as explaining how the Rebel Alliance stole the Imperial Shuttle used in Return of the Jedi.
 
 |Game|Genre|
 |---|---|
