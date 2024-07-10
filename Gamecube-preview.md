@@ -686,7 +686,7 @@ WIP text
 
 By: {% rauserpic s0uth %}
 
-WIP text
+Mario Party has been a staple on Nintendo consoles ever since the Nintendo 64, and that’s no different with GameCube. Mario Party 5 expands on those games by adding new modes, new characters, new items, but still the same type of zany, wacky fun. Will you try your luck on each of the new boards first? Or perhaps defeat Bowser and his Koopa Kids in story mode? From a plethora of minigame modes to tank battles, this Mario Party game has it all. Do you have too many bad memories of losing friendships over Mario Party games over the years? Well now’s a good time to rekindle those friendships and work cooperatively together to complete the accompanying Multiplayer subset launching simultaneously at launch. Will you be skilled enough to master both of these sets, or perhaps you’ll need a bit of good luck on your side? Anything can happen in Mario Party 5!
 
 |Game|Genre|
 |---|---|
