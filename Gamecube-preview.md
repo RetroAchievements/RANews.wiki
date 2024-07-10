@@ -156,6 +156,7 @@ WIP text
 |---|---|
 |{% ragamepic 28604, 089894, Donkey Konga [Europe] %}|Rhythm|
 |{% ragamepic 13727, 089809, Donkey Konga [USA] %}|Rhythm|
+|{% ragamepic 28605, 089895, Donkey Konga [Japan] %}|Rhythm|
 
 European version By: {% rauserpic Sines %}
 
@@ -681,6 +682,7 @@ WIP text
 |Game|Genre|
 |---|---|
 |{% ragamepic 25451, 089984, Mario Party 5 %}|Party|
+|{% ragamepic 30135, 099183, Mario Party 5 [Subset - Multi] %}|Party|
 
 By: {% rauserpic s0uth %}
 
@@ -719,5 +721,53 @@ You may now return to reading about inferior Nintendo GameCube games... idiots.
 |{% ragamepic 30035, 098681, Beyblade: Super Tournament Battle %}|Action RPG, Arena Fighting|
 
 By: {% rauserpic xClawz %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 25435, 094790, Dance Dance Revolution: Mario Mix %}|Rhythm|
+
+By: {% rauserpic Amir96lx, Mendil %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 29881, 099078, Cabela's Outdoor Adventures %}|Sports - Hunting|
+
+By: {% rauserpic orchidcnr %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 3176, 088935, Resident Evil 2 %}|Survival Horror|
+
+By: {% rauserpic shnick1980 %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 4000, 082624, Paper Mario: The Thousand-Year Door %}|Turn-Based RPG|
+
+By: {% rauserpic ilikepie345 %} and {% rauserpic LogicalFallacy %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 3154, 068589, Metroid Prime %}|Metroidvania, 3D Platforming|
+
+By: {% rauserpic TheMysticalOne %} and {% rauserpic Ghal416 %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 25428, 098947, Bomberman Jetters %}|Action, 3D Platforming|
+
+By: {% rauserpic LiveFastCyYoung %}
 
 WIP text
