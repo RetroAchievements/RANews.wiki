@@ -746,7 +746,7 @@ WIP text
 
 By: {% rauserpic shnick1980 %}
 
-WIP text
+The 1998 Survival Horror classic Resident Evil 2 made its way to the GameCube in 2003. While somewhat disappointing that it was only a straight port, and not a full remake like what its prequel received, there is still much to appreciate about the GameCube release. It contains all of the content from the PlayStation DualShock release, playable at a higher resolution with better quality sound and FMVs. It’s also the only port besides the Nintendo 64 to fit both Leon and Claire’s scenarios onto a single disc, allowing you to more easily switch between scenarios as you wish. Another major quality of life change is the ability to skip nearly all in-game cutscenes, not just the FMVs like the other releases, which perhaps could make this port a speedrunner's dream. It might lack some of the exclusive content of the N64 and Dreamcast ports, but the GameCube version is still a very nice version of Resident Evil 2 to play.
 
 |Game|Genre|
 |---|---|
@@ -762,7 +762,7 @@ WIP text
 
 By: {% rauserpic TheMysticalOne %} and {% rauserpic Ghal416 %}
 
-WIP text
+Ever wonder what it would be like to be alone in a world whose civilization has fallen and vanished, armed with only your wits and tactics to survive? Become the best intergalactic bounty hunter in the cosmos, Samus Aran, and experience it for yourself! With scary insects, giant mandragoras, and space dragons lurking around every corner, it is by the skin of your trusty Power Suit that you will make it through. Gain and upgrade abilities to survive the harsh environment of Tallon IV, scanning your surroundings to gather information on the mysterious lore, terrain obstacles, and the creatures that stand in your way. Do you have what it takes to discover what happened to the once-thriving Chozo civilization and defeat what may become the greatest threat to both the planet and the galaxy at large!? Witness a true marvel of the 3D renaissance that has stood the test of time and continues to inspire. It is Metroid Prime for the GameCube, and it is here for your GC rollout!
 
 |Game|Genre|
 |---|---|
