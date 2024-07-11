@@ -694,7 +694,14 @@ Mario Party has been a staple on Nintendo consoles ever since the Nintendo 64, a
 
 By: {% rauserpic Schengo %}
 
-WIP text
+Listen to the voice in your head too! (Only if you are mentally stable)
+
+In "Baten Kaitos Origins" players take on the role of Sagi, a young spirit who hears a mysterious voice in his head. Together with his companions, he embarks on an epic journey through a world full of intrigue, emotions and unforgettable characters. 
+
+The game impresses with its deep storyline and unique card-based combat system that requires strategic thinking and skillful resource management. 
+Collect 655 Magnus cards, perform 101 special combos and fight your way to the top of the Colosseum. If you still haven't had enough, complete the absolutely horrible "Pac-Man" sidequest.
+
+Baten Kaitos Origins remains a must-have for every JRPG fan, offering a rich story and deep, tactical gameplay that guarantees hours of fun
 
 |Game|Genre|
 |---|---|
