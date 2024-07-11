@@ -142,7 +142,7 @@ Snake, this is Colonel Campbell. Can you read this? I'm contacting you through a
 
 By: {% rauserpic Gollawiz %} (Core set + Subset) and {% rauserpic Griffin %} (Core set)
 
-WIP text
+Treasure awaits! Captain Olimar returns home from his horrifying crash landing on a mysterious planet, only to discover that his work, Hocotate Freight, has gone into serious debt! Now, armed with his partner Louie, Olimar must return to the planet he escaped from and gather treasure to save his job! Explore new regions, find new types of Pikmin, uncover secret artifacts from a long lost civilization, delve into dangerous caves, and return back richer than ever! Feeling up for a Dandori Challenge? Unlock the Challenge Mode and test your might in 30 new gauntlets of strength, speed, and skill! Pikmin 2 will satisfy all of your treasure-hoarding needs!
 
 |Game|Genre|
 |---|---|
@@ -180,7 +180,7 @@ WIP text
 
 By: {% rauserpic Gollawiz %}
 
-WIP text
+A new threat has emerged to take control of the Laylat system and beyond! Join Fox McCloud, Falco Lombardi, and the rest of the Star Fox crew as they fight to save the galaxy from the Aparoid menace. Blast through hoards of enemies in climactic space battles to heart-pounding music; take control of the legendary tank, the Landmaster; or leave the vehicles behind and arm up with awesome 3rd-Person shooting action! 
 
 |Game|Genre|
 |---|---|
