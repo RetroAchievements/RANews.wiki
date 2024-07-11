@@ -771,3 +771,11 @@ Ever wonder what it would be like to be alone in a world whose civilization has 
 By: {% rauserpic LiveFastCyYoung %}
 
 WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 28369, 098921, ~Hack~ Samus Goes to the Fridge to Get a Glass of Milk 3D %}|Action-Adventure|
+
+By: {% rauserpic KingS1zzle %}
+
+WIP text
