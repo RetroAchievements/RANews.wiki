@@ -496,7 +496,13 @@ This fight won’t be the same as what came before, let’s see if their skills 
 
 By: {% rauserpic SlashTangent %} and {% rauserpic Dennis1543 %}
 
-WIP text
+1 Day Since Impact
+
+My ship, the S.S. Dolphin, was struck by a meteor, and I was forced to make an emergency landing on this strange alien planet. I thought all hope was lost, but luckily I encountered these strange living plant-like creatures. I’ve decided to call them “Pikmin”. They seem responsive to my whistle, and I can throw them to attack enemies and interact with the environment. In larger numbers, they can tackle tasks even I would think were unfathomable, like returning my missing ship parts!
+
+Unfortunately, this planet’s environment contains high levels of poisonous oxygen, and my life-support systems can only function for 30 days. I must recover my 30 ship parts and escape within 30 days. Failure is not an option!
+
+Captain Olimar
 
 |Game|Genre|
 |---|---|
@@ -784,5 +790,13 @@ WIP text
 |{% ragamepic 28369, 098921, ~Hack~ Samus Goes to the Fridge to Get a Glass of Milk 3D %}|Action-Adventure|
 
 By: {% rauserpic KingS1zzle %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 2356, 089552, Resident Evil 4 %}|Survival Horror, Third-Person Shooter|
+
+By: {% rauserpic AlexGatao %} and {% rauserpic shnick1980 %}
 
 WIP text
