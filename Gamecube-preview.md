@@ -787,7 +787,7 @@ WIP text
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 28369, 098921, ~Hack~ Samus Goes to the Fridge to Get a Glass of Milk 3D %}|Action-Adventure|
+|{% ragamepic 28369, 098921, \~Hack\~ Samus Goes to the Fridge to Get a Glass of Milk 3D %}|Action-Adventure|
 
 By: {% rauserpic KingS1zzle %}
 
