@@ -188,7 +188,11 @@ A new threat has emerged to take control of the Laylat system and beyond! Join F
 
 By: {% rauserpic Kinglink %}
 
-WIP text
+Play as the REAL One-Winged Angel, Kalas, and his ultimate weapon... a deck of cards! Baten Kaitos is here to give you that true RPG feeling, with an amazing, massive world, a great story, and voice acting that deserves special praise. Players will explore the floating islands and uncover the secrets of the world while battling the forces of Malpercio.  Discover a rich tale as Baten Kaitos deepens your understanding of the world and its characters. Experience a real deck builder, before rogue-lites diluted the genre! This is what playing decks were made for!
+
+Overall, this game is a unique RPG for the GameCube and one of the best two-disc games on the system... not named Metal Gear or Resident Evil. So, the best two-disc RPG... not named Tales. You know what? I'm just going to leave this achievement set here, and you can do what you want with it.
+
+P.S. Speedrun not required for mastery. You are welcome.
 
 |Game|Genre|
 |---|---|
@@ -593,7 +597,7 @@ WIP text
 
 By: {% rauserpic TheJediSonic %}, {% rauserpic ThatAmericanSlacker %}, {% rauserpic lordpsycho %}, {% rauserpic Hexadigital %}, and {% rauserpic DarkyAndreas %}
 
-WIP text
+Not only is it the best selling game on Gamecube, for some, it is THE reason to have a Gamecube. Even after three sequels, many players find themselves coming back to it. In fact, you might be playing it as we speak. There’s few games with the reputation and legacy of Super Smash Bros. Melee. Taking Smash 64 and turning it into a massive experience and party game powerhouse, offering an epic Adventure Mode, the start of Home Run Contest, the return of Break the Targets, and the premiere multiplayer experience on Gamecube, Super Smash Bros. Melee has not only outlived its home system, but even later games in its own series. I’d write something else here to sell you on Melee but let’s be honest: I don’t have to. You’ve booted up the game by now.
 
 |Game|Genre|
 |---|---|
@@ -767,7 +771,16 @@ The 1998 Survival Horror classic Resident Evil 2 made its way to the GameCube in
 
 By: {% rauserpic ilikepie345 %} and {% rauserpic LogicalFallacy %}
 
-WIP text
+Ahem! 
+Today...
+I'm going to tell you the story of Paper Mario: The Thousand-Year Door.
+Like any good story, it begins with a kidnapped princess and a hero venturing out to rescue her.
+But this is no simple tale. Dragons...pirates...ghosts and pro wrestlers...
+Over 100 unique enemies rest within these pages, with many treasures and secrets inside...
+Exciting combat with action commands that give weight to every battle...
+A colorful and distinct cast of characters team up with Mario to travel a myriad of unique locales in an attempt to stop powers untold...
+And how does it all come together? What IS behind the Thousand-Year Door?
+Well. You'll just have to find out for yourself, won't you? It's time to turn the page on a new adventure...
 
 |Game|Genre|
 |---|---|
