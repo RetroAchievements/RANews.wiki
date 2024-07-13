@@ -355,7 +355,7 @@ Join Luke Skywalker and Wedge Antillies in their struggle against the Galactic E
 
 By: {% rauserpic Hexadigital %}
 
-WIP text
+Bub, Bob, and friends are back at it again in another bubble shooting adventure! If you are familiar with the Puzzle Bobble/Bust-a-Move franchise, then you know exactly what to expect: a variety of modes where you shoot colorful bubbles up to the top to match them, making sure all of them disappear before moving on to the next one. There isn't a lot new aside from large-sized bubbles and an additional mode for multiplayer but hey, if you just want to shoot bubbles then you will be right at home. Clear all sorts of puzzles modes collecting all letters, and take on CPU Battle Mode as every character in this expansive achievement set.
 
 |Game|Genre|
 |---|---|
@@ -661,7 +661,7 @@ WIP text
 
 By: {% rauserpic snek2eater %}
 
-WIP text
+Could you use some more F-Zero in your life? Well then buckle up, as we have a game that was originally pitched as one, by the developers of F-Zero: Maximum Velocity no less! In this high-speed futuristic racer, compete in a new sport named tube sliding, where you take your vehicle through enclosed tube-like race tracks in a variety of modes. During the races, you can steal energy from your opponents as well as finding pick-ups that provide energy or make you go fast. And speaking about going fast, beat every Grand Prix and a reward will be waiting for you: maximum speed. The achievement set will test your skills both at normal- and maximum speed, with a bunch of time trials waiting to be conquered. It's time to prove you are the very best at tube sliding!
 
 |Game|Genre|
 |---|---|
@@ -739,7 +739,7 @@ You may now return to reading about inferior Nintendo GameCube games... idiots.
 
 By: {% rauserpic xClawz %}
 
-WIP text
+Let 'em rip! Based on the hit series under the same name, Beyblade arrives on the Gamecube in this Action game with RPG elements. Create your own Beyblade and partake in a variety of tournaments to become the best Blader around. Knock them out of the ring, make them stop spinning, or break them with your Bit-Beast to gain points. Level up to get more hit points to take on tougher foes as well, and claim a variety of Bit-Beasts as your own. Using these Bit-Beasts in a tournament will also be one of the objectives of the achievement set, where you need to win a tournament with all of them. With a dosis of fanservice and a bunch of popular characters showing up, this may be a game to look out for.
 
 |Game|Genre|
 |---|---|
