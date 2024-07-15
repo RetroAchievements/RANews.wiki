@@ -391,14 +391,6 @@ WIP text
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 2356, 089552, Resident Evil 4 %}|Survival Horror, Third-Person Shooter|
-
-By: {% rauserpic AlexGatao %}, {% rauserpic shnick1980 %}, and {% rauserpic NeonPug %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
 |{% ragamepic 25467, 095345, Choro Q! \| Road Trip: The Arcade Edition \| Gadget Racers %}|Arcade Racing, Kart Racing|
 
 By: {% rauserpic Blazekickn %}
@@ -869,5 +861,13 @@ WIP text
 |{% ragamepic 9190, 099022, Legend of Zelda, The: The Wind Waker %}|Action-Adventure|
 
 By: {% rauserpic suspect15 %} and {% rauserpic AlmightyXor %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 30151, 099455, \~Hack\~ Luigi's Mansion Beta Restoration %}|Action-Adventure, Horror|
+
+By: {% rauserpic dericobanjo %}
 
 WIP text
