@@ -563,7 +563,9 @@ WIP text
 
 By: {% rauserpic Falcus %}
 
-WIP text
+Yo dawg, I heard you liked card games, so I added a card game into your action game so you can play cards whilst you fight monsters.
+
+Follow as Katia embarks on a journey to find her father and uncover the mystery behind the Black Fog that devours everything, leaving nothing in its wake. Discover the power of the Runestone as you fight your way through hoards of monsters, relying on cards to summon monsters to fight for you in this action card game hybrid. Will you be able to save your kingdom of Argwyll, or will it be consumed by the Black Fog? With this achievement set, you can prove that you are capable of doing so, with a 5-Star rating achievement for every level, as well as collecting all cards. Gotta Find 'em All!
 
 |Game|Genre|
 |---|---|
@@ -811,5 +813,61 @@ WIP text
 |{% ragamepic 2356, 089552, Resident Evil 4 %}|Survival Horror, Third-Person Shooter|
 
 By: {% rauserpic AlexGatao %} and {% rauserpic shnick1980 %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 30157, 099467, Universal Studios Theme Park Adventure %}|Adventure, Minigames|
+
+By: {% rauserpic Hexadigital %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 25463, 088813, Piglet's Big Game %}|Action-Adventure|
+
+By: {% rauserpic MaddieKittyTV %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 9915, 089891, Wave Race: Blue Storm %}|Extreme Sports - Watercross|
+
+By: {% rauserpic Bartis1989 %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 6837, 099101, Doshin the Giant %}|Real-Time Strategy|
+
+By: {% rauserpic Layton %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 25453, 094778, Mario Superstar Baseball %}|Sports - Baseball|
+
+By: {% rauserpic Dennis1543 %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 25493, 084674, Kururin Squash! %}|Puzzle|
+
+By: {% rauserpic AuburnRDM %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 9190, 099022, Legend of Zelda, The: The Wind Waker %}|Action-Adventure|
+
+By: {% rauserpic suspect15 %} and {% rauserpic AlmightyXor %}
 
 WIP text
