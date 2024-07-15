@@ -583,7 +583,7 @@ Spread the happiness!
 
 By: {% rauserpic WilHiteWarrior %} and {% rauserpic BoomEX %}
 
-WIP text
+Buckle up for a wild ride through time with Eternal Darkness: Sanity's Requiem for the GameCube! This action-adventure throws you into the shoes of various characters across millennia, battling an ancient evil that’s none too keen on humanity. Brace yourself for sanity-bending effects that will mess with your perception and keep you guessing what’s real. Just don't blame the game if you start questioning your own sanity!
 
 |Game|Genre|
 |---|---|
