@@ -854,7 +854,7 @@ WIP text
 
 By: {% rauserpic AuburnRDM %}
 
-WIP text
+Ready for one more round of topsy turvey, twisty turny action? "Kururin Squash!" is the final release in Nintendo's wonderful little series, and the only non-handheld entry in the bunch. This time, there's 40 stages to carefully navigate through, collecting lots of coins along the way. Beat the game to unlock "Slippery Slip" mode, a fast paced race to the finish where you don't have to worry about Helirin's wings getting in the way; slip through tiny gaps to get faster times than previously thought possible! Beat that mode and you unlock yet another extra mode that changes your perspective to really mess with your muscle memory. Check in with the shop from time to time and cash in all those coins you've collected for more fun bonuses! And don't forget to check out the "Super Player" subset! Push yourself to the limit to get the best times possible and aim to be Super. It may be irritating, but stick with it and I'm sure you'll succeed!
 
 |Game|Genre|
 |---|---|
