@@ -404,7 +404,7 @@ WIP text
 
 By: {% rauserpic pinguupinguu %}, {% rauserpic AlexGatao %}, {% rauserpic WilhiteWarrior %}, and {% rauserpic SporyTike %}
 
-WIP text - Add one more subset later, not made yet
+Adventure into the depths of both Link’s world, and one engulfed in twilight. “The Legend of Zelda: Twilight Princess” takes place after the events of Ocarina in Time, and your mission is to stop Zant and Ganondorf from enshrouding the human world with their monsters of twilight. Will you defeat Zant? Will you close the Road Between Worlds? Will you stop Ganondorf and save beloved Princess Zelda? Take matters into your own hands, and find out for yourself in this action-adventure title that is sure to be a highlight in your library.
 
 |Game|Genre|
 |---|---|
@@ -461,7 +461,7 @@ WIP text - Add subset later, still WIP, also check if Butternnife is still part 
 
 By: {% rauserpic pinguupinguu %}
 
-WIP text
+Traverse your way through various modes, levels, and character encounters in this puzzle platforming adventure! Egg Mania: Eggstreme Madness is an egg-celent eggs-perience for players that love to build as well as race! Challenge different modes, such as Over-Easy, Hardboiled, Bomb mode, Survival, and many more, as you try to outpace your enemy and build your way to victory. With unique mechanics, and AI that is certain to make you overboil, this will be a rollout achievement set you must play!
 
 |Game|Genre|
 |---|---|
