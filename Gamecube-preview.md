@@ -846,7 +846,10 @@ WIP text
 
 By: {% rauserpic Dennis1543 %}
 
-WIP text
+Mario and friends take to the diamond to play America's favorite pastime: Baseball!
+
+However, this is no ordinary baseball. Each of the 30+ playable characters have their own stats and abilities, and some characters even possess "Star Skills", allowing for special pitches and batting hits like Mario's Fireball or Yoshi's Egg Ball. You'll also find a "New Game+" style collection of campaign missions to complete for every character to try to unlock their full Superstar potential.                                                                          
+Complete with achievements for a full campaign mode, minigames, and more, immersive yourself into the Mario Superstar Baseball ecosystem. WE LOVE BASEBALL!!!
 
 |Game|Genre|
 |---|---|
