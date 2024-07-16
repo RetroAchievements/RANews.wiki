@@ -201,7 +201,7 @@ P.S. Speedrun not required for mastery. You are welcome.
 
 By: {% rauserpic BoomEX %}
 
-WIP text
+Tired of those brooding, monotone heroes overhyped by Hollywood? Then fear no more film fans because Viewtiful Joe is here to kick spandex to the curb! This ain't your average Italian themed side-scroller – it's a full-fledged, full-volume action extravaganza where an average dude beats the bad guys with more style than a dozen Kamen Riders combined. Get ready to rewind, fast-forward, and unleash your inner hero with over-the-top VFX and enough catchphrases to make your head spin. So crank up the cheese factor, grab your controller, and prepare to yell "Henshin a go-go, baby!" because Viewtiful Joe is about to blow your GameCube experience into the stratosphere!
 
 |Game|Genre|
 |---|---|
