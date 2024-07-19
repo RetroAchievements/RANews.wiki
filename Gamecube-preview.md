@@ -387,7 +387,7 @@ WIP text
 
 By: {% rauserpic TheMysticalOne %}
 
-WIP text
+Fire up your jet engines, and get ready to embrace metempsychosis, as you fly face-first into projectiles across five stages of a bullet hell masterpiece! Wait, that's not how things usually work, right? When they happen to have the same polarity as yours, though, the powerful counterattack your ship releases will have you eating those dots in no time! Released in 2001 at Japanese arcades, this classic received several ports, with the Gamecube release’s achievement set now available! Alongside playing through the game, you will be testing your skill by doing so with no deaths, no continues, or while earning high ranks, whether S++, or the highly coveted title of a Real DOT-EATER! Like with other console releases of the game, you will also play through the Prototype Mode, which will have you conserving limited ammo that you recover through absorbing others’, as the developers originally envisioned. Fly high, and eat bullets for breakfast! Godspeed!
 
 |Game|Genre|
 |---|---|
