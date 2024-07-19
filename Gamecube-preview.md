@@ -263,9 +263,9 @@ WIP text
 |{% ragamepic 28560, 089405, Super Mario Sunshine [Subset - Hoverless] %}|3D Platforming, Collect-a-thon|
 |{% ragamepic 28561, 089406, Super Mario Sunshine [Subset - Max% Pre-Peach] %}|3D Platforming, Collect-a-thon|
 
-By: {% rauserpic Gudra %}
+By: {% rauserpic Timenoe %}
 
-WIP text
+Mario has more moves than ever, and you'll have to master them all to sprinkle water in the sunshine! When a vacation goes awry and the man in red gets framed, it's up to Mario and his trusty new water pack F.L.U.D.D. to tidy things up and bring this mysterious impostor to justice. Your itinerRAry takes you from the sunny shores of Gelato Beach to the calm cliffs of Noki Bay, including a goopy inferno of challenges to keep you on your toes while you clear (and clean) your name! With 120 Shine Sprites to amass and a fair share of subsets for the seasoned tourist, there's plenty to do during your action-packed stay at Isle Delfino!
 
 |Game|Genre|
 |---|---|
