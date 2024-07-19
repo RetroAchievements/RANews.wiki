@@ -10,54 +10,6 @@ Based on the manga and anime series by the same name, Naruto: Clash of Ninja is 
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 6870, 089069, Resident Evil 3: Nemesis %}|Survival Horror|
-
-By: {% rauserpic AlexGatao %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 28385, 089148, Bleach GC: Tasogare ni Mamieru Shinigami %}|3D Fighting|
-
-By: {% rauserpic AlexGatao %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 24163, 088361, Star Wars: The Clone Wars %}|Action|
-
-By: {% rauserpic Snow %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 28374, 089082, \~Hack\~ Luigi's Mansion: Sweet Home %}|Action-Adventure, Horror|
-
-By: {% rauserpic dericobanjo %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 25457, 089044, Naruto: Clash of Ninja 2 %}|3D Fighting|
-
-By: {% rauserpic Layton %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 25459, 089273, Nickelodeon Party Blast %}|Party|
-
-By: {% rauserpic Excessiveiser %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
 |{% ragamepic 6336, 088910, Magical Mirror Starring Mickey Mouse %}|Adventure, Point-and-Click Adventure|
 
 By: {% rauserpic pickledyamsman %}
@@ -74,14 +26,6 @@ It’s a me! Wario! Are you tired of games that stink? Are you tired of getting 
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 2466, 089468, Resident Evil 0 %}|Survival Horror|
-
-By: {% rauserpic AlexGatao %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
 |{% ragamepic 25469, 089563, Serious Sam: Next Encounter %}|Shooter, First-Person Shooter|
 
 By: {% rauserpic QuinnWasTaken %}
@@ -94,30 +38,6 @@ Ever feel like your time on RetroAchievements isn't serious enough? Well good ne
 - And freshly baked speciality challenges by QuinnWasTaken, each custom mixed specially for their levels.
 
 Travel through Rome, China, Greece, and Atlantis in an effort to stop the Sam's seriously evil clone! Are you serious enough to beat the game and get your levels scores on the leaderboards? Get it now while supplies last!
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 3792, 088958, Mario Power Tennis %}|Sports - Tennis|
-
-By: {% rauserpic tsyque %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 7054, 088971, Battalion Wars %}|Strategy, Real-Time Strategy|
-
-By: {% rauserpic MGNS8M %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 6253, 088925, Super Monkey Ball 2 %}|3D Platforming, Party|
-
-By: {% rauserpic Bryan1150 %}
-
-WIP text
 
 |Game|Genre|
 |---|---|
@@ -142,37 +62,7 @@ Snake, this is Colonel Campbell. Can you read this? I'm contacting you through a
 
 By: {% rauserpic Gollawiz %} (Core set + Subset) and {% rauserpic Griffin %} (Core set)
 
-Treasure awaits! Captain Olimar returns home from his horrifying crash landing on a mysterious planet, only to discover that his work, Hocotate Freight, has gone into serious debt! Now, armed with his partner Louie, Olimar must return to the planet he escaped from and gather treasure to save his job! Explore new regions, find new types of Pikmin, uncover secret artifacts from a long lost civilization, delve into dangerous caves, and return back richer than ever! Feeling up for a Dandori Challenge? Unlock the Challenge Mode and test your might in 30 new gauntlets of strength, speed, and skill! Pikmin 2 will satisfy all of your treasure-hoarding needs!
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 2199, 086944, Simpsons, The: Hit & Run %}|Racing, 3D Platforming, Sandbox|
-
-By: {% rauserpic Guinea %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 28604, 089894, Donkey Konga [Europe] %}|Rhythm|
-|{% ragamepic 13727, 089809, Donkey Konga [USA] %}|Rhythm|
-|{% ragamepic 28605, 089895, Donkey Konga [Japan] %}|Rhythm|
-
-European version By: {% rauserpic Sines %}
-
-Clap, clap, clap your hands! We have Taiko no Tatsujin at home: Bongos edition. There really are no surprise when you launch this game: you want a classical rhythm game and you've got it. Exception made of a few minigames that are a bit tacked-on the core gameplay loop is to play the songs, get points & money for it and then buy more songs. Once you've warmed-up enough try your skills on Gorilla difficulty and aim for that high-score, those gold medals and even the classic Full Combo. On the menu exclusively for this European release you'll find songs such as 99 Red Balloons, a bit of Supergrass, some Jamiroquai or the world famous Don't Stop Me Now from Queen. US release wish it could be half this cool! Don't have any bongos? No worries: you can also play the game perfectly fine with a regular GameCube controller!
-
-USA version By: {% rauserpic Searo %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 5404, 089983, Phantasy Star Online Episode I & II Plus %}|Role-Playing Game|
-
-By: {% rauserpic Snow %}
-
-WIP text
+Treasure awaits! Captain Olimar returns home from his horrifying crash landing on a mysterious planet, only to discover that his work, Hocotate Freight, has gone into serious debt! Now, armed with his partner Louie, Olimar must return to the planet he escaped from and gather treasure to save his job! Explore new regions, find new types of Pikmin, uncover secret artifacts from a long lost civilization, delve into dangerous caves, and return back richer than ever! Feeling up for a Dandori Challenge? Unlock the Challenge Mode and test your might in 30 new gauntlets of strength, speed, and skill! Pikmin 2 will satisfy all of your treasure-hoarding needs.
 
 |Game|Genre|
 |---|---|
@@ -205,22 +95,6 @@ Tired of those brooding, monotone heroes overhyped by Hollywood? Then fear no mo
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 28598, 089680, GT Cube %}|Racing Simulation|
-
-By: {% rauserpic MGNS8M %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 28368, 089331, Scooby-Doo! Night of 100 Frights %}|3D Platforming|
-
-By: {% rauserpic BrunoKiko %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
 |{% ragamepic 3536, 090977, Soulcalibur II %}|3D Fighting|
 
 By: {% rauserpic Sines %}
@@ -249,14 +123,6 @@ As you play, complete challenges to fill out the checklists and unlock new featu
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 28426, 089564, 1080° Avalanche %}|Extreme Sports - Snowboarding|
-
-By: {% rauserpic Gudra %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
 |{% ragamepic 6049, 081263, Super Mario Sunshine %}|3D Platforming, Collect-a-thon|
 |{% ragamepic 28562, 089953, Super Mario Sunshine [Subset - Bonus] %}|3D Platforming, Collect-a-thon|
 |{% ragamepic 28657, 089950, Super Mario Sunshine [Subset - Coin Collector] %}|3D Platforming, Collect-a-thon|
@@ -269,77 +135,11 @@ Mario has more moves than ever, and you'll have to master them all to sprinkle w
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 8231, 036335, Fire Emblem: Path of Radiance %}|Tactical RPG|
-
-By: {% rauserpic voiceofautumn %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 28263, 088957, Radirgy GeneriC %}|Shoot 'em Up, Bullet Hell|
-
-By: {% rauserpic tomojin %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 1442, 091995, Bomberman Generation %}|3D Platformer|
-
-By: {% rauserpic RyudoSynbios %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 28854, 091609, \~Hack\~ Super Mario Sunshine Arcade 2 %}|3D Platformer, Collect-a-thon|
-
-By: {% rauserpic stfN1337 %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 3781, 081298, Pokemon Channel %}|Pet Simulation, Point-and-Click Adventure|
-
-By: {% rauserpic tsyque %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 6238, 075893, Donkey Kong Jungle Beat %}|2D Platforming|
-
-By: {% rauserpic MGNS8M %}
-
-WIP text
-
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 2708, 089937, Mario Golf: Toadstool Tour %}|Sports - Golf|
-|{% ragamepic 29039, 096896, Mario Golf: Toadstool Tour [Subset - Completionist] %}|Sports - Golf|
-
-By: {% rauserpic LiveFastCyYoung %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
 |{% ragamepic 6915, 088912, Spider-Man %}|Action-Adventure|
 
 By: {% rauserpic Whithbrin %}
 
 It may not be Spider-Man 2, but it's a game worth remembering. Play through the events of the movie (Plus a few bonus storylines!) in a gameplay style similar to the Neversoft PS1 game, featuring the voices of Tobey Maguire and Willem Dafoe. Movie Maguire not quipping enough for you? Look no further, as you'll find plenty of that here! The achievement set features individual achievements for the challenges provided by the game itself, including Measured and Challenge Indicators where appropriate. But don't let the difficulty of some of these challenges scare you! If you've unlocked Organic Webbing, you're allowed to use it. Also covered by the set are all the training minigames, if you just can't get enough Bruce Campbell.
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 3802, 093261, Metal Arms: Glitch in the System %}|Third-Person Shooter, Action-Adventure|
-
-By: {% rauserpic Cadaxar %}
-
-WIP text
 
 |Game|Genre|
 |---|---|
@@ -367,35 +167,11 @@ With multiple personalities, navigating complex noir plotlines and political con
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 8577, 089049, Harvest Moon: Magical Melody %}|Simulation, Life Simulation|
-
-By: {% rauserpic SporyTike %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 15376, 059013, SpongeBob SquarePants Movie, The %}|3D Platforming, Collect-a-thon|
-
-By: {% rauserpic zxmega %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
 |{% ragamepic 2731, 088928, Ikaruga %}|Shoot 'em Up, Bullet Hell|
 
 By: {% rauserpic TheMysticalOne %}
 
 Fire up your jet engines, and get ready to embrace metempsychosis, as you fly face-first into projectiles across five stages of a bullet hell masterpiece! Wait, that's not how things usually work, right? When they happen to have the same polarity as yours, though, the powerful counterattack your ship releases will have you eating those dots in no time! Released in 2001 at Japanese arcades, this classic received several ports, with the Gamecube release’s achievement set now available! Alongside playing through the game, you will be testing your skill by doing so with no deaths, no continues, or while earning high ranks, whether S++, or the highly coveted title of a Real DOT-EATER! Like with other console releases of the game, you will also play through the Prototype Mode, which will have you conserving limited ammo that you recover through absorbing others’, as the developers originally envisioned. Fly high, and eat bullets for breakfast! Godspeed!
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 25467, 095345, Choro Q! \| Road Trip: The Arcade Edition \| Gadget Racers %}|Arcade Racing, Kart Racing|
-
-By: {% rauserpic Blazekickn %}
-
-WIP text
 
 |Game|Genre|
 |---|---|
@@ -408,68 +184,11 @@ Adventure into the depths of both Link’s world, and one engulfed in twilight. 
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 6981, 092333, Tales of Symphonia %}|Role-Playing Game, Action RPG|
-|{% ragamepic 28798, 092334, Tales of Symphonia [Subset - Gung Ho Run] %}|Role-Playing Game, Action RPG|
-
-By: {% rauserpic Jenettebaghead %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 25450, 081241, Mario Party 4 %}|Party|
-
-By: {% rauserpic lordpsycho %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 25476, 089007, Super Mario Strikers %}|Sports - Football \| Soccer|
-
-By: {% rauserpic Gollawiz %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 25417, 090060, P.N.03 %}|Third-Person Shooter|
-
-By: {% rauserpic Sigma501 %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 7423, 068145, Pokemon Colosseum %}|Turn-based RPG|
-
-By: {% rauserpic Delmaru %}
-
-WIP text - Add subset later, currently missing icon
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 6605, 075446, WarioWare, Inc.: Mega Party Games! %}|Minigames|
-
-By: {% rauserpic Xalerzyx %}, {% rauserpic Butternnife %}, and {% rauserpic Gudra %}
-
-WIP text - Add subset later, still WIP, also check if Butternnife is still part of collab later
-
-|Game|Genre|
-|---|---|
 |{% ragamepic 24974, 097533, Egg Mania: Eggstreme Madness %}|Falling Block Puzzle, Puzzle Platforming|
 
 By: {% rauserpic pinguupinguu %}
 
 Traverse your way through various modes, levels, and character encounters in this puzzle platforming adventure! Egg Mania: Eggstreme Madness is an egg-celent eggs-perience for players that love to build as well as race! Challenge different modes, such as Over-Easy, Hardboiled, Bomb mode, Survival, and many more, as you try to outpace your enemy and build your way to victory. With unique mechanics, and AI that is certain to make you overboil, this will be a rollout achievement set you must play!
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 28384, 094798, Chronicles of Narnia, The: The Lion, the Witch and the Wardrobe %}|Action-Adventure|
-
-By: {% rauserpic Maximdraco %}
-
-WIP text
 
 |Game|Genre|
 |---|---|
@@ -519,38 +238,6 @@ After four successful games on the N64, Acclaim decided it was time for a revamp
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 7693, 091536, Mario Kart: Double Dash %}|Kart Racing|
-
-By: {% rauserpic AdeptTempest %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 29177, 094007, Bloody Roar: Primal Fury %}|3D Fighting|
-
-By: {% rauserpic Raichi %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 25454, 093034, Mega Man Network Transmission %}|2D Platforming, Metroidvania|
-
-By: {% rauserpic Yurana %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 28381, 091268, Mario Party 6 %}|Party|
-
-By: {% rauserpic TeddyWestside %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
 |{% ragamepic 6850, 091288, Lost Kingdoms %}|Action-Adventure, Card Game|
 
 By: {% rauserpic Falcus %}
@@ -595,59 +282,11 @@ Not only is it the best selling game on Gamecube, for some, it is THE reason to 
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 25477, 089161, Swingerz Golf %}|Sports - Golf|
-
-By: {% rauserpic Snow %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 29803, 097995, Spawn: Armageddon %}|Action-Adventure|
-
-By: {% rauserpic WilHiteWarrior %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
 |{% ragamepic 4325, 089020, Luigi's Mansion %}|Action-Adventure, Horror|
 
 By: {% rauserpic Fridge %} and {% rauserpic DarkyAndreas %}
 
 Where in the world is Mario? A really weird contest appeared and Luigi has just won a new mansion, but the flyer looks a whole lot different from this perpetual poltergeist party! Armed with a vacuum cleaner and a flashlight, Luigi has to come to his senses and capture all the ghastly residents to save Mario from the King of the Boos. Luigi's bravery is stronger than his fear, and he will overcome all sorts of challenges and puzzles to save his big bro. He'll also make sure to clean up all of the cold hard cash! 
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 3178, 089381, Harvest Moon: A Wonderful Life %}|Life Simulation|
-
-By: {% rauserpic Layton %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 25473, 089001, Star Wars Jedi Knight II: Jedi Outcast %}|First-Person Shooter, Hack & Slash, Third-Person Shooter|
-
-By: {% rauserpic Mendil %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 30053, 098731, Charlie's Angels %}|Action, Beat-Em-Up|
-
-By: {% rauserpic WilHiteWarrior %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 25426, 097438, Billy Hatcher and the Giant Egg %}|3D Platforming, Collect-a-thon|
-
-By: {% rauserpic LiveFastCyYoung %}
-
-WIP text
 
 |Game|Genre|
 |---|---|
@@ -659,14 +298,6 @@ Could you use some more F-Zero in your life? Well then buckle up, as we have a g
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 25423, 098948, Aquaman: Battle of Atlantis %}|Action-Adventure|
-
-By: {% rauserpic WilHiteWarrior %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
 |{% ragamepic 25437, 093254, Darkened Skye %}|Action-Adventure|
 
 By: {% rauserpic authorblues %}
@@ -674,14 +305,6 @@ By: {% rauserpic authorblues %}
 Necroth's forces are threatening the Five Realms and robbing the world of Skittles®, and stealing the colors of the rainbow. I guess it's up to me, Skye, a kick-butt warrior hero adventurer goddess (okay, maybe I'm embellishing a bit), to figure out how to stop that weird loser. Oh yeah, and this demonic pipsqueak, Draak, came through a portal and is helping me on my journey, I guess.
 
 Necroth stole the power of the Skittles® and redirected the rainbow to his realm to increase his power. But there are still some Skittles® left, for those who know where to look. They are the source of my magic power. Necroth doesn't know what's coming for him! (Unless he read the back of the box-- in that case, he'll be adequately prepared)
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 30122, 099073, Metal Gear Solid: The Twin Snakes - Special Disc %}|Action, Stealth|
-
-By: {% rauserpic WilHiteWarrior %}
-
-WIP text
 
 |Game|Genre|
 |---|---|
@@ -737,22 +360,6 @@ Let 'em rip! Based on the hit series under the same name, Beyblade arrives on th
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 25435, 094790, Dance Dance Revolution: Mario Mix %}|Rhythm|
-
-By: {% rauserpic Amir96lx, Mendil %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 29881, 099078, Cabela's Outdoor Adventures %}|Sports - Hunting|
-
-By: {% rauserpic orchidcnr %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
 |{% ragamepic 3176, 088935, Resident Evil 2 %}|Survival Horror|
 
 By: {% rauserpic shnick1980 %}
@@ -786,62 +393,6 @@ Ever wonder what it would be like to be alone in a world whose civilization has 
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 25428, 098947, Bomberman Jetters %}|Action, 3D Platforming|
-
-By: {% rauserpic LiveFastCyYoung %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 28369, 098921, \~Hack\~ Samus Goes to the Fridge to Get a Glass of Milk 3D %}|Action-Adventure|
-
-By: {% rauserpic KingS1zzle %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 2356, 089552, Resident Evil 4 %}|Survival Horror, Third-Person Shooter|
-
-By: {% rauserpic AlexGatao %} and {% rauserpic shnick1980 %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 30157, 099467, Universal Studios Theme Park Adventure %}|Adventure, Minigames|
-
-By: {% rauserpic Hexadigital %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 25463, 088813, Piglet's Big Game %}|Action-Adventure|
-
-By: {% rauserpic MaddieKittyTV %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 9915, 089891, Wave Race: Blue Storm %}|Extreme Sports - Watercross|
-
-By: {% rauserpic Bartis1989 %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 6837, 099101, Doshin the Giant %}|Real-Time Strategy|
-
-By: {% rauserpic Layton %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
 |{% ragamepic 25453, 094778, Mario Superstar Baseball %}|Sports - Baseball|
 
 By: {% rauserpic Dennis1543 %}
@@ -858,19 +409,3 @@ Complete with achievements for a full campaign mode, minigames, and more, immers
 By: {% rauserpic AuburnRDM %}
 
 Ready for one more round of topsy turvey, twisty turny action? "Kururin Squash!" is the final release in Nintendo's wonderful little series, and the only non-handheld entry in the bunch. This time, there's 40 stages to carefully navigate through, collecting lots of coins along the way. Beat the game to unlock "Slippery Slip" mode, a fast paced race to the finish where you don't have to worry about Helirin's wings getting in the way; slip through tiny gaps to get faster times than previously thought possible! Beat that mode and you unlock yet another extra mode that changes your perspective to really mess with your muscle memory. Check in with the shop from time to time and cash in all those coins you've collected for more fun bonuses! And don't forget to check out the "Super Player" subset! Push yourself to the limit to get the best times possible and aim to be Super. It may be irritating, but stick with it and I'm sure you'll succeed!
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 9190, 099022, Legend of Zelda, The: The Wind Waker %}|Action-Adventure|
-
-By: {% rauserpic suspect15 %} and {% rauserpic AlmightyXor %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 30151, 099455, \~Hack\~ Luigi's Mansion Beta Restoration %}|Action-Adventure, Horror|
-
-By: {% rauserpic dericobanjo %}
-
-WIP text
