@@ -10,7 +10,7 @@ We also need to thank the Writing Team led by [Nepiki](https://retroachievements
 
 Furthermore, an event for the GameCube launch is now ongoing as well. Check out [this forum post](https://retroachievements.org/viewtopic.php?t=27246) for all the details regarding this event!
 
-With RANews, we wanted to take a look at each of the games released during this rollout and give you a short introduction on what to expect. This will be split up into two articles, with each covering a random set of 50 games! Here is the first set for you to check out:
+**With RANews, we wanted to take a look at each of the games released during this rollout and give you a short introduction on what to expect. This will be split up into two articles, with each covering a random set of 50 games! Here is the first set for you to check out:**
 
 ***
 
