@@ -135,6 +135,14 @@ Mario has more moves than ever, and you'll have to master them all to sprinkle w
 
 |Game|Genre|
 |---|---|
+|{% ragamepic 28854, 091609, \~Hack\~ Super Mario Sunshine Arcade 2 %}|3D Platformer, Collect-a-thon|
+
+By: {% rauserpic stfN1337 %}
+
+All those subsets and you still want to play MORE Super Mario Sunshine? Well you're in luck, as Super Mario Sunshine Arcade 2 got your back. This hack features a total of 96 unique levels, with 48 of them being from the original hack. This one will be on the harder side but if you have overcome the original Sunshine, it is certainly worth a shot. This set also comes with challenges for each level, like getting all blue and red coins, with the latter also being covered as a speedrun of the level. Race through levels both with- and without F.L.U.D.D., and prove that you are the true Sunshine master!
+
+|Game|Genre|
+|---|---|
 |{% ragamepic 6915, 088912, Spider-Man %}|Action-Adventure|
 
 By: {% rauserpic Whithbrin %}
@@ -286,7 +294,23 @@ Not only is it the best selling game on Gamecube, for some, it is THE reason to 
 
 By: {% rauserpic Fridge %} and {% rauserpic DarkyAndreas %}
 
-Where in the world is Mario? A really weird contest appeared and Luigi has just won a new mansion, but the flyer looks a whole lot different from this perpetual poltergeist party! Armed with a vacuum cleaner and a flashlight, Luigi has to come to his senses and capture all the ghastly residents to save Mario from the King of the Boos. Luigi's bravery is stronger than his fear, and he will overcome all sorts of challenges and puzzles to save his big bro. He'll also make sure to clean up all of the cold hard cash! 
+Where in the world is Mario? A really weird contest appeared and Luigi has just won a new mansion, but the flyer looks a whole lot different from this perpetual poltergeist party! Armed with a vacuum cleaner and a flashlight, Luigi has to come to his senses and capture all the ghastly residents to save Mario from the King of the Boos. Luigi's bravery is stronger than his fear, and he will overcome all sorts of challenges and puzzles to save his big bro. He'll also make sure to clean up all of the cold hard cash!
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 30151, 099455, \~Hack\~ Luigi's Mansion Beta Restoration %}|Action-Adventure, Horror|
+
+By: {% rauserpic dericobanjo %}
+
+If you want to see the origins of Luigi's Mansion, consider giving the Beta Restoration hack a try! This hack is a 1 to 1 recreation of the playable beta shown at E3 2001, with all the models, visuals, music, and the iconic purple scare ghosts being present. A lot of the assets only part of the beta have been faithfully recreated, making this the most accurate way to take a look at a piece of video game history! And hey, for anyone partaking in the GameCube Rollout event, this will be a perfect one to check out given how short it is!
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 28374, 089082, \~Hack\~ Luigi's Mansion: Sweet Home %}|Action-Adventure, Horror|
+
+By: {% rauserpic dericobanjo %}
+
+Now if you wanted more Luigi's Mansion but have it be a fresh experience, then Sweet Home is one to check out. Fans in that community often praise this as how a sequel or DLC would look like if it was made back on the GameCube, with interesting new room design and tons of challenges. It may also prove to be the challenge you are looking for if you are a fan of Luigi's Mansion, with an additional Nightmare mode to check out over the regular Standard mode. So what are you waiting for? Those ghosts aren't capturing themselves!
 
 |Game|Genre|
 |---|---|
