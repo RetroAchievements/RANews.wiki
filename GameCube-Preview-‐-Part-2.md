@@ -26,14 +26,6 @@ WIP text
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 28374, 089082, \~Hack\~ Luigi's Mansion: Sweet Home %}|Action-Adventure, Horror|
-
-By: {% rauserpic dericobanjo %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
 |{% ragamepic 25457, 089044, Naruto: Clash of Ninja 2 %}|3D Fighting|
 
 By: {% rauserpic Layton %}
@@ -112,14 +104,6 @@ WIP text
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 28598, 089680, GT Cube %}|Racing Simulation|
-
-By: {% rauserpic MGNS8M %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
 |{% ragamepic 28368, 089331, Scooby-Doo! Night of 100 Frights %}|3D Platforming|
 
 By: {% rauserpic BrunoKiko %}
@@ -144,25 +128,9 @@ WIP text
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 28263, 088957, Radirgy GeneriC %}|Shoot 'em Up, Bullet Hell|
-
-By: {% rauserpic tomojin %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
 |{% ragamepic 1442, 091995, Bomberman Generation %}|3D Platformer|
 
 By: {% rauserpic RyudoSynbios %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 28854, 091609, \~Hack\~ Super Mario Sunshine Arcade 2 %}|3D Platformer, Collect-a-thon|
-
-By: {% rauserpic stfN1337 %}
 
 WIP text
 
@@ -330,25 +298,9 @@ WIP text
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 3178, 089381, Harvest Moon: A Wonderful Life %}|Life Simulation|
-
-By: {% rauserpic Layton %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
 |{% ragamepic 25473, 089001, Star Wars Jedi Knight II: Jedi Outcast %}|First-Person Shooter, Hack & Slash, Third-Person Shooter|
 
 By: {% rauserpic Mendil %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 30053, 098731, Charlie's Angels %}|Action, Beat-Em-Up|
-
-By: {% rauserpic WilHiteWarrior %}
 
 WIP text
 
@@ -373,14 +325,6 @@ WIP text
 |{% ragamepic 30122, 099073, Metal Gear Solid: The Twin Snakes - Special Disc %}|Action, Stealth|
 
 By: {% rauserpic WilHiteWarrior %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 25435, 094790, Dance Dance Revolution: Mario Mix %}|Rhythm|
-
-By: {% rauserpic Amir96lx, Mendil %}
 
 WIP text
 
@@ -453,13 +397,5 @@ WIP text
 |{% ragamepic 9190, 099022, Legend of Zelda, The: The Wind Waker %}|Action-Adventure|
 
 By: {% rauserpic suspect15 %} and {% rauserpic AlmightyXor %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 30151, 099455, \~Hack\~ Luigi's Mansion Beta Restoration %}|Action-Adventure, Horror|
-
-By: {% rauserpic dericobanjo %}
 
 WIP text
