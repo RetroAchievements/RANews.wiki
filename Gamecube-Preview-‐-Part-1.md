@@ -433,3 +433,45 @@ Complete with achievements for a full campaign mode, minigames, and more, immers
 By: {% rauserpic AuburnRDM %}
 
 Ready for one more round of topsy turvey, twisty turny action? "Kururin Squash!" is the final release in Nintendo's wonderful little series, and the only non-handheld entry in the bunch. This time, there's 40 stages to carefully navigate through, collecting lots of coins along the way. Beat the game to unlock "Slippery Slip" mode, a fast paced race to the finish where you don't have to worry about Helirin's wings getting in the way; slip through tiny gaps to get faster times than previously thought possible! Beat that mode and you unlock yet another extra mode that changes your perspective to really mess with your muscle memory. Check in with the shop from time to time and cash in all those coins you've collected for more fun bonuses! And don't forget to check out the "Super Player" subset! Push yourself to the limit to get the best times possible and aim to be Super. It may be irritating, but stick with it and I'm sure you'll succeed!
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 28598, 089680, GT Cube %}|Racing Simulation|
+
+By: {% rauserpic MGNS8M %}
+
+GT Cube is the Japanese-exclusive sequel to GT Advance 3: Pro Concept Racing, and the first game in the series to stray away from handhelds to make its console debut. It was later re-released on Nintendo Wii and brought to the west in the process, but we are not there yet so let's instead see what GT Cube has to offer! You will race on ten tracks through a variety of championships, license tests, and of course the classic time trials. It features cel-shaded graphics, and is a nice blend between Arcade and Simulation racers. Given how the console was lacking in somewhat realistic drivers, this may just be the one you want to keep an eye out for!
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 3178, 089381, Harvest Moon: A Wonderful Life %}|Life Simulation|
+
+By: {% rauserpic Layton %}
+
+Back to the farms we go in Harvest Moon: A Wonderful Life! Your father's dream was to become a farmer and bought a farm at Forget-Me-Not Valley, but unfortunately never lived long enough to see his dream fulfilled. That's where you come in, with it now being your turn to learn about the art of farming.  Learn about the variety of crops and lifestock that make up your farm, and become acquainted with the villagers, of which one may even become your soulmate to settle down with, as well as continuing your own lineage! Maybe excavation is something that takes your interest, or the many different recipes you can cook up? Whatever you chose to do, this is the perfect opportunity to take part in A Wonderful Life!
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 30053, 098731, Charlie's Angels %}|Action, Beat-Em-Up|
+
+By: {% rauserpic WilHiteWarrior %}
+
+Good morning, RAngels. How are my favourite three private investigators doing? Listen, I got another job for you. National monuments all across the world are disappearing, and I need you three to find out what happened to them. I will send you out to the beach in bikinis (very important), where you will start fighting anyone who object you in a beat 'em up environment. Punch and kick your way through various locations, and progress through by pressing switches or hacking into computers. Make sure to not lose lives, and knock the challenge up a notch when needed. The fate of these monuments are in your hands RAngels. Good luck!
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 25435, 094790, Dance Dance Revolution: Mario Mix %}|Rhythm|
+
+By: {% rauserpic Amir96lx %} and {% rauserpic Mendil %}
+
+Swings your arms from side to side, come on it's time to go, do the Mario! Take one step, and then again. Let's do the Mario, all together now!
+
+The popular Dance Dance Revolution series returns, this time with music of our favourite plumber! With Waluigi attempting to steal the four wish-granting Music Keys but failing, the keys scatter across the kingdom. Now it's up to either Mario or Luigi to dance through the kingdom to recover them, dancing along a wide variety of remixes from Mario and Donkey Kong games, as well as popular songs such as the Turkish March from Wolfgang Amadeus Mozart and Tritsch-Tratsch-Polka from Johan Strauss II. If the story mode wasn't enough for you, there are also some minigames to check out for high scores, utilizing classic DDR controls. Save the Mushroom Kingdom again with the power of dancing!
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 28263, 088957, Radirgy GeneriC %}|Shoot 'em Up, Bullet Hell|
+
+By: {% rauserpic tomojin %}
+
+Radirgy was initially released in the arcades, and is one of the most distinct-looking bullet-hell shoot 'em ups from the time with its cel-shaded graphical artstyle. It ended up being ported to Dreamcast, PlayStation 2, and of course the GameCube, with it being very close to getting localized. Sadly it did not leave the country of the rising sun, but fortunately that won't be an issue for us as it's perfectly playable without any knowledge of the language needed! There are a total of five stages to take on in either Arcade or Manpuku mode, with three different ships that all come with different speed settings and weapons. Dodge the bullets and chain combos to rescue your father and the medicine to your radio waves allergy from terrorists!
