@@ -399,3 +399,75 @@ WIP text
 By: {% rauserpic suspect15 %} and {% rauserpic AlmightyXor %}
 
 WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 2901, 089222, Animal Crossing %}|Life Simulation|
+
+By: {% rauserpic Bryan1150 %} and {% rauserpic Bedtime %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 28373, 099505, Dragon Ball Z: Budokai 2 %}|3D Fighting|
+
+By: {% rauserpic NeonPug %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 28371, 089186, \~Hack\~ Shadow the Hedgehog: Reloaded %}|3D Platforming, Collect-a-thon, Run & Gun|
+
+By: {% rauserpic Tybis %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 30125, 099083, Mega Man X: Command Mission %}|Turn-Based RPG|
+
+By: {% rauserpic Yurana %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 3534, 068570, Legend of Zelda, The: Four Swords Adventures %}|Action-Adventure|
+
+By: {% rauserpic Butternnife %} and {% rauserpic siouxerskate %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 3803, 096090, Tony Hawk's Pro Skater 4 %}|Extreme Sports - Skateboarding|
+
+By: {% rauserpic Blazekickn %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 6928, 089033, Mega Man X Collection %}|Action, 2D Platforming, Compilation, Kart Racing|
+
+By: {% rauserpic Ghal416 %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 25424, 100189, Barnyard %}|Adventure, Minigames|
+
+By: {% rauserpic Excessiveiser %}
+
+WIP text
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 28378, 093582, \~Homebrew\~ Xeno Crisis %}|Twin Stick Shooter|
+
+By: {% rauserpic Bl4h8L4hBl4h %}
+
+WIP text
