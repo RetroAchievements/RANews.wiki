@@ -62,7 +62,7 @@ WIP text
 
 By: {% rauserpic MGNS8M %}
 
-WIP text
+The real Art of War is to understand all of its aspects. If you've found through Advance Wars that you were a genius tactician, take direct control of your troops and run in the hills, fly in the sky or roam the roads in a vehicle to now prove that you have what it takes to lead the Frontier's Force to victory. You will need Power, you will need Technique, you will need Speed and most importantly you will need GUTS if you want to be the best at war!
 
 |Game|Genre|
 |---|---|
@@ -86,27 +86,17 @@ WIP text
 |{% ragamepic 13727, 089809, Donkey Konga [USA] %}|Rhythm|
 |{% ragamepic 28605, 089895, Donkey Konga [Japan] %}|Rhythm|
 
-European version By: {% rauserpic Sines %}
+By: {% rauserpic Sines %}
 
-Clap, clap, clap your hands! We have Taiko no Tatsujin at home: Bongos edition. There really are no surprise when you launch this game: you want a classical rhythm game and you've got it. Exception made of a few minigames that are a bit tacked-on the core gameplay loop is to play the songs, get points & money for it and then buy more songs. Once you've warmed-up enough try your skills on Gorilla difficulty and aim for that high-score, those gold medals and even the classic Full Combo. On the menu exclusively for this European release you'll find songs such as 99 Red Balloons, a bit of Supergrass, some Jamiroquai or the world famous Don't Stop Me Now from Queen. US release wish it could be half this cool! Don't have any bongos? No worries: you can also play the game perfectly fine with a regular GameCube controller!
+Clap, clap, clap your hands! We have Taiko no Tatsujin at home: Bongos edition. There really are no surprise when you launch this game: you want a classical rhythm game and you've got it. Exception made of a few minigames that are a bit tacked-on the core gameplay loop is to play the songs, get points & money for it and then buy more songs. Once you've warmed-up enough try your skills on Gorilla difficulty and aim for that high-score, those gold medals and even the classic Full Combo. On the menu exclusively for the European release you'll find songs such as 99 Red Balloons, a bit of Supergrass, some Jamiroquai or the world famous Don't Stop Me Now from Queen. US release wish it could be half this cool! Well, I guess they do have a few good things for them as well such as We Will Rock You or the Pokemon main theme... And if not weeb enough then hop on the Japan release for an almost entirely different song list full of various anime opening, most importantly including the Hamtaro opening theme song! Don't have any bongos? No worries: you can also play the game perfectly fine with a regular GameCube controller!
 
-USA version By: {% rauserpic Searo %}
 
-WIP text
 
 |Game|Genre|
 |---|---|
 |{% ragamepic 5404, 089983, Phantasy Star Online Episode I & II Plus %}|Role-Playing Game|
 
 By: {% rauserpic Snow %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 28368, 089331, Scooby-Doo! Night of 100 Frights %}|3D Platforming|
-
-By: {% rauserpic BrunoKiko %}
 
 WIP text
 
@@ -124,7 +114,7 @@ WIP text
 
 By: {% rauserpic voiceofautumn %}
 
-WIP text
+As Evil awakens, the fight for peace begins! Playing as the young and brash Ike fight your way through almost 30 intense chapters. Recruit new allies and clash with friends and foes on your way to stop the Mad King. Will you bring back peace to Tellius? Will you have your revenge on the mysterious Black Knight? Will you and your mercenary band manage to survive this unforgiving ordeal? Only one way to find out!
 
 |Game|Genre|
 |---|---|
@@ -148,7 +138,8 @@ WIP text
 
 By: {% rauserpic MGNS8M %}
 
-WIP text
+A DK Adventure with Bongo-Pounding Controls! From the team that would later make Mario Galaxy, Donkey Kong Jungle Beat was a return to form for the most popular videogame gorilla. After a controversial (if very funny) DK64, no one had heard of him in a while but the King of the Kong is back better than ever. Wild beasts roam the jungle and a new group of baddies have staked their claim on all the bananas! This simply cannot stand so clap and punch your way through the competition!
+Be assured that if you don't have access to the official Bongos (or don't want to use them) this is a game that can perfectly be played without. 
 
 |Game|Genre|
 |---|---|
@@ -254,7 +245,7 @@ WIP text
 
 By: {% rauserpic AdeptTempest %}
 
-WIP text
+Double the Dash, double the Players, Quadruple the fun! Classic among classics, come experience or re-experience one of the best Mario Kart title ever made and be reminded why it has a legendary status. Race, drift, fight your way through the entire Mario World and the wild tracks that can be found there. Admire the castle view of Mario Circuit, dodge traffic in Mushroom City, survive the chaos of the dreaded Baby Park and soar through the night sky of the evergreen Rainbow Road. Rumors talk of very skilled ghosts that need to be beaten and shortcut only the best can find...Whatever your skill level might be, it's guaranteed fun for everyone!
 
 |Game|Genre|
 |---|---|
@@ -310,7 +301,7 @@ WIP text
 
 By: {% rauserpic LiveFastCyYoung %}
 
-WIP text
+GOOD MORNING! Morning Land has been invaded by Crows and now it is time for Billy and friends to show that they are no chickens! Rolling (an egg) around at the speed of sound, you will have to traverse colorful levels to save the elders and restore peace to the place. No gorgeous chick to save this time, just a group of kids in their fursuit having an eggcellent time. Truly a game that has never had its vibe replicated since, proving once more that Yuji Naka (of Sonic fame) will never make a bad game in his entire career.
 
 |Game|Genre|
 |---|---|
