@@ -138,7 +138,7 @@ However, the system ended with a bang by bringing _The Legend of Zelda: Twilight
 |{% ragamepic 8231, 100081, Fire Emblem: Path of Radiance %}|Tactical RPG|
 |{% ragamepic 25472, 089933, Star Fox: Assault %}|Action-Adventure, Shoot 'em Up, Third-Person Shooter|
 |{% ragamepic 25435, 094790, Dance Dance Revolution: Mario Mix %}|Rhythm|
-|{% ragamepic 24576, 089007, Super Mario Strikers %}|Sports - Football \| Soccer|
+|{% ragamepic 25476, 089007, Super Mario Strikers %}|Sports - Football \| Soccer|
 |{% ragamepic 3780, 068144, Pokemon XD: Gale of Darkness %}|Turn-Based RPG|
 |{% ragamepic 3934, 093811, Legend of Zelda, The: Twilight Princess %}|Action-Adventure|
 
