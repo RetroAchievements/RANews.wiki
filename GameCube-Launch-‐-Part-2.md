@@ -325,7 +325,7 @@ WIP text
 
 By: {% rauserpic orchidcnr %}
 
-WIP text
+Embark on the hunting journey of a lifetime! Travel North America across 11 different locations, each with their own unique fauna for you to hunt. With 33 potential species to hunt, your collection of trophies will be wide and varied! But it’s not all straightforward hunts, as the warden and your guide may ask you to do stuff like claim some rabbits for furs, take down a sick deer, and warn you of a bear that spawned behind you. You could even go ahead and bring along a fishing rod to fish up 11 different species of fish for a quick meal. Alongside these hunts, take on one of 22 different missions that’ll test your hunting and fishing prowess out in the wilderness, as well as 11 contests that’ll test your aim and your skills in the field at identifying the great trophies. It’s a journey that’ll test your patience, but yield you high reward, so get packed and onto the seaplane for an unforgettable journey! (Or you could choose Greenhorn and abuse the Lock-On function for an easy Beaten, but I won't judge ;))
 
 |Game|Genre|
 |---|---|
