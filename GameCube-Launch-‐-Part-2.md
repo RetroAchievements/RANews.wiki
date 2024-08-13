@@ -445,7 +445,7 @@ WIP text
 
 By: {% rauserpic Ghal416 %}
 
-WIP text
+Attention, all Maverick Hunters! Put your combat skills to the ultimate test in the Mega Man X Collection, a harrowing hexalogy following the adventures of the elite duo of Mega Man X and his faithful sidekick Zero in their everlasting battles against the evil Sigma and his army of malevolent Mavericks in the dark future of 21XX! Collect Maverick weapons, armor parts, and upgrades to unlock your full potential! Triumph against overwhelming odds by facing every boss in each game without taking damage or using only your default weapons! And on your break, hit the road and take on the racing robots of yesteryear in the previously classified Mega Man: Battle & Chase, via its first (and only) North American release! Do you have what it takes? Only the X-Buster on your arm knows for sure... This concludes your briefing, Hunters. Dispatch!
 
 |Game|Genre|
 |---|---|
