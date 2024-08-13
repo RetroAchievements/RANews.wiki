@@ -98,7 +98,7 @@ Clap, clap, clap your hands! We have Taiko no Tatsujin at home: Bongos edition. 
 
 By: {% rauserpic Snow %}
 
-WIP text
+The GameCube version of Sega's pioneering online multiplayer action-RPG, Phantasy Star Online Episode I & II Plus features new class & race combinations as well as a brand-new second episode of content just as large as the original game! While online multiplayer is currently not supported for the set, players can still experience the full variety of areas, enemies, items, and quests in offline mode as they journey into the depths of planet Ragol in search of the missing colonists from the ship Pioneer 1. The core set emphasizes plot progression and quest completion for both Episodes across the game's four difficulty levels, but you can also hunt for rare items and reach the towering height of Level 200 with the Grind subset as you explore more of Phantasy Star Online than ever before!
 
 |Game|Genre|
 |---|---|
@@ -293,7 +293,7 @@ WIP text
 
 By: {% rauserpic Mendil %}
 
-WIP text
+Kyle Katarn thought he was out of the Jedi Knight business...but they always pull you back in. Star Wars Jedi Knight II: Jedi Outcast is a First Person Shooter created by Raven Software using the Quake 3 engine with their usual variety of custom additions, such as a robust lightsaber combat system and a wide range of Force Powers. Players will follow the story of Kyle Katarn as he is once again forced to take up the mantle of Jedi Knight and defend the New Republic against the remaining forces of the Empire - the Imperial Remnant - and their mysterious Dark Jedi leader, Desann. The set features a wide variety of progression achievements and challenges for the main story mode which span across all of the game's difficulty levels as well as many challenges focused on testing your abilities against bot players in the game's numerous multiplayer rulesets. Strap yourself in for anything but a blue milk run as this set takes you to hyperspeed!
 
 |Game|Genre|
 |---|---|
