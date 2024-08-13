@@ -189,7 +189,7 @@ WIP text
 
 By: {% rauserpic Jenettebaghead %}
 
-WIP text
+The Tales series would return to the GameCube with the first ever 3D game in the series, and what a hit it was. Commonly seen as one of the best games in the franchise with protagonist Lloyd even being part of the logo, Tales of Symphonia is the fifth entry in this long-running series of action RPGs. With the land dying due to a steady loss of mana, it is up to the chosen one Colette to travel around the world on a journey of world regeneration, awakening the summon spirits and becoming an angel at the end. She is a bit of a klutz though... so good thing Lloyd and friends are ready to help out! After all, he fights with two swords, and that makes him twice as strong! Spam Demon Fang and Double Demon Fang, defeat enemies and collect all titles and items to show you are the true master of Sylvarant. And if you're especially brave, check out the Gung Ho Run subset as well to prove you don't need levelling to fight your enemies!
 
 |Game|Genre|
 |---|---|
