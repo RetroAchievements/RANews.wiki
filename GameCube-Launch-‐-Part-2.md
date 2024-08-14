@@ -373,7 +373,9 @@ WIP text
 
 By: {% rauserpic Bartis1989 %}
 
-WIP text
+It's time to rev up your Jet Ski and keep an eye out for those buoys... The sequel to the N64 cult classic, Wave Race 64, is here to make a splash on RetroAchievements! Blue Storm lives up to its predecessor, from the wonderful graphics (reflections ahoy!) to the dynamic weather effects that can alter both the waves and the very nature of each lap. Each character has their own attributes that further change how you navigate through each race; combine all of this, and you have the perfect storm!
+
+Blue Storm has a number of game modes such as Championship, Time Attack, Stunt Mode, and Free Roam, you can race for glory or just casually explore each course! The achievement set will require you to showcase your mastery of all these game modes, including a special Nintendo Power Challenge! So go ahead and catch the wave, and don't forget to "Follow that dolphin!"
 
 |Game|Genre|
 |---|---|
