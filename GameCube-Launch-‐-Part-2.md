@@ -218,10 +218,13 @@ WIP text
 |Game|Genre|
 |---|---|
 |{% ragamepic 7423, 068145, Pokemon Colosseum %}|Turn-based RPG|
+|{% ragamepic 28797, 099667, Pokemon Colosseum [Subset - Espeon & Umbreon] %}|Turn-based RPG|
 
 By: {% rauserpic Delmaru %}
 
-WIP text - Add subset later, currently missing icon
+Step into the wild, rugged region of Orre because it's time to add some much-needed edge to the Pokémon franchise on RetroAchievements! This entry flips the script, putting you in the shoes of Wes, a former Team Snagem member who steals their prized Snag Machine, which allows him to capture other trainers' Pokémon. Oh, and he bombs their hideout in the process... Wes meets a mysterious girl in the next town who insists on keeping him in line. Can't have a Pokémon game be too dark now, can we?
+
+The game features stunning 3D graphics with unique animations for each Pokémon, reminiscent of Pokémon Stadium. Story Mode battles are exclusively Double Battles, adding complexity to each encounter, while Battle Mode supports both Doubles and Singles. The achievement set will test you in every mode, as you catch and purify all Shadow Pokémon and reach the peak of Mt. Battle. Overcome all challenges, and become a legend of Orre!
 
 |Game|Genre|
 |---|---|
