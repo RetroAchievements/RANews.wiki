@@ -122,7 +122,7 @@ As Evil awakens, the fight for peace begins! Playing as the young and brash Ike 
 
 By: {% rauserpic RyudoSynbios %}
 
-WIP text
+Grab your explosives and get ready for another bombtastic adventure in Bomberman Generation! Six crystals of unfathomable power were collected, but the freighter carrying them gets attacked and the crystals fall to planet Tentacalls. Thus it is up to our hero to restore peace to the galaxy by going through a variety of levels, blowing up enemies, solving puzzles, and finding treasure. The iconic charabombs also return, and are featured in Pokemon-like battles within these levels as well. Collecting all of the Charabombs, as well as Lightning Cards will be the main gist of the set alongside progression, but of course we can't forget about the various minigames as well as classic Bomberman gameplay!
 
 |Game|Genre|
 |---|---|
@@ -386,7 +386,7 @@ Blue Storm has a number of game modes such as Championship, Time Attack, Stunt M
 
 By: {% rauserpic Layton %}
 
-WIP text
+A lot of Nintendo's franchises had a spotlight on the Nintendo GameCube, be it completely new franchises or the ones we are already used to. While technically not new, Doshin the Giant would see its first game get re-released, as well as making it the first time the west got to see this friendly giant... at least, if you lived in Europe. In this god simulation game, you take control of the titular giant who goes around the island to help them with all things they need to live a happy life... or do the opposite as his evil alter ego Jashin the Giant, making the life of the inhabitants a living hell. Focusing on one side at a time makes the giant absorb emotions and grow in size, just to repeat the same the day after. For this set, you'll have to prove you can please both sides, inspiring the villagers to build monuments as well as picking up the variety of animals around the island. Whatever you do is up to you because after all, you are god, and therefore the fate of the inhabitants lay in your hands!
 
 |Game|Genre|
 |---|---|
