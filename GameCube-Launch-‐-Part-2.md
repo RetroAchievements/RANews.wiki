@@ -130,7 +130,7 @@ Grab your explosives and get ready for another bombtastic adventure in Bomberman
 
 By: {% rauserpic tsyque %}
 
-WIP text
+You know, there are far too many games this rollout. Let's instead sit back and just watch TV for a bit with our favourite electric mouse! Pokémon Channel puts you in the shoes of a player with his Pikachu, where Professor Oak has already handed out too many Pokédexes so he forces you to stay at home and watch television instead as a beta tester for his new network. You got your classic channels like the news with Psyduck, working out with Smoochum, and of course the shopping channel where Pikachu unapologetically steals your credit card to buy whatever it sees. Some channels are interactive while others are not, but your attention will still be required to answer questions about what you saw to other Pokémon! You get cards in return, which will be the main thing standing between you and a mastery, so good luck and enjoy a break with Pokémon Channel!
 
 |Game|Genre|
 |---|---|
