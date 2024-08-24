@@ -280,7 +280,7 @@ WIP text
 
 By: {% rauserpic Snow %}
 
-WIP text
+The GameCube had another exclusive golf game next to our Italian plumber, namely Swingerz Golf! In this simulation game, choose from 14 different characters and play across 6 courses, all varying in difficulty and atmosphere. Change clubs and control the power of your swing to get the ball as close as possible to the hole, with stamina being lost- or regained depending on the accuracy. Choose from a variety of modes like the usual normal matches and strokes mode, but also a tour mode to stimulate the career of each character, a mission mode consisting of multiple challenges, and a bunch of minigames. With a beefy set at your hands, this is one of the most detailed golf games you can find on RetroAchievements!
 
 |Game|Genre|
 |---|---|
@@ -312,7 +312,7 @@ GOOD MORNING! Morning Land has been invaded by Crows and now it is time for Bill
 
 By: {% rauserpic WilHiteWarrior %}
 
-WIP text
+Dominate the seas with DC Comics' most powerful aquatic hero, Aquaman! His mortal enemy Black Manta has returned to once again attempt to destroy the kingdom of Atlantis, and it is up to Aquaman to prevent the city falling into doom in a story told like it was ripped straight out of a comic book. Swim through more than 20 levels, fighting opponents in underwater combat and sometimes piloting crafts to shoot down enemy crafts. Several of these missions also come with challenge achievements, like doing it under a specified time or not engaging in combat at all. I hope you are ready to show off your swimming skills!
 
 |Game|Genre|
 |---|---|
@@ -368,7 +368,7 @@ WIP text
 
 By: {% rauserpic MaddieKittyTV %}
 
-WIP text
+Help Piglet become a hero in Piglet's Big Game! Being the only one who saw a shadowy monster, it was quickly deemed to be Piglet's fears imagined. Piglet will never become a hero while he's scared, but that is all about to change. Finding a mysterious telescope, Piglet enters the dreams of this friends and helps them out with their problems, like Pooh unable to get his honey from the beehive or Owl unable to find his memory book. The game plays out like an action-adventure game, with Piglet interacting with his surroundings and becoming the big scare himself by shooing them with a scary face, of which multiple expressions can be bought with the collectables found in levels. With this, Piglet can now show of that he is truly the Bravest of Them All, and you can prove it too by mastering this achievement set!
 
 |Game|Genre|
 |---|---|
