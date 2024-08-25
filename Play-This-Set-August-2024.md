@@ -33,11 +33,11 @@ Baby Felix Halloween, originally released for the Game Boy Color on December 19t
 The set itself is pretty great and covers the game pretty well. The hardest achievements were [Bee master](https://retroachievements.org/achievement/77593), [Cat Who Kept His Lives](https://retroachievements.org/achievement/77599), and [Unstoppable](https://retroachievements.org/achievement/77598).
 
 **Rankings**
-Story: 5/10
-Gameplay: 6/10
-Graphics/Sound: 8/10
-Achievement Set: 8/10
-Overall, this is a 6/10 game on The Official Totempanic Ranking Scale™
+* Story: 5/10
+* Gameplay: 6/10
+* Graphics/Sound: 8/10
+* Achievement Set: 8/10
+* Overall, this is a 6/10 game on The Official Totempanic Ranking Scale™
 
 ## \~Hack~ B3313 \| Super Mario 64: Internal Plexus (Nintendo 64)
 
