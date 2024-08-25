@@ -37,7 +37,7 @@ The set itself is pretty great and covers the game pretty well. The hardest achi
 * Gameplay: 6/10
 * Graphics/Sound: 8/10
 * Achievement Set: 8/10
-* Overall, this is a 6/10 game on The Official Totempanic Ranking Scale™
+Overall, this is a 6/10 game on The Official Totempanic Ranking Scale™
 
 ## \~Hack~ B3313 \| Super Mario 64: Internal Plexus (Nintendo 64)
 
