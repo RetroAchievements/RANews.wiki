@@ -182,3 +182,11 @@ Attention, all Maverick Hunters! Put your combat skills to the ultimate test in 
 By: {% rauserpic Excessiveiser %}
 
 It’s time to moooo-ve and groove! Based on the “hit” animated movie from Nickelodeon, you’re a new city cow transferred to the Farmer’s farm. Now at the Barnyard, you got to make new friends and go on some wild shenanigans with them. On top of that, there’s a bunch of things to buy, a bunch of mini-games to play, all while going through the movie’s plot as your new bud Otis has to take up the role of being a leader after his father’s death. With an extensive map full of collectibles, as well as a whole Night Barn to spruce up and maintain (provided you got the Gopher Bucks), you’re about to be one very busy cow!
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 25450, 081241, Mario Party 4 %}|Party|
+
+By: {% rauserpic lordpsycho %}
+
+Mario and crew are back to party for the fourth time, and the first of four games on the GameCube! Travel across six unique boards fully rendered in 3D, roll the dice and make enemies by stealing your opponents' coins and stars in popular minigames such as Booksquirm and Dungeon Duos. The items from Mario Party 2 and 3 return, but there are loads of new features first introduced in this game, like the ability to team up in pairs in Party Mode. Custom mini-game packs can also be created by players of the game, and collectibles in the form of presents are found throughout the game as well. Complete the story as every character and clear all boards on the hardest-possible difficulty, and become a master of mini-games in the achievement set, now available on RetroAchievements!
