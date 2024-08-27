@@ -1,60 +1,18 @@
-WIP introduction
+RetroAchievements is proud to announce support for its 52nd console, the GameCube!
 
-|Game|Genre|
-|---|---|
-|{% ragamepic 6870, 089069, Resident Evil 3: Nemesis %}|Survival Horror|
+The Nintendo GameCube launched in Fall 2001 as a successor to the Nintendo 64. It features a handle so you can whack people with the Gamecube and yell "that's my purse, I don't know you!". The system used mini discs which actually spin backward as an attempt at anti piracy. This primarily worked until the end of the system's lifestyle. Unfortunately the mini disc format was hard to develop for by third-party developers. Although the GameCube was not the lowest powered system of the generation (that honor went to the PlayStation 2), it did often receive buggier versions of ports. Still, the system was not short on power or exclusives and boasts some of the most memorable exclusives in the generation.
 
-By: {% rauserpic AlexGatao %}
+With this launch, RetroAchievements is proud to announce this was our **Biggest Launch** of all time with over 100 games here at release. That means GameCube will launch with over 25% of the system's library already available!
 
-WIP text
+This project was spearheaded by [LillyJade](https://retroachievements.org/user/LillyJade) at the coding helm, and the entire project at this point was a good 2 years of work. We also have to thank our partners at the Dolphin Team for working with us to get this product out the door.
 
-|Game|Genre|
-|---|---|
-|{% ragamepic 28385, 089148, Bleach GC: Tasogare ni Mamieru Shinigami %}|3D Fighting|
+We also need to thank the Writing Team led by [Nepiki](https://retroachievements.org/user/Nepiki) who have made sure these sets are up to a high standard for English readability. We also can't forget to thank the Dolphin Testers for taking the sets and beating them with a hammer to find lingering bugs and errors. Finally, thanks go out to the Rollout Team who have helped over the past two years including [Snow](https://retroachievements.org/user/Snow), [StingX2](https://retroachievements.org/user/StingX2), [TheMysticalOne](https://retroachievements.org/user/TheMysticalOne), [AuburnRDM](https://retroachievements.org/user/AuburnRDM), [pinguupinguu](https://retroachievements.org/user/pinguupinguu), [televandalist](https://retroachievements.org/user/televandalist), and [Sutarion](https://retroachievements.org/user/Sutarion).
 
-By: {% rauserpic AlexGatao %}
+Furthermore, an event for the GameCube launch is now ongoing as well. Check out [this forum post](https://retroachievements.org/viewtopic.php?t=27246) for all the details regarding this event!
 
-WIP text
+**With RANews, we wanted to take a look at each of the games released during this rollout and give you a short introduction on what to expect. This will be split up into three articles, with each covering a random set of games! Here is the second set for you to check out:**
 
-|Game|Genre|
-|---|---|
-|{% ragamepic 24163, 088361, Star Wars: The Clone Wars %}|Action|
-
-By: {% rauserpic Snow %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 25457, 089044, Naruto: Clash of Ninja 2 %}|3D Fighting|
-
-By: {% rauserpic Layton %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 25459, 089273, Nickelodeon Party Blast %}|Party|
-
-By: {% rauserpic Excessiveiser %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 2466, 089468, Resident Evil 0 %}|Survival Horror|
-
-By: {% rauserpic AlexGatao %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 3792, 088958, Mario Power Tennis %}|Sports - Tennis|
-
-By: {% rauserpic tsyque %}
-
-WIP text
+***
 
 |Game|Genre|
 |---|---|
@@ -66,22 +24,6 @@ The real Art of War is to understand all of its aspects. If you've found through
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 6253, 088925, Super Monkey Ball 2 %}|3D Platforming, Party|
-
-By: {% rauserpic Bryan1150 %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 2199, 086944, Simpsons, The: Hit & Run %}|Racing, 3D Platforming, Sandbox|
-
-By: {% rauserpic Guinea %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
 |{% ragamepic 28604, 089894, Donkey Konga [Europe] %}|Rhythm|
 |{% ragamepic 13727, 089809, Donkey Konga [USA] %}|Rhythm|
 |{% ragamepic 28605, 089895, Donkey Konga [Japan] %}|Rhythm|
@@ -90,8 +32,6 @@ By: {% rauserpic Sines %}
 
 Clap, clap, clap your hands! We have Taiko no Tatsujin at home: Bongos edition. There really are no surprise when you launch this game: you want a classical rhythm game and you've got it. Exception made of a few minigames that are a bit tacked-on the core gameplay loop is to play the songs, get points & money for it and then buy more songs. Once you've warmed-up enough try your skills on Gorilla difficulty and aim for that high-score, those gold medals and even the classic Full Combo. On the menu exclusively for the European release you'll find songs such as 99 Red Balloons, a bit of Supergrass, some Jamiroquai or the world famous Don't Stop Me Now from Queen. US release wish it could be half this cool! Well, I guess they do have a few good things for them as well such as We Will Rock You or the Pokemon main theme... And if not weeb enough then hop on the Japan release for an almost entirely different song list full of various anime opening, most importantly including the Hamtaro opening theme song! Don't have any bongos? No worries: you can also play the game perfectly fine with a regular GameCube controller!
 
-
-
 |Game|Genre|
 |---|---|
 |{% ragamepic 5404, 089983, Phantasy Star Online Episode I & II Plus %}|Role-Playing Game|
@@ -99,14 +39,6 @@ Clap, clap, clap your hands! We have Taiko no Tatsujin at home: Bongos edition. 
 By: {% rauserpic Snow %}
 
 The GameCube version of Sega's pioneering online multiplayer action-RPG, Phantasy Star Online Episode I & II Plus features new class & race combinations as well as a brand-new second episode of content just as large as the original game! While online multiplayer is currently not supported for the set, players can still experience the full variety of areas, enemies, items, and quests in offline mode as they journey into the depths of planet Ragol in search of the missing colonists from the ship Pioneer 1. The core set emphasizes plot progression and quest completion for both Episodes across the game's four difficulty levels, but you can also hunt for rare items and reach the towering height of Level 200 with the Grind subset as you explore more of Phantasy Star Online than ever before!
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 28426, 089564, 1080° Avalanche %}|Extreme Sports - Snowboarding|
-
-By: {% rauserpic Gudra %}
-
-WIP text
 
 |Game|Genre|
 |---|---|
@@ -143,77 +75,12 @@ Be assured that if you don't have access to the official Bongos (or don't want t
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 2708, 089937, Mario Golf: Toadstool Tour %}|Sports - Golf|
-|{% ragamepic 29039, 096896, Mario Golf: Toadstool Tour [Subset - Completionist] %}|Sports - Golf|
-
-By: {% rauserpic LiveFastCyYoung %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 3802, 093261, Metal Arms: Glitch in the System %}|Third-Person Shooter, Action-Adventure|
-
-By: {% rauserpic Cadaxar %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 8577, 089049, Harvest Moon: Magical Melody %}|Simulation, Life Simulation|
-
-By: {% rauserpic SporyTike %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 15376, 059013, SpongeBob SquarePants Movie, The %}|3D Platforming, Collect-a-thon|
-
-By: {% rauserpic zxmega %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 25467, 095345, Choro Q! \| Road Trip: The Arcade Edition \| Gadget Racers %}|Arcade Racing, Kart Racing|
-
-By: {% rauserpic Blazekickn %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
 |{% ragamepic 6981, 092333, Tales of Symphonia %}|Role-Playing Game, Action RPG|
 |{% ragamepic 28798, 092334, Tales of Symphonia [Subset - Gung Ho Run] %}|Role-Playing Game, Action RPG|
 
 By: {% rauserpic Jenettebaghead %}
 
 The Tales series would return to the GameCube with the first ever 3D game in the series, and what a hit it was. Commonly seen as one of the best games in the franchise with protagonist Lloyd even being part of the logo, Tales of Symphonia is the fifth entry in this long-running series of action RPGs. With the land dying due to a steady loss of mana, it is up to the chosen one Colette to travel around the world on a journey of world regeneration, awakening the summon spirits and becoming an angel at the end. She is a bit of a klutz though... so good thing Lloyd and friends are ready to help out! After all, he fights with two swords, and that makes him twice as strong! Spam Demon Fang and Double Demon Fang, defeat enemies and collect all titles and items to show you are the true master of Sylvarant. And if you're especially brave, check out the Gung Ho Run subset as well to prove you don't need levelling to fight your enemies!
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 25450, 081241, Mario Party 4 %}|Party|
-
-By: {% rauserpic lordpsycho %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 25476, 089007, Super Mario Strikers %}|Sports - Football \| Soccer|
-
-By: {% rauserpic Gollawiz %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 25417, 090060, P.N.03 %}|Third-Person Shooter|
-
-By: {% rauserpic Sigma501 %}
-
-WIP text
 
 |Game|Genre|
 |---|---|
@@ -228,22 +95,6 @@ The game features stunning 3D graphics with unique animations for each Pokémon,
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 6605, 075446, WarioWare, Inc.: Mega Party Games! %}|Minigames|
-
-By: {% rauserpic Xalerzyx %}, {% rauserpic Butternnife %}, and {% rauserpic Gudra %}
-
-WIP text - Add subset later, still WIP, also check if Butternnife is still part of collab later
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 28384, 094798, Chronicles of Narnia, The: The Lion, the Witch and the Wardrobe %}|Action-Adventure|
-
-By: {% rauserpic Maximdraco %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
 |{% ragamepic 7693, 091536, Mario Kart: Double Dash %}|Kart Racing|
 
 By: {% rauserpic AdeptTempest %}
@@ -252,43 +103,11 @@ Double the Dash, double the Players, Quadruple the fun! Classic among classics, 
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 29177, 094007, Bloody Roar: Primal Fury %}|3D Fighting|
-
-By: {% rauserpic Raichi %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 25454, 093034, Mega Man Network Transmission %}|2D Platforming, Metroidvania|
-
-By: {% rauserpic Yurana %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 28381, 091268, Mario Party 6 %}|Party|
-
-By: {% rauserpic TeddyWestside %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
 |{% ragamepic 25477, 089161, Swingerz Golf %}|Sports - Golf|
 
 By: {% rauserpic Snow %}
 
 The GameCube had another exclusive golf game next to our Italian plumber, namely Swingerz Golf! In this simulation game, choose from 14 different characters and play across 6 courses, all varying in difficulty and atmosphere. Change clubs and control the power of your swing to get the ball as close as possible to the hole, with stamina being lost- or regained depending on the accuracy. Choose from a variety of modes like the usual normal matches and strokes mode, but also a tour mode to stimulate the career of each character, a mission mode consisting of multiple challenges, and a bunch of minigames. With a beefy set at your hands, this is one of the most detailed golf games you can find on RetroAchievements!
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 29803, 097995, Spawn: Armageddon %}|Action-Adventure|
-
-By: {% rauserpic WilHiteWarrior %}
-
-WIP text
 
 |Game|Genre|
 |---|---|
@@ -316,51 +135,11 @@ Dominate the seas with DC Comics' most powerful aquatic hero, Aquaman! His morta
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 30122, 099073, Metal Gear Solid: The Twin Snakes - Special Disc %}|Action, Stealth|
-
-By: {% rauserpic WilHiteWarrior %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
 |{% ragamepic 29881, 099078, Cabela's Outdoor Adventures %}|Sports - Hunting|
 
 By: {% rauserpic orchidcnr %}
 
 Embark on the hunting journey of a lifetime! Travel North America across 11 different locations, each with their own unique fauna for you to hunt. With 33 potential species to hunt, your collection of trophies will be wide and varied! But it’s not all straightforward hunts, as the warden and your guide may ask you to do stuff like claim some rabbits for furs, take down a sick deer, and warn you of a bear that spawned behind you. You could even go ahead and bring along a fishing rod to fish up 11 different species of fish for a quick meal. Alongside these hunts, take on one of 22 different missions that’ll test your hunting and fishing prowess out in the wilderness, as well as 11 contests that’ll test your aim and your skills in the field at identifying the great trophies. It’s a journey that’ll test your patience, but yield you high reward, so get packed and onto the seaplane for an unforgettable journey! (Or you could choose Greenhorn and abuse the Lock-On function for an easy Beaten, but I won't judge ;))
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 25428, 098947, Bomberman Jetters %}|Action, 3D Platforming|
-
-By: {% rauserpic LiveFastCyYoung %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 28369, 098921, \~Hack\~ Samus Goes to the Fridge to Get a Glass of Milk 3D %}|Action-Adventure|
-
-By: {% rauserpic KingS1zzle %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 2356, 089552, Resident Evil 4 %}|Survival Horror, Third-Person Shooter|
-
-By: {% rauserpic AlexGatao %} and {% rauserpic shnick1980 %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 30157, 099467, Universal Studios Theme Park Adventure %}|Adventure, Minigames|
-
-By: {% rauserpic Hexadigital %}
-
-WIP text
 
 |Game|Genre|
 |---|---|
@@ -390,62 +169,6 @@ A lot of Nintendo's franchises had a spotlight on the Nintendo GameCube, be it c
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 9190, 099022, Legend of Zelda, The: The Wind Waker %}|Action-Adventure|
-
-By: {% rauserpic suspect15 %} and {% rauserpic AlmightyXor %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 2901, 089222, Animal Crossing %}|Life Simulation|
-
-By: {% rauserpic Bryan1150 %} and {% rauserpic Bedtime %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 28373, 099505, Dragon Ball Z: Budokai 2 %}|3D Fighting|
-
-By: {% rauserpic NeonPug %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 28371, 089186, \~Hack\~ Shadow the Hedgehog: Reloaded %}|3D Platforming, Collect-a-thon, Run & Gun|
-
-By: {% rauserpic Tybis %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 30125, 099083, Mega Man X: Command Mission %}|Turn-Based RPG|
-
-By: {% rauserpic Yurana %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 3534, 068570, Legend of Zelda, The: Four Swords Adventures %}|Action-Adventure|
-
-By: {% rauserpic Butternnife %} and {% rauserpic siouxerskate %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 3803, 096090, Tony Hawk's Pro Skater 4 %}|Extreme Sports - Skateboarding|
-
-By: {% rauserpic Blazekickn %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
 |{% ragamepic 6928, 089033, Mega Man X Collection %}|Action, 2D Platforming, Compilation, Kart Racing|
 
 By: {% rauserpic Ghal416 %}
@@ -458,12 +181,4 @@ Attention, all Maverick Hunters! Put your combat skills to the ultimate test in 
 
 By: {% rauserpic Excessiveiser %}
 
-WIP text
-
-|Game|Genre|
-|---|---|
-|{% ragamepic 28378, 093582, \~Homebrew\~ Xeno Crisis %}|Twin Stick Shooter|
-
-By: {% rauserpic Bl4h8L4hBl4h %}
-
-WIP text
+It’s time to moooo-ve and groove! Based on the “hit” animated movie from Nickelodeon, you’re a new city cow transferred to the Farmer’s farm. Now at the Barnyard, you got to make new friends and go on some wild shenanigans with them. On top of that, there’s a bunch of things to buy, a bunch of mini-games to play, all while going through the movie’s plot as your new bud Otis has to take up the role of being a leader after his father’s death. With an extensive map full of collectibles, as well as a whole Night Barn to spruce up and maintain (provided you got the Gopher Bucks), you’re about to be one very busy cow!
