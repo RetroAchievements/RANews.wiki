@@ -137,14 +137,6 @@ WIP text
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 25450, 081241, Mario Party 4 %}|Party|
-
-By: {% rauserpic lordpsycho %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
 |{% ragamepic 25476, 089007, Super Mario Strikers %}|Sports - Football \| Soccer|
 
 By: {% rauserpic Gollawiz %}
