@@ -80,14 +80,6 @@ WIP text
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 2199, 086944, Simpsons, The: Hit & Run %}|Racing, 3D Platforming, Sandbox|
-
-By: {% rauserpic Guinea %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
 |{% ragamepic 28426, 089564, 1080° Avalanche %}|Extreme Sports - Snowboarding|
 
 By: {% rauserpic Gudra %}
