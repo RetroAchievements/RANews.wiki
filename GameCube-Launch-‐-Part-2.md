@@ -214,7 +214,8 @@ Of course, there are always the queues! To avoid them, you'll need to earn point
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 25467, 095345, Choro Q! \| Road Trip: The Arcade Edition \| Gadget Racers %}|Arcade Racing, Kart Racing|
+|{% ragamepic 25467, 095345, Road Trip: The Arcade Edition %}|Arcade Racing, Kart Racing|
+|{% ragamepic 30490, 100391, Road Trip: The Arcade Edition [Subset - Road Trip Encyclopedia] %}|Arcade Racing, Kart Racing|
 
 By: {% rauserpic Blazekickn %}
 
