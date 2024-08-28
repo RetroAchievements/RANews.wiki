@@ -10,6 +10,8 @@ We also need to thank the Writing Team led by [Nepiki](https://retroachievements
 
 Furthermore, an event for the GameCube launch is now ongoing as well. Check out [this forum post](https://retroachievements.org/viewtopic.php?t=27246) for all the details regarding this event!
 
+An additional thank you to the Writing Team for helping write some paragraphs you can see down below, including [Kiwiron](https://retroachievements.org/user/Kiwiron), [Jazerus](https://retroachievements.org/user/Jazerus), [PlugMeister](https://retroachievements.org/user/PlugMeister), and [BloodParade](https://retroachievements.org/user/BloodParade)!
+
 **With RANews, we wanted to take a look at each of the games released during this rollout and give you a short introduction on what to expect. This will be split up into three articles, with each covering a random set of games! Here is the second set for you to check out:**
 
 ***
@@ -220,3 +222,13 @@ Of course, there are always the queues! To avoid them, you'll need to earn point
 By: {% rauserpic Blazekickn %}
 
 Hop into the Choro-Q cars and get ready to go on another Road Trip Adventure (heh) with Road Trip: The Arcade Edition! Choose from 10 different car types that all have multiple icon bodies to change their look, and race through six different tracks, each coming with different lengths as well as reversed editions to bring up the variety. But the biggest change to this game in particular, is that you don't just want to win races, but also make the lives of your opponents a living hell. That's right, it's weapons time! Not only are there some cartoony items to obstruct opponents, but you can attach actual guns to your car like a machine gun or a bazooka. Yeah this isn't your silly kart racer, you actually want your cars-without-actual-humans-inside-so-completely-legal-opponents dead! Alright, that's enough edge for today, but if this does sound right up your alley, then do consider giving Road Trip: The Arcade Edition a shot. And if you really, really, REALLY like the game, there's a subset for completing the encyclopedia. You'll be racing for a very long while to come but hey, this will be absolute satisfaction to completionists!
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 9190, 099022, Legend of Zelda, The: The Wind Waker %}|Action-Adventure|
+
+By: {% rauserpic suspect15 %} and {% rauserpic AlmightyXor %}
+
+Ahoy! Link and Zelda return for another epic adventure in this seaborne addition to a legendary game franchise. Wield the titular Wind Waker, board the King of Red Lions, and set sail on the Great Sea as you attempt to thwart Ganondorf's plans once again! This former GameCube exclusive has a timeless cel-shaded art style that makes it stand out from other Zelda titles, giving it a fun, tongue-in-cheek feel. The world is unique for a Zelda game, set in a vast ocean with unique islands dotted across the map. Many of these islands have obstacles that can only be overcome with the right equipment, a staple mechanic of the franchise. The world and its visuals are beautifully complemented by a soundtrack featuring iconic pieces like Dragon Roost Island and The Great Sea.
+
+Okay, that's enough fanboying (this is my favourite Zelda game, after all...), I'm sure you've heard it all before. Let's discuss the achievement set! This set covers most aspects of the game and will keep you occupied for a long time. Fully explore the map, collect everything that isn't glued to the floor, and obtain all the Nintendo Gallery figurines. There are also challenge achievements, including timed tasks and beating the game with only 3 Hearts and 1 Bottle! If you're a Zelda fan and haven't played or completed this game, what are you waiting for!? Get to it!
