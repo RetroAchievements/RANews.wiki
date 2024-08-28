@@ -217,14 +217,6 @@ WIP text
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 9190, 099022, Legend of Zelda, The: The Wind Waker %}|Action-Adventure|
-
-By: {% rauserpic suspect15 %} and {% rauserpic AlmightyXor %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
 |{% ragamepic 2901, 089222, Animal Crossing %}|Life Simulation|
 
 By: {% rauserpic Bryan1150 %} and {% rauserpic Bedtime %}
