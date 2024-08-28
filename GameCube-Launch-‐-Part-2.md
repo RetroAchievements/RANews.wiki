@@ -200,3 +200,13 @@ By: {% rauserpic Guinea %}
 Fasten your seatbelts and prepare to terrorize the good citizens of Springfield once again, the GameCube version of The Simpsons: Hit & Run has arrived! Play as the Simpsons family (except Maggie of course, babies can't drive...) and Apu in an original story created by the show's writers, with the original voice cast reprising their roles! Mysterious vans, robot wasps, and the new Buzz Cola drive a conspiracy that threatens to shake Springfield to its core.
 
 The gameplay is quite similar to Grand Theft Auto, but with a stronger focus on the vehicular aspects. You'll help and compete against a range of familiar characters in races and timed missions, or simply explore Springfield if the mood strikes you! All of this is accompanied by the tongue-in-cheek, referential humor you'd expect from The Simpsons. The achievement set focuses on full completion, with a range of extra challenges to test your skill.
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 30157, 099467, Universal Studios Theme Park Adventure %}|Adventure, Minigames|
+
+By: {% rauserpic Hexadigital %}
+
+Have you ever dreamed of visiting one of the captivating and wonderful Universal Studios theme parks? Hollywood, Orlando, Japan? Well, keep on dreaming, because you're about to have Universal Studios Theme Parks Adventure invade your cranium! This notorious GameCube exclusive puts you in the shoes of a child exploring Universal Studios Japan. Your objective? Collect stamps by completing various rides throughout the park, each inspired by the most iconic Universal Studios franchises! Experience thrilling attractions based on classics like Jurassic Park, Jaws, Back to the Future, E.T., and... Backdraft?
+
+Of course, there are always the queues! To avoid them, you'll need to earn points and buy franchise-specific hats to skip ahead. If only it was that easy in real life! You'll gain these points by completing extra activities, like interacting with the various characters in the park, why not shake their hand while you're at it? You'll also need to pick up plenty of litter and dispose of it in trash cans, because no one else will! The achievement set for this game will ask you to finish the game on Hard, buy all the items, and collect all the Universal Studios letters hidden around the park. And remember, you're at a theme park, don't forget to have fun!
