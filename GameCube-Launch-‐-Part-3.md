@@ -225,14 +225,6 @@ WIP text
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 30157, 099467, Universal Studios Theme Park Adventure %}|Adventure, Minigames|
-
-By: {% rauserpic Hexadigital %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
 |{% ragamepic 9190, 099022, Legend of Zelda, The: The Wind Waker %}|Action-Adventure|
 
 By: {% rauserpic suspect15 %} and {% rauserpic AlmightyXor %}
