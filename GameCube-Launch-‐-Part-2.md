@@ -190,3 +190,13 @@ It’s time to moooo-ve and groove! Based on the “hit” animated movie from N
 By: {% rauserpic lordpsycho %}
 
 Mario and crew are back to party for the fourth time, and the first of four games on the GameCube! Travel across six unique boards fully rendered in 3D, roll the dice and make enemies by stealing your opponents' coins and stars in popular minigames such as Booksquirm and Dungeon Duos. The items from Mario Party 2 and 3 return, but there are loads of new features first introduced in this game, like the ability to team up in pairs in Party Mode. Custom mini-game packs can also be created by players of the game, and collectibles in the form of presents are found throughout the game as well. Complete the story as every character and clear all boards on the hardest-possible difficulty, and become a master of mini-games in the achievement set, now available on RetroAchievements!
+
+|Game|Genre|
+|---|---|
+|{% ragamepic 2199, 086944, Simpsons, The: Hit & Run %}|Racing, 3D Platforming, Sandbox|
+
+By: {% rauserpic Guinea %}
+
+Fasten your seatbelts and prepare to terrorize the good citizens of Springfield once again, the GameCube version of The Simpsons: Hit & Run has arrived! Play as the Simpsons family (except Maggie of course, babies can't drive...) and Apu in an original story created by the show's writers, with the original voice cast reprising their roles! Mysterious vans, robot wasps, and the new Buzz Cola drive a conspiracy that threatens to shake Springfield to its core.
+
+The gameplay is quite similar to Grand Theft Auto, but with a stronger focus on the vehicular aspects. You'll help and compete against a range of familiar characters in races and timed missions, or simply explore Springfield if the mood strikes you! All of this is accompanied by the tongue-in-cheek, referential humor you'd expect from The Simpsons. The achievement set focuses on full completion, with a range of extra challenges to test your skill.
