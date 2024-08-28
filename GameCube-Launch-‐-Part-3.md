@@ -121,14 +121,6 @@ WIP text
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 25467, 095345, Choro Q! \| Road Trip: The Arcade Edition \| Gadget Racers %}|Arcade Racing, Kart Racing|
-
-By: {% rauserpic Blazekickn %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
 |{% ragamepic 25476, 089007, Super Mario Strikers %}|Sports - Football \| Soccer|
 
 By: {% rauserpic Gollawiz %}
