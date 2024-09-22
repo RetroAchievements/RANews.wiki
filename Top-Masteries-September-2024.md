@@ -82,7 +82,7 @@ Special thanks to {% rauserpic Nydaxn %} for creating the ranking image template
 
 ### 900 Mastery Awards
 
-|{% rauserpic Amir96lx %}|||
+|{% rauserpic AuburnRDM %}|||
 
 ### 700 Mastery Awards
 
