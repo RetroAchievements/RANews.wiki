@@ -101,7 +101,7 @@ WIP text
 
 By: {% rauserpic Cadaxar %}
 
-WIP text
+Set in the dystopian world of Iron Star, a rebellious robot named Glitch joins the resistance to prevent a group of evil robots taking over the planet. He does this through 3D shooting action-adventure gameplay, going through a total of 42 levels in the story campaign all around this metallic planet. Glitch has over seventeen weapons accessible to him, such as flamethrowers and machine guns. The game features a total of four difficulties, which is good since the difficulty in general can be quite high, making this a game that will appeal to all audiences. The levels also offer secret chips that can be found, and a ranking for beating the level under par time. All of these are covered in the achievement set available on RetroAchievements!
 
 |Game|Genre|
 |---|---|
@@ -157,7 +157,7 @@ WIP text
 
 By: {% rauserpic Raichi %}
 
-WIP text
+Let out your inner beast and help end oppression in this new entry in the Bloody Roar series. Originally released for the GameCube and later ported to Xbox, this 3D fighting game features face-paced, combo-heavy combat, where you built up energy over the course of battle to transform into a powerful beast form, each unique per character. This risky transformation will come at the cost of a life bar depleting over time, but skilled fighters can ensure victory by knocking down the opponent and reverting to human form. After all, the benefits of becoming a beast far outweigh the demerits. The player can choose from a variety of modes, such as Arcade, Time Attack, and Survival, which will all be necessary for the achievement set as well. Do you have what it takes to become the strongest Zoanthrope?
 
 |Game|Genre|
 |---|---|
@@ -221,7 +221,7 @@ WIP text
 
 By: {% rauserpic Bryan1150 %} and {% rauserpic Bedtime %}
 
-WIP text
+Welcome to Animal Crossing. Get ready to meet your anthropomorphic neighbors. Maybe you'll hit things off, or maybe they'll despise you. Whatever it may be, this town keeps running along, whether you're there or not. Enjoy holidays, events, and become a part of the community. You'll be able to fish, catch bugs, dig up fossils (or rummage through garbage), and plant trees. If you're more monetarily inclined, prepare to pay off your debts to Tom Nook while you run errands for your neighbors. Or better yet, you can sit back, do some interior designing and relax. Just be careful: Nook will be there. Watching. Always.
 
 |Game|Genre|
 |---|---|
