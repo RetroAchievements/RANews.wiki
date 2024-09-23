@@ -60,7 +60,9 @@ WIP text
 
 By: {% rauserpic AlexGatao %}
 
-WIP text
+All aboard! There have been reports of cannibalism and murder outside of Raccoon City, and it's up to the unlikely pairing of S.T.A.R.S. medic Rebecca Chambers and former Marine-turned-convict Billy Coen to investigate. Together, they must uncover a secret that will unleash countless horrors onto the world and kickstart one of the most beloved franchises of all time...
+
+Resident Evil 0 is a prequel to the original game, featuring gameplay that is reminiscent of the original PS1 classics, with all-new and improved graphical fidelity seen in the GameCube remake of Resident Evil. This entry to the series breaks new ground by letting you play as both characters in the same story! Each character has their own strengths and skills that change how you play them, adding an extra layer of complexity to the puzzles you'd usually expect in a Resident Evil title. This achievement set will truly test your mastery, featuring damageless and knife-only boss challenges, S Rank completion, and speedruns! The set also showcases Leech Hunter mode, asking you to experience every facet of this survival horror classic.
 
 |Game|Genre|
 |---|---|
