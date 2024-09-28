@@ -28,7 +28,7 @@ While Leon and Claire are busy with the events of Resident Evil 2, Jill Valentin
 
 By: {% rauserpic AlexGatao %}
 
-WIP text
+Relive the adventures of the Bleach manga in this Japanese-exclusive title now available on RetroAchievements, Bleach GC: Tasogare ni Mamieru Shinigami! It is the first installment in the Bleach Nintendo Home Consoles series, developed by SEGA as a weapon-based fighting game. It follows three scenarios, each with multiple acts that will be a joy for fans of the series... if you can read Japanese that is, as the game currently does not have a fan translation. Fortunately if all you care about is gameplay, then you're good to go, with a total of 27 characters to choose from, all from various arcs of the manga. Duke it out in 3D fighting across 12 stages, and prove that you have what it takes to be a true Shinigami!
 
 |Game|Genre|
 |---|---|
