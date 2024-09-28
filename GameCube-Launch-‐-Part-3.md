@@ -70,7 +70,7 @@ Resident Evil 0 is a prequel to the original game, featuring gameplay that is re
 
 By: {% rauserpic tsyque %}
 
-WIP text
+Get back on the court with the fourth entry in the tennis sub-series of Mario, Mario Power Tennis! Mario and friends are ready to take on a wide variety of unique tennis matches against each other, ranging from regular tennis on regular- and gimmicky courts, but also ones that feel like minigames in and of themselves, like Ring Shot where you shoot balls through rings of increasing sizes, and Tic-Tac-Glow to liberate Shine Sprites trapped in dirt by hitting them with ball of water. In classic Mario fashion, a unique spin is given to the sports that you wouldn't find elsewhere, and with eighteen playable characters each having a different playstyle, and a number of modes not mentioned yet like Tournament and Item Battle, this game will game keep your attention for a long while to come. Which is good, because it comes with a gigantic set of over 200 achievements, making absolutely sure that you will see every corner the game has to offer!
 
 |Game|Genre|
 |---|---|
