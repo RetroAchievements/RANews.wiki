@@ -44,7 +44,7 @@ The Jedi are in need of your help again in Star Wars: The Clone Wars. Set during
 
 By: {% rauserpic Layton %}
 
-We talked about the first Naruto: Clash of Ninja game in the first edition of the GameCube Launch. If you have played that and are looking for more, then fret not as we also have a set for the sequel available on RetroAchievements! This game's story covers Naruto's graduation from the Academy to the end of the Chūnin Exams, with additional fights being able to be unlocked that cover details of the story not extensively covered in the anime. Play through the story with a total of 20 characters, as well as other modes like Arcade and VS modes. New in this game is the option of 4-way brawls in the new Oboro mode, tasking you with defeating as many haze clones as possible before running out of health. All of these are available in the achievement set, as well as specific challenges for story missions that fans of the series are sure to enjoy.
+Another Naruto set? Believe it! In this 3D fighting game based on the early episodes of the hit anime Naruto, experience the story of Naruto graduating against all odds from the Ninja Academy and eventually working his way up to entering the Chunin Exams with his team! Clash of Ninja 2 brings the iconic characters of the Chunin Exams to the roster as well as four-player multiplayer action! The set includes progression and a wide range of completion achievements as well as some creative challenges. Do you have what it takes to be a true shinobi of the Hidden Leaf?
 
 |Game|Genre|
 |---|---|
@@ -95,7 +95,7 @@ WIP text
 
 By: {% rauserpic LiveFastCyYoung %}
 
-WIP text
+Developed at the same time as the earlier-mentioned Power Tennis, Mario Golf: Toadstool Tour brings the birdies to the GameCube! Released shortly after Super Mario Sunshine, it would be the first title to include substantial content from it, like the playable characters Bowser Jr., Shadow Mario, and Petey Piranha, as well as Diddy Kong from Donkey Kong Country. In general it plays similar to the games that came before, but with more technical advancements come more quality of life features, like changing the camera and updating the controls. Like its tennis counterpart, there are a variety of modes to choose from, including the usual tournaments and character matches, but also a very similar minigame in Ring Shot where you shoot through rings, and special side games like Hole-in-One contest. Beating each mode as every character is also the objective of the completionist subset, but fortunately the core set also offers more than enough, unlocking each character and finishing tournaments with every hole being a birdie or better. If you are a golf enjoyer, then this game will keep you busy for a long while to come!
 
 |Game|Genre|
 |---|---|
@@ -207,7 +207,7 @@ WIP text
 
 By: {% rauserpic KingS1zzle %}
 
-WIP text
+Samus Goes to the Fridge to Get a Glass of Milk 3D is a hack for Metroid Prime which continues the ongoing saga of Samus getting a glass of milk for Adam, as detailed in the original Samus Goes to the Fridge to Get a Glass of Milk and the sequel, Samus Goes to the Fridge to Get a Glass of Milk II. In this exciting 3D debut for Samus and milk, traverse the space pirate frigate Orpheon in search of their fridge and seize their ill-gotten gains for the good of the Galactic Federation. The set will challenge you to think about milk runs in all new ways as well as providing progression for more vanilla runners. Stay frosty, bounty hunters!
 
 |Game|Genre|
 |---|---|
