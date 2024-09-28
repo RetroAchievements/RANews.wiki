@@ -258,7 +258,7 @@ What's better than one Link? Four Links of course! Advertised heavily as a multi
 
 By: {% rauserpic Blazekickn %}
 
-WIP text
+The legendary skateboard man returns for the fourth time in his own Tony Hawk's Pro Skater series! Pull off some sick tricks and get a high score through combos to show you are just as legendary as him. As a departure from the earlier games, the Career mode now is more similar to Free Skate, no longer forcing a time limit and allowing the player to explore the levels and talk to characters to obtain their goals to partake in. There are a total of 15 skateboarders to choose from, with four more to unlock that are based on cultural references of the time, like Iron Maiden and Star Wars. The achievement set covers all the skateparks and tricks that can be found, so be sure to explore every crook and nanny for this mastery!
 
 |Game|Genre|
 |---|---|
@@ -266,4 +266,4 @@ WIP text
 
 By: {% rauserpic Bl4h8L4hBl4h %}
 
-WIP text
+The hit homebrew game that has been ported to pretty much anything imaginable (after the 16-bit era at least), Xeno Crisis of course made its way to the GameCube as well. If you are familiar with other versions, you will be instantly familiar with this twin-stick shooter as well. A scientific research facility is overrun by aliens, and space marines John Marsh and Sarah Ridley are dispatched to take care of them. The player, or players if you got a friend, go through seven procedurally generated areas, fighting through monsters to receive items and weapons, and finally defeating a tough boss at the end. There are three modes to choose from, with you having to get an S rank on every area during Story mode, beating all bosses during Boss Rush, and getting a specified amount of kills in Endless mode. If you can master these three modes, then the mastery is yours!
