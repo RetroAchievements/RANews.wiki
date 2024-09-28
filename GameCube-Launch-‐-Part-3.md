@@ -169,7 +169,7 @@ Let out your inner beast and help end oppression in this new entry in the Bloody
 
 By: {% rauserpic Yurana %}
 
-WIP text
+Jack in, Mega Man! The popular Battle Network spin-off series of Mega Man games would debut on the Game Boy Advance, but to reach as big an audience as possible, Capcom decided to make a spin-off of a spin-off for the GameCube. This title would be called Mega Man Network Transmission, which would take on a 2D Platforming style while keeping elements from the original RPG gameplay, such as chips to use that act as a variety of different weapons. Taking place one month after the first Battle Network game, Lan and MegaMan.EXE are once again confronting WWW, the evil organization led by this universe's Dr. Wily. This game would have a slight nudge to the X series however, with the Zero Virus taking the centerpiece. MegaMan.EXE has to go through various levels, fighting both old- and new EXE variants of the beloved robot masters, and return peace once again. As seen on the GBA sets, S ranking every boss is a big objective of the achievement set, but with this being a 2D Platformer now, taking out every boss with just the Mega Buster is an additional challenge to undertake. Collect all chips and program advances, and save the net once again in Mega Man Network Transmission!
 
 |Game|Genre|
 |---|---|
