@@ -242,7 +242,7 @@ Our favourite Edgy the Hedgy had an... interesting game for himself. Opinions on
 
 By: {% rauserpic Yurana %}
 
-WIP text
+Released as a spin-off to the Mega Man X series, Mega Man X: Command Mission puts the player in a turn-based RPG environment. Aside from X, Zero, and Axl, there are four unique characters made for this game that make up the main cast, who will help our Maverick Hunters to stop usage of the newly-discovered Force Metal material, as this can revolutionize the engineering for Reploids and should not be fallen into wrong hands. But instead of going through fast-paced high-action stages, X and crew take it slow and await their turn, dealing with enemies through normal attacks learned over time, as well as Hyper Mode and a Final Strike attack once your party is complete. The achievement set comes with progression, as well as tasks that are based on in-game achievements, for which you are rewarded in-game as well. And of course, there is the Eternal Forest, a big stage with branching paths, each having a reward at the end. It's time to deploy into action once again!
 
 |Game|Genre|
 |---|---|
