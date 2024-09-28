@@ -153,7 +153,7 @@ The main appeal of the GameCube version however, was multiplayer. Fortunately, a
 
 By: {% rauserpic Maximdraco %}
 
-WIP text
+With a popular movie like The Chronicles of Narnia: The Lion, the Witch and the Wardrobe, a game based on it was pretty much an inevitability. As with the movie, your objective is to guide the four Pevensie children through the enchanted, wintery land of Narnia to end the tyrannical rule of the White Witch. This is done through fifteen linear levels, using various gameplay elements like stealth, combat, puzzle-solving, and strategy. Aside from the main objective in these levels, the player can find coins, statues, and shields to upgrade the characters, unlocking more abilities over time that will help them with the before-mentioned gameplay styles. If you collect everything as well as beating every level on Hard difficulty, then the mastery will soon enough be yours!
 
 |Game|Genre|
 |---|---|
