@@ -6,7 +6,7 @@ With this launch, RetroAchievements is proud to announce this was our **Biggest 
 
 This project was spearheaded by [LillyJade](https://retroachievements.org/user/LillyJade) at the coding helm, and the entire project at this point was a good 2 years of work. We also have to thank our partners at the Dolphin Team for working with us to get this product out the door.
 
-We also need to thank the Writing Team led by [Nepiki](https://retroachievements.org/user/Nepiki) who have made sure these sets are up to a high standard for English readability. We also can't forget to thank the Dolphin Testers for taking the sets and beating them with a hammer to find lingering bugs and errors. Finally, thanks go out to the Rollout Team who have helped over the past two years including [Snow](https://retroachievements.org/user/Snow), [StingX2](https://retroachievements.org/user/StingX2), [TheMysticalOne](https://retroachievements.org/user/TheMysticalOne), [AuburnRDM](https://retroachievements.org/user/AuburnRDM), [pinguupinguu](https://retroachievements.org/user/pinguupinguu), [televandalist](https://retroachievements.org/user/televandalist), and [Sutarion](https://retroachievements.org/user/Sutarion).
+We also need to thank the Writing Team led by [Nepiki](https://retroachievements.org/user/Nepiki) who have made sure these sets are up to a high standard for English readability. We also can't forget to thank the Dolphin Testers for taking the sets and beating them with a hammer to find lingering bugs and errors. Finally, thanks go out to the Rollout Team who have helped over the past two years including [Snow](https://retroachievements.org/user/Snow), [StingX2](https://retroachievements.org/user/StingX2), [TheMysticalOne](https://retroachievements.org/user/TheMysticalOne), [AuburnRDM](https://retroachievements.org/user/AuburnRDM), [pinguupinguu](https://retroachievements.org/user/pinguupinguu), [televandalist](https://retroachievements.org/user/televandalist), and [Sutarion](https://retroachievements.org/user/Sutarion). An additional thank you to [Jazerus](https://retroachievements.org/user/Jazerus) and [Kiwiron](https://retroachievements.org/user/Kiwiron) for their contributions to this article.
 
 Furthermore, an event for the GameCube launch is now ongoing as well. Check out [this forum post](https://retroachievements.org/viewtopic.php?t=27246) for all the details regarding this event!
 
@@ -250,7 +250,7 @@ Released as a spin-off to the Mega Man X series, Mega Man X: Command Mission put
 
 By: {% rauserpic Butternnife %} and {% rauserpic siouxerskate %}
 
-WIP text
+What's better than one Link? Four Links of course! Advertised heavily as a multiplayer game with connectivity to the Game Boy Advance, this unique Zelda-title can fortunately be played alone without interactivity needed with the handheld. And hey, it comes with a RetroAchievements set, what more is there to ask for? The Legend of Zelda: Four Swords Adventures tasks Link and his clones to restore peace to hyrule, helping each other out in top-down gameplay in a world reminiscent of A Link to the Past, sharing a graphical artstyle with that game as well as a few locations. The Links find items that are needed for progression through stages, sometimes needing to combine them to move forward. The achievement set covers completion of the game, upgrading all items and finishing the stages without dying, as well as some challenges exclusive to specific levels. So get together with your friends, imaginary or not, and become the heroes of Hyrule!
 
 |Game|Genre|
 |---|---|
