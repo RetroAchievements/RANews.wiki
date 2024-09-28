@@ -143,7 +143,9 @@ Capcom had a deal with Nintendo to bring five exclusive titles to their system, 
 
 By: {% rauserpic Xalerzyx %} and {% rauserpic Gudra %}
 
-WIP text
+WAAHH, are you ready to play some microgames? Released shortly after the first game from GBA and coincidentally also being a remake of that game, WarioWare, Inc: Mega Party Games! will test your reflexes as you will go through a bunch of themed microgames that only last a few seconds. While you will have a rough idea of what the controls are because of the theme, you will have a short time to realize what you are doing and what you need to do to complete the minigame, and this will only become faster over time with increasing difficulties! All microgames from the original game are present here, with some new additions like Time Attack and character stats. These are all covered in the set too!
+
+The main appeal of the GameCube version however, was multiplayer. Fortunately, a multiplayer subset for this game is in the works, so hopefully you will be able to enjoy this soon as well!
 
 |Game|Genre|
 |---|---|
