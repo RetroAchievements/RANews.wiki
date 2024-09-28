@@ -78,7 +78,7 @@ Get back on the court with the fourth entry in the tennis sub-series of Mario, M
 
 By: {% rauserpic Bryan1150 %}
 
-WIP text
+AiAi and friends are going bananas, as their precious bananas are stolen by the evil Dr. Bad-Boon! Super Monkey Ball 2 is the second installment in the beloved arcade franchise, with this title being exclusively released on home console, giving it the opportunity to come with a story mode all about monkeys and bananas. With this new mode, the series has become more approachable than ever, giving the player infinite lives so that they too can triumph over Dr. Bad-Boon. But of course, it wouldn't be Super Monkey Ball with a nice challenge mode of increasing difficulties, adding more stages per difficulty, and a total of 12 minigames! If you cannot get enough of these exciting-but-tough ball rolling adventures, then this is the set for you to check out.
 
 |Game|Genre|
 |---|---|
