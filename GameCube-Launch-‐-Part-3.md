@@ -185,7 +185,7 @@ Every edition of the GameCube Launch articles had a Mario Party to talk about, a
 
 By: {% rauserpic WilHiteWarrior %}
 
-WIP text
+It is time for another superhero to take stage. Spawn: Armageddon features the titular anti-hero in a hack and slash adventure, inspired by the first 99 issues of his own dedicated comic book series. Spawn goes through fast-paced, stylish combat, with his trademark Agony Axe and chains, hellish powers, and of course firearms to ensure his enemies will be deader than dead. Collecting demon souls will allow him to buy more ammunition and upgrade himself, ensuring that he is even more deadly. And you'll have to make sure he is as deadly as possible, as this tough set will force you to go through the entire game on Hard difficulty, reaching a high rank on every mission, and not dying during missions nor losing Necroplasm. But with as epic an anti-hero as Spawn, all of these will be trivial before his might!
 
 |Game|Genre|
 |---|---|
