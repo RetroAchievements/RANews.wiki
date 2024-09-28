@@ -52,7 +52,7 @@ We talked about the first Naruto: Clash of Ninja game in the first edition of th
 
 By: {% rauserpic Excessiveiser %}
 
-WIP text
+If you were always wondering "man, I really like Mario Party but I wish I could play as Nickelodeon characters instead" then do not fear, as Nickelodeon Party Blast is here! There are many series present from the history of Nickelodeon, like Rugrats, The Wild Thornberrys, Rocket Power, and of course SpongeBob SquarePants, having a total of eight characters representing them and more than twenty stages. Various events are taking place in these stages, like basketball where you score the most goals to win with tricks earning even more points, or food fight where you are duking it out against others by piling food on them. If that wasn't enough, there are a total of six different party modes to keep your attention. The set also comes with a variety of challenges to keep you engaged, like not losing health or points in a party game, or getting more than a specified amount of points.
 
 |Game|Genre|
 |---|---|
