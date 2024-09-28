@@ -209,7 +209,7 @@ Samus Goes to the Fridge to Get a Glass of Milk 3D is a hack for Metroid Prime w
 
 By: {% rauserpic AlexGatao %} and {% rauserpic shnick1980 %}
 
-WIP text
+One of the Capcom Five titles that was meant to be an exclusive to the GameCube which... surely did not work out, Resident Evil 4 is one of the most critically acclaimed video games of all time, let alone within its own franchise. Which is interesting because it was a somewhat big shift in terms of gameplay, with it still following the survival horror theme but focusing more on action this time around, also ditching the fixed camera angles the game used to have. You control the special agent Leon S. Kennedy, returning successfully from the events of Resident Evil 2 to this time be sent out to rescue the US President's daughter who has been kidnapped by a religious cult in Spain. The entire game also takes place here, with the zombies being replaced by violent villagers called Los Ganados. Other changes to the gameplay include more results from shooting specific parts of bodies, as well as context-sensitive controls that will allow the player to pull off moves based on the situation. The game comes with a big achievement set that not only covers the story, but also the Mercenaries sidegame, where the player is tasked to get a 5-Star ranking on all levels as every playable character.
 
 |Game|Genre|
 |---|---|
