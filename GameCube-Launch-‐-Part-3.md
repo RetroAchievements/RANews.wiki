@@ -36,7 +36,7 @@ Relive the adventures of the Bleach manga in this Japanese-exclusive title now a
 
 By: {% rauserpic Snow %}
 
-WIP text
+The Jedi are in need of your help again in Star Wars: The Clone Wars. Set during the Star Wars prequel trilogy, this game features popular main characters Anakin Skywalker, Obi-Wan Kenobi, and Mace Windu playable during third-person Jedi fighting segments on foot taking on events familiar to fans of the series. The majority of the game however, is done through vehicular combat, with players having access to clone warships, starfighters, speeder bikes, and tanks, all coming with different controls to make you feel what every vehicle is capable of. If you are ready to become a Jedi Master yourself, be sure to take on every mission on the highest difficulty, as well as completing all bonus objectives. Once completed, check out the Thule Moon Academy and make it to wave 20 to ensure mastery will become yours!
 
 |Game|Genre|
 |---|---|
