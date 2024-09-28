@@ -234,7 +234,7 @@ Unleash your inner Super Saiyan and get ready for intense duels in the second in
 
 By: {% rauserpic Tybis %}
 
-WIP text
+Our favourite Edgy the Hedgy had an... interesting game for himself. Opinions on it may vary depending on who you ask, but something that cannot be denied is that it could benefit from having some quality-of-life features. That's what the team behind Shadow the Hedgehog: Reloaded thought as well, bringing a general improvement mod to the GameCube version that is available to play on RetroAchievements! The last story unlocks earlier now rather than after getting 10 separate endings, and expert mode is unlocked right after beating the last story rather than getting all A ranks. Speaking of ranks, the levels in general have been altered to allow some leeway in not fully completing the tedious objectives like killing all enemies, and S ranks have been added for those who are able to do so within a specified time and score. There are far more improvements to the gameplay as well, but to not spoil anything, I instead encourage you to check out the hack for yourself. Set developer Tybis was involved with the creation of this hack, and has come up with an excellent set that features challenges for each level besides regular completion.
 
 |Game|Genre|
 |---|---|
