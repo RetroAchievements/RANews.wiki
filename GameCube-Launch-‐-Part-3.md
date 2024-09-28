@@ -222,10 +222,11 @@ Welcome to Animal Crossing. Get ready to meet your anthropomorphic neighbors. Ma
 |Game|Genre|
 |---|---|
 |{% ragamepic 28373, 099505, Dragon Ball Z: Budokai 2 %}|3D Fighting|
+|{% ragamepic 30720, 100913, Dragon Ball Z: Budokai 2 [Subset - World Tournament] %}|3D Fighting|
 
 By: {% rauserpic NeonPug %}
 
-WIP text
+Unleash your inner Super Saiyan and get ready for intense duels in the second installment of the 3D Fighting series, Dragon Ball Z: Budokai 2! Based on the anime/manga with the same name, you take control of 34 characters, with 12 of them making their debut in this game. The character you control has a Ki bar, which allows them to perform special moves alongside regular attacks, and whoever has their health bar emptied first, loses. The modes that are able to be chosen from include the story mode called Dragon World, direct dueling, and the world tournament which is also the focus of the subset. The core set obviously focuses on completion, finishing the story mode with every character that can partake in it, as well as character-specific abilities to demonstrate the abilities they have to the max. 
 
 |Game|Genre|
 |---|---|
