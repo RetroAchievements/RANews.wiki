@@ -111,7 +111,7 @@ Set in the dystopian world of Iron Star, a rebellious robot named Glitch joins t
 
 By: {% rauserpic SporyTike %}
 
-WIP text
+Back to the farmlands we go with Harvest Moon: Magical Melody, the third game in this simulation series released on the Nintendo GameCube. Choose which gendered character you would like to play as, and settle in your new home as an exciting journey is about to unveil, involving the awakening of the Harvest Goddess who has turned herself to stone out of melancholy at the townspeople's disregard. You will be on the hunt for musical notes to awaken her, while making sure you'll take good care of your plots of land and raising animals, and becoming friendly with the townsfolk. With some you can get more than friendly, as each gender has a total of 11 bachelor- or bachelorettes to choose from and share their life with. The achievement set has a ton of interesting and unique achievements to make sure you will see everything this town has to offer.
 
 |Game|Genre|
 |---|---|
