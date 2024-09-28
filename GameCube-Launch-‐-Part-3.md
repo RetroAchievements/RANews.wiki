@@ -119,7 +119,7 @@ Back to the farmlands we go with Harvest Moon: Magical Melody, the third game in
 
 By: {% rauserpic zxmega %}
 
-WIP text
+If you grew up with SpongeBob SquarePants during the 90s and early 2000s, you may remember the hype when the first official movie was announced for our favourite yellow sponge. And with this movie came a 3D Platforming game, full of collect-a-thon goodness. Players take control over both SpongeBob and Patrick, going through 18 levels that loosely follow the storyline of the film, completing side tasks and occasionally facing a boss that was prevalent in the movie. Over time their moveset will increase, allowing levels to evolve over time. But aside from platforming, there are also a bunch of different levels like a Super Monkey Ball-like Spongeball, driving with a character who should never drive, and sliding in a small bathtub. Completion of every level will be your main objective for the achievement set, as well as doing a minimalist playthrough where you can not have any Macho of Health upgrades when collecting main tokens or defeating bosses. And of course, don't forget the speedrunning for the driving and sliding levels!
 
 |Game|Genre|
 |---|---|
