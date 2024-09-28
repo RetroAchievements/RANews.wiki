@@ -135,7 +135,7 @@ We've had golf and we've had tennis, as well as baseball in a previous edition. 
 
 By: {% rauserpic Sigma501 %}
 
-WIP text
+Capcom had a deal with Nintendo to bring five exclusive titles to their system, which... didn't exactly work out as there is now only one exclusive. That game, is P.N.03, a third-person shooter with a female mercenary protagonist fighting against berserk robots in battles where defensive and rhythmic maneuvers are the star of the show. With the powered exoskeleton attached to her spine, Vanessa can shoot out energy beams and perform powerful energy drives, and dance around enemies who portray their attack wish visual and aural cues. Through the game you'll also find a bunch of different suits, and upgrading them will be one of the objectives for the achievement set, as well as defeating bosses without using any energy. If you want to play an often overlooked hidden gem on the GameCube by a well-established publisher, then this is certainly one to check out!
 
 |Game|Genre|
 |---|---|
