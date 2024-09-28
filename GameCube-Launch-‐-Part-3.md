@@ -86,7 +86,9 @@ AiAi and friends are going bananas, as their precious bananas are stolen by the 
 
 By: {% rauserpic Gudra %}
 
-WIP text
+Ready to board down the mountains again? The sequel to 1080° Snowboarding, named 1080° Avalanche, made its snowy descent to the GameCube in style. Rather than other snowboarding games like SSX, the 1080° series focuses more at its core on racing downhill rather than performing tricks, competing against other players in over 20 courses. The titular Avalanche is new to this game, with it being the final event of every Match Race, Be sure you are up to speed, as you'll be trying to outboard an avalanche descending quickly behind you. Aside from racing though, you can still do tricks in Trick Attack, and a Gate mode where you have to race through gates failing as little as possible. And all of these are covered in the core set, as well as completing every time trial record and some special challenges. All in all, if you are a fan of skateboarding, this is a game you must not miss out on!
+
+A subset with extreme time trials were also in development, but the developer was a bit of a bad penguib so that's not happening anytime soon. Oh well, better luck next time!
 
 |Game|Genre|
 |---|---|
