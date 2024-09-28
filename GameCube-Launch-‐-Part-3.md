@@ -127,7 +127,7 @@ If you grew up with SpongeBob SquarePants during the 90s and early 2000s, you ma
 
 By: {% rauserpic Gollawiz %}
 
-WIP text
+We've had golf and we've had tennis, as well as baseball in a previous edition. But what sport could possibly be missing...? If your answer was football but extreme then you are correct! This game takes the concept of football, removes the referees because who likes them, and adds a dose of Mario personality. Each team comes with characters from across the Mario universe, with the team captain having a over-the-top Super Strike that will give two points on goal. And of course in classic Mario fashion, there are a bunch of Mario-themed items that change how the game is played. With multiple gameplay modes like Grudge Match and Cup Battles, you will have a ton of fun matches in this achievement set now available on RetroAchievements!
 
 |Game|Genre|
 |---|---|
