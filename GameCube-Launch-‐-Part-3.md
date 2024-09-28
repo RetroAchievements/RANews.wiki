@@ -20,7 +20,7 @@ Furthermore, an event for the GameCube launch is now ongoing as well. Check out 
 
 By: {% rauserpic AlexGatao %}
 
-WIP text
+While Leon and Claire are busy with the events of Resident Evil 2, Jill Valentine is in need of help to escape Raccoon City. With most of the population transformed into zombies by the T-Virus, including some hulking giants named Nemesis very much desiring your death, it won't be easy... but fortunately, you have all the tools you need! In this third-person survival horror game, outsmart and defeat you enemies by finding a variety of firearms. Doesn't matter if they are undead, a rocket launcher they ain't surviving! And if you want to control some other characters, the mercenaries minigame has you covered, where characters met throughout the story must travel from one end of Raccoon City to the other under a strict time limit, which can be extended by performing various tasks like rescuing civilians. Hard mode is required for the entire set, but with a rocket launcher at your side, those zombies will pose no threat!
 
 |Game|Genre|
 |---|---|
