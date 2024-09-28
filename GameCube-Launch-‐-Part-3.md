@@ -44,7 +44,7 @@ The Jedi are in need of your help again in Star Wars: The Clone Wars. Set during
 
 By: {% rauserpic Layton %}
 
-WIP text
+We talked about the first Naruto: Clash of Ninja game in the first edition of the GameCube Launch. If you have played that and are looking for more, then fret not as we also have a set for the sequel available on RetroAchievements! This game's story covers Naruto's graduation from the Academy to the end of the Chūnin Exams, with additional fights being able to be unlocked that cover details of the story not extensively covered in the anime. Play through the story with a total of 20 characters, as well as other modes like Arcade and VS modes. New in this game is the option of 4-way brawls in the new Oboro mode, tasking you with defeating as many haze clones as possible before running out of health. All of these are available in the achievement set, as well as specific challenges for story missions that fans of the series are sure to enjoy.
 
 |Game|Genre|
 |---|---|
