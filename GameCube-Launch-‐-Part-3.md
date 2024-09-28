@@ -177,7 +177,7 @@ Jack in, Mega Man! The popular Battle Network spin-off series of Mega Man games 
 
 By: {% rauserpic TeddyWestside %}
 
-WIP text
+Every edition of the GameCube Launch articles had a Mario Party to talk about, and today we reach the final one--at least, for this rollout. Mario Party 6th is, as the title indicates, the sixth installment in this party spin-off series, where friendships are put to the test in exhilarating minigames. One wrong move can potentially cost you the game... or another player just ends up lucky and steals everything anyway, oops! Unique to this game is the day-and-night system, which is also the main plot of the story mode, where representatives of the sun and moon are dueling each other to see who is more popular. Aside from that new feature, the game mostly plays how you expect it to: go through various modes and play up to 82 minigames in a variety of modes, with the achievement set making the most out of each mode. It is a tough set, so be sure to bring your skills to the table... or pray to lady luck!
 
 |Game|Genre|
 |---|---|
