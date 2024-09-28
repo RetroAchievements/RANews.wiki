@@ -189,19 +189,11 @@ It is time for another superhero to take stage. Spawn: Armageddon features the t
 
 |Game|Genre|
 |---|---|
-|{% ragamepic 30122, 099073, Metal Gear Solid: The Twin Snakes - Special Disc %}|Action, Stealth|
-
-By: {% rauserpic WilHiteWarrior %}
-
-WIP text
-
-|Game|Genre|
-|---|---|
 |{% ragamepic 25428, 098947, Bomberman Jetters %}|Action, 3D Platforming|
 
 By: {% rauserpic LiveFastCyYoung %}
 
-WIP text
+Bomberman would see his own animated TV series named Bomberman Jetters, where he gained weird realistic eyes. Sorry, I just can't get past those eyes. Anyway, ignoring what I have to say, it was a given that this series would come with a game adaptation, and that it did! Building on the action-adventure gameplay style established by Bomberman Generation, players control Bomberman who, as always, uses bombs to take care of his enemies. These come with different elemental attributes, that are also used to solve puzzles to finish the stage. Also returning to this game are the Charabombs, Pokemon-like creatures that have made a few appearances in previous games. Bomberman can use them for gameplay, with the new adition being that they can evolve and change their appearance and abilities. Evolving these Charabombs and completing each level will be your main objective for this achievement set, but in classic Bomberman fashion, we of course can not forget about the classic maze gameplay that is included as a sidemode!
 
 |Game|Genre|
 |---|---|
