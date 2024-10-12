@@ -165,7 +165,7 @@ All of this is completed with a nice bow that is Yoko Kanno, the legendary music
 * Write-up by: {% rauserpic puroseki %}
 
 <figure style="text-align:center;float:right;width:50%;height:50%">
-<img src="https://i.postimg.cc/Vk4nZ3HN/Zapper-Laser.png">
+<img src="https://tasvideos.org/media/2917M.jpg">
 <figcaption></figcaption>
 </figure>
 
