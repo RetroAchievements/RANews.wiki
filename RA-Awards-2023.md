@@ -417,3 +417,171 @@ By: {% rauserpic Bedtime %}
 |Game|Console|Genre|
 |---|---|---|
 |{% ragamepic 084957, 13930, The Oregon Trail %}|Apple II|Educational, Management Simulation|
+
+### Best Arcadia 2001 Set
+By: {% rauserpic Pudpod %} and {% rauserpic StingX2 %}
+
+|Game|Console|Genre|
+|---|---|---|
+|{% ragamepic 078064, 21580, Blackjack and Poker %}|Arcadia 2001|Casino, Poker|
+
+### Best Arduboy Set
+By: {% rauserpic Hexadigital %}
+
+|Game|Console|Genre|
+|---|---|---|
+|{% ragamepic 073709, 23778, Tiny-DDug %}|Arduboy|Arcade|
+
+### Best Arduboy Set
+By: {% rauserpic Hexadigital %}
+
+|Game|Console|Genre|
+|---|---|---|
+|{% ragamepic 073709, 23778, Tiny-DDug %}|Arduboy|Arcade|
+
+### Best Atari Lynx Set
+By: {% rauserpic TheMysticalOne %}
+
+|Game|Console|Genre|
+|---|---|---|
+|{% ragamepic 068018, 10857, Shadow of the Beast %}|Atari Lynx|Action-Adventure, 2D Platforming|
+
+### Best Fairchild F Set
+By: {% rauserpic Maximdraco %}
+
+|Game|Console|Genre|
+|---|---|---|
+|{% ragamepic 074265, 10290, Videocart-02: Desert Fox & Shooting Gallery %}|Fairchild Channel F|Action|
+
+### Best Magnavox Odyssey 2 Set
+By: {% rauserpic ladynadiad %}
+
+|Game|Console|Genre|
+|---|---|---|
+|{% ragamepic 069093, 22680, Speedway + Spin-out + Crypto-logic %}|Magnavox Odyssey 2|Racing, Puzzle, Compilation|
+
+### Best Neo Geo Pocket Set
+By: {% rauserpic MelodyAsh %}
+
+|Game|Console|Genre|
+|---|---|---|
+|{% ragamepic 069469, 14397, SNK vs. Capcom: Card Fighters 2: Expand Edition %}|Neo Geo Pocket|Strategy, Collectible Card Game|
+
+### Best PC-8000/8800 Set
+By: {% rauserpic Cadaxar %}
+
+|Game|Console|Genre|
+|---|---|---|
+|{% ragamepic 065749, 21935, Dragon Knight %}|PC-8000/8800|Dungeon Crawl|
+
+### Best PC-FX Set
+By: {% rauserpic Sines %}
+
+|Game|Console|Genre|
+|---|---|---|
+|{% ragamepic 070235, 16467, Tokimeki Card Paradise: Koi no Royal Straight Flush %}|PC-FX|Card Game|
+
+### Best Pokémon Mini Set
+By: MGNS8M
+
+|Game|Console|Genre|
+|---|---|---|
+|{% ragamepic 066241, 22050, \~Homebrew\~ Bat Trip %}|Pokemon Mini|Arcade|
+
+### Best Sega CD Set
+By: {% rauserpic ladynadiad %}
+
+|Game|Console|Genre|
+|---|---|---|
+|{% ragamepic 069837, 12871, Vay %}|Sega CD|Turn-based RPG|
+
+### Best Vectrex Set
+By: {% rauserpic Sines %}
+
+|Game|Console|Genre|
+|---|---|---|
+|{% ragamepic 037348, 2124, Star Trek: The Motion Picture %}|Vectrex|Space Flight Simulation|
+
+### Hardest Achievement
+By: {% rauserpic suspect15 %}
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/372249.png">
+
+<big><pre>
+[Sub 20-Minute Warpless Run! (100)](https://retroachievements.org/achievement/329896)
+_Complete Super Mario Bros. warpless in under 20 minutes. _
+</pre></big>
+
+### Best Discord Streamer: {% rauserpic Blazekickn %}
+Runner-up: {% rauserpic wolfman2000 %}
+
+### Best Site Cleanup Member: {% rauserpic Excessiveiser %}
+Runner-up: {% rauserpic Blazekickn %}
+
+### Best Manual Unlock Member: {% rauserpic Searo %}
+
+### Best DevQuest: {% ragamepic 073716, 22564, [DevQuest 018] Subset Station (Events) %}
+Runner-up: {% ragamepic 083449, 22565, [DevQuest 019] Wheel of Genres (Events) %}
+
+### Best Events Team Member: {% rauserpic StingX2 %}
+Runner-ups: {% rauserpic Sutarion %}, {% rauserpic AuburnRDM %}, and {% rauserpic Bendyhuman %}
+
+### Help Me Hero: {% rauserpic ladynadiad %}
+
+### Best Art Helper: {% rauserpic Gollawiz %}
+
+### Best Code Reviewer: {% rauserpic TheMysticalOne %}
+
+### Best Returning Developer: {% rauserpic DanielARP %}
+
+### Ticket Wizard: {% rauserpic ladynadiad %}
+
+### Best RA Twitch Streamer: {% rauserpic Sarconius %}
+
+### Best Play Tester: {% rauserpic Piccolo %}
+
+### Best On Air RA Event Personality: {% rauserpic TimeCrush %}
+
+### Best Scott: {% rauserpic Scott %}
+
+### Best RANews Cover
+
+![cover](https://github.com/user-attachments/assets/f03d3cf2-ff6f-4e88-a3e2-fb49bcecec03)
+
+### Best New Event: Final Fantasy V: Four Job Fiesta
+
+### Best Returning Event: Achievement of the Week
+
+### Best New Rule or Guideline: Sets Requiring Progression Achievements and Marked
+
+### Best Starboard Meme: Carl-bot giving the middle finger to Raichi
+
+### Best Emote
+
+![Emote](https://github.com/user-attachments/assets/9ab79e96-a3cd-4658-8d7e-f9237a9f64c0)
+
+### Best New System: Nintendo DSi
+
+### Most Wanted System: GameCube
+
+### Most Accidentally Pinger User: {% rauserpic Achievess %}
+
+### Best Moderator: {% rauserpic AuburnRDM %}
+
+### Penguin of the Year: {% rauserpic Gudra %}
+
+### Best Mascot: Cheevo
+
+### Best Gauntlet Helper: {% rauserpic tomojin %}
+
+### Best Writing Team Member: {% rauserpic Nepiki %}
+
+### Best QA Family Member Overall: {% rauserpic televandalist %}
+
+### Best DevComp Member: {% rauserpic Fridge %}
+
+### Best QA-Maintainer Member: {% rauserpic suspect15 %}
+
+### Best New Team: Playtesters 2.0
+
+### Best New Feature: Beaten Game Status and Leaderboard Rankings
