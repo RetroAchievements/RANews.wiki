@@ -167,7 +167,7 @@ By: {% rauserpic MaddieKittyTV %}
 
 | Game                                                     | Console   | Genre          |
 | -------------------------------------------------------- | --------- | -------------- |
-| {% ragamepic 24049, 074674, mebrew\ \~,~ Black Castle %} | Mega Duck | 2D Platforming |
+| {% ragamepic 24049, 074674, \~Homebrew\~ Black Castle %} | Mega Duck | 2D Platforming |
 
 Runner-up: {% ragamepic 10793, 068483, Pile Wonder %} by {% rauserpic DoctorV %}
 
@@ -176,7 +176,7 @@ By: {% rauserpic kmpers %}
 
 | Game                                                  | Console   | Genre                |
 | ----------------------------------------------------- | --------- | -------------------- |
-| {% ragamepic 3440, 060823, ouse  The,of ead  the,2 %} | Dreamcast | Rail Shooter, Horror |
+| {% ragamepic 3440, 060823, The House of the Dead 2 %} | Dreamcast | Rail Shooter, Horror |
 
 Runner-ups: {% ragamepic 26475, 083828, Sonic Adventure Tournament Disk %} by {% rauserpic SlashTangent %} and {% ragamepic 3859, 051577, Resident Evil 2 %} by {% rauserpic AlexGatao %} and {% rauserpic shnick1980 %}
 
@@ -221,7 +221,7 @@ By: {% rauserpic QuinnWasTaken %}
 
 | Game                                            | Console       | Genre            |
 | ----------------------------------------------- | ------------- | ---------------- |
-| {% ragamepic 13228, 070079, he  Ecco,Dolphin %} | Master System | Action-Adventure |
+| {% ragamepic 13228, 070079, Ecco the Dolphin %} | Master System | Action-Adventure |
 
 Runner-ups: {% ragamepic 10010, 072351, Sonic Chaos %} by {% rauserpic Sutarion %}, {% ragamepic 10736, 072140, Sonic Blast %} by {% rauserpic japinhamaluco321 %}, and {% ragamepic 20601, 074753, Mickey's Ultimate Challenge %} by {% rauserpic MaddieKittyTV %}
 
@@ -248,7 +248,7 @@ By: {% rauserpic Clymax %}
 
 | Game                                                    | Console    | Genre       |
 | ------------------------------------------------------- | ---------- | ----------- |
-| {% ragamepic 23873, 085661, ing  The,of Fighters '97 %} | Neo Geo CD | 2D Fighting |
+| {% ragamepic 23873, 085661, The King of Fighters '97 %} | Neo Geo CD | 2D Fighting |
 
 Runner-ups: {% ragamepic 9162, 086967, Windjammers %} by {% rauserpic voiceofautumn %}, {% ragamepic 9156, 083764, Tengai Makyou: Shinden \| Far East of Eden: Kabuki Klash %} by {% rauserpic Schengo %}, and {% ragamepic 23803, 082990, Puzzle Bobble \| Bust-A-Move %} by {% rauserpic MaddieKittyTV %}
 
@@ -277,7 +277,7 @@ By: {% rauserpic Amir96lx %}
 | --------------------------------- | ----------- | -------------- |
 | {% ragamepic 17216, 084364, N+ %} | Nintendo DS | 2D Platforming |
 
-Runner-up: {% ragamepic 9852, 090473, iamond  Pokémon,Version %} by {% rauserpic Tayadaoc %}
+Runner-up: {% ragamepic 9852, 090473, Pokémon Diamond Version %} by {% rauserpic Tayadaoc %}
 
 ### Best Nintendo DSi Set
 By: {% rauserpic TheMysticalOne %}
