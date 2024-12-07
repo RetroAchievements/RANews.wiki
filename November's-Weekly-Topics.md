@@ -31,77 +31,24 @@ Of course, bringing a series back is not always as easily said as done. User end
 
 |Series mentioned|||||
 |---|---|---|---|---|
-||||||
-||||||
-||||||
-||||||
+|Ape Escape|Bangai-O|Banjo-Kazooie|Bloody Roar|Brandish|
+|Breath of Fire|Burnout|Castlevania|Chibi-Robo|Chrono|
+|Dark Cloud|Darkstalkers|Def Jam|Dino Crisis|Dizzy|
+|DonPachi|Donkey Kong Country|F-Zero|F.E.A.R|Final Fight|
+|Forbidden Siren|Golden Sun|Guitar Hero|Hamtaro (YES!!)|Hotel Dusk|
+|Hydlide|Infamous|Jak and Daxter|Jazz Jackrabbit|Kameo|
+|Katamari|Kururin|Lufia|Luminous Arc|Max Payne|
+|Midnight Club|Mother|Onimusha|Parappa the Rapper|Parasite Eve|
+|Punch-Out|Quake|Rayman|Ridge Racer|SSX|
+|Shining|Sin & Punishment|Sly Cooper|Splinter Cell|Star Wars KOTOR|
+|Starfy|Suikoden|System Shock|Team Fortress|Tenchu|
+|Thief|Timesplitters|Tomba|Tomodachi Collection|Toshinden|
+|Twisted Metal|Ultima|Viva Pinata|Wario Land|Xanadu|
 
-DonPachi
-Lufia
-Suikoden
-Kururin
-F-Zero
-Burnout
-Ridge Racer
-Team Fortress
-Ape Escape
-SSX
-Sly Cooper
-Xanadu
-Hydlide
-Darkstalkers
-Viva Pinata
-Kameo
-Bangai-O
-Golden Sun
-Twisted Metal
-Brandish
-Forbidden Siren
-Thief
-Punch-Out
-Banjo-Kazooie
-Chrono
-Wario Land
-Rayman
-Starfy
-Dark Cloud
-Parasite Eve
-Final Fight
-Donkey Kong Country
-Tenchu
-Onimusha
-Ultima
-Dino Crisis
-Shining
-Luminous Arc
-Hotel Dusk
-Hamtaro
-Jazz Jackrabbit
-Breath of Fire
-Tomodachi Collection
-Midnight Club
-Underutilized Lego sub-series
-Tomba
-Dizzy
-Star Wars KOTOR
-Castlevania
-Def Jam
-Max Payne
-Guitar Hero
-Parappa the Rapper
-Katamari
-Splinter Cell
-Bloody Roar
-System Shock
-F.E.A.R
-Quake
-Toshinden
-Sin & Punishment
-Infamous
-Chibi-Robo
-Jak and Daxter
-Mother
-Timesplitters
+# November 18th - November 24th
+## How do you decide on what game to play next, and as a bonus for developers, what set to develop next?
+
+_"If there is one thing we gamers are (not) good at, it's deciding on what game to play next. Often we even end up spending more time on thinking about what to play than actually playing the game. But hey, maybe you have a consistent way of deciding what is up next on the list? Are events a motivator for you, or do you perhaps use the Game Suggestions or Random Set feature on RetroAchievements to help you pick a new game? Maybe you have a completely original way of picking games, like using a random generator or doing your own personal challenge? And if you are a developer on RA: what motivates your choices when it comes to picking games for development? All those questions are part of this week's topic! "_
 
 ***
 
