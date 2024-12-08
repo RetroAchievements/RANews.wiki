@@ -1,12 +1,15 @@
 # [Home](Home)
 
+## December 2024
+- [Milestones](Milestones-December-2024)
+- [RAnniversary](RAnniversary-December-2024)
+- [Play This Set](Play-This-Set-December-2024)
+- [Wish This Set](Wish-this-Set-December-2024)
+- [Top Masteries](Top-Masteries-December-2024)
+- [RA Fan Art](RA-Fan-Art-December-2024)
+
 ## November 2024
-- [Milestones](Milestones-November-2024)
-- [RAnniversary](RAnniversary-November-2024)
-- [Play This Set](Play-This-Set-November-2024)
-- [Wish This Set](Wish-this-Set-November-2024)
-- [Top Masteries](Top-Masteries-November-2024)
-- [RA Fan Art](RA-Fan-Art-November-2024)
+[Milestones](Milestones-November-2024) - [RAnniversary](RAnniversary-November-2024) - [Play This Set](Play-This-Set-November-2024) - [Wish This Set](Wish-this-Set-November-2024) - [Top Masteries](Top-Masteries-November-2024) - [RA Fan Art](RA-Fan-Art-November-2024)
 
 ## October 2024
 [Milestones](Milestones-October-2024) - [RAnniversary](RAnniversary-October-2024) - [Play This Set](Play-This-Set-October-2024) - [Wish This Set](Wish-this-Set-October-2024) - [Top Masteries](Top-Masteries-October-2024) - [RA Fan Art](RA-Fan-Art-October-2024)
