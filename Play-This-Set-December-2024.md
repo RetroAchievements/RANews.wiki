@@ -126,15 +126,15 @@ The achievement lists are very simple for all 3 of these games, being to get a h
 
 Overall Scores:
 
-* Ball: (Originally Completed December 31st 2023)
+Ball: (Originally Completed December 31st 2023)
 * Gameplay: 5/10
 * Achievement Set: 7/10
 
-* Flagman: (Originally Completed November 15th 2024)
+Flagman: (Originally Completed November 15th 2024)
 * Gameplay: 3/10
 * Achievement Set: 6/10
 
-* Vermin: (Originally Completed September 28th 2024)
+Vermin: (Originally Completed September 28th 2024)
 * Gameplay: 7/10
 * Achievement Set: 7/10
 
