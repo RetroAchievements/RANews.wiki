@@ -7,7 +7,7 @@
 - [Wish This Set](Wish-this-Set-January-2025)
 - [Top Masteries](Top-Masteries-January-2025)
 - [RA Fan Art](RA-Fan-Art-December-2025)
-- [Editorial](Editorial:-The-New-RA-Controller-by-jamesbuc)
+- [Editorial](Editorial-The-New-RA-Controller-by-jamesbuc)
 
 ## December 2024
 [Milestones](Milestones-December-2024) - [RAnniversary](RAnniversary-December-2024) - [Play This Set](Play-This-Set-December-2024) - [Wish This Set](Wish-this-Set-December-2024) - [Top Masteries](Top-Masteries-December-2024) - [RA Fan Art](RA-Fan-Art-December-2024)
