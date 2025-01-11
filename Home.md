@@ -143,7 +143,7 @@ This is a link to the page for {% rasystem 3do, 3DO %} sets.
 
 ### rasystempic
 
-Displays the system name and icons as a link to the system's page. 
+Displays the system name and icon as a link to the system's page. 
 
 Syntax:
 ```
