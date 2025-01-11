@@ -13,7 +13,7 @@ Use this wiki to create drafts for your article or even just as a sandbox to pra
 
 RAnews has some custom syntax that can be used within markdown to make it easier to display games, sets, users, and systems. These produce inline HTML to format the the resultant text and images nicely within RANews. The sections below describe the available shorthands, including example syntax as well as the output when RANews is generated.
 
-Syntax:
+The general syntax for the shorthand is as follows:
 ```
 {% KEYWORD PARAM_1, PARAM_2, ... %}
 ```
