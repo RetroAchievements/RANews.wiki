@@ -205,7 +205,7 @@ The table below shows the `SYSTEM_ID` and `SYSTEM_SHORTNAME` that can be used in
 | 76        | pccd             | PC Engine CD/TurboGrafx-CD  | ![pccd](https://static.retroachievements.org/assets/images/system/pccd.png)             |
 | 47        | 8088             | PC-8000/8800                | ![8088](https://static.retroachievements.org/assets/images/system/8088.png)             |
 | 49        | pc-fx            | PC-FX                       | ![pc-fx](https://static.retroachievements.org/assets/images/system/pc-fx.png)           |
-| 12        | psx              | PlayStation                 | ![psx](https://static.retroachievements.org/assets/images/system/psx.png)               |
+| 12        | ps1              | PlayStation                 | ![psx](https://static.retroachievements.org/assets/images/system/ps1.png)               |
 | 21        | ps2              | PlayStation 2               | ![ps2](https://static.retroachievements.org/assets/images/system/ps2.png)               |
 | 41        | psp              | PlayStation Portable        | ![psp](https://static.retroachievements.org/assets/images/system/psp.png)               |
 | 24        | mini             | Pokémon Mini                | ![mini](https://static.retroachievements.org/assets/images/system/mini.png)             |
