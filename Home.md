@@ -11,7 +11,7 @@ Use this wiki to create drafts for your article or even just as a sandbox to pra
 
 # Markdown Shorthand
 
-Below is example syntax within the markdown as well as the output when RANews is generated
+RAnews has some custom syntax that can be used within markdown to make it easier to display games, sets, users, and systems. These produce inline HTML to format the the resultant text and images nicely within RANews. The sections below describe the available shorthands, including example syntax as well as the output when RANews is generated.
 
 Syntax:
 ```
@@ -22,7 +22,7 @@ Syntax:
 
 ### rauser
 
-Displays the username as a link to the user's RetroAchievement page.
+Displays the username as a link to the user's page.
 
 Syntax:
 ```
@@ -38,7 +38,7 @@ This is a link to the page for {% rauser MrOwnership %}.
 
 ### rauserpic
 
-Displays the username and avatar as a link to the user's RetroAchievement page.
+Displays the username and avatar as a link to the user's page.
 
 Syntax:
 ```
@@ -55,7 +55,7 @@ This is a link to the page for {% rauserpic MrOwnership %}.
 
 ### ragame
 
-Displays the game name as a link to the game's RetroAchievement page.
+Displays the game name as a link to the game's page.
 
 Syntax:
 ```
@@ -70,7 +70,7 @@ This is a link to the page for {% ragame 3780, Pokémon XD: Gale of Darkness %}.
 
 ### ragamepic
 
-Displays the game name and icon as a link to the game's RetroAchievement page. This will use the 96x96 icon size and is intended to be used by itself on a line or within a table.
+Displays the game name and icon as a link to the game's page. This will use the 96x96 icon size and is intended to be used by itself on a line or within a table.
 
 Syntax:
 ```
@@ -89,7 +89,7 @@ Example:
 
 ### raach
 
-Displays the achievements name as a link to the achievement's RetroAchievement page.
+Displays the achievements name as a link to the achievement's page.
 
 Syntax:
 ```
@@ -104,7 +104,7 @@ This is a link to the page for {% raach 342, Giddy Up! %}.
 
 ### raachpic
 
-Displays the achievements name and badge as a link to the achievement's RetroAchievement page. This will use the 64x64 badge size and is intended to be used by itself on a line or within a table.
+Displays the achievements name and badge as a link to the achievement's page. This will use the 64x64 badge size and is intended to be used by itself on a line or within a table.
 
 Syntax:
 ```
@@ -123,7 +123,7 @@ Example:
 
 ### rasystem
 
-Displays the system name as a link to the system's RetroAchievement page. 
+Displays the system name as a link to the system's page. 
 
 Syntax:
 ```
@@ -143,7 +143,7 @@ This is a link to the page for {% rasystem 3do, 3DO %} sets.
 
 ### rasystempic
 
-Displays the system name and iconas a link to the system's RetroAchievement page. 
+Displays the system name and icons as a link to the system's page. 
 
 Syntax:
 ```
