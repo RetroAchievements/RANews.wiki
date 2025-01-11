@@ -1,12 +1,15 @@
 # [Home](Home)
 
+## January 2025
+- [Milestones](Milestones-January-2025)
+- [RAnniversary](RAnniversary-January-2025)
+- [Play This Set](Play-This-Set-January-2025)
+- [Wish This Set](Wish-this-Set-January-2025)
+- [Top Masteries](Top-Masteries-January-2025)
+- [RA Fan Art](RA-Fan-Art-December-2025)
+
 ## December 2024
-- [Milestones](Milestones-December-2024)
-- [RAnniversary](RAnniversary-December-2024)
-- [Play This Set](Play-This-Set-December-2024)
-- [Wish This Set](Wish-this-Set-December-2024)
-- [Top Masteries](Top-Masteries-December-2024)
-- [RA Fan Art](RA-Fan-Art-December-2024)
+[Milestones](Milestones-December-2024) - [RAnniversary](RAnniversary-December-2024) - [Play This Set](Play-This-Set-December-2024) - [Wish This Set](Wish-this-Set-December-2024) - [Top Masteries](Top-Masteries-December-2024) - [RA Fan Art](RA-Fan-Art-December-2024)
 
 ## November 2024
 [Milestones](Milestones-November-2024) - [RAnniversary](RAnniversary-November-2024) - [Play This Set](Play-This-Set-November-2024) - [Wish This Set](Wish-this-Set-November-2024) - [Top Masteries](Top-Masteries-November-2024) - [RA Fan Art](RA-Fan-Art-November-2024)
@@ -37,6 +40,3 @@
 
 ## February 2024
 [Milestones](Milestones-February-2024) - [RAnniversary](RAnniversary-February-2024) - [Play This Set](Play-This-Set-February-2024) - [Wish This Set](Wish-this-Set-February-2024) - [Top Masteries](Top-Masteries-February-2024) - [RA Fan Art](RA-Fan-Art-February-2024) - [RIU Editorial 1: If I Had an Xbox by Campingcam](If-I-Had-an-Xbox-by-Campingcam) - [RIU Editorial 2: IWDM's Top 10 Video Games of 1995](IWDM's-Top-10-Video-Games-of-1995)
-
-## January 2024
-[Milestones](Milestones-January-2024) - [RAnniversary](RAnniversary-January-2024) - [Play This Set](Play-This-Set-January-2024) - [Wish This Set](Wish-this-Set-January-2024) - [Top Masteries](Top-Masteries-January-2024) - [It's a Long Way to the Top](Long-Way-to-the-Top-January-2024) - [crrool interview by sioneus](crrool-interview-by-sioneus) - [Rack It Up: Editorials](https://github.com/RetroAchievements/RANews/wiki/Rack-It-Up:-Editorials)
