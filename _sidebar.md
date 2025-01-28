@@ -5,6 +5,7 @@
 - [RAnniversary](RAnniversary-January-2025)
 - [Play This Set](Play-This-Set-January-2025)
 - [Wish This Set](Wish-this-Set-January-2025)
+- [Current Events](Current-Events-January-2025)
 - [Top Masteries](Top-Masteries-January-2025)
 - [RA Fan Art](RA-Fan-Art-January-2025)
 - [Editorial](Editorial%3A-The-New-RA-Controller-by-jamesbuc)
