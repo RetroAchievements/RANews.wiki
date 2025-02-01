@@ -26,7 +26,7 @@ Displays the username as a link to the user's page.
 
 Syntax:
 ```
-{% rauserpic USERNAME %}
+{% rauser USERNAME %}
 ```
 
 Example:
