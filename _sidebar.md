@@ -8,7 +8,7 @@
 - [Current Events](Current-Events-February-2025)
 - [Top Masteries](Top-Masteries-February-2025)
 - [RA Fan Art](RA-Fan-Art-February-2025)
-- [RAPatches/LLA](RA-Patched-LLA-February-2025)
+- [RAPatches/LLA](RA-Patches-LLA-February-2025)
 
 ## January 2025
 [Milestones](Milestones-January-2025) - [RAnniversary](RAnniversary-January-2025) - [Play This Set](Play-This-Set-January-2025) - [Wish This Set](Wish-this-Set-January-2025) - [Current Events](Current-Events-January-2025) - [Top Masteries](Top-Masteries-January-2025) - [RA Fan Art](RA-Fan-Art-January-2025) - [Editorial](Editorial%3A-The-New-RA-Controller-by-jamesbuc)
