@@ -112,21 +112,21 @@ LEVEL 1
 * Defeat Mothra Imago and Beat Level 1: Osaka [Pts 5]
 
 LEVEL 2
-**Defeat Super-X [Pts 2]**
-**Defeat Anguirus [Pts 2]**
-**Defeat Biollante (Rose Form) [Pts 3]**
-**Defeat Super-X2 [Pts 3]**
-**Defeat Biollante and Beat Level 2: Lake Ashino [Pts 5]**
+*Defeat Super-X [Pts 2]
+*Defeat Anguirus [Pts 2]
+*Defeat Biollante (Rose Form) [Pts 3]
+*Defeat Super-X2 [Pts 3]
+*Defeat Biollante and Beat Level 2: Lake Ashino [Pts 5]
 
 LEVEL 3
-**Defeat Hedorah (Flying Form) [Pts 3]**
-**Defeat Manda [Pts 3]**
-**Defeat Gabara [Pts 3]**
-**Defeat Kamacuras 1 [Pts 1]**
-**Defeat Another Kamacuras [Pts 1]**
-**Defeat Kumonga [Pts 3]**
-**Defeat Yet Another Kamacuras [Pts 1]**
-**Defeat Hedorah and Beat Level 3: Mt. Fuji [Pts 5]**
+*Defeat Hedorah (Flying Form) [Pts 3]
+*Defeat Manda [Pts 3]
+*Defeat Gabara [Pts 3]
+*Defeat Kamacuras 1 [Pts 1]
+*Defeat Another Kamacuras [Pts 1]
+*Defeat Kumonga [Pts 3]
+*Defeat Yet Another Kamacuras [Pts 1]
+*Defeat Hedorah and Beat Level 3: Mt. Fuji [Pts 5]
 
 LEVEL 4
 * Defeat King Ghidorah [Pts 5]
@@ -140,13 +140,13 @@ LEVEL 4
 * Defeat Mecha-King Ghidorah and Beat Level 4: Nagoya [Pts 10]
 
 LEVEL 5
-**Defeat Mechagodzilla (Flying) [Pts 3]**
-**Defeat Fake Godzilla [Pts 3]**
-**Defeat Mechagodzilla [Pts 5]**
-**Defeat Varan [Pts 3]**
-**Defeat Titanosaurus [Pts 3]**
-**Defeat Rodan [Pts 3]**
-**Defeat Super Mechagodzilla and Beat Level 5: Tokyo [Pts 25]**
+*Defeat Mechagodzilla (Flying) [Pts 3]
+*Defeat Fake Godzilla [Pts 3]
+*Defeat Mechagodzilla [Pts 5]
+*Defeat Varan [Pts 3]
+*Defeat Titanosaurus [Pts 3]
+*Defeat Rodan [Pts 3]
+*Defeat Super Mechagodzilla and Beat Level 5: Tokyo [Pts 25]
 
 <br clear="right"/>
 
