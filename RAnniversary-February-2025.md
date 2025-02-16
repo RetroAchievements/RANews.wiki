@@ -4,30 +4,31 @@ This brief column highlights yearly user anniversaries, as well as yearly develo
 
 ## Developer Anniversaries
 
-| 1  | Xanders08     | 2/25/2018 | 7 |
-|----|---------------|-----------|---|
-| 2  | Enddox**        | 2/9/2019  | 6 |
-| 3  | stfN1337**      | 2/9/2019  | 6 |
-| 4  | MrGauss**       | 2/11/2019 | 6 |
-| 5  | Selliato**      | 2/12/2019 | 6 |
-| 6  | Searo         | 2/17/2019 | 6 |
-| 7  | Stax**          | 2/18/2019 | 6 |
-| 8  | AlmightyXor   | 2/14/2020 | 5 |
-| 9  | retrogavsn    | 2/14/2020 | 5 |
-| 10 | BrunoKiko**     | 2/19/2020 | 5 |
-| 11 | mario2188**     | 2/19/2020 | 5 |
-| 12 | voiceofautumn** | 2/29/2020 | 5 |
-| 13 | shnick1980**    | 2/4/2021  | 4 |
-| 14 | guineu**        | 2/26/2021 | 4 |
-| 15 | ladynadiad    | 2/6/2022  | 3 |
-| 16 | GameZone      | 2/27/2022 | 3 |
-| 17 | thegotoguyy**   | 2/1/2023  | 2 |
-| 18 | acheaplemon   | 2/1/2023  | 2 |
-| 19 | andreemendess | 2/14/2023 | 2 |
-| 20 | ZamArch       | 2/28/2023 | 2 |
-| 21 | Gudra         | 2/4/2024  | 1 |
-| 22 | Yurana        | 2/5/2024  | 1 |
-| 23 | DrewMHax0r    | 2/29/2024 | 1 |
+| #  | Developer     | Date Promoted | Anniversary Year |
+|----|---------------|---------------|------------------|
+| 1  | Xanders08     | 2/25/2018     | 7                |
+| 2  | Enddox**        | 2/9/2019      | 6                |
+| 3  | stfN1337**      | 2/9/2019      | 6                |
+| 4  | MrGauss**       | 2/11/2019     | 6                |
+| 5  | Selliato**      | 2/12/2019     | 6                |
+| 6  | Searo         | 2/17/2019     | 6                |
+| 7  | Stax**          | 2/18/2019     | 6                |
+| 8  | AlmightyXor   | 2/14/2020     | 5                |
+| 9  | retrogavsn    | 2/14/2020     | 5                |
+| 10 | BrunoKiko**     | 2/19/2020     | 5                |
+| 11 | mario2188**     | 2/19/2020     | 5                |
+| 12 | voiceofautumn** | 2/29/2020     | 5                |
+| 13 | shnick1980**    | 2/4/2021      | 4                |
+| 14 | guineu**        | 2/26/2021     | 4                |
+| 15 | ladynadiad    | 2/6/2022      | 3                |
+| 16 | GameZone      | 2/27/2022     | 3                |
+| 17 | thegotoguyy**   | 2/1/2023      | 2                |
+| 18 | acheaplemon   | 2/1/2023      | 2                |
+| 19 | andreemendess** | 2/14/2023     | 2                |
+| 20 | ZamArch       | 2/28/2023     | 2                |
+| 21 | Gudra         | 2/4/2024      | 1                |
+| 22 | Yurana        | 2/5/2024      | 1                |
+| 23 | DrewMHax0r    | 2/29/2024     | 1                |
 
 ** No Longer Active
 
