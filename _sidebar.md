@@ -1,5 +1,5 @@
 # [Home](Home)
-- [Current Events](Current-Events-Tracking)
+- [Current Events Tracking](Current-Events-Tracking)
 
 ## February 2025
 - [Milestones](Milestones-February-2025)
