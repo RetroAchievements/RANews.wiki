@@ -31,14 +31,14 @@
 ## Dev Jam
 - Event Summary: Develop achievement sets for consoles that never had a rollout
 - Event Information: https://docs.retroachievements.org/developer-docs/devjam.html
-- Tracking/Site Page: https://retroachievements.org/game/20000 ??, https://retroachievements.org/hub/17680
+- Tracking/Site Page: https://retroachievements.org/game/20000, https://retroachievements.org/hub/17680
 - Duration: Ongoing - Apple II jam ends February 28th, 2025
 - Host(s): tele & AuburnRDM
 
 ## PlayJam 
 - Event Summary: Play games developed during the previous DevJam
 - Event Information: https://retroachievements.org/viewtopic.php?t=28915
-- Tracking/Site Page: https://docs.google.com/spreadsheets/d/1sV5oVGOQzsD9G9Zz-WEt7rMCPZWXeCXHLMGGLbdJfW0/pubhtml?gid=644470537&amp;single=true#
+- Tracking/Site Page: https://docs.google.com/spreadsheets/d/e/2PACX-1vQno3CWe5hz5XtB7MGJc6DmnIqSDeNFy1RQg7bs_mXuZhqVlGb07vVVzsFqP2gj5MxMHvtehiHhwTQD/pubhtml?gid=1186840978&amp;single=true
 - Duration: Ongoing - Games are changed every 3 months.  Season 5 (PC-8800) ends February 28th, 2025.
 - Host(s): Sutarion & AuburnRDM
 
@@ -59,7 +59,9 @@
 ## Leaderboards of the Month
 - Event Summary: Compete against other players to top the selected leaderboard.
 - Event Information: https://retroachievements.org/viewtopic.php?t=19693
-- Tracking/Site Page: https://retroachievements.org/viewtopic.php?t=19693
+- Tracking/Site Page: 
+     - Main Badge: https://docs.google.com/spreadsheets/d/1VSbe9mDHFW0m8lJ-eHRwnFnyei8yFexHVCrFLZMt2sc/edit?gid=0#gid=0
+     - Season 1: https://docs.google.com/spreadsheets/d/1VSbe9mDHFW0m8lJ-eHRwnFnyei8yFexHVCrFLZMt2sc/edit?gid=1108931722#gid=1108931722
 - Duration: Ongoing
 - Host(s): drisc & Xionx
 
