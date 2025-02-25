@@ -33,7 +33,7 @@ Special thanks to {% rauserpic Nydaxn %} for creating the ranking image template
 | {% rasystempic 13 %}              | {% rauserpic Jungon %}                                 | 15             | <!-- [13] Atari Lynx                  --> |
 | {% rasystempic 44 %}              | {% rauserpic PMniac %}                                 | 24             | <!-- [44] ColecoVision                --> |
 | {% rasystempic 40 %}              | {% rauserpic Yordlebreeder %}                          | 63             | <!-- [40] Dreamcast                   --> |
-| {% rasystempic 75 %}              | {% rauserpic 9mailin4 %}<br>{% rauserpic Amir96lx %}   | 26             | <!-- [75] Elektor TV Games Computer   --> |
+| {% rasystempic 75 %}              | {% rauserpic 9marlin4 %}<br>{% rauserpic Amir96lx %}   | 26             | <!-- [75] Elektor TV Games Computer   --> |
 | {% rasystempic 57 %}              | {% rauserpic Maximdraco %}                             | 33             | <!-- [57] Fairchild Channel F         --> |
 | {% rasystempic 4 %}               | {% rauserpic Sarconius %}                              | 167            | <!-- [4 ] Game Boy                    --> |
 | {% rasystempic 5 %}               | {% rauserpic bonecrusher1022 %}                        | 208            | <!-- [5 ] Game Boy Advance            --> |
