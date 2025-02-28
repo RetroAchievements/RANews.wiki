@@ -28,7 +28,7 @@ You put the cowl on your minifig. You attach the cape. You decorated the batcave
 
 |Grad|Set|Jr. Developer|Reviewer|Review  Date|
 |---|---|---|---|---|
-|   |{% ragamepic 19405, 084085, ~Hack~ Star Revenge 0.5: Unused Levels %}|{% rauserpic Minish %}|{% rauserpic scatter %}|1/12/2025|
+|   |{% ragamepic 19405, 084085, \~Hack\~ Star Revenge 0.5: Unused Levels %}|{% rauserpic Minish %}|{% rauserpic scatter %}|1/12/2025|
 
 When it comes to classic SM64 hacks, of course Star Revenge comes to mind -- and as the first decimal entry in the series, Star Revenge 0.5: Unused Levels holds its own against the big boys. Featuring 67 Stars across courses both new and familiar, this time capsule has a nostalgic mix of both charm and just the right sprinkles of challenge for anyone to jump into. Backflip, swim, and triple-jump dive into this treasure trove of unused content and experience the evolution of the Star Revenge series with this star-studded set!
 
@@ -46,7 +46,7 @@ Fatal Fury Special is calling all fighters to step into the ring and relive the 
 
 |Grad|Set|Jr. Developer|Reviewer|Review  Date|
 |---|---|---|---|---|
-|   |{% ragamepic 31323, 103875, ~Homebrew~ G-ZERO World GP %}|{% rauserpic Syltzhe %}|{% rauserpic Whithbrin %}|1/18/2025|
+|   |{% ragamepic 31323, 103875, \~Homebrew\~ G-ZERO World GP %}|{% rauserpic Syltzhe %}|{% rauserpic Whithbrin %}|1/18/2025|
 
 G-ZERO World GP is a fast-paced arcade racing game for the Game Boy Color that’s all about speed, skill, and strategy. Race through five consecutive tracks in each cup, aiming for first place to claim victory. The set starts simple, easing you into the basics on any difficulty, but as you ramp up the challenge, you’ll unlock new cars like the speedy Blue Hawk and the elusive Red Fox. Once you’ve tested all the vehicles, it’s time to tackle the real challenges—mastering Expert difficulty, winning races without taking damage, or even finishing a cup undefeated. Whether you’re optimizing your times for the leaderboards or just enjoying the thrill of the race, G-ZERO World GP is a love letter to retro racing fans. So pick your car, hit the track, and show the world what you’ve got!
 
