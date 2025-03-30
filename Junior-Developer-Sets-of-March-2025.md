@@ -48,7 +48,7 @@ Pass the Pigs: Let the Good Swines Roll! is a video game adaptation of the dice 
 
 | Grad | Set                                                                 | Jr. Developer        | Reviewer                  | Review  Date |
 | ---- | ------------------------------------------------------------------- | -------------------- | ------------------------- | ------------ |
-|      | {% ragamepic 30916, 102107, ~Homebrew~ Five Nights at Freddy's 2 %} | {% rauserpic Vit4 %} | {% rauserpic Whithbrin %} | 2/18/2025    |
+|      | {% ragamepic 30916, 102107, \~Homebrew\~ Five Nights at Freddy's 2 %} | {% rauserpic Vit4 %} | {% rauserpic Whithbrin %} | 2/18/2025    |
 
 In this game, you play as a guard in a pizzeria set in the 80s with killer animatronics. Use the various mechanics at your disposal to avoid being caught. The controls might be simple, but as you progress, the AI ​​of the animatronics increases along with the difficulty. This version offers customization options to create your own interesting scenarios. Do you have the courage to survive the 5 nights and overcome all the challenges?
 
@@ -78,7 +78,7 @@ Shrek Treasure Hunt's game-play mostly comprises of hub world with light platfor
 
 | Grad | Set                                                                        | Jr. Developer                      | Reviewer                 | Review  Date |
 | ---- | -------------------------------------------------------------------------- | ---------------------------------- | ------------------------ | ------------ |
-|      | {% ragamepic 30033, 103339, ~Homebrew~ FX Unit Yuki: The Henshin Engine %} | {% rauserpic MiguelsoaresGames2 %} | {% rauserpic Sutarion %} | 2/28/2025    |
+|      | {% ragamepic 30033, 103339, \~Homebrew\~ FX Unit Yuki: The Henshin Engine %} | {% rauserpic MiguelsoaresGames2 %} | {% rauserpic Sutarion %} | 2/28/2025    |
 
 If you're looking for a solid, classic 2D platformer, FX Unit Yuki: The Henshin Engine is here for you! With 8 stages that reference classic games, such as Castlevania, Monster Lair and more, and a variety of power-ups to help you on your adventure, and no shortage of interesting challenges, will you have what it takes to master this game?
 
