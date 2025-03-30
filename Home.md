@@ -18,148 +18,16 @@ The general syntax for the shorthand is as follows:
 {% KEYWORD PARAM_1, PARAM_2, ... %}
 ```
 
-## Users
-
-### rauser
-
-Displays the username as a link to the user's page.
-
-Syntax:
-```
-{% rauser USERNAME %}
-```
-
-Example:
-```
-This is a link to the page for {% rauser MrOwnership %}.
-```
-![image](https://github.com/user-attachments/assets/8e88b3ce-a481-4553-a303-5008dcdeebf5)
-
-
-### rauserpic
-
-Displays the username and avatar as a link to the user's page.
-
-Syntax:
-```
-{% rauserpic USERNAME %}
-```
-
-Example:
-```
-This is a link to the page for {% rauserpic MrOwnership %}.
-```
-![image](https://github.com/user-attachments/assets/61b78f23-d867-4358-8e59-6fed7ddfaa69)
-
-## Games
-
-### ragame
-
-Displays the game name as a link to the game's page.
-
-Syntax:
-```
-{% ragame GAME_ID, GAME_NAME %}
-```
-
-Example:
-```
-This is a link to the page for {% ragame 3780, Pokémon XD: Gale of Darkness %}.
-```
-![image](https://github.com/user-attachments/assets/f63d624e-17ca-4117-a24a-2d0d024856a6)
-
-### ragamepic
-
-Displays the game name and icon as a link to the game's page. This will use the 96x96 icon size and is intended to be used by itself on a line or within a table.
-
-Syntax:
-```
-{% ragame GAME_ID, GAME_ICON_ID, GAME_NAME %}
-```
-
-Example:
-```
-| Game                                                       |
-| ---------------------------------------------------------- |
-| {% ragamepic 3780, 068144, Pokémon XD: Gale of Darkness %} |
-```
-![image](https://github.com/user-attachments/assets/5e67723c-c0fa-497e-8ee0-43b692c75ea3)
-
-## Achievements
-
-### raach
-
-Displays the achievements name as a link to the achievement's page.
-
-Syntax:
-```
-{% raach ACHIEVEMENT_ID, ACHIEVEMENT_NAME %}
-```
-
-Example:
-```
-This is a link to the page for {% raach 342, Giddy Up! %}.
-```
-![image](https://github.com/user-attachments/assets/d981d574-ffe1-4738-8e10-75accc31a4ec)
-
-### raachpic
-
-Displays the achievements name and badge as a link to the achievement's page. This will use the 64x64 badge size and is intended to be used by itself on a line or within a table.
-
-Syntax:
-```
-{% raachpic ACHIEVEMENT_ID, ACHIEVEMENT_BADGE_ID, ACHIEVEMENT_NAME %}
-```
-
-Example:
-```
-| Achievement                          |
-| ------------------------------------ |
-| {% raachpic 342, 46580, Giddy Up! %} |
-```
-![image](https://github.com/user-attachments/assets/2766fbb9-2b6b-48e1-b8bf-e46f11fc1584)
-
-## Systems
-
-### rasystem
-
-Displays the system name as a link to the system's page. 
-
-Syntax:
-```
-{% rasystem SYSTEM_SHORTNAME, [NAME_OVERRIDE] %}
-{% rasystem SYSTEM_ID, [NAME_OVERRIDE] %}
-```
-
-`[NAME_OVERRIDE]` is an option parameter that can be used to input a customs string rather than the default system name. For example, using `N64` rather than `Nintendo 64`.
-
-Example:
-```
-This is a link to the page for {% rasystem 3do %} sets.
-This is a link to the page for {% rasystem 43 %} sets.
-This is a link to the page for {% rasystem 3do, 3DO %} sets.
-```
-![image](https://github.com/user-attachments/assets/b8699307-d313-4909-b9f6-f2f396c2bfab)
-
-### rasystempic
-
-Displays the system name and icon as a link to the system's page. 
-
-Syntax:
-```
-{% rasystempic SYSTEM_SHORTNAME, [NAME_OVERRIDE] %}
-{% rasystempic SYSTEM_ID, [NAME_OVERRIDE] %}
-```
-
-`[NAME_OVERRIDE]` is an option parameter that can be used to input a customs string rather than the default system name. For example, using `N64` rather than `Nintendo 64`.
-
-Example:
-```
-This is a link to the page for {% rasystempic 3do %} sets.
-This is a link to the page for {% rasystempic 43 %} sets.
-This is a link to the page for {% rasystempic 3do, 3DO %} sets.
-```
-![image](https://github.com/user-attachments/assets/1a035dad-6737-4e2f-826c-49068003f3d7)
+| Category     | Shorthand   | Description                                                                                                                                                                        | Syntax and Examples                                                                                                                                                                                                                                                                                                                                                                                          |
+| :----------- | :---------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Users        | rauser      | Displays the username as a link to the user's page.                                                                                                                                | `{% rauser USERNAME %}`<br><br>`This is a link to the page for {% rauser MrOwnership %}.`<br>![image](https://github.com/user-attachments/assets/8e88b3ce-a481-4553-a303-5008dcdeebf5)                                                                                                                                                                                                                       |
+|              | rauserpic   | Displays the username and avatar as a link to the user's page.                                                                                                                     | `{% rauserpic USERNAME %}`<br><br>`This is a link to the page for {% rauserpic MrOwnership %}.`<br>![image](https://github.com/user-attachments/assets/61b78f23-d867-4358-8e59-6fed7ddfaa69)                                                                                                                                                                                                                 |
+| Games        | ragame      | Displays the game name as a link to the game's page.                                                                                                                               | `{% ragame GAME_ID, GAME_NAME %}`<br><br>`This is a link to the page for {% ragame 3780, Pokémon XD: Gale of Darkness %}.`<br>![image](https://github.com/user-attachments/assets/f63d624e-17ca-4117-a24a-2d0d024856a6)                                                                                                                                                                                      |
+|              | ragamepic   | Displays the game name and icon as a link to the game's page. This will use the 96x96 icon size and is intended to be used by itself on a line or within a table.                  | `{% ragame GAME_ID, GAME_ICON_ID, GAME_NAME %}`<br><br>`\| {% ragamepic 3780, 068144, Pokémon XD: Gale of Darkness %} \|`<br>![image](https://github.com/user-attachments/assets/5e67723c-c0fa-497e-8ee0-43b692c75ea3)                                                                                                                                                                                       |
+| Achievements | raach       | Displays the achievements name as a link to the achievement's page.                                                                                                                | `{% raach ACHIEVEMENT_ID, ACHIEVEMENT_NAME %}`<br><br>`This is a link to the page for {% raach 342, Giddy Up! %}.`<br>![image](https://github.com/user-attachments/assets/d981d574-ffe1-4738-8e10-75accc31a4ec)                                                                                                                                                                                              |
+|              | raachpic    | Displays the achievements name and badge as a link to the achievement's page. This will use the 64x64 badge size and is intended to be used by itself on a line or within a table. | `{% raachpic ACHIEVEMENT_ID, ACHIEVEMENT_BADGE_ID, ACHIEVEMENT_NAME %}`<br><br>`\| {% raachpic 342, 46580, Giddy Up! %} \|`<br>![image](https://github.com/user-attachments/assets/2766fbb9-2b6b-48e1-b8bf-e46f11fc1584)                                                                                                                                                                                     |
+| System       | rasystem    | Displays the system name as a link to the system's page.                                                                                                                           | `{% rasystem SYSTEM_SHORTNAME, [NAME_OVERRIDE] %}`<br>`{% rasystem SYSTEM_ID, [NAME_OVERRIDE] %}`<br><br>`This is a link to the page for {% rasystem 3do %} sets.`<br>`This is a link to the page for {% rasystem 43 %} sets.`<br>`This is a link to the page for {% rasystem 3do, 3DO %} sets.`<br>![image](https://github.com/user-attachments/assets/b8699307-d313-4909-b9f6-f2f396c2bfab)                |
+|              | rasystempic | Displays the system name and icon as a link to the system's page.                                                                                                                  | `{% rasystempic SYSTEM_SHORTNAME, [NAME_OVERRIDE] %}`<br>`{% rasystempic SYSTEM_ID, [NAME_OVERRIDE] %}`<br><br>`This is a link to the page for {% rasystempic 3do %} sets.`<br>`This is a link to the page for {% rasystempic 43 %} sets.`<br>`This is a link to the page for {% rasystempic 3do, 3DO %} sets.`<br>![image](https://github.com/user-attachments/assets/1a035dad-6737-4e2f-826c-49068003f3d7) |
 
 ### System Info
 
