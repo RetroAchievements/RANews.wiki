@@ -14,6 +14,13 @@
 - Duration: Active from 1/6/25 - 1/4/26
 - Host(s): RAEvents
 
+## 75 Years of F1 RAcing
+- Event Summary: Earn checkered flags by beating sets, mastering sets, and completing bonus tracks in racing games.
+- Event Information: https://retroachievements.org/game/33092
+- Tracking/Site Page: https://docs.google.com/spreadsheets/d/1yPtv-w4Hc8cz3BGtR8Vz3Oo0mpQEH_U4xwDp0nenxnA/edit?gid=0#gid=0
+- Duration: Active from 3/13/25 - 7/6/25
+- Host(s): RAEvents
+
 ## RA Roulette
 - Event Summary: Each week, 3 random achievements are rolled worth 1 point each.  Earn 52 points over the year to earn a badge!
 - Event Information: https://retroachievements.org/viewtopic.php?t=29592
