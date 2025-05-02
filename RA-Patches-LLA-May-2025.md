@@ -242,7 +242,7 @@
 ### {% rasystempic 5 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
-
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 29025, 099287, Apotris %}                                                                | Apotris (World) (v4.0.2) Ultimate Remix Soundpack (v1.1) (Aftermarket) (Unl).gba                         | Homebrew                      |
 | {% ragamepic 24913, 075422, Celeste %}                                                                | Celeste (World) (v1.1 Beta) (Aftermarket) (Unl).gba                                                      | Homebrew                      |
 | {% ragamepic 26350, 000001, DragonBasic Space Invaders %}                                             | DragonBasic Space Invaders (World) (Unl) (fjsantos).gba                                                  | Homebrew                      |
@@ -264,6 +264,7 @@
 ### {% rasystempic 6 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 28141, 088798, Frasier Fantasy %}                                                        | Fraiser Fantasy (World) (v1.0) (Aftermarket) (Unl).gbc                                                   | Homebrew                      |
 | {% ragamepic 18811, 000001, Go Catch 'Em %}                                                           | Go Catch 'Em (World) (v20220225) (Aftermarket) (Health Potion Studios).gbc                               | Homebrew                      |
 | {% ragamepic 26473, 000001, Jayro's Keys %}                                                           | Jayro's Keys (World) (v1.1) (Aftermarket) (Jayro Jones).gbc                                              | Homebrew                      |
@@ -273,6 +274,7 @@
 ### {% rasystempic 7 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 8552, 000001, Angry Birds \| Angry Bird 3 %}                                             | Angry Birds (China) (Aftermarket) (Bootleg) (Nice Code).nes                                              | Unlicensed                    |
 | {% ragamepic 25608, 000001, Celeste %}                                                                | Celeste (USA) (PICO-8 Port) (Aftermarket) (iProgramInCpp).nes                                            | Homebrew                      |
 | {% ragamepic 9236, 000001, Chik Bik Ji Jin: Saam Gwok Ji \| Warriors of Fate %}                       | Three Kingdoms - Battle of Red Cliffs (Asia) (Unl) (En) (v1.1) (pacnsacdave).nes                         | Unlicensed                    |
@@ -311,6 +313,7 @@
 ### {% rasystempic 8 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 33547, 000001, Jurl: PC Engine Edition %}                                                | Jurl - PC Engine Edition (World) (v0.98) (Aftermarket) (Tonsomo).pce                                     | Homebrew                      |
 | {% ragamepic 33562, 000001, Nyanja! %}                                                                | Nyanja! (World) (v3.0 Demo) (Aftermarket) (SaruPro)                                                      | Homebrew                      |
 | {% ragamepic 33559, 000001, Special Ninja Squad %}                                                    | Special Ninja Squad (World) (v1.1 Demo) (Aftermarket) (Vectrex28).pce                                    | Homebrew                      |
@@ -321,11 +324,13 @@
 ### {% rasystempic 10 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 33276, 110403, Sonic Robo Blast 2 %}                                                     | Sonic Robo Blast 2 (USA) (v0.1a) (Aftermarket) (SSNTails, Saxman).32x                                    | Homebrew                      |
 
 ### {% rasystempic 11 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 27946, 000001, Black Castle %}                                                           | Black Castle (World) (v2024-05-23) (Aftermarket) (Unl).sms                                               | Homebrew                      |
 | {% ragamepic 25906, 000001, Bloktris %}                                                               | Bloktris (v1.03) (2023) (Under4Mhz).sms                                                                  | Homebrew                      |
 | {% ragamepic 25192, 077463, Extreme Volleyball Infernal League %}                                     | Extreme Volleyballl Infernal League (World) (Steam) (v2.1.12) (Aftermarket) (Unl).sms                    | Homebrew                      |
@@ -334,6 +339,7 @@
 ### {% rasystempic 12 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 11393, 054356, Alone in the Dark: The New Nightmare %}                                   | Alone In The Dark - The New Nightmare (Europe) (Ru) (Paradox) (Disc 1)                                   | Translation - Russian         |
 | {% ragamepic 11393, 054356, Alone in the Dark: The New Nightmare %}                                   | Alone In The Dark - The New Nightmare (Europe) (Ru) (Paradox) (Disc 2)                                   | Translation - Russian         |
 | {% ragamepic 32826, 109529, Cave Story %}                                                             | Cave Story (USA) (Release 7) (Aftermarket) (Unl)                                                         | Homebrew                      |
@@ -370,12 +376,14 @@
 ### {% rasystempic 13 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 19508, 057395, Flappy Bird: Testing %}                                                   | Flappy Bird (86) (World) (Aftermarket) (tonma).lnx                                                       | Homebrew                      |
 | {% ragamepic 19508, 057395, Flappy Bird: Testing %}                                                   | Flappy Bird (EE) (World) (Aftermarket) (tonma).lnx                                                       | Homebrew                      |
 
 ### {% rasystempic 16 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 33481, 110930, Bad-Boon Strikes Back v4.0 %}                                             | Super Monkey Ball 2 - Bad Boon Strikes Back (v4.0) (KartingKoopa)                                        | Hack                          |
 | {% ragamepic 30728, 101163, Bikmin 269 DX: Director's Cut %}                                          | Pikmin 2 - Bikmin 269 DX (v1.1) (Rheycore)                                                               | Hack                          |
 | {% ragamepic 31185, 110848, dart monkey 1.5143 %}                                                     | Super Monkey Ball 2 - Dart Monkey (v1.5143) (SHK)                                                        | Hack                          |
@@ -403,12 +411,14 @@
 ### {% rasystempic 17 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 24516, 091872, Elansar %}                                                                | Elansar (USA) (Aftermarket) (OrionSoft).j64                                                              | Homebrew                      |
 | {% ragamepic 27930, 091881, Star Fighter %}                                                           | Star Fighter (USA) (Demo) (Aftermarket) (Gedalya).rom                                                    | Homebrew                      |
 
 ### {% rasystempic 18 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 33045, 108627, Inazuma Eleven Exploder 2 %}                                              | IE3 - Inazuma Eleven Exploder 2 (Es) (AndrésCup957).nds                                                  | Hack                          |
 | {% ragamepic 32913, 107241, Inazuma Eleven Future %}                                                  | IE3 - Inazuma Eleven Future (Beta) (Es).nds                                                              | Hack - Prototype              |
 | {% ragamepic 31926, 107233, Inazuma Souls 3 %}                                                        | IE3 - Inazuma Souls 3 (Es) (Hard) (Beta) (SirMamadou).nds                                                | Hack                          |
@@ -418,6 +428,7 @@
 ### {% rasystempic 21 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 19038, 109921, Ar tonelico II: Melody of Metafalica %}                                   | Ar tonelico II - Melody of Metafalica (USA) (En) (Relocalization) (v1.0) (Project Metafalica)            | Translation - English         |
 | {% ragamepic 22362, 108372, Atelier Marie + Elie: Salburg no Renkinjutsushi 1+2 %}                    | Atelier Marie + Elie - Salburg no Renkinjutsushi 1 & 2 (Japan) (En) (v1.01) (Atelier Traduction)         | Translation - English         |
 | {% ragamepic 25580, 081309, Beats of Rage %}                                                          | Beats of Rage (USA) (Aftermarket) (Neill Corlett)                                                        | Homebrew                      |
@@ -460,6 +471,7 @@
 ### {% rasystempic 25 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 26073, 000001, Alien Pinball %}                                                          | Alien Pinball (NTSC) (v1.0) (Aftermarket) (Unl).a26                                                      | Homebrew                      |
 | {% ragamepic 26647, 000001, Baby %}                                                                   | Baby (NTSC) (v3.0) (Aftermarket) (RobsomeStudios).a26                                                    | Homebrew                      |
 | {% ragamepic 25401, 080976, C.H.E.A.T. %}                                                             | C.H.E.A.T. (NTSC) (v1.4) (Aftermarket) (Unl).a26                                                         | Homebrew                      |
@@ -481,12 +493,14 @@
 ### {% rasystempic 28 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 28194, 000001, Chris's Casino %}                                                         | Chris's Casino (World) (Aftermarket) (Unl).vb                                                            | Homebrew                      |
 | {% ragamepic 28225, 000001, Virtual E.T. %}                                                           | Virtual E.T. (World) (Aftermarket) (Unl).vb                                                              | Homebrew                      |
 
 ### {% rasystempic 29 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 25905, 000001, Bloktris %}                                                               | Bloktris (v1.03) (2023) (Under4Mhz).rom                                                                  | Homebrew                      |
 | {% ragamepic 19723, 000001, Cocoa and the Time Machine %}                                             | Cocoa and the Time Machine (2020) (128K) (En) (Minilop).dsk                                              | Homebrew                      |
 | {% ragamepic 25981, 000001, DuckTales %}                                                              | DuckTales - The Lucky Dime (1994) (En) (meits)                                                           | Homebrew                      |
@@ -508,6 +522,7 @@
 ### {% rasystempic 33 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 24569, 000001, Arno Dash 2 %}                                                            | Arno Dash 2 (World) (v1.03) (Aftermarket) (under4mhz).sg                                                 | Homebrew                      |
 | {% ragamepic 25904, 000001, Bloktris %}                                                               | Bloktris (v1.03) (2023) (Under4Mhz).sg                                                                   | Homebrew                      |
 | {% ragamepic 25014, 000001, Lawnmower %}                                                              | Lawnmower (World) (v20200923) (Aftermarket) (Matthew Edwareds, nitrofurano).sg                           | Homebrew                      |
@@ -516,6 +531,7 @@
 ### {% rasystempic 37 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 26485, 000001, 10-Lignes 4en1 %}                                                         | 10-Lignes 4en1 (2023) (retropoke).dsk                                                                    | Homebrew                      |
 | {% ragamepic 22930, 000001, 3D Quasars %}                                                             | 3D Quasars (UK) (1985) (Solar Software) (Tape Conversion).dsk                                            | Non-DAT'd                     |
 | {% ragamepic 22931, 000001, 3D Time Trek %}                                                           | 3D Time Trek (UK) (1985) (Anirog).dsk                                                                    | Non-DAT'd                     |
@@ -564,6 +580,7 @@
 ### {% rasystempic 38 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 14023, 105195, Eamon %}                                                                  | Eamon Adventure - 001 - Main Hall & Beginners Cave (1979) (Donald Brown).dsk                             | Non-DAT'd                     |
 | {% ragamepic 14023, 105195, Eamon %}                                                                  | Eamon Adventure - 006 - The Death Star (1985) (Donald Brown).dsk                                         | Non-DAT'd                     |
 | {% ragamepic 14023, 105195, Eamon %}                                                                  | Eamon Adventure - 044 - Escape From the Orc Lair (1990-05-03) (Hinkelman, Jay).dsk                       | Non-DAT'd                     |
@@ -580,6 +597,7 @@
 ### {% rasystempic 39 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 26346, 000001, Anarch %}                                                                 | Anarch (USA) (v1.1) (Aftermarket) (Unl)                                                                  | Homebrew                      |
 | {% ragamepic 25771, 000001, DeathMask %}                                                              | DeathMask (Japan) (En) (v0.2) (ShadowMask) (Disc 2)                                                      | Translation - English         |
 | {% ragamepic 14577, 098539, Grandia %}                                                                | Grandia (Japan) (En) (v1.1.1) (TrekkiesUnite118) (Disc 1)                                                | Translation - English         |
@@ -595,6 +613,7 @@
 ### {% rasystempic 40 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 24469, 000001, Blue Submarine No. 6: Saigetsu Fumahito - Time and Tide %}                | Blue Submarine No.6: Saigetsu Fumahito - Time and Tide (Japan) (En) (v1.0) (Rolly)                       | Translation - English         |
 | {% ragamepic 28629, 104247, Death Crimson 2: Altar of Melanito %}                                     | Death Crimson 2 (Japan) (En) (v1.0) (DerekPascarella)                                                    | Translation - English         |
 | {% ragamepic 20055, 059780, Frame Gride %}                                                            | Frame Gride (v4.0) (Japan) (En) (v1.0) (Lucasmilu)                                                       | Translation - English         |
@@ -616,6 +635,7 @@
 ### {% rasystempic 41 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 33208, 000001, Biniax 2 %}                                                               | Biniax 2 (v1.0) (Deniska)                                                                                | Homebrew                      |
 | {% ragamepic 25658, 088216, Dino Run %}                                                               | Dino Run PSP (v20230628) (@PSP_DEVELOPER)                                                                | Homebrew                      |
 | {% ragamepic 29727, 000001, Funky Kong %}                                                             | Funky Kong PSP (Zora182)                                                                                 | Homebrew                      |
@@ -631,6 +651,7 @@
 ### {% rasystempic 43 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 32880, 000001, BioFury %}                                                                | BioFury (USA) (Aftermarket) (Zyzix Games)                                                                | Homebrew                      |
 | {% ragamepic 25394, 080969, Bizarro Untergrund %}                                                     | Bizarro Untergrund (USA) (v1.0.1) (Aftermarket) (Optimus6128)                                            | Homebrew                      |
 | {% ragamepic 32879, 000001, JinglesDefense %}                                                         | JinglesDefense (World) (v1.2.0) (Aftermarket) (retroloveletter)                                          | Homebrew                      |
@@ -639,6 +660,7 @@
 ### {% rasystempic 45 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 25209, 077978, Pac-Man %}                                                                | Pac-Man (1983) (Atarisoft).int                                                                           | Non-DAT'd                     |
 | {% ragamepic 26939, 000001, Stonix %}                                                                 | Stonix (World) (Aftermarket) (Unl).rom                                                                   | Homebrew                      |
 | {% ragamepic 17403, 000001, Sydney Hunter and the Sacred Tribe %}                                     | Sydney Hunter and the Sacred Tribe (World) (Aftermarket) (Unl).rom                                       | Homebrew                      |
@@ -646,11 +668,13 @@
 ### {% rasystempic 46 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 25211, 092276, Turkey Runner %}                                                          | Turkey Runner (World) (v0.90) (Aftermarket) (Brett Walach).vec                                           | Homebrew                      |
 
 ### {% rasystempic 47 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 17716, 000001, Hachinoid %}                                                              | Hachinoid (v1.0.1) (2021) (bent).d88                                                                     | Homebrew                      |
 | {% ragamepic 17770, 000001, Mario Bros. Special (PC-8001 Version) %}                                  | Mario Bros. Special (1984) (Hudson Soft) (PC-8001mkII, YB-5006).t88                                      | Non-DAT'd                     |
 | {% ragamepic 30833, 000001, Nightlife %}                                                              | Nightlife (Japan) (En) (v1.0) (Umbrella Terms).d88                                                       | Translation - English         |
@@ -660,6 +684,7 @@
 ### {% rasystempic 49 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 33467, 000001, Anarch %}                                                                 | Anarch (v1.1) (gameblabla)                                                                               | Homebrew                      |
 | {% ragamepic 33468, 000001, Cascade FX %}                                                             | Cascade FX (Alpha 0.3) (gameblabla)                                                                      | Homebrew                      |
 | {% ragamepic 25208, 000001, nCraft %}                                                                 | nCraft (World) (Alpha v0.1) (Aftermarket) (gameblabla)                                                   | Homebrew                      |
@@ -669,6 +694,7 @@
 ### {% rasystempic 51 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 24485, 074046, Flappy Bird %}                                                            | Flappy Bird (USA) (Aftermarket) (Matthias Lüdtke).a78                                                    | Homebrew                      |
 | {% ragamepic 25399, 080986, I.C.B.M %}                                                                | I.C.B.M. (USA) (v20230507) (Aftermarket) (Unl).a78                                                       | Homebrew                      |
 | {% ragamepic 30730, 101222, Knight Guy On Board: 30 Squares Of Fate %}                                | Knight Guy On Board - 30 Squares Of Fate (USA) (Aftermarket) (vhzc).a78                                  | Homebrew                      |
@@ -679,6 +705,7 @@
 ### {% rasystempic 56 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 9103, 094636, Metal Slug 2 %}                                                            | Metal Slug 2 (World) (En,Ja) (Slowdown Reduction Patch) (v1.0) (system11, SmokeMonster)                  | Improvement                   |
 | {% ragamepic 25715, 000001, Project Neon Caravan %}                                                   | Project Neon Caravan (World) (Demo) (Aftermarket) (Team Project Neon)                                    | Homebrew                      |
 | {% ragamepic 32801, 106375, Shinobi %}                                                                | Shinobi (World) (v1.0) (Aftermarket) (Hoffman)                                                           | Homebrew                      |
@@ -688,11 +715,13 @@
 ### {% rasystempic 57 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 22592, 000001, Space Race %}                                                             | Space Race (USA) (v2023) (Aftermarket) (MikeBloke).bin                                                   | Homebrew                      |
 
 ### {% rasystempic 63 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 33068, 000001, Aerial Mini %}                                                            | Aerial Mini (World) (v20240310) (Aftermarket) (Inufuto).sv                                               | Homebrew                      |
 | {% ragamepic 33069, 000001, AntiAir Mini %}                                                           | AntiAir Mini (World) (v20240422) (Aftermarket) (Inufuto).sv                                              | Homebrew                      |
 | {% ragamepic 33070, 000001, Ascend Mini %}                                                            | Ascend Mini (World) (v20240309) (Aftermarket) (Inufuto).sv                                               | Homebrew                      |
@@ -714,6 +743,7 @@
 ### {% rasystempic 69 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 31453, 104425, Aerial Mini %}                                                            | Aerial (World) (Aftermarket) (Inufuto).bin                                                               | Homebrew                      |
 | {% ragamepic 31699, 104677, Hopman Mini %}                                                            | Hopman (World) (Aftermarket) (Inufuto).bin                                                               | Homebrew                      |
 | {% ragamepic 24917, 092571, Pegged %}                                                                 | Pegged (World) (v1.2) (Aftermarket) (Under4Mhz).bin                                                      | Homebrew                      |
@@ -722,11 +752,13 @@
 ### {% rasystempic 71 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 19515, 102225, SpaceCab %}                                                               | SpaceCab (World) (v1.0.1) (Press Play On Tape).hex                                                       | Non-DAT'd                     |
 
 ### {% rasystempic 73 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 24690, 000001, 3D Attack %}                                                              | 3D Attack (Europe) (1983) (UA Ltd.).bin                                                                  | Non-DAT'd                     |
 | {% ragamepic 24686, 075524, Doraemon %}                                                               | Doraemon (Japan) (1983) (Bandai).bin                                                                     | Non-DAT'd                     |
 | {% ragamepic 24687, 000001, Dr. Slump %}                                                              | Dr. Slump (Japan) (1983) (Bandai).bin                                                                    | Non-DAT'd                     |
@@ -738,6 +770,7 @@
 ### {% rasystempic 74 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 24634, 074527, Canabalt %}                                                               | Canabalt (World) (v20180101) (Aftermarket) (senilyDeluxe).bin                                            | Homebrew                      |
 | {% ragamepic 24635, 000001, Come Come \| Come-Frutas %}                                               | Come Come (Europe) (19xx) (Palson).bin                                                                   | Non-DAT'd                     |
 | {% ragamepic 24636, 000001, Cowboy %}                                                                 | Cowboy (Europe) (1981) (Rowtron).bin                                                                     | Non-DAT'd                     |
@@ -754,6 +787,7 @@
 ### {% rasystempic 76 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 24328, 090535, Ginga Ojousama Densetsu Yuna 2 %}                                         | Ginga Ojousama Densetsu Yuna 2 (Japan) (En) (v1.1) (Supper)                                              | Translation - English         |
 | {% ragamepic 29077, 093461, Insantaty %}                                                              | Insantaty (World) (Aftermarket) (AetherBye)                                                              | Homebrew                      |
 | {% ragamepic 20919, 000001, Space Ava 201: Quantum Field Theory %}                                    | Space Ava 201 (World) (Aftermarket) (Nicole Express)                                                     | Homebrew                      |
@@ -764,6 +798,7 @@
 ### {% rasystempic 77 %}
 
 | Game                                                                                                  | ROM Name                                                                                                 | Type                          |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | {% ragamepic 24458, 092406, Degz %}                                                                   | Degz (World) (Aftermarket) (Unl).cdi                                                                     | Homebrew                      |
 | {% ragamepic 24461, 092402, Expressway %}                                                             | Expressway (World) (Aftermarket) (Unl).cdi                                                               | Homebrew                      |
 | {% ragamepic 24309, 092379, Jagtopia %}                                                               | Jagtopia (World) (Aftermarket) (Unl).cdi                                                                 | Homebrew                      |
