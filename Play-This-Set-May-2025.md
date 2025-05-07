@@ -70,7 +70,7 @@ Admittedly, I'm recommending this set not for the achievements, since they're no
 
 | Game                                                                                                                                                                                                                                                 | Console                     | Genre     |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
-| <a class="gameicon-link" href="https://retroachievements.org/game/8231" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/100081.pngg" alt="Fire Emblem: Path of Radiance"> <span>Fire Emblem: Path of Radiance</span></a> | GameCube | [Tactical RPG](https://retroachievements.org/hub/3008) |
+| <a class="gameicon-link" href="https://retroachievements.org/game/8231" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/100081.png" alt="Fire Emblem: Path of Radiance"> <span>Fire Emblem: Path of Radiance</span></a> | GameCube | [Tactical RPG](https://retroachievements.org/hub/3008) |
 
 * Set by: {% rauserpic voiceofautumn %}
 * Write-up by: {% rauserpic Lugero %}
