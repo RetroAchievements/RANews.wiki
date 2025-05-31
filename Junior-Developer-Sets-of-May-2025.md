@@ -75,7 +75,7 @@ Go on a hunt for cows in this arcade-like and Choplifter styled game. Take contr
 | ---- | ------------------------------------------------ | ---------------------------- | ---------------------- | ------------ |
 |      | {% ragamepic 16287, 110914, Porsche Challenge %} | {% rauserpic TheAdmiester %} | {% rauserpic RyCuLe %} | 4/24/2025    |
 
-Are you fast enough to beat Porsche's Challenge? In this racing game you are burning the wheels of official Porsche cars on various tracks based on real locations. Unlike many other racing games, this one features modes that change the tracks every lap requiring the player to notice changes fast enough and react to ensure staying on the 1st place. Also each car comes with a different driver resulting in different personalities of commentating while driving. Ready... Set... Go!
+Porsche Challenge is a fun, bite-sized, arcadey racing game for the PS1 that has some surprisingly in-depth mechanics, such as driver relationships - where the other drivers behave differently depending on whether or not they like yours - and interactive variants of tracks where the route shifts between laps. Add in a Jason Page soundtrack, some rather advanced lighting for its time, and some great FMVs from the Porsche archive and you have a fun overlooked title!
 
 | Grad | Set                                           | Jr. Developer                | Reviewer                  | Review  Date |
 | ---- | --------------------------------------------- | ---------------------------- | ------------------------- | ------------ |
