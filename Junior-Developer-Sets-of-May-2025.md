@@ -1,6 +1,6 @@
 Every month, we would like to look back on the sets developed by our junior developer, as well as giving you a short introduction on the set in question. 
 
-Thanks to {% rauserpic authorblues %}, {% rauserpic RetroGameMaster %}, {% rauserpic vikdarkbomb %}, {% rauserpic SporyTike %} for putting this page together.
+Thanks to {% rauserpic authorblues %} and {% rauserpic SporyTike %} for putting this page together.
 
 # Jr. Dev Sets <!-- ⭐ -->
 
