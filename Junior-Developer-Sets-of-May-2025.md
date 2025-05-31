@@ -63,13 +63,13 @@ The last Pac-Man World adventure released on the Nintendo DS. Instead of munchin
 | ---- | ---------------------------------------------------- | ----------------------------- | ---------------------- | ------------ |
 |      | {% ragamepic 15499, 083368, Death Note: Kira Game %} | {% rauserpic streetbackguy %} | {% rauserpic Layton %} | 4/18/2025    |
 
-In this game of the anime Death Note, people need to think strategically to find out who the person with the role "Kira" and who the person with the role "L" is. Keep an eye on the suspects and listen to their words and actions to find out who your opponent is. Build up trust with the other characters or focus the investigation on a suspect to win the game.
+In this game of the anime Death Note, people need to think strategically to find out who the person with the role "Kira" and who the person with the role "L" is. Keep an eye on the suspects and listen to their words and actions to find out who your opponent is. Build up trust with the other characters or focus the investigation on a suspect to win the game. A must-play for fans of the anime.
 
 | Grad | Set                                         | Jr. Developer                  | Reviewer                 | Review  Date |
 | ---- | ------------------------------------------- | ------------------------------ | ------------------------ | ------------ |
 |      | {% ragamepic 21421, 110654, Cattle Quest %} | {% rauserpic DietDoctorFunk %} | {% rauserpic Souzooka %} | 4/24/2025    |
 
-https://retroachievements.org/game/21421
+Go on a hunt for cows in this arcade-like and Choplifter styled game. Take control of a saucer and use your tractor beam to steal cows from the local meadows during the night. Avoid dangers from the subordinate lifeforms called earthlings and use your missles to shoot back when necessary. Manage your energy while caddle-napping all cows in the local environment.
 
 | Grad | Set                                              | Jr. Developer                | Reviewer               | Review  Date |
 | ---- | ------------------------------------------------ | ---------------------------- | ---------------------- | ------------ |
@@ -81,7 +81,7 @@ https://retroachievements.org/game/16287
 | ---- | --------------------------------------------- | ---------------------------- | ------------------------- | ------------ |
 |      | {% ragamepic 7216, 082742, Charlotte's Web %} | {% rauserpic KombuchaMush %} | {% rauserpic Whithbrin %} | 4/28/2025    |
 
-https://retroachievements.org/game/7216
+Charlotte's Web follows the story of a children's book, and later a movie, in which a livestock pig called Wilbur meets with a barn spider named Charlotte which saves his life. In this action-platformer players follows the story of the movie with several minigames being sprinkled in every once in a while. Cute and highly detailed graphics, as well as the gameplay designed for kids make this game a very chill and comfy game to play.
 
 # Reviewer Stats
 
