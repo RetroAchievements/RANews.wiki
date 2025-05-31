@@ -1,6 +1,6 @@
 Every month, we would like to look back on the sets developed by our junior developer, as well as giving you a short introduction on the set in question. 
 
-Thanks to {% rauserpic authorblues %}, {% rauserpic RetroGameMaster %}, and {% rauserpic vikdarkbomb %} for putting this page together.
+Thanks to {% rauserpic authorblues %}, {% rauserpic RetroGameMaster %}, {% rauserpic vikdarkbomb %}, {% rauserpic SporyTike %} for putting this page together.
 
 # Jr. Dev Sets <!-- ⭐ -->
 
@@ -9,61 +9,61 @@ Thanks to {% rauserpic authorblues %}, {% rauserpic RetroGameMaster %}, and {% r
 | ---- | ----------------------------------------- | ---------------------- | ---------------------- | ------------ |
 | ⭐    | {% ragamepic 2504, 097445, Tomb Raider %} | {% rauserpic MrBot3 %} | {% rauserpic cdpowe %} | 4/2/2025     |
 
-https://retroachievements.org/game/2504
+Lara Croft is once again on an adventure to discover old relics of the past. This time she is traveling to South America to find the Nightmare Stone whose existence was discovered in a manuscript that was found by a Spanish captain. Manage your way through 14 exciting levels in this 2d platformer and realize that the series doesn't need to be 3d to be fun.
 
 | Grad | Set                                                    | Jr. Developer           | Reviewer                    | Review  Date |
 | ---- | ------------------------------------------------------ | ----------------------- | --------------------------- | ------------ |
 |      | {% ragamepic 4916, 106041, Bubble Bobble: Old & New %} | {% rauserpic Julysse %} | {% rauserpic authorblues %} | 4/7/2025     |
 
-https://retroachievements.org/game/4916
+Bubble Bobble: Old & New is a remake of the classic arcade game for the Game Boy Advance with enhanced graphics, music and Quality-of-Life improvements. Whether you're looking to relive a classic game or to experience the revised version, both options offer tons of fun for old and new players alike! As a bubble master you need to conquer difficult challenges and proof you are worth that title.
 
 | Grad | Set                                            | Jr. Developer              | Reviewer                | Review  Date |
 | ---- | ---------------------------------------------- | -------------------------- | ----------------------- | ------------ |
 |      | {% ragamepic 9326, 106377, Virtual Kasparov %} | {% rauserpic malhas1000 %} | {% rauserpic scatter %} | 4/7/2025     |
 
-https://retroachievements.org/game/9326
+If you know the person behind the name „Garry Kasparov“ this game is a must-have for you. In this game you can follow in the footsteps as the world chess champion and beat all kind of opponents from different locations, age groups and various background. Get to the very top and show the world what makes out the best chess player on the world while also being able to see the highlights of Kasparov's career.
 
 | Grad | Set                                                     | Jr. Developer          | Reviewer                 | Review  Date |
 | ---- | ------------------------------------------------------- | ---------------------- | ------------------------ | ------------ |
 |      | {% ragamepic 19341, 108531, Tomb Raider: Anniversary %} | {% rauserpic Homuki %} | {% rauserpic Souzooka %} | 4/8/2025     |
 
-https://retroachievements.org/game/19341
+Raid ancient tombs, solve perilous puzzles, and relive a classic reimagined! Experience the thrill of Lara Croft’s first adventure like never before with Tomb Raider: Anniversary! Master acrobatic maneuvers, face off against deadly creatures, and uncover the secrets of forgotten civilizations in this enhanced retro challenge remaked on the PlayStation 2!
 
 | Grad | Set                                       | Jr. Developer             | Reviewer                    | Review  Date |
 | ---- | ----------------------------------------- | ------------------------- | --------------------------- | ------------ |
 | ⭐    | {% ragamepic 21988, 097818, Super Farm %} | {% rauserpic Candyiela %} | {% rauserpic wolfman2000 %} | 4/11/2025    |
 
-https://retroachievements.org/game/21988
+Super Farm is a PS2 party game that follows the story of several creatures who fall in love with Pamela, a new Turkey that arrived newly on the farm. One day she is snatched away to be sold to a meat factory and in a comical and satirical way, the player's goal is to win minigames to rescue her and earn the Turkey's heart. Are you the one to get happy with her for the rest of your life?
 
 | Grad | Set                                                                    | Jr. Developer                | Reviewer                  | Review  Date |
 | ---- | ---------------------------------------------------------------------- | ---------------------------- | ------------------------- | ------------ |
 |      | {% ragamepic 2092, 105851, Wurm: Journey to the Center of the Earth %} | {% rauserpic marshallward %} | {% rauserpic Yanbetari %} | 4/12/2025    |
 
-https://retroachievements.org/game/2092
+You can't decide what you want to play? A Shoot-em-Up? Maybe a Beat-em-up? Or rather a first-person shooter? How about playing all at once in this NES masterpiece. While smoothely switching between different genres, you will find out what caused a mysterious earthquake in the year 1999. Help Moby, a woman from a exploration team called WURM, to relocate with her crewmates, defeat monsters and bring a stop to the shakings of the earth.
 
 | Grad | Set                                           | Jr. Developer             | Reviewer                 | Review  Date |
 | ---- | --------------------------------------------- | ------------------------- | ------------------------ | ------------ |
 |      | {% ragamepic 15263, 106110, Radical Radial %} | {% rauserpic mameshane %} | {% rauserpic Sutarion %} | 4/13/2025    |
 
-https://retroachievements.org/game/15263
+What's better than Kirby using his wheel ability? A game that is just about this, a car tire racing to the end of each track while shooting everything that is in its way. In this Shoot-em-up game you need to race to the finish line as fast as possible while avoiding obstacles on the track that you need to avoid through tight maneuvers and jumping, while continuously shooting enemies that want to stop you. Start your engine and hop right on the track.
 
 | Grad | Set                                           | Jr. Developer                         | Reviewer                       | Review  Date |
 | ---- | --------------------------------------------- | ------------------------------------- | ------------------------------ | ------------ |
 |      | {% ragamepic 866, 106416, Cutthroat Island %} | {% rauserpic coyoacan (spookerson) %} | {% rauserpic TheMysticalOne %} | 4/14/2025    |
 
-https://retroachievements.org/game/866
+Cutthroat Island is a platformer game based on the 1995 movie with the same name. Morgan Adams, a wanted woman, receives a piece of a map to a treasure hidden on this gruesome sounding island. She and a buccaneer named William Shaw are searching for the treasure and need to defeat various foes on their adventure since they are not the only ones to hunt for the gold. 
 
 | Grad | Set                                            | Jr. Developer             | Reviewer               | Review  Date |
 | ---- | ---------------------------------------------- | ------------------------- | ---------------------- | ------------ |
 |      | {% ragamepic 14805, 106556, Pac-Man World 3 %} | {% rauserpic CySlaytor %} | {% rauserpic cdpowe %} | 4/14/2025    |
 
-https://retroachievements.org/game/14805
+The last Pac-Man World adventure released on the Nintendo DS. Instead of munching the whole day in a maze, this time Pac-Man needs to stop the genius Erwin who merged the worlds of Pac-Land and the Spectral Realm of the ghost, causing instability between them. While some ghosts were captured, the others were able to escape and Pac-Man needs to team up with them to be able to solve this catastrophe.
 
 | Grad | Set                                                  | Jr. Developer                 | Reviewer               | Review  Date |
 | ---- | ---------------------------------------------------- | ----------------------------- | ---------------------- | ------------ |
 |      | {% ragamepic 15499, 083368, Death Note: Kira Game %} | {% rauserpic streetbackguy %} | {% rauserpic Layton %} | 4/18/2025    |
 
-https://retroachievements.org/game/15499
+In this game of the anime Death Note, people need to think strategically to find out who the person with the role "Kira" and who the person with the role "L" is. Keep an eye on the suspects and listen to their words and actions to find out who your opponent is. Build up trust with the other characters or focus the investigation on a suspect to win the game.
 
 | Grad | Set                                         | Jr. Developer                  | Reviewer                 | Review  Date |
 | ---- | ------------------------------------------- | ------------------------------ | ------------------------ | ------------ |
