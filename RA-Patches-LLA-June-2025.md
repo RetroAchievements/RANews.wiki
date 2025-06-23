@@ -123,3 +123,21 @@
 | {% ragamepic 33608, 111781, Nicktoons: Attack of the Toybots %}                         | Subset                | [(Subset - Multi)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/PS2/Subset/33608-NicktoonsAttackoftheToybots-Subset-Multi.zip) |
 | {% ragamepic 20859, 065886, OutRun 2006: Coast 2 Coast %}                               | Translation - English | [(En) (v1.0) (TheMrIron2)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/PS2/Translation/English/20859-OutRun2SP-English.zip)   |
 | {% ragamepic 19091, 092916, Transformers Armada: Prelude to Energon %}                  | Fix                   | [(AntiCheat Patch) (v1.1) (Souzooka)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/PS2/Fix/19091-Transformers-AntiCheat.zip)   |
+
+### {% rasystempic 29 %}
+
+| Game                                                         | Patch Type            | Patch Link                                                                                                                                                               |
+| ------------------------------------------------------------ | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| {% ragamepic 33575, 000001, Super Shanghai - Dragon's Eye %} | Translation - English | [(En) (v1.0) (Ronin Translations)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/MSX/Translation/English/33575-DragonsEyeSuperShanghai-English.zip) |
+
+### {% rasystempic 41 %}
+
+| Game                                                   | Patch Type  | Patch Link                                                                                                                                           |
+| ------------------------------------------------------ | ----------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| {% ragamepic 3514, 100514, Ape Escape: On the Loose %} | Undub       | [(v1.1) (swosho)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/PlayStation%20Portable/Undub/3514-ApeEscapeOntheLoose-Undub.7z) |
+| {% ragamepic 3939, 112775, Sonic Rivals %}             | Improvement | [(60fps)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/PlayStation%20Portable/Improvement/3939-SonicRivals-60fps.zip)          |
+
+***
+
+## Lost Level Archive
+
