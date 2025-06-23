@@ -2,8 +2,8 @@
 
 |                     |       |
 | ------------------- | ----- |
-| New RAPatches       |       |
-| Total RAPatches     | 5,262 |
+| New RAPatches       | 65    |
+| Total RAPatches     | 5,327 |
 | New LLA             |       |
 | Total LLA           | 1,283 |
 
