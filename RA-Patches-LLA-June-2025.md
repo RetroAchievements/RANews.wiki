@@ -83,3 +83,18 @@
 | {% ragamepic 33629, 112454, Moemon Red/Blue %} | Hack       | [(Moemon Red) (Roudoudou)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/GBC/Hacks/Pokemon%20Red-Blue/33629-PokemonRedBlue-Moemon.zip)   |
 | {% ragamepic 33629, 112454, Moemon Red/Blue %} | Hack       | [(Moemon Rouge) (Roudoudou)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/GBC/Hacks/Pokemon%20Red-Blue/33629-PokemonRedBlue-Moemon.zip) |
 
+### {% rasystempic 7 %}
+
+| Game                                                        | Patch Type            | Patch Link                                                                                                                                          |
+| ----------------------------------------------------------- | --------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| {% ragamepic 10408, 014078, AD&D - Dragons of Flame %}      | Translation - English | [(v1.03) (DvD Translations)](https://github.com/RetroAchievements/RAPatches/raw/main/NES/Translation/English/10408-ADnDDragonsOfFlame-English.zip)  |
+| {% ragamepic 1812, 036616, M.U.S.C.L.E. - Tag Team Match %} | Improvement           | [(Flashless) (Landa)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/NES/Fix/1812-MUSCLETagTeamMatch-Flashless.zip)             |
+| {% ragamepic 6908, 037380, Mappy Kids %}                    | Translation - English | [(v1.0) (Zynk Oxyhde)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/NES/Translation/English/6908-MappyKids-English.zip)       |
+| {% ragamepic 1841, 042192, Mission: Impossible %}           | Translation - Russian | [(v1.0) (Chief-Net)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/NES/Translation/Russian/1841-MissionImpossible-Russian.zip) |
+
+### {% rasystempic 10 %}
+
+| Game                                                             | Patch Type | Patch Link                                                                                                                                          |
+| ---------------------------------------------------------------- | ---------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| {% ragamepic 22047, 109888, Mortal Kombat II - Arcade Edition %} | Hack       | [(v1.1) (Lili, Riedler)](https://github.com/RetroAchievements/RAPatches/raw/main/Sega%2032X/Hacks/Mortal%20Kombat%20II/22047-MK2-ArcadeEdition.zip) |
+
