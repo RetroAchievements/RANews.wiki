@@ -141,3 +141,137 @@
 
 ## Lost Level Archive
 
+### {% rasystempic 1 %}
+
+| Game                                     | ROM Name                                            | Type     |
+| ---------------------------------------- | --------------------------------------------------- | -------- |
+| {% ragamepic 9395, 112230, Metal Gear %} | Metal Gear (World) (Amiga Port) (v1.1) (h0ffman).md | Homebrew |
+
+
+### {% rasystempic 2 %}
+
+| Game                                               | ROM Name                                                  | Type     |
+| -------------------------------------------------- | --------------------------------------------------------- | -------- |
+| {% ragamepic 33625, 000001, Driving Strikers 64 %} | Driving Strikers 64 (USA) (v1.00) (Aftermarket) (Unl).z64 | Homebrew |
+| {% ragamepic 33625, 000001, Driving Strikers 64 %} | Driving Strikers 64 (USA) (v1.01) (Aftermarket) (Unl).z64 | Homebrew |
+| {% ragamepic 33625, 000001, Driving Strikers 64 %} | Driving Strikers 64 (USA) (v1.02) (Aftermarket) (Unl).z64 | Homebrew |
+
+
+### {% rasystempic 4 %}
+
+| Game                                                              | ROM Name                                                                             | Type     |
+| ----------------------------------------------------------------- | ------------------------------------------------------------------------------------ | -------- |
+| {% ragamepic 33578, 111619, 204863: A P.T. Silent Hills Demake %} | 204863 - A P.T. Silent Hills Demake (World) (Aftermarket) (GB Studio) (Jonshaw01).gb | Homebrew |
+| {% ragamepic 33659, 112721, ACATTAG %}                            | ACATTAG (World) (GB Comp 2021) (Aftermarket) (selkkie).gb                            | Homebrew |
+| {% ragamepic 33646, 000001, The Death Of Me %}                    | Death of Me, The (World) (v1.0.1) (Aftermarket) (GB Studio) (Cambroth).gb            | Homebrew |
+| {% ragamepic 33647, 000001, Double Dyad %}                        | Double Dyad (World) (Aftermarket) (Bownly).gb                                        | Homebrew |
+| {% ragamepic 33591, 111570, Hollow Knight Sign Mender %}          | Hollow Knight - Sign Mender (World) (Proto) (Aftermarket) (GB Studio) (Elvies).gb    | Homebrew |
+| {% ragamepic 33648, 000001, Phantom Flash %}                      | Phantom Flash (World) (Aftermarket) (brittbrady).gb                                  | Homebrew |
+| {% ragamepic 33579, 112480, Virtual BMO %}                        | Virtual BMO (World) (v3.1) (Aftermarket) (GB Studio) (Grumpy Function).gb            | Homebrew |
+
+
+### {% rasystempic 6 %}
+
+| Game                                                                  | ROM Name                                                                                | Type     |
+| --------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | -------- |
+| {% ragamepic 33649, 112671, Candy Curfew %}                           | Candy Curfew (World) (v1.1) (Aftermarket) (GB Studio) (birdup).gbc                      | Homebrew |
+| {% ragamepic 33650, 112674, CharaVera Non Chilla: Let Me Sleep %}     | CharaVera Non Chilla - Let Me Sleep (World) (v1.5.2) (Aftermarket) (Protopixel).gbc     | Homebrew |
+| {% ragamepic 33641, 112729, Crystal Depths %}                         | Crystal Depths (World) (v1.3) (Aftermarket) (GB Studio) (quackdev).gbc                  | Homebrew |
+| {% ragamepic 33493, 111154, Dashosaur DX %}                           | Dashosaur DX (World) (v0.23) (Aftermarket) (GB Studio) (Sleeping Panda Games).gbc       | Homebrew |
+| {% ragamepic 33577, 111512, Fable: 20th Anniversary Demake %}         | Fable - 20th Anniversary Demake (World) (v1.0) (Aftermarket) (GB Studio) (james222).gbc | Homebrew |
+| {% ragamepic 33590, 000001, Hollow Knight Fool's Song %}              | Hollow Knight - Fool's Song (World) (v1.0) (Aftermarket) (GB Studio) (Elvies).gbc       | Homebrew |
+| {% ragamepic 33644, 000001, Laura's Room %}                           | Laura's Room (World) (Aftermarket) (GB Studio) (Morgis).gbc                             | Homebrew |
+| {% ragamepic 33604, 111716, LIMINAL. %}                               | Liminal. (World) (Ca) (BN) (Aftermarket) (GB Studio).gbc                                | Homebrew |
+| {% ragamepic 33604, 111716, LIMINAL. %}                               | Liminal. (World) (Ca) (Color) (Aftermarket) (GB Studio).gbc                             | Homebrew |
+| {% ragamepic 33604, 111716, LIMINAL. %}                               | Liminal. (World) (En) (Aftermarket) (GB Studio).gbc                                     | Homebrew |
+| {% ragamepic 33651, 112678, Mommy Eat My Baby %}                      | Mommy Eat My Baby (World) (v1.4) (Aftermarket) (GB Studio) (Panlord).gb                 | Homebrew |
+| {% ragamepic 31896, 111684, @PARAMO.YERMO %}                          | Paramo Yermo (World) (Ca) (Aftermarket) (GB Studio).gbc                                 | Homebrew |
+| {% ragamepic 31896, 111684, @PARAMO.YERMO %}                          | Paramo Yermo (World) (Es) (Aftermarket) (GB Studio).gbc                                 | Homebrew |
+| {% ragamepic 33630, 112617, POCKET OF HORROR %}                       | Pocket of Horror (World) (Aftermarket) (GB Studio) (Cursed Bootleg).gb                  | Homebrew |
+| {% ragamepic 33603, 111683, Silent Hill 2: Born From A Wish Demake %} | Silent Hill 2 - Born From a Wish (World) (2024-05-31) (Demo) (Aftermarket) (Unl).gbc    | Homebrew |
+| {% ragamepic 33645, 000001, The Surgeon %}                            | Surgeon, The (World) (Aftermarket) (Crab Meat).gbc                                      | Homebrew |
+| {% ragamepic 33642, 112641, TV-Chan's Great Escape!: GB %}            | TV-Chan's Great Escape! (World) (v1.0) (Aftermarket) (GB Studio) (nykTV).gbc            | Homebrew |
+
+
+### {% rasystempic 10 %}
+
+| Game                                         | ROM Name                                                         | Type     |
+| -------------------------------------------- | ---------------------------------------------------------------- | -------- |
+| {% ragamepic 33570, 111481, Double Symbol %} | Double Symbol (World) (v1.35) (Aftermarket) (Timur Lyazgiev).32x | Homebrew |
+
+
+### {% rasystempic 12 %}
+
+| Game                                                                     | ROM Name                                                              | Type                  |
+| ------------------------------------------------------------------------ | --------------------------------------------------------------------- | --------------------- |
+| {% ragamepic 30915, 102106, Five Nights at Freddy's %}                   | Five Nights at Freddy's (World) (v1.3.0) (Aftermarket) (Soeiz)        | Homebrew              |
+| {% ragamepic 22833, 098754, Mega Man X5: Improvement Project Addendum %} | Mega Man X5 (USA) (Improvement Project Addendum) (v2.1.4) (acediez)   | Hack                  |
+| {% ragamepic 11265, 107651, Resident Evil 3: Nemesis %}                  | Resident Evil 3 - Nemesis (USA) (Ru) (kalash49)                       | Translation - English |
+
+
+### {% rasystempic 16 %}
+
+| Game                                                         | ROM Name                                                                                               | Type        |
+| ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ----------- |
+| {% ragamepic 28371, 089186, Shadow the Hedgehog: Reloaded %} | Shadow the Hedgehog: Reloaded (v1.2) (Widescreen, Speedrun L-To-Restart) (LimblessVector, dreamsyntax) | Improvement |
+
+
+### {% rasystempic 21 %}
+
+| Game                                                                          | ROM Name                                                           | Type                  |
+| ----------------------------------------------------------------------------- | ------------------------------------------------------------------ | --------------------- |
+| {% ragamepic 2780, 112152, Kingdom Hearts: Final Mix %}                       | Kingdom Hearts - Final Mix (Japan) (En) (2025-05-09) (Crazycatz00) | Translation - English |
+| {% ragamepic 21697, 000001, World Soccer Winning Eleven 10 - Bomba Patch 4 %} | World Soccer Winning Eleven 10 - Bomba Patch (v4.1) (GeoMatrix)    | Hack                  |
+
+
+### {% rasystempic 25 %}
+
+| Game                                     | ROM Name                                                           | Type     |
+| ---------------------------------------- | ------------------------------------------------------------------ | -------- |
+| {% ragamepic 33605, 000001, DigiBeatz %} | DigiBeatz (NTSC) (v0.4.3) (Aftermarket) (Mystical Wheelbarrow).a26 | Homebrew |
+
+
+### {% rasystempic 29 %}
+
+| Game                                      | ROM Name                                        | Type     |
+| ----------------------------------------- | ----------------------------------------------- | -------- |
+| {% ragamepic 33576, 000001, MinQ:ExtrA %} | MinQ (2021) (En,Ja,Es) (128K) (NukegaraDHP).dsk | Homebrew |
+
+
+### {% rasystempic 37 %}
+
+| Game                                                                     | ROM Name                                                                                               | Type     |
+| ------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | -------- |
+| {% ragamepic 33622, 112248, Nanako in Classic Japanese Monster Castle %} | Chronicles of Nanako - Nanako in Classic Japanese Monster Castle (2019) (Mojon Twins, Bitmap Soft).dsk | Homebrew |
+| {% ragamepic 33620, 000001, Paleto Jones %}                              | Paleto Jones (2022) (UK) (v4.0) (Mananuk).dsk                                                          | Homebrew |
+| {% ragamepic 33621, 112206, SkillTeam %}                                 | SkillTeam (2025) (v1.0) (David Programa).dsk                                                           | Homebrew |
+
+
+### {% rasystempic 41 %}
+
+| Game                                                                   | ROM Name                                                                | Type                  |
+| ---------------------------------------------------------------------- | ----------------------------------------------------------------------- | --------------------- |
+| {% ragamepic 33654, 000001, Minecraft: PlayStation Portable Edition %} | Minecraft - PlayStation Portable Edition (World) (v3.4.2) (RegenStudio) | Homebrew              |
+| {% ragamepic 24910, 075594, Suzumiya Haruhi no Yakusoku %}             | Suzumiya Haruhi no Yakusoku (Japan) (En) (v1) (EsperKnight)             | Translation - English |
+
+
+### {% rasystempic 69 %}
+
+| Game                                       | ROM Name                                                    | Type     |
+| ------------------------------------------ | ----------------------------------------------------------- | -------- |
+| {% ragamepic 33639, 112602, Cacorm Mini %} | Cacorm Mini (World) (v20241020) (Aftermarket) (Inufuto).bin | Homebrew |
+
+
+### {% rasystempic 71 %}
+
+| Game                                             | ROM Name                                         | Type     |
+| ------------------------------------------------ | ------------------------------------------------ | -------- |
+| {% ragamepic 33059, 108767, Bytes and Knights %} | Bytes and Knights (World) (v3.1) (crait).arduboy | Homebrew |
+
+
+### {% rasystempic 75 %}
+
+| Game                                   | ROM Name                              | Type     |
+| -------------------------------------- | ------------------------------------- | -------- |
+| {% ragamepic 24824, 074921, Penalty %} | Penalty (Europe) (Peter Marschat).tvc | Homebrew |
+
