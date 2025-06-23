@@ -34,3 +34,22 @@
 | {% ragamepic 10546, 085735, Super Mario 74 %}                             | Hack       | [(v1.12) (Hotfix 4.1) (Lugillord)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/N64/Hacks/Super%20Mario%2064/10546-SM74.zip)                                        |
 | {% ragamepic 10546, 085735, Super Mario 74 %}                             | Hack       | [(v1.12) (Hotfix 4) (Lugillord)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/N64/Hacks/Super%20Mario%2064/10546-SM74.zip)                                          |
 | {% ragamepic 10546, 085735, Super Mario 74 %}                             | Hack       | [(v1.12) (Hotfix 5) (Lugillord)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/N64/Hacks/Super%20Mario%2064/10546-SM74.zip)                                          |
+
+### {% rasystempic 3 %}
+
+| Game                                                                             | Patch Type | Patch Link                                                                                                                                                |
+| -------------------------------------------------------------------------------- | ---------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| {% ragamepic 32659, 106027, Final Fantasy VI: Reimagined %}                      | Hack       | [(v1.5) (DrakeyC)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/SNES/Hacks/Final%20Fantasy%20VI/32659-FFVI-Reimagined.zip)          |
+| {% ragamepic 33613, 111995, Final Fantasy II: Job System %}                      | Hack       | [(v1.1) (S34n4e)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/SNES/Hacks/Final%20Fantasy%20II/33613-FF2-JobSystemHack.zip)         |
+| {% ragamepic 33607, 112021, 20 Challenges: Episode 4 - Temple of the Elements %} | Hack       | [(v20250516) (Drakel)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/SNES/Hacks/Super%20Mario%20World/33607-SMW-20ChallengesEp4.zip) |
+
+### {% rasystempic 4 %}
+
+| Game                                           | Patch Type | Patch Link                                                                                                                                                |
+| ---------------------------------------------- | ---------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| {% ragamepic 2251, 028005, Mega Man II %}      | Cosmetic   | [(v1.01) (SpecialAgentApe)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/Game%20Boy/Cosmetic/2251-MMII-DX.7z)                       |
+| {% ragamepic 712, 028007, Mega Man IV %}       | Cosmetic   | [(v1.1) (marc_max)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/Game%20Boy/Cosmetic/712-MMIV-DX.zip)                               |
+| {% ragamepic 33616, 111999, Urinary Samus %}   | Hack       | [(v1.1) (MarioFan2468)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/Game%20Boy/Hacks/Metroid%20II/33616-Metroid2-UrinarySamus.zip) |
+| {% ragamepic 32009, 111520, Pokemon PureRGB %} | Hack       | [(v2.6.3) (Vortiene)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/Game%20Boy/Hacks/Pokemon%20Blue/32009-PokemonBlue-PureRGB.zip)   |
+| {% ragamepic 12799, 111857, Pokemon Velvet %}  | Hack       | [(v1.2) (PeanutellaXO)](https://github.com/RetroAchievements/RAPatches/raw/main/Game%20Boy/Hacks/Pokemon%20Yellow/12799-PokemonVelvet.zip)                |
+
