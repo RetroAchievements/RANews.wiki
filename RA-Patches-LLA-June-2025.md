@@ -75,3 +75,11 @@
 | {% ragamepic 33567, 111444, Shantae Advance - Risky Revolution %}                  | Fix        | [(EEPROM & SRAM Save Fix) (v1.0) (Wokann)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/GBA/Fix/33567-ShantaeAdvRR-EEPROMSRAMFix.zip)                                             |
 | {% ragamepic 33610, 111845, SMA2 - Yet Another Vanilla SMA2 Hack  %}               | Hack       | [(v1.1) (Gamer Hedgehog)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/GBA/Hacks/Super%20Mario%20Advance%202/33610-SMA2-YetAnotherVanillaSMA2Hack.zip)                            |
 
+### {% rasystempic 6 %}
+
+| Game                                           | Patch Type | Patch Link                                                                                                                                                    |
+|----------------------------------------------- | -----------| ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| {% ragamepic 33629, 112454, Moemon Red/Blue %} | Hack       | [(Moemon Blue) (Roudoudou)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/GBC/Hacks/Pokemon%20Red-Blue/33629-PokemonRedBlue-Moemon.zip)  |
+| {% ragamepic 33629, 112454, Moemon Red/Blue %} | Hack       | [(Moemon Red) (Roudoudou)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/GBC/Hacks/Pokemon%20Red-Blue/33629-PokemonRedBlue-Moemon.zip)   |
+| {% ragamepic 33629, 112454, Moemon Red/Blue %} | Hack       | [(Moemon Rouge) (Roudoudou)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/GBC/Hacks/Pokemon%20Red-Blue/33629-PokemonRedBlue-Moemon.zip) |
+
