@@ -83,8 +83,8 @@
 | {% ragamepic 33902, 114299, Crash Team Racing: Unlimited %}           | Hack                  | [(v1.0) (Custom Team Racing)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/PlayStation/Hacks/CTR%20-%20Crash%20Team%20Racing/33902-CTR-Unlimited.zip)      |
 | {% ragamepic 33770, 113730, Final Fantasy VIII Requiem %}             | Hack                  | [(v1.2.1) (LandonRay) (Repaired) (Disc 1)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/PlayStation/Hacks/Final%20Fantasy%20VIII/33770-FFVIII-Requiem.zip) |
 | {% ragamepic 26831, 000001, Genei Tougi: Shadow Struggle %}           | Translation - English | [(En) (v1.0) (Hilltop)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/PlayStation/Translation/English/26831-GeneiTougi-English.zip)                         |
-| {% ragamepic 11274, 049638, Tales of Destiny II | Tales of Eternia %} | Undub                 | [(Undub) (Trixarian) (Disc 1)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/PlayStation/Undub/11274-TalesofDestinyII-Undub-Disc-1.7z)                      |
-| {% ragamepic 11274, 049638, Tales of Destiny II | Tales of Eternia %} | Undub                 | [(Undub) (Trixarian) (Disc 3)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/PlayStation/Undub/11274-TalesofDestinyII-Undub-Disc-2-3.7z)                    |
+| {% ragamepic 11274, 049638, Tales of Destiny II - Tales of Eternia %} | Undub                 | [(Undub) (Trixarian) (Disc 1)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/PlayStation/Undub/11274-TalesofDestinyII-Undub-Disc-1.7z)                      |
+| {% ragamepic 11274, 049638, Tales of Destiny II - Tales of Eternia %} | Undub                 | [(Undub) (Trixarian) (Disc 3)](https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/PlayStation/Undub/11274-TalesofDestinyII-Undub-Disc-2-3.7z)                    |
 
 ### {% rasystempic 18 %}
 
