@@ -4,36 +4,36 @@ This brief column highlights yearly user anniversaries, as well as yearly develo
 
 ## Developer Anniversaries
 
-| #  | Developer           | Date Promoted | Anniversary Year | Permission       |
-|----|---------------------|---------------|------------------|------------------|
-| 1  | MGNS8M              | 7/14/2016     | 9                | Developer        |
-| 2  | ikki5               | 7/22/2016     | 9                | Junior Developer |
-| 3  | Alena               | 7/1/2017      | 8                | Developer        |
-| 4  | Jamiras             | 7/9/2017      | 8                | Moderator        |
-| 5  | televandalist       | 7/14/2018     | 7                | Moderator        |
-| 6  | siouxerskate        | 7/15/2018     | 7                | Developer        |
-| 7  | wilhitewarrior      | 7/25/2018     | 7                | Moderator        |
-| 8  | gogotea**           | 7/12/2019     | 6                | Registered       |
-| 9  | multonic            | 7/9/2020      | 5                | Developer        |
-| 10 | psyduck             | 7/19/2020     | 5                | Developer        |
-| 11 | KloggMonkey**       | 7/26/2020     | 5                | Registered       |
-| 12 | Pebete**            | 7/7/2021      | 4                | Registered       |
-| 13 | Rubicate            | 7/7/2021      | 4                | Developer        |
-| 14 | Etron               | 7/10/2021     | 4                | Developer        |
-| 15 | Dimedime            | 7/18/2021     | 4                | Developer        |
-| 16 | BigWeedSmokerMan**  | 7/24/2021     | 4                | Registered       |
-| 17 | Tybis               | 7/26/2021     | 4                | Developer        |
-| 18 | DarkyAndreas        | 7/12/2022     | 3                | Developer        |
-| 19 | ModelZGolden**      | 7/16/2022     | 3                | Registered       |
-| 20 | Anic**              | 7/21/2022     | 3                | Other            |
-| 21 | Dennis1543          | 7/21/2022     | 3                | Developer        |
-| 22 | Tardigrade          | 7/25/2022     | 3                | Developer        |
-| 23 | suspect15           | 7/26/2022     | 3                | Developer        |
-| 24 | ThatAmericanSlacker | 7/29/2022     | 3                | Developer        |
-| 25 | rauvoir**           | 7/30/2022     | 3                | Registered       |
-| 26 | BoomEX **           | 7/5/2023      | 2                | Registered       |
-| 27 | abdalin             | 7/31/2024     | 1                | Developer        |
-| 28 | solidification      | 7/31/2024     | 1                | Developer        |
+| #  | Developer           | Date Promoted | Anniversary Year |
+|----|---------------------|---------------|------------------|
+| 1  | MGNS8M              | 7/14/2016     | 9                |
+| 2  | ikki5               | 7/22/2016     | 9                |
+| 3  | Alena               | 7/1/2017      | 8                |
+| 4  | Jamiras             | 7/9/2017      | 8                |
+| 5  | televandalist       | 7/14/2018     | 7                |
+| 6  | siouxerskate        | 7/15/2018     | 7                |
+| 7  | wilhitewarrior      | 7/25/2018     | 7                |
+| 8  | gogotea**           | 7/12/2019     | 6                |
+| 9  | multonic            | 7/9/2020      | 5                |
+| 10 | psyduck             | 7/19/2020     | 5                |
+| 11 | KloggMonkey**       | 7/26/2020     | 5                |
+| 12 | Pebete**            | 7/7/2021      | 4                |
+| 13 | Rubicate            | 7/7/2021      | 4                |
+| 14 | Etron               | 7/10/2021     | 4                |
+| 15 | Dimedime            | 7/18/2021     | 4                |
+| 16 | BigWeedSmokerMan**  | 7/24/2021     | 4                |
+| 17 | Tybis               | 7/26/2021     | 4                |
+| 18 | DarkyAndreas        | 7/12/2022     | 3                |
+| 19 | ModelZGolden**      | 7/16/2022     | 3                |
+| 20 | Anic**              | 7/21/2022     | 3                |
+| 21 | Dennis1543          | 7/21/2022     | 3                |
+| 22 | Tardigrade          | 7/25/2022     | 3                |
+| 23 | suspect15           | 7/26/2022     | 3                |
+| 24 | ThatAmericanSlacker | 7/29/2022     | 3                |
+| 25 | rauvoir**           | 7/30/2022     | 3                |
+| 26 | BoomEX **           | 7/5/2023      | 2                |
+| 27 | abdalin             | 7/31/2024     | 1                |
+| 28 | solidification      | 7/31/2024     | 1                |
 
 ** No Longer Active
 
