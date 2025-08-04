@@ -1,16 +1,19 @@
 # [Home](Home)
 - [Current Events Tracking](Current-Events-Tracking)
 
-## July 2025
-- [Milestones](Milestones-July-2025)
-- [RAnniversary](RAnniversary-July-2025)
-- [Play This Set](Play-This-Set-July-2025)
-- [Wish This Set](Wish-this-Set-July-2025)
-- [Current Events](Current-Events-July-2025)
-- [Top Masteries](Top-Masteries-July-2025)
-- [RA Fan Art](RA-Fan-Art-July-2025)
-- [RAPatches/LLA](RA-Patches-LLA-July-2025)
-- [Jr Dev Program](Junior-Developer-Sets-of-July-2025)
+## August 2025
+- [Milestones](Milestones-August-2025)
+- [RAnniversary](RAnniversary-August-2025)
+- [Play This Set](Play-This-Set-August-2025)
+- [Wish This Set](Wish-this-Set-August-2025)
+- [Current Events](Current-Events-August-2025)
+- [Top Masteries](Top-Masteries-August-2025)
+- [RA Fan Art](RA-Fan-Art-August-2025)
+- [RAPatches/LLA](RA-Patches-LLA-August-2025)
+- [Jr Dev Program](Junior-Developer-Sets-of-August-2025)
+
+## June 2025
+[Milestones](Milestones-July-2025) - [RAnniversary](RAnniversary-July-2025) - [Play This Set](Play-This-Set-July-2025) - [Wish This Set](Wish-this-Set-July-2025) - [Current Events](Current-Events-July-2025) - [Top Masteries](Top-Masteries-July-2025) - [RA Fan Art](RA-Fan-Art-July-2025) - [RAPatches/LLA](RA-Patches-LLA-July-2025) - [Jr Dev Program](Junior-Developer-Sets-of-July-2025)
 
 ## June 2025
 [Milestones](Milestones-June-2025) - [RAnniversary](RAnniversary-June-2025) - [Play This Set](Play-This-Set-June-2025) - [Wish This Set](Wish-this-Set-June-2025) - [Current Events](Current-Events-June-2025) - [Top Masteries](Top-Masteries-June-2025) - [RA Fan Art](RA-Fan-Art-June-2025) - [RAPatches/LLA](RA-Patches-LLA-June-2025) - [Jr Dev Program](Junior-Developer-Sets-of-June-2025)
