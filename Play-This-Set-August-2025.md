@@ -148,7 +148,7 @@ But be warned: other players can (and will) choose your cards to play as their o
 
 | Game                                                                                                                                                                                                                                                 | Console                     | Genre     |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
-| <a class="gameicon-link" href="https://retroachievements.org/game/17947" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/061955.png" alt="Sid Meier's Civilization Revolution”> <span>Sid Meier's Civilization Revolution</span></a> | Nintendo DS | [Turn-Based Strategy](https://retroachievements.org/hub/670), [4X](https://retroachievements.org/hub/10298) |
+| <a class="gameicon-link" href="https://retroachievements.org/game/17947" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/061955.png" alt="Sid Meier's Civilization Revolution"> <span>Sid Meier's Civilization Revolution</span></a> | Nintendo DS | [Turn-Based Strategy](https://retroachievements.org/hub/670), [4X](https://retroachievements.org/hub/10298) |
 
 * Set by: {% rauserpic Darkc0m %}
 * Write-up by: {% rauserpic RyCuLe %}
