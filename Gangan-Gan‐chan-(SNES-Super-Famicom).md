@@ -1,8 +1,10 @@
-Game : https://retroachievements.org/game/23149
-Set by Aaamdacuaga : https://retroachievements.org/user/Aaamdacuaga
-Write-up by chumph : https://retroachievements.org/user/chumph
+Game {% ragamepic 23149, 076431, Gangan Gan-chan %}{% ragame 23149, Gangan Gan-chan %}  
+Console SNES / Super Famicom https://retroachievements.org/system/3-snes-super-famicom/games  
+Genre  Arcade https://retroachievements.org/hub/3357, Maze Chase https://retroachievements.org/hub/7704  
+Set by {% rauserpic Aaamdacuaga %} {% rauser Aaamdacuaga %}  
+Write-up by {% rauserpic chumph %} {% rauser chumph %}
 
-Gangan Gan-chan is an isometric maze chaser where you play as a constantly-moving upright cat with shoes & a smile but no torso.  
+Gangan Gan-chan is an isometric maze chaser starring a constantly-moving upright cat with shoes & a smile but no torso.  
 Your job is to bring 4 Puyos (blobs) of 4 different colors back to your spawn so you can then collect a key for each color and bring those back too. You can gather up to 8 blobs at a time in a line behind you and even earn a power-up for each 4 combo of the same color, but the 2 or 3 enemies in each stage will chase you down to steal them, scatter them around, or even spit them back at you. Gan-chan can't take a single run-in with an enemy, but he can zing blobs to stun them & oftentimes himself. He is able to turn into stone like Kirby to parry encounters, though each use will eat at his stamina bar and sometimes disrupt the order of your blob chain if done too late. At the end of each world he gets his own fixed shoot-em-up segment.
 
 The sound, the style, everything is cute but not cloying. Visually there are a tremendous amount of background details in each world that are as busy as the gameplay. There are skyscrapers by the sea in Tokyo, rows of street markets in China, and cattle skulls that clatter around in Egypt to name a few. I tried to tell a sunbathing babe on a Hawaii beach about cheevos but I got chomped by a shark.
