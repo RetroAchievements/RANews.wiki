@@ -106,7 +106,7 @@ All in all, even if Legend of Kay doesn't get a set anytime soon, I hope I've do
 * Write-up by: {% rauserpic Meatbro %}
 
 <figure style="text-align:center;float:left;width:50%;height:50%">
-<img src="https://m.media-amazon.com/images/I/41cz5JkeBeL._UF1000,1000_QL80_.jpg">
+<img src="https://images.nintendolife.com/screenshots/23138/large.jpg">
 <figcaption></figcaption>
 </figure>
 
