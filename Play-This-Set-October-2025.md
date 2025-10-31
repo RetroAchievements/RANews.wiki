@@ -49,7 +49,7 @@ Mario in the Multiverse is a collab romhack, similar to Dog Collab, where multip
 
 | Game                                                                                                                                                                                                                                                 | Console                     | Genre     |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
-| <a class="gameicon-link" href="https://retroachievements.org/game/17075" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/045857.png" alt="Henry Hatsworth in the Puzzling Adventure"> <span>Henry Hatsworth in the Puzzling Adventure</span></a> | Nintendo DS | [2D Platforming](https://retroachievements.org/hub/8837), [Tile Matching](https://retroachievements.org/hub/9602) |
+| <a class="gameicon-link" href="https://retroachievements.org/game/9492" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/036994.png" alt="Henry Hatsworth in the Puzzling Adventure"> <span>Henry Hatsworth in the Puzzling Adventure</span></a> | Nintendo DS | [2D Platforming](https://retroachievements.org/hub/8837), [Tile Matching](https://retroachievements.org/hub/9602) |
 
 * Set by: {% rauserpic KiwiTaco %}
 * Write-up by: {% rauserpic Cryarionic %}
