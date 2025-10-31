@@ -34,11 +34,11 @@ The set itself is really good. As mentioned before, it does a great job of guidi
 
 All in all, I can wholeheartedly recommend checking out this set if you've ever been interested in trying out FF1. It serves as a great starting point, and it has certainly gotten me interested in trying out other versions of the game, even the original NES release! One day I might even find myself chipping away at those colossal subsets. And if you're already a veteran of FF1, then you'll find here a chill mastery with great graphics to boot!
 
-## /~Hack~ Mario in the Multiverse (Nintendo 64)
+## \~Hack~ Mario in the Multiverse (Nintendo 64)
 
 | Game                                                                                                                                                                                                                                                 | Console                     | Genre     |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
-| <a class="gameicon-link" href="https://retroachievements.org/game/32649" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/105955.png" alt="/~Hack~ Mario in the Multiverse (Nintendo 64)"> <span>/~Hack~ Mario in the Multiverse (Nintendo 64)</span></a> | Nintendo 64 | [3D Platforming](https://retroachievements.org/hub/2952), [Collect-a-thon](https://retroachievements.org/hub/7185) |
+| <a class="gameicon-link" href="https://retroachievements.org/game/32649" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/105955.png" alt="\~Hack~ Mario in the Multiverse (Nintendo 64)"> <span>\~Hack~ Mario in the Multiverse (Nintendo 64)</span></a> | Nintendo 64 | [3D Platforming](https://retroachievements.org/hub/2952), [Collect-a-thon](https://retroachievements.org/hub/7185) |
 
 * Set by: {% rauserpic Layton %}
 * Write-up by: {% rauserpic jordanreal420 %}
