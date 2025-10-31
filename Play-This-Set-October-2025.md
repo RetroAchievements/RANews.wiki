@@ -6,7 +6,7 @@ Play This Set is a showcase for our passionate community members to write about 
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
 | <a class="gameicon-link" href="https://retroachievements.org/game/16633" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/087757.png" alt="Final Fantasy Fables: Chocobo Tales"> <span>Final Fantasy Fables: Chocobo Tales</span></a> | Nintendo DS | [Adventure](https://retroachievements.org/hub/2650), [Collectible Card Game](https://retroachievements.org/hub/9228), [Minigames](https://retroachievements.org/hub/4449) |
 
-* Set by: {% rauserpic [Gemyma](https://retroachievements.org/user/Gemyma) %}
+* Set by: {% rauserpic Gemyma %}
 * Write-up by: {% rauserpic rosienroller %}
 
 As a child, you just end up with random games for the consoles you play because of the cute cover, or because your parents thought you might like it. A lot of the time, these games are bottom of the barrel shovelware, but sometimes they are true gems, like Final Fantasy Fables: Chocobo Tales.
@@ -19,7 +19,7 @@ This game sees you playing as an adorable chibi chocobo, playing inventive and f
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
 | <a class="gameicon-link" href="https://retroachievements.org/game/15580" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/113207.png" alt="Final Fantasy"> <span>Final Fantasy</span></a> | WonderSwan | [Turn-Based RPG](https://retroachievements.org/hub/5468) |
 
-* Set by: {% rauserpic [Valvadis](https://retroachievements.org/user/Valvadis) %}
+* Set by: {% rauserpic Valvadis %}
 * Write-up by: {% rauserpic Jurbadis %}
 
 [Final Fantasy](https://retroachievements.org/hub/7221) is a series that needs no introduction. You have very likely played at least one game in the series. You have most definitely heard about it. My history with the series is a bit all over the place, having played many but certainly not all main entries. One that I was missing was exactly this game, the one that started it all (or well, one of its multiple ports/remakes/collections/etc...). I had always been curious about FF1, especially since joining RA and realizing that it is such a beloved game. Just look at all the crazy subsets there are, like [Solo Class](https://retroachievements.org/game/5582) playthroughs, or completing the game with [every single possible party combination](https://retroachievements.org/game/28594). However, I had always been put off by the original [NES version](https://retroachievements.org/game/1449), mainly because of the way it looks (I find the battle menus hard to follow) and the knowledge that it didn't have auto-targeting, which makes the playstyle very different to other JRPGs, while also making the game less fast-forward friendly. 
@@ -40,7 +40,7 @@ All in all, I can wholeheartedly recommend checking out this set if you've ever 
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
 | <a class="gameicon-link" href="https://retroachievements.org/game/32649" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/105955.png" alt="/~Hack~ Mario in the Multiverse (Nintendo 64)"> <span>/~Hack~ Mario in the Multiverse (Nintendo 64)</span></a> | Nintendo 64 | [3D Platforming](https://retroachievements.org/hub/2952), [Collect-a-thon](https://retroachievements.org/hub/7185) |
 
-* Set by: {% rauserpic [Layton](https://retroachievements.org/user/Layton) %}
+* Set by: {% rauserpic Layton %}
 * Write-up by: {% rauserpic jordanreal420 %}
 
 Mario in the Multiverse is a collab romhack, similar to Dog Collab, where multiple creators work together to make one big romhack and show off their skills. It features Mario traveling around different game universes, ranging from Kirby to 007. You also get unique abilities to help you in your adventure that fit the theme of the world where you got them, which I think is really sweet. It also features Pizza Tower, one of my favorite games. Another reason why I like this hack is that it's made by rovertronic, who is my favorite hack creator in recent years due to amazing stuff he has been able to create with the Mario 64 engine like TROLLAB and Mario Builder 64. I really hope this gets more people to play the hack, as it's not as popular on RetroAchievements, with only 71 people mastering the game, including myself.
@@ -51,7 +51,7 @@ Mario in the Multiverse is a collab romhack, similar to Dog Collab, where multip
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
 | <a class="gameicon-link" href="https://retroachievements.org/game/17075" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/045857.png" alt="Henry Hatsworth in the Puzzling Adventure"> <span>Henry Hatsworth in the Puzzling Adventure</span></a> | Nintendo DS | [2D Platforming](https://retroachievements.org/hub/8837), [Tile Matching](https://retroachievements.org/hub/9602) |
 
-* Set by: {% rauserpic [KiwiTaco](https://retroachievements.org/user/KiwiTaco) %}
+* Set by: {% rauserpic KiwiTaco %}
 * Write-up by: {% rauserpic Cryarionic %}
 
 Henry Hatsworth in the Puzzling Adventure is a remarkable Nintendo DS game that combines 2D platforming with…[Tetris Attack](https://retroachievements.org/game/815)? Yes, you heard that right — this game makes you play two different genres essentially at the same time! And, if I may say so myself, it works surprisingly well.
@@ -74,7 +74,7 @@ The RetroAchievements set for this game adds even more experimental challenges a
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
 | <a class="gameicon-link" href="https://retroachievements.org/game/1741" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/104937.png" alt="Space Invaders Extreme 2"> <span>Space Invaders Extreme 2</span></a> | Nintendo DS | [Shoot ‘em Up](https://retroachievements.org/hub/952) |
 
-* Set by: {% rauserpic [AaronDobbe](https://retroachievements.org/user/AaronDobbe) %}
+* Set by: {% rauserpic AaronDobbe %}
 * Write-up by: {% rauserpic Sutarion %}
 
 [Space Invaders](https://retroachievements.org/game/12526) is a game that nearly everyone has played in one way or another. It started off as an arcade game in the 70s and has been ported to consoles, appliances, and even some professional medical equipment. Most of these ports largely keep the original gameplay intact, sometimes adding new gameplay elements or powerups. However, Space Invaders Extreme 2 is a complete re-envisioning of the core gameplay mechanics designed to get your heart pumping along with a killer soundtrack.
@@ -110,7 +110,7 @@ A spin-off sequel to the black sheep of a series is a weird game to be advocatin
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
 | <a class="gameicon-link" href="https://retroachievements.org/game/7181" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/115423.png" alt="Monster Rancher Advance 2"> <span>Monster Rancher Advance 2</span></a> | Game Boy Advance | Life Simulation |
 
-* Set by: {% rauserpic [DoctorV](https://retroachievements.org/user/DoctorV) %}
+* Set by: {% rauserpic DoctorV %}
 * Write-up by: {% rauserpic BlueShellBeast %}
 
 Are you a fan of training simulations like Umamusume: Pretty Derby or [Gallop Racer](https://retroachievements.org/game/16246), timed battles, cool monster sprites, and, most importantly for some out there, over 1,500 points? Well, if even a few of those were a yes, Monster Rancher Advance 2 may be the game for you. [Monster Rancher](https://retroachievements.org/hub/5320) as a franchise has the player shrine a monster (this time with an inputting character system), take them to a ranch, and then plot your week-by-week drills and activities from the start of a monster's lifespan to the end of it. As you slowly get a stronger monster, you'll find yourself going from the humble beginnings of E Rank to the pinnacle of the Major 4 and Emperor Cup in S rank.
@@ -123,7 +123,7 @@ Monster Rancher Advance 2 is a great starting point for newcomers over some of t
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
 | <a class="gameicon-link" href="https://retroachievements.org/game/3352" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/069230.png" alt="Panic in Nakayoshi World"> <span>Panic in Nakayoshi World</span></a> | SNES/Super Famicom | Action |
 
-* Set by: {% rauserpic [ModelZGolden](https://retroachievements.org/user/ModelZGolden) %}
+* Set by: {% rauserpic ModelZGolden %}
 * Write-up by: {% rauserpic HungryWalnut %}
 
 I think my initial playthrough of the game could best be described as "confusion", probably because this is a Japan-exclusive game with a fan translation from an era you were expected to read the manual to get it.
@@ -142,7 +142,7 @@ All in all, I wouldn't necessarily call it a "hidden gem" of the SNES library, b
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
 | <a class="gameicon-link" href="https://retroachievements.org/game/14792" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/094654.png" alt="Dig Dug: Digging Strike"> <span>Dig Dug: Digging Strike</span></a> | Nintendo DS | [Arcade](https://retroachievements.org/hub/3357) |
 
-* Set by: {% rauserpic [AgamemnonGaming](https://retroachievements.org/user/AgamemnonGaming) %}
+* Set by: {% rauserpic AgamemnonGaming %}
 * Write-up by: {% rauserpic Frenchy70 %}
 
 You ever wake up in the middle of the night and ask yourself, “man, why didn’t [Namco](https://retroachievements.org/hub/1202) ever make a Dig Dug 3”? It turns out that they did.
