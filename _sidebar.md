@@ -1,16 +1,19 @@
 # [Home](Home)
 - [Current Events Tracking](Current-Events-Tracking)
 
+## November 2025
+- [Milestones](Milestones-November-2025)
+- [RAnniversary](RAnniversary-November-2025)
+- [Play This Set](Play-This-Set-November-2025)
+- [Wish This Set](Wish-this-Set-November-2025)
+- [Current Events](Current-Events-November-2025)
+- [Top Masteries](Top-Masteries-November-2025)
+- [RA Fan Art](RA-Fan-Art-November-2025)
+- [RAPatches/LLA](RA-Patches-LLA-November-2025)
+- [Jr Dev Program](Junior-Developer-Sets-of-November-2025)
+
 ## October 2025
-- [Milestones](Milestones-October-2025)
-- [RAnniversary](RAnniversary-October-2025)
-- [Play This Set](Play-This-Set-October-2025)
-- [Wish This Set](Wish-this-Set-October-2025)
-- [Current Events](Current-Events-October-2025)
-- [Top Masteries](Top-Masteries-October-2025)
-- [RA Fan Art](RA-Fan-Art-October-2025)
-- [RAPatches/LLA](RA-Patches-LLA-October-2025)
-- [Jr Dev Program](Junior-Developer-Sets-of-October-2025)
+[Milestones](Milestones-October-2025) - [RAnniversary](RAnniversary-October-2025) - [Play This Set](Play-This-Set-October-2025) - [Wish This Set](Wish-this-Set-October-2025) - [Current Events](Current-Events-October-2025) - [Top Masteries](Top-Masteries-October-2025) - [RA Fan Art](RA-Fan-Art-October-2025) - [RAPatches/LLA](RA-Patches-LLA-October-2025) - [Jr Dev Program](Junior-Developer-Sets-of-October-2025)
 
 ## September 2025
 [Milestones](Milestones-September-2025) - [RAnniversary](RAnniversary-September-2025) - [Play This Set](Play-This-Set-September-2025) - [Wish This Set](Wish-this-Set-September-2025) - [Current Events](Current-Events-September-2025) - [Top Masteries](Top-Masteries-September-2025) - [RA Fan Art](RA-Fan-Art-September-2025) - [RAPatches/LLA](RA-Patches-LLA-September-2025) - [Jr Dev Program](Junior-Developer-Sets-of-September-2025)
