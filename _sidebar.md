@@ -1,16 +1,19 @@
 # [Home](Home)
 - [Current Events Tracking](Current-Events-Tracking)
 
+## January 2026
+- [Milestones](Milestones-January-2026)
+- [RAnniversary](RAnniversary-January-2026)
+- [Play This Set](Play-This-Set-January-2026)
+- [Wish This Set](Wish-this-Set-January-2026)
+- [Current Events](Current-Events-January-2026)
+- [Top Masteries](Top-Masteries-January-2026)
+- [RA Fan Art](RA-Fan-Art-January-2026)
+- [RAPatches/LLA](RA-Patches-LLA-January-2026)
+- [Jr Dev Program](Junior-Developer-Sets-of-January-2026)
+
 ## December 2025
-- [Milestones](Milestones-December-2025)
-- [RAnniversary](RAnniversary-December-2025)
-- [Play This Set](Play-This-Set-December-2025)
-- [Wish This Set](Wish-this-Set-December-2025)
-- [Current Events](Current-Events-December-2025)
-- [Top Masteries](Top-Masteries-December-2025)
-- [RA Fan Art](RA-Fan-Art-December-2025)
-- [RAPatches/LLA](RA-Patches-LLA-December-2025)
-- [Jr Dev Program](Junior-Developer-Sets-of-December-2025)
+[Milestones](Milestones-December-2025) - [RAnniversary](RAnniversary-December-2025) - [Play This Set](Play-This-Set-December-2025) - [Wish This Set](Wish-this-Set-December-2025) - [Current Events](Current-Events-December-2025) - [Top Masteries](Top-Masteries-December-2025) - [RA Fan Art](RA-Fan-Art-December-2025) - [RAPatches/LLA](RA-Patches-LLA-December-2025) - [Jr Dev Program](Junior-Developer-Sets-of-December-2025)
 
 ## November 2025
 [Milestones](Milestones-November-2025) - [RAnniversary](RAnniversary-November-2025) - [Play This Set](Play-This-Set-November-2025) - [Wish This Set](Wish-this-Set-November-2025) - [Current Events](Current-Events-November-2025) - [Top Masteries](Top-Masteries-November-2025) - [RA Fan Art](RA-Fan-Art-November-2025) - [RAPatches/LLA](RA-Patches-LLA-November-2025) - [Jr Dev Program](Junior-Developer-Sets-of-November-2025)
@@ -44,6 +47,3 @@
 
 ## January 2025
 [Milestones](Milestones-January-2025) - [RAnniversary](RAnniversary-January-2025) - [Play This Set](Play-This-Set-January-2025) - [Wish This Set](Wish-this-Set-January-2025) - [Current Events](Current-Events-January-2025) - [Top Masteries](Top-Masteries-January-2025) - [RA Fan Art](RA-Fan-Art-January-2025) - [Editorial](Editorial%3A-The-New-RA-Controller-by-jamesbuc)
-
-## December 2024
-[Milestones](Milestones-December-2024) - [RAnniversary](RAnniversary-December-2024) - [Play This Set](Play-This-Set-December-2024) - [Wish This Set](Wish-this-Set-December-2024) - [Top Masteries](Top-Masteries-December-2024) - [RA Fan Art](RA-Fan-Art-December-2024)
