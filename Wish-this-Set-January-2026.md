@@ -123,7 +123,7 @@ What would be more fitting for [Kamen Rider](https://retroachievements.org/hub/5
 * Write-up by: {% rauserpic Kecleon352 %}
 
 <figure style="text-align:center;float:right;width:50%;height:50%">
-<img src="https://gamefaqs.gamespot.com/a/screen/full/7/9/7/567797.jpg">
+<img src="https://gamefaqs.gamespot.com/a/screen/full/8/0/1/567801.jpg">
 <figcaption></figcaption>
 </figure>
 
