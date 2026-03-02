@@ -163,7 +163,7 @@ As someone who grew up on this game, I think a set could be very fun and rewardi
 
 | Game                                                                                                                                                                                                                                                 | Console                     | Genre     |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
-| <a class="gameicon-link" href="https://retroachievements.org/game/4107" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/011867.png" alt="The Simpsons: Night of the Living Treehouse of Horror"> <span>The Simpsons: Night of the Living Treehouse of Horror</span></a> | Game Boy Color | [2D Platforming](https://retroachievements.org/hub/8837), [Action](https://retroachievements.org/hub/836) |
+| <a class="gameicon-link" href="https://retroachievements.org/game/4107" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/122709.png" alt="The Simpsons: Night of the Living Treehouse of Horror"> <span>The Simpsons: Night of the Living Treehouse of Horror</span></a> | Game Boy Color | [2D Platforming](https://retroachievements.org/hub/8837), [Action](https://retroachievements.org/hub/836) |
 
 * Write-up by: {% rauserpic HappyCrabCo %}
 
