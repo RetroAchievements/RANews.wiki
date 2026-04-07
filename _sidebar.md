@@ -13,15 +13,7 @@
 - [Jr Dev Program](Junior-Developer-Sets-of-March-2026)
 
 ## February 2026
-- [Milestones](Milestones-February-2026)
-- [RAnniversary](RAnniversary-February-2026)
-- [Play This Set](Play-This-Set-February-2026)
-- [Wish This Set](Wish-this-Set-February-2026)
-- [Current Events](Current-Events-February-2026)
-- [Top Masteries](Top-Masteries-February-2026)
-- [RA Fan Art](RA-Fan-Art-February-2026)
-- [RAPatches/LLA](RA-Patches-LLA-February-2026)
-- [Jr Dev Program](Junior-Developer-Sets-of-February-2026)
+[Milestones](Milestones-February-2026) - [RAnniversary](RAnniversary-February-2026) - [Play This Set](Play-This-Set-February-2026) - [Wish This Set](Wish-this-Set-February-2026) - [Current Events](Current-Events-February-2026) - [Top Masteries](Top-Masteries-February-2026) - [RA Fan Art](RA-Fan-Art-February-2026) - [RAPatches/LLA](RA-Patches-LLA-February-2026) - [Jr Dev Program](Junior-Developer-Sets-of-February-2026)
 
 ## February 2026
 [Milestones](Milestones-February-2026) - [RAnniversary](RAnniversary-February-2026) - [Play This Set](Play-This-Set-February-2026) - [Wish This Set](Wish-this-Set-February-2026) - [Current Events](Current-Events-February-2026) - [Top Masteries](Top-Masteries-February-2026) - [RA Fan Art](RA-Fan-Art-February-2026) - [RAPatches/LLA](RA-Patches-LLA-February-2026) - [Jr Dev Program](Junior-Developer-Sets-of-February-2026)
