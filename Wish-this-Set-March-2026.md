@@ -9,7 +9,7 @@ Wish This Set is a showcase for our passionate community members to write about 
 * Write-up by: {% rauserpic Blackdrazon %}
 
 <figure style="text-align:center;float:right;width:50%;height:50%">
-<img src="hthttps://s3.retroachievements.org/game/screenshots/763/763849422/860a3e9d2dba5fa2c737272906793b3225798a56/backfill-4fhg7l160g6m7NpP5nH.png">
+<img src="https://s3.retroachievements.org/game/screenshots/763/763849422/860a3e9d2dba5fa2c737272906793b3225798a56/backfill-4fhg7l160g6m7NpP5nH.png">
 <figcaption></figcaption>
 </figure>
 
