@@ -1,6 +1,17 @@
 # [Home](Home)
 - [Current Events Tracking](Current-Events-Tracking)
 
+## April 2026
+- [Milestones](Milestones-April-2026)
+- [RAnniversary](RAnniversary-April-2026)
+- [Play This Set](Play-This-Set-April-2026)
+- [Wish This Set](Wish-this-Set-April-2026)
+- [Current Events](Current-Events-April-2026)
+- [Top Masteries](Top-Masteries-April-2026)
+- [RA Fan Art](RA-Fan-Art-April-2026)
+- [RAPatches/LLA](RA-Patches-LLA-April-2026)
+- [Jr Dev Program](Junior-Developer-Sets-of-April-2026)
+
 ## March 2026
 [Milestones](Milestones-March-2026) - [RAnniversary](RAnniversary-March-2026) - [Play This Set](Play-This-Set-March-2026) - [Wish This Set](Wish-this-Set-March-2026) - [Current Events](Current-Events-March-2026) - [Top Masteries](Top-Masteries-March-2026) - [RA Fan Art](RA-Fan-Art-March-2026) - [RAPatches/LLA](RA-Patches-LLA-March-2026) - [Jr Dev Program](Junior-Developer-Sets-of-March-2026)
 
