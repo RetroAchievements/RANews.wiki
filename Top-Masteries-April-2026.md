@@ -864,6 +864,38 @@ Special thanks to {% rauserpic Nydaxn %} for creating the ranking image template
 
 * {% rauserpic AzuchiAkeshi %} remains in 1st with 59 total mastery awards.
 
+### Wii
+
+<p align="center">
+    <img src="img/TopMasteries/WII.png" />
+</p>
+
+* {% rauserpic Kaiserlucas %} has taken 1st place with 19 total mastery awards.
+* {% rauserpic SalvadorSenpie %} has made it into the top 25 and is in 2nd place.
+* {% rauserpic IzaNamiZX %} has made it into the top 25 and is in 3rd place.
+* {% rauserpic AstroFennec %} has made it into the top 25 and is tied for 4th place.
+* {% rauserpic sam4594 %} has made it into the top 25 and is tied for 4th place.
+* {% rauserpic Carca %} has made it into the top 25 and is in a 5-way tie for 6th place.
+* {% rauserpic CJ7771000 %} has made it into the top 25 and is in a 5-way tie for 6th place.
+* {% rauserpic DerekCat %} has made it into the top 25 and is in a 5-way tie for 6th place.
+* {% rauserpic Jacobgharibian %} has made it into the top 25 and is in a 5-way tie for 6th place.
+* {% rauserpic Sloppydj %} has made it into the top 25 and is in a 5-way tie for 6th place.
+* {% rauserpic Andrew0125 %} has made it into the top 25 and is in a 12-way tie for 11th place.
+* {% rauserpic ChronoGear %} has made it into the top 25 and is in a 12-way tie for 11th place.
+* {% rauserpic CopperMoon %} has made it into the top 25 and is in a 12-way tie for 11th place.
+* {% rauserpic DrXerneas %} has made it into the top 25 and is in a 12-way tie for 11th place.
+* {% rauserpic Hundur %} has made it into the top 25 and is in a 12-way tie for 11th place.
+* {% rauserpic Raeyene %} has made it into the top 25 and is in a 12-way tie for 11th place.
+* {% rauserpic schizoKitten %} has made it into the top 25 and is in a 12-way tie for 11th place.
+* {% rauserpic ShadwSonic %} has made it into the top 25 and is in a 12-way tie for 11th place.
+* {% rauserpic SRamos %} has made it into the top 25 and is in a 12-way tie for 11th place.
+* {% rauserpic TheBananaMan %} has made it into the top 25 and is in a 12-way tie for 11th place.
+* {% rauserpic WanderingHeiho %} has made it into the top 25 and is in a 12-way tie for 11th place.
+* {% rauserpic xenoriddley %} has made it into the top 25 and is in a 12-way tie for 11th place.
+* {% rauserpic BlueVector2001 %} has made it into the top 25 and is in a 3-way tie for 23th place.
+* {% rauserpic BlueyLewis %} has made it into the top 25 and is in a 3-way tie for 23th place.
+* {% rauserpic Captninja6 %} has made it into the top 25 and is in a 3-way tie for 23th place.
+
 ### WonderSwan
 
 <p align="center">
