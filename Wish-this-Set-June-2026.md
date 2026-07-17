@@ -38,7 +38,7 @@ This may not seem like the most exciting game to request a set, but Santa Claus 
 <figcaption></figcaption>
 </figure>
 
-I don't usually talk about fan games or games that emphasize being set in some unusual environment. This is the case here. The game is based on the "Adaptation of the Animated Series: Sonic SATaM," which tells the story of a certain organization fighting against the dictator Dr. Robotnik. The game's design, physics, and graphics aren't perfect, but it's made with interest and some effort. I'd like to see an achievement set for this adventure, because the game is genuinely interesting, even if it's not perfect.
+I don't usually talk about fan games or games that emphasize being set in some unusual environment. This is the case here. The game is based on the "Adaptation of the Animated Series: Sonic SATaM," which tells the story of a certain organization fighting against the dictator Dr. Robotnik. The game's design, physics, and graphics are not bad, and it's made with interest and some effort. I'd like to see an achievement set for this adventure, because the game is genuinely interesting. It is a unique gaming experience!
 
 <br clear="left"/>
 
