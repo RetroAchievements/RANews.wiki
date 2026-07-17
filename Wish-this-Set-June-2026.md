@@ -188,7 +188,7 @@ Thanks for reading!
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | --------- |
 | <a class="gameicon-link" href="https://retroachievements.org/game/25401" target="_blank" rel="noopener"> <img class="gameicon" src="https://media.retroachievements.org/Images/080976.png" alt="\~Homebrew~ C.H.E.A.T."> <span>\~Homebrew~ C.H.E.A.T.</span></a> | Atari 2600 | [Action](https://retroachievements.org/hub/836) |
 
-* Write-up by: {% rauserpic Dyhalto %}
+* Write-up by: {% rauserpic Bendyhuman %}
 
 <figure style="text-align:center;float:left;width:50%;height:50%">
 <img src="https://s3.retroachievements.org/game/screenshots/181/1813998286/41b398aca4d363d1fa34ed783788cf5f8e4c2b4d/backfill-r59gsjbpccfufzO148D.png">
