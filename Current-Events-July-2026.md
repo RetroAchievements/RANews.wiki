@@ -24,7 +24,8 @@
 - Leaderboard of the Month
   - Update rankings of the latest season scores from https://docs.google.com/spreadsheets/d/1VSbe9mDHFW0m8lJ-eHRwnFnyei8yFexHVCrFLZMt2sc/edit?gid=1351826550#gid=1351826550
 
-# Everything below this line is the raw markdown/HTML that goes into the issue.
+# Everything below this line is the raw markdown/HTML that goes into the issue. You can ignore the header properties
+Ex: https://github.com/RetroAchievements/RANews/blob/master/_issues/2026-06/current-events.md?plain=1
 
 ---
 
