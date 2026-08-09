@@ -13,7 +13,7 @@
   - Update the rankings
 - DevJam Vol. 1 & PlayJam
   - I haven't updated too much with these, just the numbers of unlocks and masteries
-  - They would probbaly use a overhaul of the tracking here
+  - They would probably use a overhaul of the tracking here
 - The Unwanted
   - Tracking sheet: https://docs.google.com/spreadsheets/d/e/2PACX-1vRlYu-hJPVfi3RGPxi7SlsmOxQ3k4xMv3dZcKhNfnX_ZlKe6YHDpwMtUmINxpPL2ff1ZKY9ZlQKFKeD/pubhtml
   - Switch to the next months tab, last issue has month 71
