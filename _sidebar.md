@@ -1,7 +1,5 @@
-# [Home](Home)
-- [Current Events Tracking](Current-Events-Tracking)
-
 ## July 2026
+- [Current Events](Current-Events-July-2026)
 - [Milestones](Milestones-July-2026)
 - [RAnniversary](RAnniversary-July-2026)
 - [Play This Set](Play-This-Set-July-2026)
