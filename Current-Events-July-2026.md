@@ -207,15 +207,16 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
             <td><strong>Rankings:</strong></td>
             <td>
                 <ol>
-                    <li value="1">{% rauserpic Tashemi %} - 9 Points</li>
-                    <li value="1">{% rauserpic Griffin %} - 9 Points</li>
-                    <li value="1">{% rauserpic risingsun65 %} - 9 Points</li>
-                    <li value="4">{% rauserpic Foolacetic %} - 8 Points</li>
-                    <li value="4">{% rauserpicalt HOOVEDOMEN, ThatOneEnderr %} - 8 Points</li>
-                    <li value="4">{% rauserpic doctormiawoo %} - 8 Points</li>
-                    <li value="4">{% rauserpic TheJewker %} - 8 Points</li>
-                    <li value="4">{% rauserpic Daroachie %} - 8 Points</li>
-                    <li value="9">37 users tied in 9th with 7 Points</li>
+                    <li value="1">{% rauserpic risingsun65 %} - 24 Points</li>
+                    <li value="2">{% rauserpic Keldon %} - 18 Points</li>
+                    <li value="3">{% rauserpic KaiserLucas %} - 14 Points</li>
+                    <li value="4">{% rauserpic jhonen124 %} - 13 Points</li>
+                    <li value="5">{% rauserpic TheJewker %} - 12 Points</li>
+                    <li value="5">{% rauserpic Griffin %} - 12 Points</li>
+                    <li value="7">{% rauserpic Tashemi %} - 11 Points</li>
+                    <li value="7">{% rauserpic AstroFennec %} - 11 Points</li>
+                    <li value="7">{% rauserpic Daroachie %} - 11 Points</li>
+                    <li value="7">10 users tied in 10th with 10 Points</li>
                 </ol>
                 <br>Check out the game page for the up to date rankings.
             </td>
