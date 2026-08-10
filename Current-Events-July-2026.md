@@ -57,6 +57,7 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
 | {% ragamepic  31745, 104715, Achievement of the Week 2024 - Thanksgiving %}         | Complete all 5 achievements featured in the November 2024 AotW mini event.               |
 | {% raeventpic 175,   113017, Achievement of the Week 2025 - E3 %}                   | Complete all 6 achievements featured in the E3 event.                                    |
 | {% raeventpic 184,   117177, Achievement of the Week 2025 - Back to School %}       | Complete all 6 achievements featured in the September 2025 AotW mini event.              |
+| {% raeventpic 214,   128825, Achievement of the Week 2026 - Year of the Horse %}    | Complete all 5 achievements featured in the May 2026 AOTW mini event.              |
 | {% raeventpic 177,   114951, Satoru Iwata Memorial Event %}                         | Complete all 7 achievements to honor the life of the late Satoru Iwata.                  |
 | {% ragamepic  32642, 105827, Masayuki Kato Memorial Event %}                        | Complete all 5 achievements to honor the life of the late Masayuki Kato.                 |
 | {% raeventpic 208,   126617, Hideki Sato Memorial Event %}                          | Complete 8 of 10 achievements to honor the life of the late Hideki Sato.                 |
@@ -79,6 +80,7 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
 | {% raeventpic 1154,  114590, Daily DistRActions Season 2 - Evergreen %}                     | Complete all 90 distractions in order.                                                                                 |
 | {% raeventpic 179,   116258, PS2 Launch Event - Evergreen %}                                | Earn 100 points in the event.                                                                                          |
 | {% raeventpic 206,   125605, GameCube Launch Event - Evergreen %}                           | Earn 100 points in the event.                                                                                          |
+| {% raeventpic 222,   147990, Wii Launch Event - Evergreen %}                                | Earn 175 points in the event.                                                                                          |
 | {% ragamepic  31490, 104542, Bounty Hunters 2024 - Evergreen %}                             | Complete all 90 challenges rolled for you.                                                                             |
 | {% raeventpic 205,   125222, Bounty Hunters Villains - Evergreen %}                         | Complete all 109 tasks featured in Bounty Hunters Villains.                                                            |
 | {% ragamepic  32829, 106741, Rack It Up %}                                                  | Complete all 54 tasks featured in the event.                                                                           |
