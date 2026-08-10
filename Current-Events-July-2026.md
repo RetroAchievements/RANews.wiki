@@ -155,17 +155,19 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
             <td><strong>Rankings:</strong></td>
             <td>
                 <ol>
-                    <li value="1">{% rauserpic WanderingHeiho %} - Points 83</li>
-                    <li value="2">{% rauserpic Foxkazm %} - Points 74</li>
-                    <li value="2">{% rauserpic Poolsharker %} - Points 74</li>
-                    <li value="2">{% rauserpicalt Riley101, rileythepegasus %} - Points 74</li>
-                    <li value="5">{% rauserpic PsyXchO %} - Points 73</li>
-                    <li value="5">{% rauserpic Tyrota %} - Points 73</li>
-                    <li value="5">{% rauserpic Skarm137 %} - Points 73</li>
-                    <li value="5">{% rauserpic ZTZT %} - Points 73</li>
-                    <li value="5">{% rauserpic MentalBlank %} - Points 73</li>
-                    <li value="10">{% rauserpic LeeD %} - Points 72</li>
-                    <li value="10">{% rauserpic Eferos %} - Points 72</li>
+                    <li value="1">{% rauserpic WanderingHeiho %} - Points 95</li>
+                    <li value="2">{% rauserpic HungryWalnut%} - Points 86</li>
+                    <li value="2">{% rauserpic Skarm137 %} - Points 86</li>
+                    <li value="2">{% rauserpic Tyrota %} - Points 86</li>
+                    <li value="2">{% rauserpic PsyXchO %} - Points 86</li>
+                    <li value="2">{% rauserpic Foxkasm %} - Points 86</li>
+                    <li value="2">{% rauserpic Poolsharker %} - Points 86</li>
+                    <li value="2">{% rauserpicalt Riley101, rileythepegasus %} - Points 86</li>
+                    <li value="9">{% rauserpic ZTZT %} - Points 85</li>
+                    <li value="10">{% rauserpic Prota %} - Points 84</li>
+                    <li value="10">{% rauserpic LeeD %} - Points 84</li>
+                    <li value="10">{% rauserpic MentalBlank %} - Points 84</li>
+                    <li value="10">{% rauserpic GreyFalken %} - Points 84</li>
                 </ol>
                 <br>Check out the game page for the up to date rankings.
             </td>
