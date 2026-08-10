@@ -403,7 +403,7 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
         </tr>
         <tr>
             <td><strong>Results:</strong></td>
-            <td>Month 71 Results<br><br>
+            <td>Month 72 Results<br><br>
                 <table>
                     <thead>
                         <tr>
@@ -413,10 +413,12 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
                     <tbody>
                         <tr>
                             <td rowspan=2>{% rauserpicalt NanZyT48, Hombreton %}</td>
-                            <td colspan=2>{% ragamepic 7444, 080776, J.J. & Jeff | Kato-chan Ken-chan %}</td>
+                            <td colspan=2>{% ragamepic 1643, 109168, Days of Thunder %}</td>
                         </tr>
+                    </tbody>
                         <tr>
-                            <td colspan=2>{% ragamepic 5616, 089060, Raw Danger! %}</td>
+                            <td rowspan=2>{% rauserpic Snorkimon %}</td>
+                            <td colspan=2>{% ragamepic 14539, 060948, Mr. Bones %}</td>
                         </tr>
                     </tbody>
                 </table>
@@ -429,9 +431,9 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
                     </thead>
                     <tbody>
                         <tr>
+                            <td>{% rauserpic ABCDEFGHI %}</td>
                             <td>{% rauserpic Carca %}</td>
-                            <td>{% rauserpic cbrx %}</td>
-                            <td>{% rauserpic chaoticenigma %}</td>
+                            <td>{% rauserpic CheeseKnight %}</td>
                         </tr>
                         <tr>
                             <td>{% rauserpic DeeCee %}</td>
@@ -439,14 +441,14 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
                             <td>{% rauserpic dumbFKNidiot %}</td>
                         </tr>
                         <tr>
-                            <td>{% rauserpic Dyhalto %}</td>
                             <td>{% rauserpicalt EEez, Yoshinohara %}</td>
+                            <td>{% rauserpic Ezezin %}</td>
                             <td>{% rauserpic HungryWalnut %}</td>
                         </tr>
                         <tr>
-                            <td>{% rauserpic Jurbadis %}</td>
                             <td>{% rauserpic Knav %}</td>
-                            <td>{% rauserpicalt LadyNadia, ladynadiad %}</td>
+                            <td>{% rauserpic LeeD %}</td>
+                            <td>{% rauserpic Meowdoleon %}</td>
                         </tr>
                         <tr>
                             <td>{% rauserpic Mindhral %}</td>
@@ -455,21 +457,21 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
                         </tr>
                         <tr>
                             <td>{% rauserpic pengboy08 %}</td>
+                            <td>{% rauserpic PepeJohn %}</td>
+                            <td>{% rauserpic Pikur %}</td>
+                        </tr>
+                        <tr>
+                            <td>{% rauserpic Prota %}</td>
                             <td>{% rauserpic PsyXchO %}</td>
                             <td>{% rauserpic Snorkimon %}</td>
                         </tr>
                         <tr>
-                            <td>{% rauserpic SpectralOrion %}</td>
                             <td>{% rauserpic Sutarion %}</td>
                             <td>{% rauserpic sutoksu %}</td>
-                        </tr>
-                        <tr>
-                            <td>{% rauserpic Tanukitsune %}</td>
                             <td>{% rauserpicalt TrashPaddy, PaddyShade %}</td>
-                            <td>{% rauserpic Trickcat %}</td>
                         </tr>
                         <tr>
-                            <td>{% rauserpicalt VeronicaVyxie, MarioKness %}</td>
+                            <td>{% rauserpic Trickcat %}</td>
                             <td colspan="2">{% rauserpic Xymjak %}</td>
                         </tr>
                     </tbody>
