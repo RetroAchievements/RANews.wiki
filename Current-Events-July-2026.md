@@ -576,3 +576,43 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
         </tr>
     </tbody>
 </table>
+
+
+# Community Events
+
+Community events allow participants to take part in several different mini events to work towards a tiered badge. 
+
+Check out the [Community Events Forum Post](https://retroachievements.org/forums/topic/33889) for more details.
+
+
+# Current Community Events
+
+<table>
+    <tbody>
+        <tr>
+            <td><strong>Event Page:</strong></td>
+            <td>{% raeventpic XXX, YYYYY, Platformer Club %}</td>
+        </tr>
+        <tr>
+            <td><strong>Event Summary:</strong></td>
+            <td>Play a chosen platformer with fellow club members and discuss at the end of the month</td>
+        </tr>
+        <tr>
+            <td><strong>Event Information:</strong></td>
+            <td><a href="https://retroachievements.org/viewtopic.php?t=XXXX">https://retroachievements.org/viewtopic.php?t=YYYYY</a></td>
+        </tr>
+        <tr>
+            <td><strong>Duration:</strong></td>
+            <td>Active from XXX - YYYY</td>
+        </tr>
+        <tr>
+            <td><strong>Host(s):</strong></td>
+            <td>{% rauserpic RAEvents %}</td>
+        </tr>
+        <tr>
+            <td><strong>Rankings:</strong></td>
+            <td>XXYYYZZZ</td>
+        </tr>
+    </tbody>
+</table>
+
