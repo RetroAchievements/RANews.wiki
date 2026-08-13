@@ -648,3 +648,35 @@ Check out the [Community Events Forum Post](https://retroachievements.org/forums
         </tr>
     </tbody>
 </table>
+
+
+## Retro Bingo
+
+<table>
+    <tbody>
+        <tr>
+            <td><strong>Event Page:</strong></td>
+            <td>{% raachpic 625716, 713116, Retro Bingo %}</td>
+        </tr>
+        <tr>
+            <td><strong>Event Summary:</strong></td>
+            <td>Complete bingo boards by completing a variety of different tasks</td>
+        </tr>
+        <tr>
+            <td><strong>Event Information:</strong></td>
+            <td><a href="https://retroachievements.org/achievement/625716">https://retroachievements.org/achievement/625716</a></td>
+        </tr>
+        <tr>
+            <td><strong>Duration:</strong></td>
+            <td>????</td>
+        </tr>
+        <tr>
+            <td><strong>Host(s):</strong></td>
+            <td>{% rauserpic Goodbite %} & {% rauserpic StingX2 %}</td>
+        </tr>
+        <tr>
+            <td><strong>Rankings:</strong></td>
+            <td>48 players have earned 1 point.</td>
+        </tr>
+    </tbody>
+</table>
