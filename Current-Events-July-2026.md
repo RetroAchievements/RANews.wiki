@@ -680,3 +680,33 @@ Check out the [Community Events Forum Post](https://retroachievements.org/forums
         </tr>
     </tbody>
 </table>
+
+
+## RPG Club
+
+<table>
+    <tbody>
+        <tr>
+            <td><strong>Event Page:</strong></td>
+            <td>{% raachpic 625906, 00000, RPG Club %}</td>
+        </tr>
+        <tr>
+            <td><strong>Event Summary:</strong></td>
+            <td>Play select RPGs with fellow club members and share your thoughts via a survey</td>
+        </tr>
+        <tr>
+            <td><strong>Event Information:</strong></td>
+            <td><a href="https://retroachievements.org/achievement/625906">https://retroachievements.org/achievement/625906</a></td>
+        </tr>
+        <tr>
+            <td><strong>Duration:</strong></td>
+            <td>????</td>
+        </tr>
+        <tr>
+            <td><strong>Host(s):</strong></td>
+            <td>{% rauserpic jhonen124 %} & {% rauserpic ChaoticAdventure %}</td>
+        </tr>
+    </tbody>
+</table>
+
+
