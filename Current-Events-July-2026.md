@@ -738,5 +738,30 @@ Check out the [Community Events Forum Post](https://retroachievements.org/forums
 </table>
 
 
+## Arcade Beatdown
 
+<table>
+    <tbody>
+        <tr>
+            <td><strong>Event Page:</strong></td>
+            <td>{% raachpic 628243, 714396, Arcade Beatdown %}</td>
+        </tr>
+        <tr>
+            <td><strong>Event Summary:</strong></td>
+            <td>Grab your quarters and try out some new arcade games</td>
+        </tr>
+        <tr>
+            <td><strong>Event Information:</strong></td>
+            <td><a href="https://retroachievements.org/achievement/628243">https://retroachievements.org/achievement/628243</a></td>
+        </tr>
+        <tr>
+            <td><strong>Duration:</strong></td>
+            <td>Sep 3, 2026</td>
+        </tr>
+        <tr>
+            <td><strong>Host(s):</strong></td>
+            <td>{% rauserpic TrashCity %}</td>
+        </tr>
+    </tbody>
+</table>
 
