@@ -605,7 +605,7 @@ Check out the [Community Events Forum Post](https://retroachievements.org/forums
         </tr>
         <tr>
             <td><strong>Duration:</strong></td>
-            <td>????</td>
+            <td>Dec 31, 2026</td>
         </tr>
         <tr>
             <td><strong>Host(s):</strong></td>
@@ -636,7 +636,7 @@ Check out the [Community Events Forum Post](https://retroachievements.org/forums
         </tr>
         <tr>
             <td><strong>Duration:</strong></td>
-            <td>????</td>
+            <td>Dec 31, 2026</td>
         </tr>
         <tr>
             <td><strong>Host(s):</strong></td>
@@ -668,7 +668,7 @@ Check out the [Community Events Forum Post](https://retroachievements.org/forums
         </tr>
         <tr>
             <td><strong>Duration:</strong></td>
-            <td>????</td>
+            <td>Dec 31, 2026</td>
         </tr>
         <tr>
             <td><strong>Host(s):</strong></td>
@@ -700,7 +700,7 @@ Check out the [Community Events Forum Post](https://retroachievements.org/forums
         </tr>
         <tr>
             <td><strong>Duration:</strong></td>
-            <td>????</td>
+            <td>Dec 31, 2026</td>
         </tr>
         <tr>
             <td><strong>Host(s):</strong></td>
@@ -708,5 +708,35 @@ Check out the [Community Events Forum Post](https://retroachievements.org/forums
         </tr>
     </tbody>
 </table>
+
+
+## RA Survivor
+
+<table>
+    <tbody>
+        <tr>
+            <td><strong>Event Page:</strong></td>
+            <td>{% raachpic 628242, 00000, RA Survivor %}</td>
+        </tr>
+        <tr>
+            <td><strong>Event Summary:</strong></td>
+            <td>Compete in achievement themed challenges and bring in your social skills to become the sole survivor</td>
+        </tr>
+        <tr>
+            <td><strong>Event Information:</strong></td>
+            <td><a href="https://retroachievements.org/achievement/628242">https://retroachievements.org/achievement/628242</a></td>
+        </tr>
+        <tr>
+            <td><strong>Duration:</strong></td>
+            <td>Aug 31, 2026</td>
+        </tr>
+        <tr>
+            <td><strong>Host(s):</strong></td>
+            <td>{% rauserpic s0uth %} & {% rauserpic Julysse %}</td>
+        </tr>
+    </tbody>
+</table>
+
+
 
 
