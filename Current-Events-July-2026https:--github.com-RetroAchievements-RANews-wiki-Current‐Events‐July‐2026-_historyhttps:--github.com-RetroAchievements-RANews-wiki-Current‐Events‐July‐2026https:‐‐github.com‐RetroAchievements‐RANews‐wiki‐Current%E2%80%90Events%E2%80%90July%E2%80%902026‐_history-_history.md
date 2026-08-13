@@ -587,6 +587,8 @@ Check out the [Community Events Forum Post](https://retroachievements.org/forums
 
 # Current Community Events
 
+## Platformer Club
+
 <table>
     <tbody>
         <tr>
@@ -616,3 +618,33 @@ Check out the [Community Events Forum Post](https://retroachievements.org/forums
     </tbody>
 </table>
 
+## CommuniRace
+
+<table>
+    <tbody>
+        <tr>
+            <td><strong>Event Page:</strong></td>
+            <td>{% raachpic 625714, 711633, CommuniRace %}</td>
+        </tr>
+        <tr>
+            <td><strong>Event Summary:</strong></td>
+            <td>Race through randomized versions of popular games and compete against other racers</td>
+        </tr>
+        <tr>
+            <td><strong>Event Information:</strong></td>
+            <td><a href="https://retroachievements.org/achievement/625714">https://retroachievements.org/achievement/625714</a></td>
+        </tr>
+        <tr>
+            <td><strong>Duration:</strong></td>
+            <td>????</td>
+        </tr>
+        <tr>
+            <td><strong>Host(s):</strong></td>
+            <td>{% rauserpic StingX2 %}</td>
+        </tr>
+        <tr>
+            <td><strong>Rankings:</strong></td>
+            <td>10 players have earned 1 point.</td>
+        </tr>
+    </tbody>
+</table>
