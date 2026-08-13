@@ -591,7 +591,7 @@ Check out the [Community Events Forum Post](https://retroachievements.org/forums
     <tbody>
         <tr>
             <td><strong>Event Page:</strong></td>
-            <td>{% raeventpic XXX, YYYYY, Platformer Club %}</td>
+            <td>{% raachpic 625711, 711712, Platformer Club %}</td>
         </tr>
         <tr>
             <td><strong>Event Summary:</strong></td>
@@ -599,19 +599,19 @@ Check out the [Community Events Forum Post](https://retroachievements.org/forums
         </tr>
         <tr>
             <td><strong>Event Information:</strong></td>
-            <td><a href="https://retroachievements.org/viewtopic.php?t=XXXX">https://retroachievements.org/viewtopic.php?t=YYYYY</a></td>
+            <td><a href="https://retroachievements.org/achievement/625711">https://retroachievements.org/achievement/625711</a></td>
         </tr>
         <tr>
             <td><strong>Duration:</strong></td>
-            <td>Active from XXX - YYYY</td>
+            <td>????</td>
         </tr>
         <tr>
             <td><strong>Host(s):</strong></td>
-            <td>{% rauserpic RAEvents %}</td>
+            <td>{% rauserpic StingX2 %} & {% rauserpic Timzy88 %}</td>
         </tr>
         <tr>
             <td><strong>Rankings:</strong></td>
-            <td>XXYYYZZZ</td>
+            <td>19 players have earned 1 point.</td>
         </tr>
     </tbody>
 </table>
