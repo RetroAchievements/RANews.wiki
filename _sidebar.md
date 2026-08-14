@@ -4,7 +4,6 @@
 - [RAnniversary](RAnniversary-July-2026)
 - [Play This Set](Play-This-Set-July-2026)
 - [Wish This Set](Wish-this-Set-July-2026)
-- [Current Events](Current-Events-July-2026)
 - [Top Masteries](Top-Masteries-July-2026)
 - [RA Fan Art](RA-Fan-Art-July-2026)
 - [RAPatches/LLA](RA-Patches-LLA-July-2026)
