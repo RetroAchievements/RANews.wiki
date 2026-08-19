@@ -57,7 +57,7 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
 | {% ragamepic  31745, 104715, Achievement of the Week 2024 - Thanksgiving %}         | Complete all 5 achievements featured in the November 2024 AotW mini event.               |
 | {% raeventpic 175,   113017, Achievement of the Week 2025 - E3 %}                   | Complete all 6 achievements featured in the E3 event.                                    |
 | {% raeventpic 184,   117177, Achievement of the Week 2025 - Back to School %}       | Complete all 6 achievements featured in the September 2025 AotW mini event.              |
-| {% raeventpic 214,   128825, Achievement of the Week 2026 - Year of the Horse %}    | Complete all 5 achievements featured in the May 2026 AOTW mini event.              |
+| {% raeventpic 214,   128825, Achievement of the Week 2026 - Year of the Horse %}    | Complete all 5 achievements featured in the May 2026 AOTW mini event.                    |
 | {% raeventpic 177,   114951, Satoru Iwata Memorial Event %}                         | Complete all 7 achievements to honor the life of the late Satoru Iwata.                  |
 | {% ragamepic  32642, 105827, Masayuki Kato Memorial Event %}                        | Complete all 5 achievements to honor the life of the late Masayuki Kato.                 |
 | {% raeventpic 208,   126617, Hideki Sato Memorial Event %}                          | Complete 8 of 10 achievements to honor the life of the late Hideki Sato.                 |
@@ -412,13 +412,12 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
                     </thead>
                     <tbody>
                         <tr>
-                            <td rowspan=2>{% rauserpicalt NanZyT48, Hombreton %}</td>
-                            <td colspan=2>{% ragamepic 1643, 109168, Days of Thunder %}</td>
+                            <td>{% rauserpicalt NanZyT48, Hombreton %}</td>
+                            <td>{% ragamepic 1643, 109168, Days of Thunder %}</td>
                         </tr>
-                    </tbody>
                         <tr>
-                            <td rowspan=2>{% rauserpic Snorkimon %}</td>
-                            <td colspan=2>{% ragamepic 14539, 060948, Mr. Bones %}</td>
+                            <td>{% rauserpic Snorkimon %}</td>
+                            <td>{% ragamepic 14539, 060948, Mr. Bones %}</td>
                         </tr>
                     </tbody>
                 </table>
@@ -580,12 +579,9 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
 
 # Community Events
 
-Community events allow participants to take part in several different mini events to work towards a tiered badge. 
+Community events allow participants to take part in several different mini events to work towards a tiered badge.
 
 Check out the [Community Events Forum Post](https://retroachievements.org/forums/topic/33889) for more details.
-
-
-# Current Community Events
 
 ## Platformer Club
 
@@ -764,4 +760,3 @@ Check out the [Community Events Forum Post](https://retroachievements.org/forums
         </tr>
     </tbody>
 </table>
-
