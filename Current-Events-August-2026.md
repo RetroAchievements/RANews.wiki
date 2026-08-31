@@ -372,8 +372,8 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
         </tr>
         <tr>
             <td><strong>Rankings:</strong></td>
-            <td>112 players have earned the PlayJam Vol. 1 badge.
-            <br>27 players have earned the PlayJam Vol. 2 badge.
+            <td>139 players have earned the PlayJam Vol. 1 badge.
+            <br>41 players have earned the PlayJam Vol. 2 badge.
             <br>Check out the game page for the up to date rankings.</td>
         </tr>
     </tbody>
