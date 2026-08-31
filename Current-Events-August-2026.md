@@ -124,7 +124,7 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
         </tr>
         <tr>
             <td><strong>Rankings:</strong></td>
-            <td>138 users are tied in first with 39 points.<br><br>Check out the game page for the up to date rankings.</td>
+            <td>130 users are tied in first with 43 points.<br><br>Check out the game page for the up to date rankings.</td>
         </tr>
     </tbody>
 </table>
