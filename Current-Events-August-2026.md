@@ -405,7 +405,7 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
         </tr>
         <tr>
             <td><strong>Results:</strong></td>
-            <td>Month 72 Results<br><br>
+            <td>Month 73 Results<br><br>
                 <table>
                     <thead>
                         <tr>
@@ -414,12 +414,76 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
                     </thead>
                     <tbody>
                         <tr>
-                            <td>{% rauserpicalt NanZyT48, Hombreton %}</td>
+                            <td>{% rauserpicalt EEez, Yoshinohara %}</td>
+                            <td>{% ragamepic 22327, 069951, Starship Patrol | Starship Defense %}</td>
+                            <td>
+                            <td>
+                        </tr>
+                        <tr>
+                            <td>{% rauserpic Maoski %}</td>
+                            <td>{% ragamepic 22327, 069951, Starship Patrol | Starship Defense %}</td>
+                            <td>
+                            <td>
+                        </tr>
+                        <tr>
+                            <td>{% rauserpic multonic %}</td>
+                            <td>{% ragamepic 22327, 069951, Starship Patrol | Starship Defense %}</td>
+                            <td>
+                            <td>
+                        </tr>
+                        <tr>
+                            <td>{% rauserpic Pikur %}</td>
                             <td>{% ragamepic 1643, 109168, Days of Thunder %}</td>
+                            <td>
+                            <td>
+                        </tr>
+                        <tr>
+                            <td>{% rauserpic Senioron %}</td>
+                            <td>{% ragamepic 1643, 109168, Days of Thunder %}</td>
+                            <td>{% ragamepic 14539, 060948, Mr. Bones %}</td>
+                            <td>
                         </tr>
                         <tr>
                             <td>{% rauserpic Snorkimon %}</td>
+                            <td>{% ragamepic 22327, 069951, Starship Patrol | Starship Defense %}</td>
+                            <td>
+                            <td>
+                        </tr>
+                        <tr>
+                            <td>{% rauserpic SpectralOnion %}</td>
+                            <td>{% ragamepic 22327, 069951, Starship Patrol | Starship Defense %}</td>
+                            <td>
+                            <td>
+                        </tr>
+                        <tr>
+                            <td>{% rauserpic sutoksu %}</td>
+                            <td>{% ragamepic 22327, 069951, Starship Patrol | Starship Defense %}</td>
+                            <td>
+                            <td>
+                        </tr>
+                        <tr>
+                            <td>{% rauserpic TrashPaddy %}</td>
+                            <td>{% ragamepic 22327, 069951, Starship Patrol | Starship Defense %}</td>
+                            <td>
+                            <td>
+                        </tr>
+                        <tr>
+                            <td>{% rauserpic Trisscorp %}</td>
                             <td>{% ragamepic 14539, 060948, Mr. Bones %}</td>
+                            <td>{% ragamepic 22327, 069951, Starship Patrol | Starship Defense %}</td>
+                            <td>{% ragamepic 16922, 091845, Zero 5 %}</td>
+                        </tr>
+                        <tr>
+                            <td>{% rauserpic Wubdor %}</td>
+                            <td>{% ragamepic 22327, 069951, Starship Patrol | Starship Defense %}</td>
+                            <td>
+                            <td>
+                        </tr>
+                        <tr>
+                            <td>{% rauserpic Xymjak %}</td>
+                            <td>{% ragamepic 1643, 109168, Days of Thunder %}</td>
+                            <td>{% ragamepic 14539, 060948, Mr. Bones %}</td>
+                            <td>
                         </tr>
                     </tbody>
                 </table>
