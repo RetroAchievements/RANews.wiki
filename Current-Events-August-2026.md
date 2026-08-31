@@ -434,27 +434,42 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
                         <tr>
                             <td>{% rauserpic ABCDEFGHI %}</td>
                             <td>{% rauserpic Carca %}</td>
-                            <td>{% rauserpic CheeseKnight %}</td>
+                            <td>{% rauserpic cbrx %}</td>
                         </tr>
                         <tr>
+                            <td>{% rauserpic chaoticenigma %}</td>
+                            <td>{% rauserpic CheeseKnight %}</td>
+                            <td>{% rauserpic chris316 %}</td>
+                        </tr>
+                        <tr>
+                            <td>{% rauserpic DantePlays %}</td>
                             <td>{% rauserpic DeeCee %}</td>
                             <td>{% rauserpic Desper8 %}</td>
-                            <td>{% rauserpic dumbFKNidiot %}</td>
                         </tr>
                         <tr>
+                            <td>{% rauserpic Driptor2 %}</td>
+                            <td>{% rauserpic Dyhalto %}</td>
                             <td>{% rauserpicalt EEez, Yoshinohara %}</td>
+                        </tr>
+                        <tr>
                             <td>{% rauserpic Ezezin %}</td>
+                            <td>{% rauserpic Femcel %}</td>
                             <td>{% rauserpic HungryWalnut %}</td>
                         </tr>
                         <tr>
-                            <td>{% rauserpic Knav %}</td>
-                            <td>{% rauserpic LeeD %}</td>
-                            <td>{% rauserpic Meowdoleon %}</td>
+                            <td>{% rauserpic Jurbadis %}</td>
+                            <td>{% rauserpic KiwiTaco %}</td>
+                            <td>{% rauserpic Laoth %}</td>
                         </tr>
                         <tr>
+                            <td>{% rauserpic LeeD %}</td>
+                            <td>{% rauserpic Meowdoloen %}</td>
                             <td>{% rauserpic Mindhral %}</td>
+                        </tr>
+                        <tr>
                             <td>{% rauserpic Molson %}</td>
                             <td>{% rauserpic NEOMAR %}</td>
+                            <td>{% rauserpic Nezperdian %}</td>
                         </tr>
                         <tr>
                             <td>{% rauserpic pengboy08 %}</td>
@@ -462,17 +477,17 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
                             <td>{% rauserpic Pikur %}</td>
                         </tr>
                         <tr>
-                            <td>{% rauserpic Prota %}</td>
-                            <td>{% rauserpic PsyXchO %}</td>
+                            <td>{% rauserpic PsyXchoO %}</td>
                             <td>{% rauserpic Snorkimon %}</td>
+                            <td>{% rauserpic SpectralOnion %}</td>
                         </tr>
                         <tr>
-                            <td>{% rauserpic Sutarion %}</td>
                             <td>{% rauserpic sutoksu %}</td>
-                            <td>{% rauserpicalt TrashPaddy, PaddyShade %}</td>
+                            <td>{% rauserpic Tanukitsune %}</td>
+                            <td>{% rauserpic TrashPaddy %}</td>
                         </tr>
                         <tr>
-                            <td>{% rauserpic Trickcat %}</td>
+                            <td>{% rauserpic Trickcat%}</td>
                             <td colspan="2">{% rauserpic Xymjak %}</td>
                         </tr>
                     </tbody>
