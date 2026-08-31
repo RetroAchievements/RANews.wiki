@@ -157,19 +157,18 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
             <td><strong>Rankings:</strong></td>
             <td>
                 <ol>
-                    <li value="1">{% rauserpic WanderingHeiho %} - Points 95</li>
-                    <li value="2">{% rauserpic HungryWalnut%} - Points 86</li>
-                    <li value="2">{% rauserpic Skarm137 %} - Points 86</li>
-                    <li value="2">{% rauserpic Tyrota %} - Points 86</li>
-                    <li value="2">{% rauserpic PsyXchO %} - Points 86</li>
-                    <li value="2">{% rauserpic Foxkasm %} - Points 86</li>
-                    <li value="2">{% rauserpic Poolsharker %} - Points 86</li>
-                    <li value="2">{% rauserpicalt Riley101, rileythepegasus %} - Points 86</li>
-                    <li value="9">{% rauserpic ZTZT %} - Points 85</li>
-                    <li value="10">{% rauserpic Prota %} - Points 84</li>
-                    <li value="10">{% rauserpic LeeD %} - Points 84</li>
-                    <li value="10">{% rauserpic MentalBlank %} - Points 84</li>
-                    <li value="10">{% rauserpic GreyFalken %} - Points 84</li>
+                    <li value="1">{% rauserpic WanderingHeiho %} - Points 104</li>
+                    <li value="2">{% rauserpic Tyrota %} - Points 95</li>
+                    <li value="2">{% rauserpic Prota %} - Points 95</li>
+                    <li value="2">{% rauserpic HungryWalnut %} - Points 95</li>
+                    <li value="2">{% rauserpic Foxkasm %} - Points 95</li>
+                    <li value="2">{% rauserpic PsyXchO %} - Points 95</li>
+                    <li value="2">{% rauserpic ZTZT %} - Points 95</li>
+                    <li value="2">{% rauserpic Skarm137 %} - Points 95</li>
+                    <li value="2">{% rauserpic Poolsharker %} - Points 95</li>
+                    <li value="10">{% rauserpicalt Riley101, rileythepegasus %} - Points 94</li>
+                    <li value="10">{% rauserpic Mentalblank %} - Points 94</li>
+                    <li value="10">{% rauserpic LeeD %} - Points 94</li>
                 </ol>
                 <br>Check out the game page for the up to date rankings.
             </td>
