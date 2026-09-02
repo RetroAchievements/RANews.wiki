@@ -53,8 +53,8 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
 | {% raeventpic 197,   122642, Achievement of the Week 2025 - Evergreen %}            | Earn all 64 achievements featured during the event.                                      |
 | {% ragamepic  13279, 110920, Achievement of the Week 2018 - Halloween %}            | Complete all 4 achievements featured in the Halloween 2018 AotW mini event.              |
 | {% ragamepic  13447, 110921, Achievement of the Week 2018 - Christmas %}            | Complete all 4 achievements featured in the Christmas 2018 AotW mini event.              |
-| {% ragamepic  13447, 110921, Achievement of the Week 2019 - Spring Event %}         | Complete all 4 achievements featured in the Spring 2019 mini event.              |
-| {% ragamepic  13447, 110921, Achievement of the Week 2019 - Spooky Event %}         | Complete all 4 achievements featured in the Spooky 2019 mini event.              |
+| {% ragamepic  13447, 110921, Achievement of the Week 2019 - Spring Event %}         | Complete all 4 achievements featured in the Spring 2019 mini event.                      |
+| {% ragamepic  13447, 110921, Achievement of the Week 2019 - Spooky Event %}         | Complete all 4 achievements featured in the Spooky 2019 mini event.                      |
 | {% ragamepic  29830, 097355, Achievement of the Week 2024 - Akira Toriyama %}       | Complete all 6 achievements featured in the April 2024 AotW mini event.                  |
 | {% ragamepic  31745, 104715, Achievement of the Week 2024 - Thanksgiving %}         | Complete all 5 achievements featured in the November 2024 AotW mini event.               |
 | {% raeventpic 175,   113017, Achievement of the Week 2025 - E3 %}                   | Complete all 6 achievements featured in the E3 event.                                    |
@@ -416,74 +416,62 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
                         <tr>
                             <td>{% rauserpicalt EEez, Yoshinohara %}</td>
                             <td>{% ragamepic 22327, 069951, Starship Patrol | Starship Defense %}</td>
-                            <td>
-                            <td>
                         </tr>
                         <tr>
                             <td>{% rauserpic Maoski %}</td>
                             <td>{% ragamepic 22327, 069951, Starship Patrol | Starship Defense %}</td>
-                            <td>
-                            <td>
                         </tr>
                         <tr>
                             <td>{% rauserpic multonic %}</td>
                             <td>{% ragamepic 22327, 069951, Starship Patrol | Starship Defense %}</td>
-                            <td>
-                            <td>
                         </tr>
                         <tr>
                             <td>{% rauserpic Pikur %}</td>
                             <td>{% ragamepic 1643, 109168, Days of Thunder %}</td>
-                            <td>
-                            <td>
                         </tr>
                         <tr>
-                            <td>{% rauserpic Senioron %}</td>
+                            <td rowspan=3>{% rauserpic Senioron %}</td>
                             <td>{% ragamepic 1643, 109168, Days of Thunder %}</td>
+                        <tr>
+                        </tr>
                             <td>{% ragamepic 14539, 060948, Mr. Bones %}</td>
-                            <td>
                         </tr>
                         <tr>
                             <td>{% rauserpic Snorkimon %}</td>
                             <td>{% ragamepic 22327, 069951, Starship Patrol | Starship Defense %}</td>
-                            <td>
-                            <td>
                         </tr>
                         <tr>
                             <td>{% rauserpic SpectralOnion %}</td>
                             <td>{% ragamepic 22327, 069951, Starship Patrol | Starship Defense %}</td>
-                            <td>
-                            <td>
                         </tr>
                         <tr>
                             <td>{% rauserpic sutoksu %}</td>
                             <td>{% ragamepic 22327, 069951, Starship Patrol | Starship Defense %}</td>
-                            <td>
-                            <td>
                         </tr>
                         <tr>
                             <td>{% rauserpic TrashPaddy %}</td>
                             <td>{% ragamepic 22327, 069951, Starship Patrol | Starship Defense %}</td>
-                            <td>
-                            <td>
                         </tr>
                         <tr>
-                            <td>{% rauserpic Trisscorp %}</td>
+                            <td rowspan=5>{% rauserpic Trisscorp %}</td>
                             <td>{% ragamepic 14539, 060948, Mr. Bones %}</td>
+                        <tr>
+                        </tr>
                             <td>{% ragamepic 22327, 069951, Starship Patrol | Starship Defense %}</td>
+                        <tr>
+                        </tr>
                             <td>{% ragamepic 16922, 091845, Zero 5 %}</td>
                         </tr>
                         <tr>
                             <td>{% rauserpic Wubdor %}</td>
                             <td>{% ragamepic 22327, 069951, Starship Patrol | Starship Defense %}</td>
-                            <td>
-                            <td>
                         </tr>
                         <tr>
-                            <td>{% rauserpic Xymjak %}</td>
+                            <td rowspan=3>{% rauserpic Xymjak %}</td>
                             <td>{% ragamepic 1643, 109168, Days of Thunder %}</td>
+                        <tr>
+                        </tr>
                             <td>{% ragamepic 14539, 060948, Mr. Bones %}</td>
-                            <td>
                         </tr>
                     </tbody>
                 </table>
