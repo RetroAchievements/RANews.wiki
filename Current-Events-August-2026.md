@@ -281,7 +281,7 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
     <tbody>
         <tr>
             <td><strong>Event Summary:</strong></td>
-            <td>Each Half Month we will introduce a gym leader, either from the Lograr Region or the Antico Region. To beat the Gym Leader you must beat 3 of the 6 games they bring. In order to reach said gym leader you must first gain a certain amount of EXP from the hubs given by said Gym Leaders. Beat a certain amount of each group of Gym Leader, Elite 4 Member and the Champion and earn a nice new badge</td>
+            <td>Each half month we will introduce a gym leader, either from the Lograr Region or the Antico Region. To beat the Gym Leader you must beat 3 of the 6 games they bring. In order to reach said gym leader you must first gain a certain amount of EXP from the hubs given by said Gym Leaders. Beat a certain amount of each group of Gym Leader, Elite 4 Member and the Champion and earn a nice new badge</td>
         </tr>
         <tr>
             <td><strong>Event Information:</strong></td>
