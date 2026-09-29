@@ -53,8 +53,8 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
 | {% raeventpic 197,   122642, Achievement of the Week 2025 - Evergreen %}            | Earn all 64 achievements featured during the event.                                      |
 | {% ragamepic  13279, 110920, Achievement of the Week 2018 - Halloween %}            | Complete all 4 achievements featured in the Halloween 2018 AotW mini event.              |
 | {% ragamepic  13447, 110921, Achievement of the Week 2018 - Christmas %}            | Complete all 4 achievements featured in the Christmas 2018 AotW mini event.              |
-| {% ragamepic  13447, 110921, Achievement of the Week 2019 - Spring Event %}         | Complete all 4 achievements featured in the Spring 2019 mini event.                      |
-| {% ragamepic  13447, 110921, Achievement of the Week 2019 - Spooky Event %}         | Complete all 4 achievements featured in the Spooky 2019 mini event.                      |
+| {% raeventpic 34,    113664, Achievement of the Week 2019 - Spring Event %}         | Complete all 4 achievements featured in the Spring 2019 mini event.                      |
+| {% raeventpic 35,    027796, Achievement of the Week 2019 - Spooky Event %}         | Complete all 4 achievements featured in the Spooky 2019 mini event.                      |
 | {% ragamepic  29830, 097355, Achievement of the Week 2024 - Akira Toriyama %}       | Complete all 6 achievements featured in the April 2024 AotW mini event.                  |
 | {% ragamepic  31745, 104715, Achievement of the Week 2024 - Thanksgiving %}         | Complete all 5 achievements featured in the November 2024 AotW mini event.               |
 | {% raeventpic 175,   113017, Achievement of the Week 2025 - E3 %}                   | Complete all 6 achievements featured in the E3 event.                                    |
@@ -70,7 +70,7 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
 | {% raeventpic 202,   123958, RA Roulette 2025 - Evergreen %}                        | Reach 156 total points by earning achievements featured during the event.                |
 | {% raeventpic 174,   113795, RAD 2025 %}                                            | Earn 81 of 108 points for the badge.                                                     |
 | {% raeventpic 180,   116681, RAD 2012/2013 %}                                       | Earn 48 points for the badge.                                                            |
-| {% raeventpic 229,   161273, Collect-a-thon MaRAthon - Evergreen %}                 | Earn 111 points for the badge.                                                            |
+| {% raeventpic 229,   161273, Collect-a-thon MaRAthon - Evergreen %}                 | Earn 111 points for the badge.                                                           |
 | {% raeventpic 139,   088982, On The Horizon %}                                      | Unlock your subjobs and advanced jobs in the first MMORPG on RA.                         |
 | {% raeventpic 194,   121183, Halloween 2025 - Forest of Demotion - Evergreen %}     | Beat 25 out of 32 endings picked out from the original 2025 event.                       |
 | {% raeventpic 203,   124758, Pixelheart RAve: Retro Dating Adventure - Evergreen %} | Earn all 54 achievements featured during Pixelheart RAve: Retro Dating Adventure Events. |
@@ -86,7 +86,7 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
 | {% raeventpic 222,   147990, Wii Launch Event - Evergreen %}                                | Earn 175 points in the event.                                                                                          |
 | {% ragamepic  31490, 104542, Bounty Hunters 2024 - Evergreen %}                             | Complete all 90 challenges rolled for you.                                                                             |
 | {% raeventpic 205,   125222, Bounty Hunters Villains - Evergreen %}                         | Complete all 109 tasks featured in Bounty Hunters Villains.                                                            |
-| {% ragamepic  32829, 106741, Rack It Up %}                                                  | Will be back soon...                                                                          |
+| {% ragamepic  32829, 106741, Rack It Up %}                                                  | Will be back soon...                                                                                                   |
 | {% ragamepic  32834, 106762, Challenge League - Evergreen %}                                | Complete all 58 tasks featured during the event.                                                                       |
 | {% raeventpic 215,   129323, Challenge League 2 - Evergreen %}                              | Complete all 58 tasks featured during the event.                                                                       |
 | {% ragamepic  28434, 089210, Challenge League: The Top 100 - Evergreen %}                   | Earn 100 points by completing challenges inspired by 100 key users from RA’s past and present.                         |
@@ -509,7 +509,7 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
                             <td>{% rauserpic TrissCorp %}</td>
                         </tr>
                         <tr>
-                            <td colspan="2">{% rauserpic Xymjak %}</td>
+                            <td colspan="3">{% rauserpic Xymjak %}</td>
                         </tr>
                     </tbody>
                 </table>
@@ -766,7 +766,7 @@ Check out the [Community Events Forum Post](https://retroachievements.org/forums
         </tr>
         <tr>
             <td><strong>Host(s):</strong></td>
-            <td>{% rauserpic foiebump %}
+            <td>{% rauserpic foiebump %}</td>
         </tr>
     </tbody>
 </table>
