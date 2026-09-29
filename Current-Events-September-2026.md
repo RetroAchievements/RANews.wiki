@@ -439,7 +439,7 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
         </tr>
         <tr>
             <td><strong>Results:</strong></td>
-            <td>Month 73 Results<br><br>
+            <td>Month 74 Results<br><br>
                 <table>
                     <thead>
                         <tr>
@@ -448,64 +448,30 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
                     </thead>
                     <tbody>
                         <tr>
-                            <td>{% rauserpicalt EEez, Yoshinohara %}</td>
+                            <td>{% rauserpic Dyhalto %}</td>
                             <td>{% ragamepic 22327, 069951, Starship Patrol | Starship Defense %}</td>
                         </tr>
                         <tr>
-                            <td>{% rauserpic Maoski %}</td>
+                            <td>{% rauserpic Molson %}</td>
                             <td>{% ragamepic 22327, 069951, Starship Patrol | Starship Defense %}</td>
                         </tr>
                         <tr>
-                            <td>{% rauserpic multonic %}</td>
-                            <td>{% ragamepic 22327, 069951, Starship Patrol | Starship Defense %}</td>
-                        </tr>
-                        <tr>
-                            <td>{% rauserpic Pikur %}</td>
-                            <td>{% ragamepic 1643, 109168, Days of Thunder %}</td>
-                        </tr>
-                        <tr>
-                            <td rowspan=3>{% rauserpic Senioron %}</td>
-                            <td>{% ragamepic 1643, 109168, Days of Thunder %}</td>
+                            <td rowspan=5>{% rauserpic RotoMola %}</td>
+                            <td>{% ragamepic 1827, 105724, The Uncanny X-Men %}</td>
                         <tr>
                         </tr>
-                            <td>{% ragamepic 14539, 060948, Mr. Bones %}</td>
-                        </tr>
-                        <tr>
-                            <td>{% rauserpic Snorkimon %}</td>
-                            <td>{% ragamepic 22327, 069951, Starship Patrol | Starship Defense %}</td>
-                        </tr>
-                        <tr>
-                            <td>{% rauserpic SpectralOnion %}</td>
-                            <td>{% ragamepic 22327, 069951, Starship Patrol | Starship Defense %}</td>
-                        </tr>
-                        <tr>
-                            <td>{% rauserpic sutoksu %}</td>
-                            <td>{% ragamepic 22327, 069951, Starship Patrol | Starship Defense %}</td>
-                        </tr>
-                        <tr>
-                            <td>{% rauserpic TrashPaddy %}</td>
-                            <td>{% ragamepic 22327, 069951, Starship Patrol | Starship Defense %}</td>
-                        </tr>
-                        <tr>
-                            <td rowspan=5>{% rauserpic Trisscorp %}</td>
-                            <td>{% ragamepic 14539, 060948, Mr. Bones %}</td>
+                            <td>{% ragamepic 33462, 124100, Castle Exxellent %}</td>
                         <tr>
                         </tr>
-                            <td>{% ragamepic 22327, 069951, Starship Patrol | Starship Defense %}</td>
-                        <tr>
+                            <td>{% ragamepic 5533, 068500, Famicom Wars %}</td>
                         </tr>
+                        <tr>
+                            <td>{% rauserpic Senioron %}</td>
                             <td>{% ragamepic 16922, 091845, Zero 5 %}</td>
                         </tr>
                         <tr>
-                            <td>{% rauserpic Wubdor %}</td>
-                            <td>{% ragamepic 22327, 069951, Starship Patrol | Starship Defense %}</td>
-                        </tr>
-                        <tr>
-                            <td rowspan=3>{% rauserpic Xymjak %}</td>
-                            <td>{% ragamepic 1643, 109168, Days of Thunder %}</td>
-                        <tr>
-                        </tr>
-                            <td>{% ragamepic 14539, 060948, Mr. Bones %}</td>
+                            <td>{% rauserpic Snorkimon %}</td>
+                            <td>{% ragamepic 20221, 060408, Waternet %}</td>
                         </tr>
                     </tbody>
                 </table>
@@ -518,62 +484,31 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
                     </thead>
                     <tbody>
                         <tr>
-                            <td>{% rauserpic ABCDEFGHI %}</td>
+                            <td>{% rauserpic Adenothe %}</td>
+                            <td>{% rauserpic Canor %}</td>
                             <td>{% rauserpic Carca %}</td>
-                            <td>{% rauserpic cbrx %}</td>
                         </tr>
                         <tr>
-                            <td>{% rauserpic chaoticenigma %}</td>
-                            <td>{% rauserpic CheeseKnight %}</td>
-                            <td>{% rauserpic chris316 %}</td>
-                        </tr>
-                        <tr>
-                            <td>{% rauserpic DantePlays %}</td>
                             <td>{% rauserpic DeeCee %}</td>
-                            <td>{% rauserpic Desper8 %}</td>
-                        </tr>
-                        <tr>
-                            <td>{% rauserpic Driptor2 %}</td>
-                            <td>{% rauserpic Dyhalto %}</td>
                             <td>{% rauserpicalt EEez, Yoshinohara %}</td>
-                        </tr>
-                        <tr>
-                            <td>{% rauserpic Ezezin %}</td>
-                            <td>{% rauserpic Femcel %}</td>
-                            <td>{% rauserpic HungryWalnut %}</td>
-                        </tr>
-                        <tr>
                             <td>{% rauserpic Jurbadis %}</td>
-                            <td>{% rauserpic KiwiTaco %}</td>
-                            <td>{% rauserpic Laoth %}</td>
                         </tr>
                         <tr>
-                            <td>{% rauserpic LeeD %}</td>
-                            <td>{% rauserpic Meowdoloen %}</td>
+                            <td>{% rauserpic Knav %}</td>
+                            <td>{% rauserpic Maoski %}</td>
                             <td>{% rauserpic Mindhral %}</td>
                         </tr>
                         <tr>
-                            <td>{% rauserpic Molson %}</td>
-                            <td>{% rauserpic NEOMAR %}</td>
-                            <td>{% rauserpic Nezperdian %}</td>
-                        </tr>
-                        <tr>
-                            <td>{% rauserpic pengboy08 %}</td>
-                            <td>{% rauserpic PepeJohn %}</td>
-                            <td>{% rauserpic Pikur %}</td>
-                        </tr>
-                        <tr>
+                            <td>{% rauserpic Notdog1996 %}</td>
                             <td>{% rauserpic PsyXchoO %}</td>
                             <td>{% rauserpic Snorkimon %}</td>
-                            <td>{% rauserpic SpectralOnion %}</td>
                         </tr>
                         <tr>
-                            <td>{% rauserpic sutoksu %}</td>
-                            <td>{% rauserpic Tanukitsune %}</td>
                             <td>{% rauserpic TrashPaddy %}</td>
+                            <td>{% rauserpic TrickCat %}</td>
+                            <td>{% rauserpic TrissCorp %}</td>
                         </tr>
                         <tr>
-                            <td>{% rauserpic Trickcat%}</td>
                             <td colspan="2">{% rauserpic Xymjak %}</td>
                         </tr>
                     </tbody>
