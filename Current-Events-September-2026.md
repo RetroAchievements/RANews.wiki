@@ -208,17 +208,16 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
             <td><strong>Rankings:</strong></td>
             <td>
                 <ol>
-                    <li value="1">{% rauserpic risingsun65 %} - 32 Points</li>
-                    <li value="2">{% rauserpic Keldon %} - 23 Points</li>
+                    <li value="1">{% rauserpic risingsun65 %} - 33 Points</li>
+                    <li value="2">{% rauserpic Keldon %} - 24 Points</li>
                     <li value="3">{% rauserpic KaiserLucas %} - 17 Points</li>
                     <li value="4">{% rauserpic Griffin %} - 14 Points</li>
                     <li value="5">{% rauserpic jhonen124 %} - 13 Points</li>
-                    <li value="6">{% rauserpic TheJewker %} - 12 Points</li>
-                    <li value="6">{% rauserpic Daroachie %} - 12 Points</li>
-                    <li value="8">{% rauserpic Tashemi %} - 11 Points</li>
-                    <li value="8">{% rauserpic AstroFennec %} - 11 Points</li>
-                    <li value="8">{% rauserpic rowanlool %} - 11 Points</li>
-                    <li value="8">{% rauserpic s0uth %} - 11 Points</li>
+                    <li value="5">{% rauserpic AstroFennec %} - 13 Points</li>
+                    <li value="7">{% rauserpic TheJewker %} - 12 Points</li>
+                    <li value="7">{% rauserpic Daroachie %} - 12 Points</li>
+                    <li value="7">{% rauserpic s0uth %} - 12 Points</li>
+                    <li value="7">{% rauserpic midgetstrawdog %} - 12 Points</li>
                 </ol>
                 <br>Check out the game page for the up to date rankings.
             </td>
