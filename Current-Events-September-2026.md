@@ -542,16 +542,16 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
             <td><strong>Rankings:</strong></td>
             <td>
                 <ol>
-                    <li value="1">{% rauserpic NEOMAR %}<sup>**</sup> - 1630 Points</li>
-                    <li value="2">{% rauserpic Lonoke31 %}<sup>**</sup> - 1547 Points</li>
-                    <li value="3">{% rauserpic Sutarion %} - 1337 Points</li>
-                    <li value="4">{% rauserpic Timmay %}<sup>**</sup> - 1328 Points</li>
-                    <li value="5">{% rauserpicalt AmirGaris, Amir96lx %}<sup>**</sup> - 1268 Points</li>
-                    <li value="6">{% rauserpic MiningMario %}<sup>**</sup> - 1236 Points</li>
+                    <li value="1">{% rauserpic NEOMAR %}<sup>**</sup> - 1696 Points</li>
+                    <li value="2">{% rauserpic Lonoke31 %}<sup>**</sup> - 1613 Points</li>
+                    <li value="3">{% rauserpic Timmay %}<sup>**</sup> - 1394 Points</li>
+                    <li value="4">{% rauserpic Sutarion %} - 1337 Points</li>
+                    <li value="5">{% rauserpicalt AmirGaris, Amir96lx %}<sup>**</sup> - 1334 Points</li>
+                    <li value="6">{% rauserpic MiningMario %}<sup>**</sup> - 1302 Points</li>
                     <li value="7">{% rauserpic NeoRetroGamer %} - 777 Points</li>
-                    <li value="8">{% rauserpic pitapocket17 %} - 602 Points</li>
-                    <li value="9">{% rauserpic CMinusMinus %}<sup>**</sup> - 597 Points</li>
-                    <li value="10">{% rauserpic BlueShellBeast %}<sup>**</sup> - 596 Points</li>
+                    <li value="8">{% rauserpic CMinusMinus %}<sup>**</sup> - 663 Points</li>
+                    <li value="9">{% rauserpic BlueShellBeast %}<sup>**</sup> - 662 Points</li>
+                    <li value="10">{% rauserpic Distort8936 %}<sup>**</sup> - 619 Points</li>
                 </ol>
                 <br><sup>**</sup> Active Streak
             </td>
