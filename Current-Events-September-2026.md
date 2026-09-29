@@ -694,7 +694,7 @@ Check out the [Community Events Forum Post](https://retroachievements.org/forums
         </tr>
         <tr>
             <td><strong>Event Summary:</strong></td>
-            <td>Complete bingo boards by completing a variety of different tasks</td>
+            <td>Complete six bingo boards by completing a variety of different tasks</td>
         </tr>
         <tr>
             <td><strong>Event Information:</strong></td>
@@ -722,7 +722,7 @@ Check out the [Community Events Forum Post](https://retroachievements.org/forums
     <tbody>
         <tr>
             <td><strong>Event Page:</strong></td>
-            <td>{% raachpic 625906, 00000, RPG Club %}</td>
+            <td>{% raachpic 625906, 722660, RPG Club %}</td>
         </tr>
         <tr>
             <td><strong>Event Summary:</strong></td>
@@ -744,57 +744,85 @@ Check out the [Community Events Forum Post](https://retroachievements.org/forums
 </table>
 
 
-## RA Survivor
+## PS2 Evergreen Underground
 
 <table>
     <tbody>
         <tr>
             <td><strong>Event Page:</strong></td>
-            <td>{% raachpic 628242, 00000, RA Survivor %}</td>
+            <td>{% raachpic 633949, 723141, PS2 Evergreen Underground %}</td>
         </tr>
         <tr>
             <td><strong>Event Summary:</strong></td>
-            <td>Compete in achievement themed challenges and bring in your social skills to become the sole survivor</td>
+            <td>Play through some hidden gems from the PS2 Launch evergreen</td>
         </tr>
         <tr>
             <td><strong>Event Information:</strong></td>
-            <td><a href="https://retroachievements.org/achievement/628242">https://retroachievements.org/achievement/628242</a></td>
+            <td><a href="https://retroachievements.org/achievement/633949">https://retroachievements.org/achievement/633949</a></td>
         </tr>
         <tr>
             <td><strong>Duration:</strong></td>
-            <td>Aug 31, 2026</td>
+            <td>Oct 31, 2026</td>
         </tr>
         <tr>
             <td><strong>Host(s):</strong></td>
-            <td>{% rauserpic s0uth %} & {% rauserpic Julysse %}</td>
+            <td>{% rauserpic foiebump %}
         </tr>
     </tbody>
 </table>
 
 
-## Arcade Beatdown
+## Cryptid Consoles
 
 <table>
     <tbody>
         <tr>
             <td><strong>Event Page:</strong></td>
-            <td>{% raachpic 628243, 714396, Arcade Beatdown %}</td>
+            <td>{% raachpic 637789, 728241, Cryptid Consoles %}</td>
         </tr>
         <tr>
             <td><strong>Event Summary:</strong></td>
-            <td>Grab your quarters and try out some new arcade games</td>
+            <td>Expand your horizon by mastering sets from the more obscure supported consoles</td>
         </tr>
         <tr>
             <td><strong>Event Information:</strong></td>
-            <td><a href="https://retroachievements.org/achievement/628243">https://retroachievements.org/achievement/628243</a></td>
+            <td><a href="https://retroachievements.org/achievement/637789">https://retroachievements.org/achievement/637789</a></td>
         </tr>
         <tr>
             <td><strong>Duration:</strong></td>
-            <td>Sep 3, 2026</td>
+            <td>Oct 20, 2026</td>
         </tr>
         <tr>
             <td><strong>Host(s):</strong></td>
-            <td>{% rauserpic TrashCity %}</td>
+            <td>{% rauserpic sludgebutch %}</td>
+        </tr>
+    </tbody>
+</table>
+
+
+## Mastery Mentorship
+
+<table>
+    <tbody>
+        <tr>
+            <td><strong>Event Page:</strong></td>
+            <td>{% raachpic 637790, 000000, Mastery Mentorship %}</td>
+        </tr>
+        <tr>
+            <td><strong>Event Summary:</strong></td>
+            <td>Pair with other users to master a game they've already mastered</td>
+        </tr>
+        <tr>
+            <td><strong>Event Information:</strong></td>
+            <td><a href="https://retroachievements.org/achievement/637790">https://retroachievements.org/achievement/637790</a></td>
+        </tr>
+        <tr>
+            <td><strong>Duration:</strong></td>
+            <td>Oct 26, 2026</td>
+        </tr>
+        <tr>
+            <td><strong>Host(s):</strong></td>
+            <td>{% rauserpic Pusheen %}</td>
         </tr>
     </tbody>
 </table>
