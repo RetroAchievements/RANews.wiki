@@ -296,7 +296,7 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
         </tr>
         <tr>
             <td><strong>Rankings:</strong></td>
-            <td>2 players are tied in first with 14 gym clears, 5 players are tied in third with 13 gym clears and 6 players are tied in eighth with 12 gym clears.<br><br>Check out the <a href="https://docs.google.com/spreadsheets/d/1xIAZcS4rgX9kkRG2Ixk4fgFteBxubObv4EuZB57ICuU/edit?gid=0#gid=0">scoring sheet</a> for the up to date rankings.</td>
+            <td>rozhestvensky is in first with 16 gym clears, 2 players are tied in second with 14 gym clears, 5 players are tied in fourth with 13 gym clears and 17 players are tied in ninth with 12 gym clears.<br><br>Check out the <a href="https://docs.google.com/spreadsheets/d/1xIAZcS4rgX9kkRG2Ixk4fgFteBxubObv4EuZB57ICuU/edit?gid=0#gid=0">scoring sheet</a> for the up to date rankings.</td>
         </tr>
     </tbody>
 </table>
