@@ -158,18 +158,17 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
             <td><strong>Rankings:</strong></td>
             <td>
                 <ol>
-                    <li value="1">{% rauserpic WanderingHeiho %} - Points 104</li>
-                    <li value="2">{% rauserpic Tyrota %} - Points 95</li>
-                    <li value="2">{% rauserpic Prota %} - Points 95</li>
-                    <li value="2">{% rauserpic HungryWalnut %} - Points 95</li>
-                    <li value="2">{% rauserpic Foxkasm %} - Points 95</li>
-                    <li value="2">{% rauserpic PsyXchO %} - Points 95</li>
-                    <li value="2">{% rauserpic ZTZT %} - Points 95</li>
-                    <li value="2">{% rauserpic Skarm137 %} - Points 95</li>
-                    <li value="2">{% rauserpic Poolsharker %} - Points 95</li>
-                    <li value="10">{% rauserpicalt Riley101, rileythepegasus %} - Points 94</li>
-                    <li value="10">{% rauserpic Mentalblank %} - Points 94</li>
-                    <li value="10">{% rauserpic LeeD %} - Points 94</li>
+                    <li value="1">{% rauserpic WanderingHeiho %} - Points 117</li>
+                    <li value="2">{% rauserpic Tyrota %} - Points 109</li>
+                    <li value="2">{% rauserpic Foxkasm %} - Points 109</li>
+                    <li value="2">{% rauserpic PsyXchO %} - Points 109</li>
+                    <li value="2">{% rauserpic Skarm137 %} - Points 109</li>
+                    <li value="2">{% rauserpic ZTZT %} - Points 109</li>
+                    <li value="2">{% rauserpic Mentalblank %} - Points 109</li>
+                    <li value="2">{% rauserpic Poolsharker %} - Points 109</li>
+                    <li value="2">{% rauserpicalt Riley101, rileythepegasus %} - Points 109</li>
+                    <li value="10">{% rauserpic Greyfalken %} - Points 108</li>
+                    <li value="10">{% rauserpic Prota %} - Points 108</li>
                 </ol>
                 <br>Check out the game page for the up to date rankings.
             </td>
