@@ -319,7 +319,7 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
         </tr>
         <tr>
             <td><strong>Duration:</strong></td>
-            <td>Master System/Game Gear: 2026-05-01 - 2026-07-31</td>
+            <td>DevJam XI (Famicom Disk System): 2026-08-01 - 2026-10-31</td>
         </tr>
         <tr>
             <td><strong>Host(s):</strong></td>
@@ -327,11 +327,46 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
         </tr>
         <tr>
             <td><strong>Notable Details:</strong></td>
-            <td>Sega CD and Sega 32X has completed. MSX DevJam has started</td>
+            <td>Master System/Game Gear has completed. Famicom Disk System DevJam has started</td>
         </tr>
         <tr>
             <td><strong>Rankings:</strong></td>
             <td>19 players have earned the DevJam Vol. 1 badge.<br><br>Check out the game page for the up to date rankings.</td>
+        </tr>
+    </tbody>
+</table>
+
+## DevJam Vol. 2
+
+<table>
+    <tbody>
+        <tr>
+            <td><strong>Event Page:</strong></td>
+            <td>{% ragamepic 20000, 105235, DevJam Vol. 2 %}</td>
+        </tr>
+        <tr>
+            <td><strong>Event Summary:</strong></td>
+            <td>Develop achievement sets for consoles that never had a rollout.</td>
+        </tr>
+        <tr>
+            <td><strong>Event Information:</strong></td>
+            <td><a href="https://docs.retroachievements.org/developer-docs/devjam.html">https://docs.retroachievements.org/developer-docs/devjam.html</a></td>
+        </tr>
+        <tr>
+            <td><strong>Duration:</strong></td>
+            <td>DevJam XI (Famicom Disk System): 2026-08-01 - 2026-10-31</td>
+        </tr>
+        <tr>
+            <td><strong>Host(s):</strong></td>
+            <td>{% rauserpicalt tele, televandalist %} & {% rauserpic AuburnRDM %}</td>
+        </tr>
+        <tr>
+            <td><strong>Notable Details:</strong></td>
+            <td>Master System/Game Gear has completed. Famicom Disk System DevJam has started</td>
+        </tr>
+        <tr>
+            <td><strong>Rankings:</strong></td>
+            <td>4 players have earned the DevJam Vol. 2 badge.<br><br>Check out the game page for the up to date rankings.</td>
         </tr>
     </tbody>
 </table>
