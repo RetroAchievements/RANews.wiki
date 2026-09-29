@@ -70,7 +70,7 @@ Check out the [Evergreen Forum Post](https://retroachievements.org/viewtopic.php
 | {% raeventpic 202,   123958, RA Roulette 2025 - Evergreen %}                        | Reach 156 total points by earning achievements featured during the event.                |
 | {% raeventpic 174,   113795, RAD 2025 %}                                            | Earn 81 of 108 points for the badge.                                                     |
 | {% raeventpic 180,   116681, RAD 2012/2013 %}                                       | Earn 48 points for the badge.                                                            |
-| {% raeventpic 180,   116681, Collect-a-thon MaRAthon - Evergreen %}                 | Earn 111 points for the badge.                                                            |
+| {% raeventpic 229,   161273, Collect-a-thon MaRAthon - Evergreen %}                 | Earn 111 points for the badge.                                                            |
 | {% raeventpic 139,   088982, On The Horizon %}                                      | Unlock your subjobs and advanced jobs in the first MMORPG on RA.                         |
 | {% raeventpic 194,   121183, Halloween 2025 - Forest of Demotion - Evergreen %}     | Beat 25 out of 32 endings picked out from the original 2025 event.                       |
 | {% raeventpic 203,   124758, Pixelheart RAve: Retro Dating Adventure - Evergreen %} | Earn all 54 achievements featured during Pixelheart RAve: Retro Dating Adventure Events. |
