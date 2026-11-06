@@ -1,14 +1,17 @@
+## November 2026
+- [Current Events](Current-Events-November-2026)
+- [Milestones](Milestones-November-2026)
+- [RAnniversary](RAnniversary-November-2026)
+- [Play This Set](Play-This-Set-November-2026)
+- [Wish This Set](Wish-this-Set-November-2026)
+- [Current Events](Current-Events-November-2026)
+- [Top Masteries](Top-Masteries-November-2026)
+- [RA Fan Art](RA-Fan-Art-November-2026)
+- [RAPatches/LLA](RA-Patches-LLA-November-2026)
+- [Jr Dev Program](Junior-Developer-Sets-of-November-2026)
+
 ## October 2026
-- [Current Events](Current-Events-October-2026)
-- [Milestones](Milestones-October-2026)
-- [RAnniversary](RAnniversary-October-2026)
-- [Play This Set](Play-This-Set-October-2026)
-- [Wish This Set](Wish-this-Set-October-2026)
-- [Current Events](Current-Events-October-2026)
-- [Top Masteries](Top-Masteries-October-2026)
-- [RA Fan Art](RA-Fan-Art-October-2026)
-- [RAPatches/LLA](RA-Patches-LLA-October-2026)
-- [Jr Dev Program](Junior-Developer-Sets-of-October-2026)
+[Current Events](Current-Events-October-2026) - [Milestones](Milestones-October-2026) - [RAnniversary](RAnniversary-October-2026) - [Play This Set](Play-This-Set-October-2026) - [Wish This Set](Wish-this-Set-October-2026) - [Current Events](Current-Events-October-2026) - [Top Masteries](Top-Masteries-October-2026) - [RA Fan Art](RA-Fan-Art-October-2026) - [RAPatches/LLA](RA-Patches-LLA-October-2026) - [Jr Dev Program](Junior-Developer-Sets-of-October-2026)
 
 ## September 2026
 [Current Events](Current-Events-September-2026) - [Milestones](Milestones-September-2026) - [RAnniversary](RAnniversary-September-2026) - [Play This Set](Play-This-Set-September-2026) - [Wish This Set](Wish-this-Set-September-2026) - [Current Events](Current-Events-September-2026) - [Top Masteries](Top-Masteries-September-2026) - [RA Fan Art](RA-Fan-Art-September-2026) - [RAPatches/LLA](RA-Patches-LLA-September-2026) - [Jr Dev Program](Junior-Developer-Sets-of-September-2026)
