@@ -158,7 +158,7 @@ Do you think you've had your fill of Picross games? This one on the Wii offers a
 
 {% ragame 16235, The Sims 2: Castaway %} has you go on a classic adventure of being lost at sea. You're on a boat, fall into a crate and the crate ends up in the ocean. After drifting for a while you find yourself near a string of islands. You swim ashore and find the island looks to be uninhabited. All that's left to do is survive. You build your shelter, look for food and explore the island. As you explore, you come to find the island is home to all the weird and wacky we've come to know and love from The Sims. Run around, explore, survive and find your way out of the island.
 
-{% ragame 16235, The Sims 2: Castaway %} is a fairly straightforward game to develop a set for, but has plenty of unique things to offer. Between the story quests, 21 lists of collectable items (ranging from various categories like bugs, fish, tools, clothes, gadgets and treasures), 5 different minigames (from spear fishing to musical duets) and a whole lot of exploring to do, The Sims 2: Castaway offers plenty to make a unique and engaging achievement set.
+The Sims 2: Castaway is a fairly straightforward game to develop a set for, but has plenty of unique things to offer. Between the story quests, 21 lists of collectable items (ranging from various categories like bugs, fish, tools, clothes, gadgets and treasures), 5 different minigames (from spear fishing to musical duets) and a whole lot of exploring to do, The Sims 2: Castaway offers plenty to make a unique and engaging achievement set.
 
 <br clear="right"/>
 
