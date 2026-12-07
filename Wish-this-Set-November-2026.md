@@ -196,6 +196,6 @@ Releasing seven months before {% ragame 11331, Tony Hawk's Pro Skater %} would r
 
 While it could be argued this is a direct clone game of Sega's arcade title, Top Skater - and looking at how tricks play out, I wouldn't blame you - Street Sk8er pushes the formula further by working sessionable areas into the level design, asking the player to balance a quick clear time with enough sessioning in order pass the point requirement to advance.
 
-While it is a very simple game (even later releasing as part of the {% rahub 3109, Simple 1500 Series %}) and it lacks the depth and skill ceiling that {% ragame 11331, Tony Hawk's Pro Skater %} would soon bring to the formula, {% ragame 3610, Street Sk8er %} is a gameplay-dense, charming 20 minute playthrough for fans of skateboarding games that surely deserves a set on here.
+While it is a very simple game (even later releasing as part of the {% rahub 3109, Simple 1500 Series %}) and it lacks the depth and skill ceiling that Tony Hawk's Pro Skater would soon bring to the formula, Street Sk8er is a gameplay-dense, charming 20 minute playthrough for fans of skateboarding games that surely deserves a set on here.
 
 <br clear="right"/>
